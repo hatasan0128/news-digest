@@ -1,141 +1,431 @@
 {
- "generated_at": "2026-12-01 01:27",
+ "generated_at": "2026-12-01 02:09",
  "window_hours": 6.0,
- "count": 13,
+ "count": 42,
  "by_zone": {
-  "domestic": 0,
-  "international": 13
+  "domestic": 23,
+  "international": 19
  },
  "note": "本文件只含抓取结果与译稿，未做跨源整合；去重与整合由下游完成。",
  "items": [
   {
-   "t": "12-01 01:06",
-   "src": "AI 芯片股",
+   "t": "12-01 01:30",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "国际铜夜盘收跌0.58% 沪铜跌0.69%",
+   "zh_sum": "国内期货夜盘，国际铜收跌0.58%，沪铜跌0.69%，沪铝涨0.07%，沪锌涨0.52%，沪铅跌0.16%，沪镍跌0.74%，沪锡跌0.45%，氧化铝涨0.38%，不锈钢跌0.33%。",
+   "url": "https://wallstreetcn.com/livenews/3208128"
+  },
+  {
+   "t": "12-01 01:30",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股11月30日盘中热门中概股行情一览",
+   "zh_sum": "金十图示展示2026年11月30日美股盘中热门中概股行情。",
+   "url": ""
+  },
+  {
+   "t": "12-01 02:08",
+   "src": "四川在线-华西都市报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "成渝地区双城经济圈GDP达6.9万亿元",
+   "zh_sum": "四川省政府新闻办发布会披露，前三季度成渝地区双城经济圈GDP达6.9万亿元，区域协同联动持续深化。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapynx3150805.shtml"
+  },
+  {
+   "t": "12-01 02:07",
+   "src": "四川在线-华西都市报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "四川12月起上调最低工资标准",
+   "zh_sum": "四川省政府通知，自12月1日起上调全省月最低工资标准，第一档2500元/月、第二档2360元/月，同步调整非全日制用工小时最低工资标准。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapyny9927280.shtml"
+  },
+  {
+   "t": "12-01 02:07",
+   "src": "四川在线-华西都市报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "川渝已联合创建3个国家先进制造业集群",
+   "zh_sum": "四川省经信厅在发布会上介绍，成渝产业协作推进，川渝已联合创建3个国家先进制造业集群。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapynx3150786.shtml"
+  },
+  {
+   "t": "12-01 01:36",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "报告显示我国妇女健康状况稳步改善",
+   "zh_sum": "国家统计局11月30日发布《中国妇女发展纲要（2021—2030年）》中期统计监测报告，显示五年间我国妇女健康状况稳步改善。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapynu3320967.shtml"
+  },
+  {
+   "t": "12-01 00:26",
+   "src": "证券日报",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "11月制造业PMI微升至49.4%",
+   "zh_sum": "国家统计局与物流与采购联合会11月30日数据显示，11月制造业PMI为49.4%，较10月上升0.1个百分点；非制造业商务活动指数49.7%持平；综合PMI产出指数50.0%，上升0.3个百分点，制造业运行整体平稳。",
+   "url": "http://finance.eastmoney.com/news/1352,202612013943334288.html"
+  },
+  {
+   "t": "12-01 00:26",
+   "src": "证券日报",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "年内科创债发行超1.7万亿元",
+   "zh_sum": "万得数据显示，截至11月30日，今年以来科创债发行1751只，金额约17197亿元。其中科技型企业发行1454只、15323亿元，占近九成；股权投资机构、金融机构分别发行1240亿元、634亿元，占比7.21%、3.68%。",
+   "url": "http://bond.eastmoney.com/news/1326,202612013943334888.html"
+  },
+  {
+   "t": "12-01 00:26",
+   "src": "证券日报",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "央行加大逆回购 单日净投放2895亿",
+   "zh_sum": "11月30日央行开展10835亿元隔夜逆回购，全额满足一级交易商需求，当日到期7940亿元，净投放2895亿元。自11月23日以来央行明显加大逆回购力度，23日至30日隔夜逆回购累计净投放7040亿元，呵护月末流动性。",
+   "url": "http://forex.eastmoney.com/news/1352,202612013943334684.html"
+  },
+  {
+   "t": "11-30 22:08",
+   "src": "黄金市场",
+   "zone": "domestic",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "分析师：黄金3640与3677为关键节点",
+   "zh_sum": "黄金市场分析人士郑氏点银指出，黄金今晚3640和3677均为关键节点，需关注突破得失。",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4bHRiOHdJSTB3WFZFTlZuNUE0YVp2eEJtWHhoYkMwMGhZU1M0cWowZjJxOC0tSG1MMmxBN25adEJ6elFrUlkwSmdHbThjdE9jcXlIUmRrN3loOUd5Y1JVWmp6dl9BZEVqTGZiXw?oc=5"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "徐直军解码昇腾算力：份额与产能瓶颈",
+   "zh_sum": "11月30日华为云灵衢昇腾950智算集群服务全球商用上线，引爆华为算力概念。华为轮值董事长徐直军在媒体圆桌中回应昇腾算力国内市场份额、海外拓展计划、产能释放瓶颈、昇腾950大规模稳定供货时间及950超节点用于模型训练进展等市场关切。",
+   "url": "http://finance.eastmoney.com/news/1355,202612013943333367.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "11月制造业PMI微升 高技术制造业领跑",
+   "zh_sum": "受季节性因素及稳投资政策显效带动，11月制造业PMI微升至49.4%，生产指数重回扩张区间，建筑业PMI大幅回升，经济呈趋稳势头。国家统计局与物流与采购联合会11月30日发布上述数据，高技术制造业持续领跑。",
+   "url": "http://finance.eastmoney.com/news/1352,202612013943333175.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "证券时报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "中科育成陈静鹤谈科研清单变投资清单",
+   "zh_sum": "中科育成投资董事长陈静鹤表示，要把科研清单变成投资清单，打通院所硬科技通向新质生产力的通道。国家知识产权局数据显示，截至2025年底科研机构、高校发明专利有效量分别为29.18万件、92.29万件，产业化率17.2%、10.1%。",
+   "url": "http://finance.eastmoney.com/news/1355,202612013943332775.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "证券时报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "AI驱动互动影游赛道升温",
+   "zh_sum": "玩家在关键分支选择剧情走向的互动影游产品成为内容产业新赛道，短视频、长视频平台与游戏企业密集投入资金和平台资源，近期上线作品快速增加，AI成为推动产业升温的重要变量。",
+   "url": "http://finance.eastmoney.com/news/11219,202612013943331918.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "证券时报",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "华曦达李波：AI催生家庭终端新范式",
+   "zh_sum": "华曦达董事长李波表示AI浪潮催生家庭智能终端行业新范式。公司为全球最大安卓TV智能终端供应商，服务80多个国家和地区运营商，2026年5月底在港交所挂牌。",
+   "url": "http://finance.eastmoney.com/news/11223,202612013943331581.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "证券时报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "侵入式脑机接口DeepAxtiv发布",
+   "zh_sum": "侵入式脑机接口系统DeepAxtiv近日发布，研究团队自主研发三大核心技术，为难治性抑郁症患者带来新疗法。我国脑机接口产业进入高速增长期，机构加仓5只相关个股。",
+   "url": "http://finance.eastmoney.com/news/11134,202612013943331467.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "证券时报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "轮胎行业十余家企业集体提价",
+   "zh_sum": "12月1日三角轮胎、中策橡胶、赛轮轮胎、玲珑轮胎等10余家企业涨价函同日生效，涨幅集中在2%—5%，部分品类最高达10%。三角轮胎罕见预告不排除2027年1月继续涨价。",
+   "url": "http://finance.eastmoney.com/news/11215,202612013943331219.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "AI算力服务器多元化 昇腾链突围",
+   "zh_sum": "AI算力服务器走向多元化，越来越多下游厂商出于供应链安全和国产芯片性能提升考虑，加大采用华为昇腾等国产芯片比重。昇腾算力链加速突围补链，反响良好。",
+   "url": "http://finance.eastmoney.com/news/11134,202612013943330874.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "国产算力平台迭代 高端PCB需求望增",
+   "zh_sum": "华为昇腾超节点互联规模扩大，阿里发布训推一体AI芯片真武V900，国产算力平台持续迭代。部分头部PCB厂商已与国内算力客户合作，订单需求增长，国产算力贡献新增量。",
+   "url": "http://finance.eastmoney.com/news/11134,202612013943330737.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "人形机器人量产预期升温 板块爆发",
+   "zh_sum": "11月30日A股人形机器人板块集中爆发，恒而达、兆丰股份、拓斯达等多股20%涨停，埃夫特-U、绿的谐波涨超18%，浙江荣泰、模塑科技6天3板，光洋股份6天4板。",
+   "url": "http://finance.eastmoney.com/news/11134,202612013943330621.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "华福证券资本接力护航硬科技成长",
+   "zh_sum": "未来机器人VY150深海作业机器人下潜至2021米，国锐中科光电金属3D打印设备制造复杂构件，两项前沿技术突破背后均有华福证券服务支持，体现券商资本精准接力护航硬科技全周期成长。",
+   "url": "http://finance.eastmoney.com/news/11362,202612013943330237.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "上海证券报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "国常会加力发挥国家队稳市作用",
+   "zh_sum": "11月27日国务院常务会议提出加力发挥「国家队」稳市作用，进一步优化中央汇金公司类「平准基金」功能，提供充足流动性保障；同时完善保险、企业年金、社保基金等中长期资金入市支持政策，壮大中长期投资力量。",
+   "url": "http://stock.eastmoney.com/news/11215,202612013943333076.html"
+  },
+  {
+   "t": "12-01 00:00",
+   "src": "证券时报",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "11月制造业PMI回升至49.4%",
+   "zh_sum": "国家统计局11月30日数据显示，11月制造业PMI为49.4%，较上月升0.1个百分点；非制造业商务活动指数49.7%持平；综合PMI产出指数50.0%，升0.3个百分点重回临界点。高技术制造业持续领跑，分析预计12月继续向好恢复。",
+   "url": "http://finance.eastmoney.com/news/1352,202612013943332492.html"
+  },
+  {
+   "t": "12-01 01:56",
+   "src": "CNBC",
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "英伟达发布Nemotron 3.5 Super VL模型",
-   "zh_sum": "英伟达开发者博客介绍Nemotron 3.5 Super VL，面向专用计算机使用智能体的后训练方案，属其开源模型系列的迭代。",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2hGM1lPbUF5M0tXMkZQVnFiVTNGczI3czV3VTlnZXRnc2FNWlBEbVI3OFZwWnY1Y01rZWpSX2E0SHlkT0QxcnhaNjJHdVhNWEVTSmtlZXFFOXBHeElDb2ZQSmhlUFIzWWw3N3FEX2xlUUhyM0IwX2VwZVFHSDVjTzNkc1Y2blpEYkJMNzdZQThZQS01bzJOWUpWeXlWQ0lyUktSa0o4RnhBWS01NjY4?oc=5"
+   "zh_title": "Anthropic上市后首破100美元",
+   "zh_sum": "Anthropic股价上市以来首次突破100美元，CEO Amodei发文提出五项原则，为潜在AI立法提供基础。",
+   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
   },
   {
-   "t": "12-01 00:38",
-   "src": "AI 芯片股",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "英伟达获上调评级 蓝筹股排名更新",
-   "zh_sum": "InvestorPlace更新蓝筹股排名，英伟达获上调评级，Five Below遭下调，反映机构对AI芯片龙头预期仍偏正面。",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUjYwSjZJSHQ2MzZxX1dFMkZVOTZjblIyY2lVYTZ4aXVfTHdkUUtFSm1OZjJtay1FUldRTzlJcW9JOF9oNEdCbVIwYnVWbVJmZVZYeUZPSUlQRDU1Z0ppUXVUQ0dscFF0YmVGYVNtQTJuc3B1YlVmZnpaajdUV1QybTNLSW1faXk5QjRj?oc=5"
-  },
-  {
-   "t": "12-01 00:21",
-   "src": "AI 芯片股",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 1,
-   "zh_title": "英伟达据报酝酿大规模董事会改组",
-   "zh_sum": "Semafor报道，英伟达在治理审查压力下考虑大规模董事会调整，涉及公司治理结构，或影响投资者对管理层监督机制的评估。",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkdQZnNLXzRMb3VpM3cyeEYwa0M0YzB4NllGeGxacU5qTHFLZWtXeFYyUnJKdk5PdW1LVTl0b3hteFNqeDkydkp0T2lLYnhZMDZIUm9UYXkwZURMZWo3MmJvNXBwOWpSYktVSnhlM1VvdTBfUzlIUGNPZ2szdVNOOVJSUmZRSC1QN2hrc1MtM05ZQXJFQXF6Uk9jaHVoWnF5NWRtNC1kUU1xeXVmWVkzQmpiamtTeTFhS0xZaEFGb3JmRGlmbGpiOVBibWNJZjA?oc=5"
-  },
-  {
-   "t": "12-01 00:05",
-   "src": "AI 芯片股",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "网络星期一资金扫货芯片股 避开英伟达",
-   "zh_sum": "华尔街在网络星期一行情中加仓芯片股，但资金明显回避英伟达，显示市场对AI龙头短期估值与出口管制风险存分歧。",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU09zOVdETUhYRng2cER2YUtCeVNoZWI3SFdfS1pLYTZvM2NWUnNVY1NWUUQwOXhQMWJhSURiYTdwZmFiMHE0ZHg3SjJ1UWxzMXJHa3hCQkxPTkFvd1I0MGZaelhBSWRaZlJQZzl1NlNCclcxLU1wZ2ZlajhHUUN2UHJMUUEwR2RxUzF5RVVtejkxY2dKSG9HaHA0QjI4UnF5ZnlQaHpkM2ZxX1dhSkpVSy1Xa2gyR1ljbkZaNUIxQmtyMzk1c25Z?oc=5"
-  },
-  {
-   "t": "12-01 01:15",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 1,
-   "zh_title": "欧盟与荷兰促美勿强推出口管制法",
-   "zh_sum": "欧盟加入荷兰行列，敦促美国不要推进相关出口管制立法，担忧波及欧洲半导体设备企业；反映美方管制外溢正引发盟友摩擦。",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcm16cEtvdS1KOWhNQnF2Vk5XUlhuQ09rNHFvbTljMElvYjRjLVNNejcwRkRfMUo2S2tWbkQ5cFVSTkRuZ21UYWFrTEtkWFpka1hwc2xJNG01Vzh3MWpPcHZpVWFMVW9Hb0hWZnMwTkNoTldWbjJFS2NhYkp2T1hzUWlXU2trcmw0RWpiQ3lkUTFCOENhcEVR?oc=5"
-  },
-  {
-   "t": "12-01 01:15",
+   "t": "12-01 01:37",
    "src": "CNBC",
    "zone": "international",
    "cat": "us_market",
    "important": 0,
-   "zh_title": "Cramer看好一只运输股 称受惠Anthropic回归",
-   "zh_sum": "CNBC的Cramer在晨会中表示看好某运输股，认为Anthropic业务回归将带来连锁利好，属个股观点而非宏观信号。",
-   "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html"
+   "zh_title": "好市多十年涨超700%迎财报",
+   "zh_sum": "好市多过去十年回报超700%，估值处历史高位，但期权价格相对便宜，分析师看好财报前买入。",
+   "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html"
   },
   {
-   "t": "12-01 00:18",
+   "t": "12-01 00:54",
    "src": "美国贸易政策",
    "zone": "international",
    "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "出口管制会拖慢英伟达吗",
-   "zh_sum": "Yahoo Finance讨论美国出口管制对英伟达业务的实际影响，涉及对华销售受限与算力产品准入，属分析评论而非新事件。",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUWxncVdwMFgwZi1qZjEzYy0zcDl4RFUxdTNrZFZxMUc3M3hwVThJVEtWbG85YksybEkzTFlzdUt4QXNqUWFoSzUwengtYmV2aUVNQ0NuMFd6WUNJYUUxeE53a3c0VzR2Z2ZjOGN3eHl0a3ZYWk9FMGVZVFMxcUZOQ0h6QkFFaWc?oc=5"
-  },
-  {
-   "t": "11-30 23:13",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "gold",
    "important": 1,
-   "zh_title": "金价料连续第三个月下跌 加息押注施压",
-   "zh_sum": "受美联储加息押注升温、美元走强影响，黄金料录得连续第三个月下跌；市场对利率路径重新定价，压制无息资产吸引力。",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElYdGwxTWhtLTJhYUdndkpRcDhSTmFoemJVMFlOa2VDTmNZaU4zR2l1Y0Y4VGx1Y3pxRmVhN2hSdXY2a1ppcExOWEsxZ2lWUmlxUnNZVVkyNHJxUTZFWURYZDZzQzJCSlpNNXJybUpWVXJtUl94clVhdk53RENHUmNkbjNvRS1EcEdycFluOHNNZUlKQmxMU1BzV0NyLXlURjJRM29Fenc1ajg0WUpF?oc=5"
+   "zh_title": "欧盟与荷兰促美勿推出口管制法",
+   "zh_sum": "欧盟加入荷兰行列，敦促美国不要推进出口管制相关立法，担忧影响本国企业。",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmZvZTFtNkw4SXNxVmlDMjNjaGJVS1dLSnU2NnBlWVZDWVZPVXNsbUQwV0lMODJhajdGR1dfUVJnYVF6b1JtSWlXTkpZYnIwSjJZb0xBMlRTcGw5Vy1tTjB2RTdFX291TjFxdW5MLTFKejlKZGNXWWUyQmVaTjhTM3FLUk5rQVY2M2VaRlZ0YjF1UUtNWW95WWgyZmxSMVlkTkE?oc=5"
   },
   {
-   "t": "12-01 01:23",
-   "src": "金十数据",
+   "t": "12-01 00:15",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达增聘人员追踪芯片流向",
+   "zh_sum": "英伟达通过新增人手和追踪要求收紧芯片管控，强化对芯片流向的监控。",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWRfY1BTdTEwZHd5MGhmRVZtU2xaaFVaQzV2X3RNNFJwNDBFeWx3OHNsR3JMNmE0aEFaQWJSU3dmMGRVTkl3dW5EMmxUWnFKSDlrVDljUXYtYU5OTXpkd0NZYXJ4UFB5RlpLT1hrYVNCTjdBdnBNXzhmMlJNUWpneVpKOW0zVHQ1MnZhY01oYnpqWlppa3duUWg2X3hkbEthVlptakoxZnM?oc=5"
+  },
+  {
+   "t": "12-01 00:08",
+   "src": "AI 芯片股",
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "美众院情报委员会被排除黄仁勋听证",
-   "zh_sum": "Politico称美国众议院情报委员会被排除在黄仁勋听证会之外，能直接提问的议员范围缩小，或影响听证会对芯片出口与算力流向的追问力度。",
+   "zh_title": "英伟达设合规官并加装追踪软件收紧芯片管控",
+   "zh_sum": "据纽约时报报道，英伟达通过设立首席合规官、部署芯片追踪软件等方式收紧芯片流向管控，以应对出口管制合规压力。此举涉及算力芯片全球流向监管，对AI芯片供应链具有传导影响。",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmFyT1hxUTBQeGVmclh0eklrOEg5TmdNX3JZU0ttS3M4c1NRTml5SGYwM1NHcU9YbkxPWXZWclRfTzJkQ3RGV3FqLTFYVHRTWlpwRjVudkE1cDYzd0RpRk5mcldBUU5jMTdRaGNVbnhRTGJhRXVlQ0xzRHBGTk5VdUZ1bjFPQms?oc=5"
+  },
+  {
+   "t": "11-30 21:51",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "德银预计美联储还将加息三次",
+   "zh_sum": "德意志银行预测美联储后续还将进行三次加息，与当前市场对降息路径的预期形成明显分歧，涉及联邦公开市场委员会政策路径判断。",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0N3UHFtT0h3Nm80azM2YUZBOVU0TVVxd3JVUDJZaWxvdW5jTTEwNm9yRTNkYUtiVlJjLVhVX1kzaW1Pa0ZjT0xDQWVsajhuUU82MjhSNTFLaS1hbXpsSDJOek1EQ0s3Nk5JSjBOaVgtTEVfT2huNzFNbDYzNHliQnlVZTh0YnhFSnl5RUJfQ0hqUXM2WnVvQWxLVFNjSXdWY2M4?oc=5"
+  },
+  {
+   "t": "11-30 21:10",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "机构预测2026年美国房贷利率走势",
+   "zh_sum": "福布斯发布2026年美国房贷利率预测，专家就利率是否下行给出不同判断，反映市场对美联储政策利率路径的分歧。",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5"
+  },
+  {
+   "t": "12-01 02:03",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "消息称英伟达董事会暂无全面调整计划",
+   "zh_sum": "知情人士透露，英伟达董事会目前不计划进行全面调整，回应了外界对这家AI芯片龙头治理结构的关注。",
    "url": ""
   },
   {
-   "t": "12-01 01:21",
+   "t": "12-01 02:00",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "富国银行密集招聘加码大宗商品交易",
+   "zh_sum": "富国银行过去一年扩充大宗商品业务，招聘近十几人，包括资深交易员及大宗商品业务首席运营官，聚焦天然气、金属等市场，以跻身华尔街最大投行行列。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:52",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "富国银行扩充大宗商品团队招揽资深交易员",
+   "zh_sum": "富国银行持续扩充大宗商品业务，近几个月从德意志银行等机构招揽资深交易员，并任命大宗商品业务首席运营官，新聘人员归全球大宗商品业务主管Moffett管理。",
+   "url": "https://wallstreetcn.com/livenews/3208136"
+  },
+  {
+   "t": "12-01 01:48",
    "src": "金十数据",
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "鲁比奥祝贺西班牙人民党胜选",
-   "zh_sum": "美国国务卿鲁比奥祝贺努涅斯·费霍及人民党在西班牙议会选举中获胜，称期待美西关系开启新篇章并推进共同优先事项。",
+   "zh_title": "伊朗称美国等外部势力无法带来地区安全",
+   "zh_sum": "伊朗外交部发言人巴加埃表示，伊朗欢迎有助于地区和平安全的提议，但美国等外部势力的存在无法带来真正安全，并称其防御性打击目标是美国在该地区的军事存在。",
    "url": ""
   },
   {
-   "t": "12-01 01:18",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "阿莫代伊呼吁立法限制AI自我改进",
-   "zh_sum": "Anthropic CEO阿莫代伊发文提出AI立法五项原则，主张防止模型在无人类监督下自我升级，设想设60至90天缓冲期禁止先进模型自主提升能力，并强调部署前测试与第三方独立评估。",
-   "url": ""
-  },
-  {
-   "t": "12-01 01:13",
+   "t": "12-01 01:39",
    "src": "金十数据",
    "zone": "international",
    "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Anthropic盘中涨幅扩大至11%",
-   "zh_sum": "Anthropic（ANT.O）盘中涨幅扩大至11%。",
+   "important": 1,
+   "zh_title": "亚马逊以自研AI芯片挑战英伟达主导地位",
+   "zh_sum": "市场消息称，亚马逊正凭借其人工智能芯片发起攻势，旨在挑战英伟达在AI算力市场的支配地位，反映云厂商自研芯片对GPU龙头格局的潜在冲击。",
    "url": ""
+  },
+  {
+   "t": "12-01 01:32",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "黄仁勋听证会范围缩小 众议院情报委员会退出",
+   "zh_sum": "据Politico，美国众议院情报委员会领导层不再参与周二对英伟达CEO黄仁勋的闭门听证，改由外交事务委员会主导提问，可直接质询的议员范围缩小。英伟达正处于敏感时期。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:31",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股11月30日盘中热门股票行情一览",
+   "zh_sum": "金十图示展示2026年11月30日美股盘中热门股票行情。",
+   "url": ""
+  },
+  {
+   "t": "12-01 02:07",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "消息称英伟达董事会暂无全面调整计划",
+   "zh_sum": "媒体援引熟悉英伟达董事会想法的人士报道，董事会目前不计划进行全面调整。",
+   "url": "https://wallstreetcn.com/livenews/3208139"
+  },
+  {
+   "t": "12-01 02:01",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "费城半导体指数涨幅扩大至4%",
+   "zh_sum": "美股费城半导体指数涨幅扩大至4%，美光涨8.51%、博通涨5.11%、台积电涨3.88%，英伟达涨0.76%，高通跌1.09%。",
+   "url": "https://wallstreetcn.com/livenews/3208137"
+  },
+  {
+   "t": "12-01 01:34",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "英国拟借G20推动人工智能监管协议",
+   "zh_sum": "英国首相伯纳姆计划利用G20轮值主席国身份促成AI监管协议；Anthropic首席执行官阿莫代伊表示支持，称没有哪家公司或国家能独自应对，并宣布出于安全原因推迟发布下一代模型。",
+   "url": "https://wallstreetcn.com/livenews/3208131"
+  },
+  {
+   "t": "12-01 01:32",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "巴克莱预计10年期美债收益率年底达5%",
+   "zh_sum": "巴克莱预计美国10年期国债收益率年底将处于或高于5%，并预计2027年进一步走高。",
+   "url": "https://wallstreetcn.com/livenews/3208130"
   },
   {
    "t": "12-01 01:23",
    "src": "华尔街见闻",
    "zone": "international",
    "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "美众院情报委员会被排除黄仁勋听证",
-   "zh_sum": "据Politico报道，美国众议院情报委员会被排除在黄仁勋听证会之外，可直接向黄仁勋提问的议员范围随之缩小。",
+   "important": 1,
+   "zh_title": "美众院情报委员会高层退出黄仁勋听证质询",
+   "zh_sum": "知情人士称，美众议院情报委员会高层将不再参与周二对英伟达CEO黄仁勋的闭门听证质询，黄仁勋仍将在外交事务委员会作证，周四赴参议院银行委员会公开听证。周二问询仅限非涉密信息，情报委员会后续将通过涉密渠道调取资料，部分成员不满并试图重新加入。",
    "url": "https://wallstreetcn.com/livenews/3208126"
   }
  ]
