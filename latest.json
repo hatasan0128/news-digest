@@ -1,0 +1,808 @@
+{
+ "generated_at": "2026-12-01 01:14",
+ "window_hours": 6.0,
+ "count": 80,
+ "note": "本文件只含抓取结果与译稿，未做跨源整合；去重与整合由下游完成。",
+ "items": [
+  {
+   "t": "12-01 00:09",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "大摩调整半导体策略 博通取代英伟达",
+   "zh_sum": "摩根士丹利调整半导体板块投资策略，将博通列为新的首选股，取代英伟达，给出 505 美元目标价，隐含逾 61% 上涨空间。",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRm9sZVJRenhCN3lubnJPUE14UDZsNERIaTNrX1Q5ZDRxNUdnUlVUUTdxamY1NGx3ek5aaTJVLTZOMENObF95NS16ZnhVM0hwUDVzOEVoS19PMnZta3dIaVFBS1BqVkNkcVVVLXpOeWkzb2xUOE54UkxXV2JfaUlxR1hwS01jMWNYaV9zVVdMTnZuNEw4RFpOenRMSnJxalZXcEZoT2xQT3BNalFwcjdfNG5zcGgwUVc2TUtN?oc=5"
+  },
+  {
+   "t": "11-30 23:48",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "最新通胀数据基本锁定 12 月加息",
+   "zh_sum": "《环球邮报》报道，最新通胀数据几乎坐实美联储将在 12 月加息，市场对紧缩路径的预期进一步强化。",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORUNKNjdpWXd1czU5ZUpLUF8zMkRuWEg3cW1SbTFCbzVfNUp4SmJZdk9rQVR1ZXNBVjM1ZVlqZkU3N2VFNVd5SHR1RU9qYXRVdVd1MmlNYmpIR0hnVmdjMUpzTE5ja2doMjRvbGFoOTRtY3MtWGdQWDMwVV9Qbm9iX2VqNTV3eXpPdlhiOEFtaDBpRmdJQmM5OVBjWmFaWVhIYy1SWkNYWkZMRUk0VGVoZUl2d0h5b1JfSjJCM25ZR3VWT0Z6TW1iTy1pZHRkSzN3eFhtdzdoZmE5NUhJWW5ueU5LSWRzVWVrVGJXSTVUenFYOHlGdE1tNVhsZmVaX2lZeU5QdHR0YVB1MUFYZW0w?oc=5"
+  },
+  {
+   "t": "11-30 23:41",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "德意志银行预计美联储还将加息三次",
+   "zh_sum": "德意志银行预计美联储还将进行三次加息，较市场普遍预期更为鹰派，反映其对通胀韧性的判断。",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUFuSVNkXzNEUUUtMEw1NVVqZ2g0eTM0MHVvTXVRbE1OUl8yVlJRbi1UX2tNQU9kcnNyY1NLZ0pCUEpqV0JBVS0zRmlBM0tDTEVFcUZHNXBDM29zT2UzaG5jODNtTmk5S3Z4a1g4anJIX1ZEeXpIN211QmNzQ0FUelhuTkZKNGNDb09LWU1jdnY0SlFob05YWU50b1RUOGZidU45d3pRV0hzVUpjUmcwbTl4VEJxTjlqX1hWR01HTktsWk0?oc=5"
+  },
+  {
+   "t": "12-01 01:10",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "欧盟联手荷兰促美勿强推出口管制法",
+   "zh_sum": "欧盟加入荷兰行列，敦促美国不要强行推进出口管制立法，反映盟友对美国单边技术限制措施的担忧。",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTG42WE9McnhvbThwaWctQk1KUzU5OEpzOC1Na3NKeEVaRk5STzE4dUNFQnF5bWs0TzNJbTFQeWdrTUFmbGV3R2RTT2xrMFhKempNQ0R1LVh4S1gycDdiLVgxaGtJZjB5Qk1JNy1qTngxQ2RaWFR1dU9qTVFmZnRhNEZ5WlF6UGFjaUVZdks5S08wbHUx?oc=5"
+  },
+  {
+   "t": "12-01 01:00",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达扩大出口管制措施应对参议院审查",
+   "zh_sum": "英伟达在参议院就其涉嫌违规行为展开审查之际，宣布扩大国家安全出口管制并强化合规计划，涉及对外国芯片买家的限制。",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZ09jdm92dktIZTE0NGl4QVZ4UzdTSjF3ZDNkbEQ0bjV3cWphdHYzd1R5Z1BpTW96d3ItZGFveDlJbTIyZEtSVHlnTjk2Y0MzSWVLZGZELXVZZi1sZFpUU1N3?oc=5"
+  },
+  {
+   "t": "12-01 00:45",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达在国会质询前强化出口管制",
+   "zh_sum": "英伟达在即将面临国会质询前加强出口管制措施，以回应议员对其芯片流向的审查压力。",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHhhRzdqVUN6ci0tTzRneWZnNWlFN1AxNmctMmhXcFZ6Z1BkMUlBYTYwQThYdEI4N3RLNEVuamZCUGRtVWVfMVprWlZoRW9vS19hVDJtVnF6MlFLd1lnSExOQUtuVWJTaGlNeXlCc2tIeExQOWkzTDNHWXFWTUo5OU1kaFRwM245RFpGaFNwNGdYdEZNa2QwRQ?oc=5"
+  },
+  {
+   "t": "12-01 00:23",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "铜价或创2011年以来最差月度表现",
+   "zh_sum": "受AI支出热情降温及美国利率预期等多重因素同时施压，铜价正走向2011年9月以来最大单月跌幅。",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/why-copper-is-heading-for-its-worst-month-since-2011-video"
+  },
+  {
+   "t": "12-01 00:21",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达宣布扩大国安出口管制与合规计划",
+   "zh_sum": "英伟达宣布扩大国家安全相关出口管制并推出新的合规计划，以应对监管与国会审查。",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmtJU19WSWxYT0FLU2hzcld6LWlYajFWTmpucy1jZG93Qk9vbFFDQ2ZUWmlrRmpuM3ZMY3dlZ0ptQTZIZTlndFg3LWRTOWFZdG0zSUtSaHBXbTJmYUdLaXdfVDFfNl96TzI5VWJucktLekpWYk9BdVNXaFM3dzRQb0FGb3ZoT19RVE1yT1MzZVBLUncyenVuajJYd3EzUWxiSFlIZjJpN1VhdWlQNzRCVU5MTFRVWk5FUVBIbzZUNXBSOVU?oc=5"
+  },
+  {
+   "t": "12-01 00:21",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "美国就业稳步增长使美联储聚焦通胀",
+   "zh_sum": "美国11月就业市场料延续稳健招聘势头，强劲经济动能令美联储得以专注压低通胀。野村经济学家在数据发布前给出展望。",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/steady-us-job-growth-keeps-fed-s-focus-on-inflation-video"
+  },
+  {
+   "t": "12-01 00:14",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达限制外国芯片买家",
+   "zh_sum": "英伟达对外国芯片买家施加限制，同时Anthropic CEO呼吁加强出口管制，芯片出口监管压力持续升温。",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw?oc=5"
+  },
+  {
+   "t": "12-01 00:13",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达收紧AI芯片出口管制程序",
+   "zh_sum": "英伟达扩大AI芯片出口管制的安全审查程序，背景是外界对中国获取其芯片的审查升温，黄仁勋即将赴国会作证。",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFRNSVJYbzRqSmhadW9saGtjcXlJOHVPUXVPQ24tNG9McjMzVEVyOGFXSEl0b3pTU0hnTDYwYUtRNzY0RTlUckl5cGxhU05hTVpjYXpkSmU2OU1FcjFrSG1RU2IzUU16TGFRYllNOGU3emJhRGVqR3p4Q1hLZDBISzUxREZFOG5nTVpHSmZn0gGTAUFVX3lxTFBGOTFjRVgzUTVtTkQteG5tdFZ3eGdtMVl4Y1UzOGRrN3VQcXRrcllLdmZETTdWUGN6UUg0R0FJanMyVHUyTUpaajF3OEhGLXI4bE1XWVoyb0k5cFVXOXZEWkZJMGtMOVFoZDZIQ3dISGRJNnJjRWVSMzQ4OEJkdDlMaFplTTYtMU94QXNkWnpzY1dEYw?oc=5"
+  },
+  {
+   "t": "12-01 00:01",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达强化AI芯片出口管制",
+   "zh_sum": "英伟达扩大AI芯片安全保障措施，因中国获取其芯片的审查持续升温，CEO黄仁勋将赴国会。",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+  },
+  {
+   "t": "12-01 00:01",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "美债下跌 市场预期美联储下周加息",
+   "zh_sum": "美股与油价上涨令美债承压，交易员预计美联储下周至少加息25个基点，并关注即将公布的就业数据。",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting"
+  },
+  {
+   "t": "11-30 23:57",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达扩大国家安全与出口合规",
+   "zh_sum": "英伟达扩大国家安全与出口管制合规工作，以应对围绕AI芯片流向的审查。",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG1iOWh5YVFLZEVqNk0tcGE0MWduTWxma3hXMDFsVVROME5MQ0xYc3c0VVhkNlhLNnUwZlVSMVhtUjYzaHFOMFdlRWtUa2JNdU13UXl5eHBSbmY4ZHBNcDItUE1fdExZRUZFSjFYZnZMZXRXTG90eGY4NEtNVUE2b29RZlAtcmtOTlZnal83WEtOSEd6bDhkdkhaX0k2M1VOZzQxMER6b3dmai0xY3o5Ng?oc=5"
+  },
+  {
+   "t": "11-30 23:57",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达强化AI芯片出口管制",
+   "zh_sum": "英伟达加强AI芯片出口管制，CEO黄仁勋将赴国会作证，中国获取芯片问题成焦点。",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5"
+  },
+  {
+   "t": "11-30 23:36",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达在黄仁勋国会作证前收紧出口管制",
+   "zh_sum": "英伟达在CEO黄仁勋赴国会接受质询前收紧AI芯片出口管制措施。",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QbFlGRkQ5UmRmZVF0a1RFMnliMU5zSmZqanY0UFRZWHVlbUpWSnFfY0MydGo3SnB0U1U0?oc=5"
+  },
+  {
+   "t": "11-30 23:34",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达在黄仁勋作证前改革出口管制",
+   "zh_sum": "英伟达在CEO黄仁勋作证前调整出口管制体系，应对AI芯片出口审查压力。",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT05TZ1BFa1VkeTVZcU5Fekh3Z1ZkRHhOVnJFZ3RsOE9uVnlwT0tqU194Z0NPMjJzRzllbF9HNWxDU1Q2T3RlNl9jSlJIdGstcGR5UzhlclhpSUxGZkgtYVRNaVF3ajBHYkNocURfVFZaa01EdmFrRkhkcGVRdVVQU0VUdjk5bXM?oc=5"
+  },
+  {
+   "t": "11-30 22:20",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "市场几乎确定美联储12月加息",
+   "zh_sum": "市场几乎笃定美联储12月加息，并预计明年1月可能再加息一次。",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2Q0MGdicXlnd0V3T01sVUNrM21TOVZoUF9JdmNFczlGc1Q4SVBwMEkySFRzNEp2UzUzSE1NdTM2M19WT0llXzcwU195QnpLeG5WZzdXX1VXem5zdGVnVUdMZXVhaHZPazJpamM4VWVTZXVuMkpmbTRaUXczNERfZFRvazVzLUI0eGVVam5Md1R0SlpTVmw4MUM4OU5MUEI1NGVHQW1OMDRMRlgxd1FGWndfZHphYm8?oc=5"
+  },
+  {
+   "t": "11-30 21:35",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "英伟达CEO黄仁勋将赴国会作证",
+   "zh_sum": "英伟达CEO黄仁勋将出席美国国会听证会，就公司相关议题接受众议院质询，市场关注其对AI芯片出口与业务前景的影响。",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUMtcUFGRUFDR0ZDYzdtMzZTcUl3eHNSYVU3S3NZUjh3UlZ3SFd0dGVQV2tRNlpKT0gzQ3NkT1BoWmhpTXE4REc4cVdRQm5Wek9MOExUbTVxMFdTelVkaWlFeWp4WmtIOHgwbTAwZXkxWFFleFdiSHJyb3ZOcDM5YnFGM2ZkVHFiMi14ZDlfb2t2LVBZRnJRVzBtSjlyU293Tnc?oc=5"
+  },
+  {
+   "t": "11-30 20:32",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "美联储拟再加息 伴生11万亿美元难题",
+   "zh_sum": "报道称美联储即将再度加息，而与之相伴的是规模达11万亿美元的债务相关问题，市场担忧融资成本上升带来的连锁影响。",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlhOR0gyeUFFZW5wRXRac29YOXZBMkZHOGdJWmF5UUJrQ0lYQWVnZGlzS2pTU3ZoY1pVVXNoVVpJRXJ3QVphMVVGY194RENGNHc2cTREc2ZjeVY2Slp6bzRkNGpnbkladjBuamRXZDk2OC15aFBkTkplQXpmVDFyTDgwRWZ2T2o3elpIRFY4VjRPN2FjZXl5ZEdpaXRROWc4bnZiMmlYZ1lPS0ZkbmJFSXNrUEJ0TUdDSWVrRDlmM2ZudjJIc0gwWVlR?oc=5"
+  },
+  {
+   "t": "12-01 01:13",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "欧盟警告美MATCH法案将损害经济",
+   "zh_sum": "欧盟就美国《硬件技术控制多边协同法案》（MATCH法案）向美贸易代表格里尔发出警告，称该法案将大幅收紧对阿斯麦等欧洲企业的出口管制，严重损害欧美经济。荷兰贸易大臣表示解决该问题符合双方共同利益，多国在贸易部长会议上表达关切。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:06",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 1,
+   "zh_title": "京东拟私有化收购德国Ceconomy",
+   "zh_sum": "京东集团宣布决定对德国最大消费电子零售集团Ceconomy AG发起私有化收购要约，此举为京东拓展欧洲市场的重要布局，交易规模与监管审批进展值得关注。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:05",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达在以色列大规模建设AI基础设施",
+   "zh_sum": "英伟达宣布在以色列大规模建设人工智能基础设施，与Crusoe、Highrise AI、Nebius及SDS AI等合作部署超20万颗GPU的AI工厂，相关设施将于2030年前陆续投运。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:03",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达将在以色列部署超20万颗GPU",
+   "zh_sum": "英伟达宣布将在以色列人工智能工厂部署超过20万颗GPU，相关设施于2030年前陆续投入运营，为其海外最大规模算力布局之一。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:50",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "欧盟拟将亚马逊微软云服务纳入DMA监管",
+   "zh_sum": "欧盟监管机构计划将AWS和微软Azure认定为「守门人」，两家云服务将面临新监管义务。一季度AWS全球份额28%、Azure为21%、谷歌云14%。欧盟委员会预计未来几周内、很可能本月作出最终决定。",
+   "url": ""
+  },
+  {
+   "t": "11-30 23:13",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达在国会会议前收紧出口管制合规",
+   "zh_sum": "英伟达在国会会议前加强出口管制合规，扩大国家安全与出口管制合规项目，以应对黄仁勋本周在华盛顿面临的国会质询。",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUnpGeFJlc2RCeWZQYm9VS3BmVWxleG10V1BaZzE2LWMxZE1leE5hWlNiX096N2Z0Z0N2bVI5MEtWNl9kUjl5S1U0dTJiMnBYRXVKX0Q4Y3dhMElFZmpBRUdTWmlxbFl2aHBDLUZJbi1weGpjOFEwa1BuSnNPWGJDMzUxNzJBdWMxOWZTWVZvZzZmcjgyRjFVRzUtVFlKNXF5ZXVRYXJ1bkNsck1iQ2JrSmF6cFA3MFk0QmMtRWZzeDloaUE?oc=5"
+  },
+  {
+   "t": "11-30 23:06",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达在黄仁勋国会质询前整改出口合规",
+   "zh_sum": "英伟达在黄仁勋赴华盛顿接受国会质询前 overhaul 出口合规体系，扩大国家安全与出口管制合规项目。",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0pDTS1tYjQ1d0ZKT1QySzBHSFk3NkxoOUp6cjF0dlE1ZzBSR2dLclg0SEtqY2Faa0JtaEctZjVucDNpcl91ZGxfaGpGb3RibWNISzJLSnZhUng2VGVTYngtczhLZkxnTWhWeWloTkkwYWdFdHVNbl9Jdll5TFdFeWZpNEtLU0lZWGc3NGNPQ1pNdmM1U3ZVZGx4bGJYOFQxRkpaa0Zkcw?oc=5"
+  },
+  {
+   "t": "11-30 23:03",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "黄仁勋称英伟达将严管AI出口管制",
+   "zh_sum": "黄仁勋表示英伟达将对AI出口管制采取更严格立场，扩大出口管制合规项目。",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ241dl9wNlFIRGV2UDkxV0pRV0EyMEN1NFZFcGoxcV8zLUFVYU8wc3E0akZGNHBya3REMTdzdlBFS1RSQ0FlVldGRDR5WnZUdFlDdC1vZ0p1X1lCQW14VXprNWlSYm1NOFFTWXdCTW1vSmJ2RHJFcXVOREtuV0NaM1RtV0c4WTVHM0tCYzIxSzM0c2h1bTZmMnY0VlU?oc=5"
+  },
+  {
+   "t": "11-30 23:00",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达扩大国家安全与出口管制合规",
+   "zh_sum": "英伟达扩大国家安全与出口管制合规项目，以应对国会对其芯片出口的审查。",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaG02cnd5X3FDSkZTbXBVME80WldneFRMSnJkOUNuRkc4dnFHUFdsZWpranRCSWptNnRKdzdpeXhZVTJzUERrV2hjcjlJcU1ORGVZSkNEejV5djM3bUJaemFwb0pOZVNkbnU5LVQ2eW01c2RnSlFqR2l0NVd2YjJqRXcwUmhQNVFDZ09SSkgzTlJ3Zm8zN1RwWkJSTHAxems0d1ZlWVNHRGVDUQ?oc=5"
+  },
+  {
+   "t": "11-30 22:45",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达在黄仁勋国会听证前宣布芯片出口管制新措",
+   "zh_sum": "英伟达在黄仁勋本周国会听证前宣布新的芯片出口管制措施，并扩大出口合规项目。",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWG1UWndGRk12WjlEb0YyWDZNN2d1Z3J0T2xvNG5LVVl0QzFHdHRaS3VodFpsZUxZeTVReUpQNS1TWkRIVWtQYkg3NlBEaWFOV3ZROTltVHhNLVVNTkUyMlcwT0VaYy1qUzFGeDVXeHNKUzdZZUNLTFI3cFV4YUpyT0pqNjFHRkwzUTltOTlfUDdIOS05S0JBckh3V0FoWk44Q3NFU3QwNFZWNVhxMjBtM3VnSTIycEQwVlNtdml4bkpLWXgydVh5dGhfQmNCRGxkbzYzZkdtYw?oc=5"
+  },
+  {
+   "t": "11-30 22:36",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "英伟达扩大国家安全与出口管制合规项目",
+   "zh_sum": "英伟达扩大国家安全与出口管制合规项目，强化出口管制合规。",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2ktMURpdjRxOEZKb3lwYzRTNEd3M2tNQjJkT1BCVmJPVjZEMC1FQUZIVlVQRlgwemNvakY1Q0RjRjdIWUJXM0tjQmNaUDBwWkRWUm1udWhzYXBpUVJCbnJaZmMwUHJMRkZoUXdjZkhFc0xlSzkweU1WNGtza0ZsYlFqQzNoTE11czBKcHJFMUo1ZmJhc0h2ckptcXkyekJsMllId2xENjRNOGlXRm1DblBKb01aaUlwQzdFeVZB?oc=5"
+  },
+  {
+   "t": "11-30 21:15",
+   "src": "美国贸易政策",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "中国对部分机器人及相关技术实施出口管制",
+   "zh_sum": "中国对特定机器人及相关技术实施出口管制，涉及关键技术出口审查，影响相关产业链与出口企业。",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5"
+  },
+  {
+   "t": "12-01 01:07",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 1,
+   "zh_title": "京东拟每股4.60欧元收购CECONOMY股份",
+   "zh_sum": "京东宣布将以每股4.60欧元现金收购CECONOMY股份，加码欧洲消费电子零售布局。",
+   "url": "https://wallstreetcn.com/livenews/3208118"
+  },
+  {
+   "t": "12-01 01:01",
+   "src": "财联社",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达在以色列建AI基础设施 部署超20万GPU",
+   "zh_sum": "英伟达宣布在以色列大规模建设人工智能基础设施，与Crusoe、Highrise AI、Nebius及SDS AI等合作，部署超过20万颗GPU，相关设施将于2030年前陆续投运。",
+   "url": "http://stock.eastmoney.com/news/1416,202612013943326041.html"
+  },
+  {
+   "t": "12-01 00:59",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "大摩与MUFG分销CoreWeave 43亿美元贷款",
+   "zh_sum": "摩根士丹利与三菱UFJ正为CoreWeave银团分销43亿美元六年期担保贷款，由与Meta合同部署的AI芯片支撑，预计获投资级评级；资金用于佐治亚州道尔顿数据中心英伟达GPU，贷款存续期内逐步偿还。",
+   "url": "https://wallstreetcn.com/livenews/3208115"
+  },
+  {
+   "t": "12-01 00:24",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美国称在霍尔木兹海峡袭击伊朗无人潜航器",
+   "zh_sum": "美国方面表示，上周日在霍尔木兹海峡袭击了一架伊朗无人潜航器，美伊紧张局势进一步升温，需关注对原油与航运的传导影响。",
+   "url": "https://wallstreetcn.com/livenews/3208098"
+  },
+  {
+   "t": "12-01 00:15",
+   "src": "TechCrunch",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达增聘人员并加追踪要求收紧芯片管控",
+   "zh_sum": "英伟达通过新增人员和追踪要求收紧芯片管控，称期待与国会及政府合作打击走私与转运，反映美国出口管制下AI芯片流向监管持续加码。",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+  },
+  {
+   "t": "11-30 22:42",
+   "src": "第一财经",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达收紧服务器供货 东南亚数据中心热潮或降温",
+   "zh_sum": "业内资深人士11月28日向第一财经确认，英伟达已通知合作伙伴暂缓向泰国、马来西亚、新加坡、印尼四国运送服务器，预计东南亚数据中心建设热潮将有所降温。近两年中资企业在该地区掀起数据中心建设热潮，此次供货收紧或影响相关算力项目进度。",
+   "url": "http://finance.eastmoney.com/news/1354,202611303943229685.html"
+  },
+  {
+   "t": "12-01 01:04",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "股市震荡难阻美联储加息步伐",
+   "zh_sum": "Mezha.net 分析认为，尽管股市出现波动，但可能不足以阻止美联储继续加息，市场对政策路径的担忧升温。",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3RHVHl6RjlyenNmSHFWWUxDZE9fem53anlXUjVPam5PQzN0SUw4cjRBQmRQMEhQZ2RLSi1QQTYyNk5JTEZ3SDhvRWFGcTZpYV9HaFBGWXA4YlloN3FxSGk5aHRDZnRHUUVMWkVwZnlmTHpub29jMV9MdzhKcmJHdVVGNWZOX01zUjQw?oc=5"
+  },
+  {
+   "t": "12-01 00:58",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "加息押注持续 美元还能涨多少",
+   "zh_sum": "FXStreet 指出，只要市场对美联储加息的押注仍在，美元就有继续上行的空间，文章分析了美元进一步走强的潜力。",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON0dKY2VDUEUydERKcnA3dFpRektvZG5vNTZkMTFpODdsSWh4NWZzZVRjcTU4d3dCRGZfSk1fSHBUZF9oS3BaYXlJU25mREtUdnFxTXUxdGhYbUVDNTJIZE9pdjJUUGl4WERudFNrdlBreDhpQ2NLaTNXZlg4NWhhN3FvSGhlTmFRQTk0UXZXOWtIc0NsVVNaaG9ZNWVEREVBcFVJSmZVXzlnZkdwTG5KS1Rvek42QQ?oc=5"
+  },
+  {
+   "t": "12-01 00:56",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Axios：股市震荡对加息意味着什么",
+   "zh_sum": "Axios 分析股市波动对美联储加息决策的影响，讨论金融条件收紧是否会改变政策节奏。",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5"
+  },
+  {
+   "t": "12-01 00:03",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "这只 AI 股翻倍路径不同于英伟达",
+   "zh_sum": "24/7 Wall St. 分析一只 AI 芯片股，认为其实现股价翻倍的路径与英伟达不同，值得投资者关注。",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeXdGSzJQSjRhSkNwdWtabGFDOExYNzQ4OEMwX2V1eTFXRGhOeWtWSlR2amF1TFJlNkFtNmVfS3JncWR5ZklVUWFIY0QyZW9xN3E5SlJDZjlMei1pRWZWRXl5OWg4cjJaUmtsTExoR3kxZm9EX2RaUGpkM0NUNnFib2E5aUN0VFphSTgxMGxVZjNkaEZmdnlSLV9qdEpiQVNTX3haUg?oc=5"
+  },
+  {
+   "t": "12-01 00:01",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美债下跌 市场等待就业数据与议息",
+   "zh_sum": "彭博报道，交易员在就业数据和美联储议息会议前保持谨慎，美国国债价格下跌。",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHJXcGdZdF9aVFlIbzN4SkFpc1Nsb09FTmluNlFOWWFLeWlya05UdzVjZ19YWGhOOXB6ZkRKNjNqYnVqR0VQX3RwcXJIQVJoZ0NXalQ1U3FMTV9tSXdoSVV6YjVTVW9pREFVQ1QzVW5jLW9DaDlXVFJ1ZjhkODZFZ1NlWGtpdGl2TXR2anFQTm1CSmk4M1JUTjA0bHNIRFJFRkhDX0ZmcGlaall2ZGJXSHhCVQ?oc=5"
+  },
+  {
+   "t": "12-01 00:57",
+   "src": "路透",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达新设合规主管直接向黄仁勋汇报",
+   "zh_sum": "路透报道英伟达设立新的合规主管职位并直接向CEO黄仁勋汇报，引发外界对公司治理结构的担忧。",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5"
+  },
+  {
+   "t": "12-01 00:50",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "沙特能源部长称OPEC不会解体",
+   "zh_sum": "在伊拉克考虑退出OPEC的报道传出后，沙特能源部长表态OPEC不会分裂。阿联酋此前于5月退出，令市场对OPEC稳定性存疑。",
+   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+  },
+  {
+   "t": "12-01 00:40",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "经济学家称美联储主席沃什信号混乱",
+   "zh_sum": "Stifel首席经济学家Piegza表示，美联储主席沃什向市场传递的货币政策信号相互矛盾，言行之间存在差异。",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video"
+  },
+  {
+   "t": "12-01 00:33",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "CNBC组合减持接近纪录高位工业股",
+   "zh_sum": "CNBC投资组合在一只接近历史高位的工业股上获利了结，为本月第三次减持该股。",
+   "url": "https://www.cnbc.com/investingclub/2026/11/30/were-booking-profits-in-an-industrial-stock-hovering-near-record-highs-.html"
+  },
+  {
+   "t": "12-01 00:30",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "Nutrien计划2029年前钾肥产量增9%",
+   "zh_sum": "化肥生产商Nutrien计划到2029年将销量提高200万吨，成为又一家增产的北美主要厂商，背景是地缘冲突威胁全球贸易流动。",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029"
+  },
+  {
+   "t": "12-01 00:20",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "出口管制会否拖慢英伟达",
+   "zh_sum": "彭博讨论出口管制措施是否会对英伟达业务增长形成拖累。",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVpRWURDM3o4MVItZFpjV0QyNGhObUgwRGN2TUFNdVItVXNTU3BSaE5CQmdfSDZXTmRfY1BwdzF2OXRMTnVJcDRrbWVzNkdTZkZucFAwdTFEd1hJdlRTU1JVeUtrTGJRa21MTkhtT1J3WDhxODFvNF94RnBvQ1hXR1cyd2lfazRaX3Q0cWFxYnUxQQ?oc=5"
+  },
+  {
+   "t": "12-01 00:05",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "印度ETF 11月流入创近三年新高",
+   "zh_sum": "AI板块抛售促使投资者转向印度股市，11月买入印度股票ETF的资金速度为近三年来最快。",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-etf-eyes-best-monthly-inflow-since-2023-on-ai-turmoil"
+  },
+  {
+   "t": "11-30 23:04",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达再获特朗普利好但股价下跌",
+   "zh_sum": "英伟达再获特朗普政府方面的利好，但公司股价仍走低。",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pdVAySm9hblJGNzR4dUZYMnJtMnZzbnI4YkhmVmxyaVVLVVZuZ0pkaV9qY01sX09tbmNqTUp4VzVVWnhtNEZXVHFhamJQMjBveUNhWWxNX290dVROODNjc0lNTENFd0h0NldWTjNlX3FRU1E4WVdzQTV5alA?oc=5"
+  },
+  {
+   "t": "11-30 21:45",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "ING：就业数据将支撑美联储加息押注",
+   "zh_sum": "荷兰国际集团指出，即将公布的美国就业数据预计将强化市场对美联储继续加息的预期，进而为美元提供支撑。",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUozWF96Y1VHY08yUVNqZ2Zta2xtSUlVdmpmTm8tUzRmazhXT1h5ejgwQ3E3Nk9nYTlSUHVZV3NvYnplTFpvbzhuckkyTHhSM0FqY29uUm0yMkJsa0tHYkhfREpQZGJVcjlXVHdwQXc4MFlzaEJNaXY4SkF0R2VJZ3l5WEFVLV8wRWZJVWRFX2M2T3lyYmtCaGF3UEJaM0xyWmRQemtKQ1NYeHB2bVRZbldiY2FBY2xQ?oc=5"
+  },
+  {
+   "t": "11-30 20:50",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "分析师：黄仁勋若拒答将冲击英伟达股价",
+   "zh_sum": "CNBC评论称，若黄仁勋在国会听证中援引第五修正案拒绝作答，英伟达股价可能受到明显冲击。",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRTFoZ05SeEFMbU9mdFRBdGNHOE5KS00tb0dsLTI2eUIzQVZ1d3lXSW1jbnJrLU5tNmd3RnMyNFc4MnR2dVhwWnprd0hFYkl3ZmlFVUY0cV80UEpXNnZ0QVN3dTVKODZwdmJSLWpreEVGemd4U3NZd2tuczRscDIyMnd3d0NnanpFb3pXYVJlSTUzTlJQakw3SlUtcE50RVJzU0JsdjBR?oc=5"
+  },
+  {
+   "t": "11-30 20:10",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "黄仁勋将面对众议院质询",
+   "zh_sum": "《卫报》报道，英伟达CEO黄仁勋因涉所谓中国间谍的绯闻风波，将赴众议院接受质询，事件引发外界对该公司治理的关注。",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzh1cTRMLTh0ckpNcklyRGROazhZR2dQU2JDSFpqUU1mLU9KZVBLVVhlZEVhMWFtVmpKd28zeFBWOWR2MmdfLXN5M29QTjFZX1JlMUtvem9MV3VJUW9oeW1YQmprQ2lPZ2hmTmN6cFBzQWpHT2duYWMycUgwRkZfcDJSb0ItU1ppaWxV?oc=5"
+  },
+  {
+   "t": "11-30 19:52",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "美国国会复会 议程含政府拨款与英伟达听证",
+   "zh_sum": "美国国会结束休会返回华盛顿，政府拨款谈判与英伟达听证会列入议程，市场关注政策不确定性。",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbV9qZGN2b2I0N3pfRTJQM1B3ZlhDOG40X1hHMVgwWEdWMm9aUGViczk5SEtJTDBLN1hRRVl1S2plZ2RWNEhiV1JiQ1dHeFdFVko0S0JwMzI3M1UySTRoVDNWUW4xakVUTW9tQUFCVmxLSEdqV2k0bFBtSjBmTWpBNWItdlZEaDZXMFljS0g2d3BHdWtaSWZ2MGRoZWNZZ1JvazVKLVpTTl9sQ2x0eTc2QUJYRzZma3V6T0tqcHlpZTdoMWM?oc=5"
+  },
+  {
+   "t": "11-30 19:30",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "多数美联储官员预计还将加息一次",
+   "zh_sum": "报道称几乎所有美联储官员都认为未来还会再加息，文章分析这对持有房屋净值信贷额度（HELOC）的家庭意味着什么。",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWd0eUlUUEtkNzB5S3pWSnBscUJnTFF0ODFmZ1lrRGtPYVd5cUpJS1R2Q1BFbXhEN0pFbkc1bnI0bWE5dlpaOGpPYlc1bFUwLUNKRVI2NVlYYUZsV3h2Sm5YYVdoeUFoY1RrSm4wWDE0d3JYSnQzUk1IUWRpZGFlMmxibHZJUFItUlNOLVd6V2JpTHJqb0J4QUlvVy1NODU5MlE0ZGhySnFJZTFrTTEtdVRSNHotZ1hDdkE?oc=5"
+  },
+  {
+   "t": "12-01 01:12",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "EIA：美国9月原油出口升至409.8万桶/日",
+   "zh_sum": "美国能源信息署数据显示，9月美国原油出口升至409.8万桶/日，高于8月的399.2万桶/日；成品油出口总量降至368.7万桶/日，汽油与馏分燃料出口均环比下滑。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:06",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "欧洲主要股指11月30日涨跌互现",
+   "zh_sum": "德国DAX30跌0.31%报25361.62点，英国富时100微跌0.01%，法国CAC40跌0.07%，欧洲斯托克50涨0.21%，西班牙IBEX35与意大利富时MIB小幅收涨。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:03",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达助以色列建AI算力基础设施",
+   "zh_sum": "英伟达宣布构建全新基础设施，助力以色列初创企业、机构及研究人员提升本地人工智能算力。",
+   "url": ""
+  },
+  {
+   "t": "12-01 01:01",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达在以色列联手多家伙伴建AI设施",
+   "zh_sum": "英伟达与Crusoe、Highrise AI、Nebius及SDS AI等本地和全球合作伙伴展开合作，在以色列大规模建设人工智能基础设施。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:55",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "EIA：9月美国原油产量增至1399.1万桶/日",
+   "zh_sum": "美国能源信息署数据显示，9月美国原油产量增加2万桶/日，达1399.1万桶/日；8月数据修正后增加6000桶/日，至1397.1万桶/日。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:52",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "日本拟要求L4自动驾驶企业快速处置故障",
+   "zh_sum": "据日经新闻，日本拟议新规要求自动驾驶系统开发企业依法快速处置软件及其他故障问题，适用对象为L4级自动驾驶车辆。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:46",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "委反对派拟与债权人谈判挽救Citgo",
+   "zh_sum": "委内瑞拉反对派石油事务顾问表示，希望通过与债权人谈判来「挽救」炼油企业Citgo。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:46",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "沙特能源大臣称欧佩克合作仍有价值",
+   "zh_sum": "沙特能源大臣谈及欧佩克时表示，各方继续携手合作仍有价值，保持凝聚力对实现市场稳定至关重要。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:45",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "12月1日欧洲市场全球股市指数一览",
+   "zh_sum": "金十图示2026年12月1日（周二）全球股市指数欧洲市场表现。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:42",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "沙特能源部长坚称欧佩克并未分裂",
+   "zh_sum": "沙特能源部长表示欧佩克并未分裂，强调各方合作与凝聚力对稳定油市的重要性。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:39",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "AI板块动荡促使资金涌入印度ETF",
+   "zh_sum": "11月投资者以近三年最快速度向印度股市ETF投入资金，贝莱德iShares MSCI印度ETF连续四周净流入超9.8亿美元，有望创2023年12月以来单月新高。策略师称资金从AI供应链相关市场撤出，转向印度以降低风险。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:39",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美元指数日内涨幅达0.5%",
+   "zh_sum": "美元指数日内涨幅达0.5%，报104.5616点。",
+   "url": "https://wallstreetcn.com/livenews/3208106"
+  },
+  {
+   "t": "12-01 00:35",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美元指数涨幅扩大至0.5%",
+   "zh_sum": "美元指数DXY日内涨幅扩大至0.50%，现报104.58。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:34",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "伊拉克重申致力于欧佩克+团结",
+   "zh_sum": "伊拉克石油部重申坚定致力于欧佩克及欧佩克+的团结与凝聚力。",
+   "url": ""
+  },
+  {
+   "t": "12-01 00:29",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "美驻北约大使称继续推动俄乌协议",
+   "zh_sum": "美国驻北约大使Whitaker表示将继续努力推动俄乌达成协议，但目前前景似乎不那么乐观，将努力至协议达成。",
+   "url": "https://wallstreetcn.com/livenews/3208099"
+  },
+  {
+   "t": "11-30 22:34",
+   "src": "路透",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "路透：英伟达招募敢顶撞CEO的合规官",
+   "zh_sum": "路透报道称，英伟达正在招聘一名合规官，要求其敢于对CEO黄仁勋提出异议，反映公司在出口管制压力下强化合规治理。",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5"
+  },
+  {
+   "t": "12-01 01:14",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "英伟达高管：以色列AI工厂将提供本地算力",
+   "zh_sum": "英伟达AI解决方案架构高级总监Ofir Zamir表示，以色列AI工厂将使本地建设者获得创造和部署智能所需算力，加速科研与经济增长。",
+   "url": "https://wallstreetcn.com/livenews/3208122"
+  },
+  {
+   "t": "12-01 01:13",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "英伟达EMEA副总裁：AI工厂驱动经济增长",
+   "zh_sum": "英伟达EMEA副总裁Paolo Guglielmini表示，AI工厂将能源和数据转化为智能，为各国下一波经济增长提供动力，以色列AI基础设施将助力科研与初创企业。",
+   "url": "https://wallstreetcn.com/livenews/3208121"
+  },
+  {
+   "t": "12-01 01:13",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "瑞典政府考虑救助绿色钢铁初创Stegra",
+   "zh_sum": "瑞典政府聘请格林希尔分析Stegra财务状况，评估是否需要国家扩大参与度，以帮助该公司完成旗舰工厂建设。",
+   "url": "https://wallstreetcn.com/livenews/3208120"
+  },
+  {
+   "t": "12-01 01:12",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Anthropic涨幅扩大至10%刷新日高",
+   "zh_sum": "Anthropic涨幅扩大至10%，刷新日内高点，市场关注度上升。",
+   "url": "https://wallstreetcn.com/livenews/3208119"
+  },
+  {
+   "t": "12-01 01:01",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达携手多家伙伴推进以色列AI基础设施",
+   "zh_sum": "英伟达宣布与Crusoe、Highrise AI、Nebius和SDS AI等本地及全球合作伙伴共同推进以色列大规模AI基础设施建设。",
+   "url": "https://wallstreetcn.com/livenews/3208117"
+  },
+  {
+   "t": "12-01 01:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "EIA：美国9月原油产量增至1399.1万桶/日",
+   "zh_sum": "美国能源信息署数据显示，9月美国原油产量增加2万桶/日，至1399.1万桶/日，8月修正后为1397.1万桶/日。",
+   "url": "https://wallstreetcn.com/livenews/3208116"
+  },
+  {
+   "t": "12-01 01:00",
+   "src": "TechCrunch",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "谷歌与Molecule.one用AI发现化学反应",
+   "zh_sum": "谷歌与Molecule.one利用AI发现一项具商业价值的化学反应，展示自动化实验室在药物发现与材料科学领域的潜力，被称指向「外星科学」。",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+  },
+  {
+   "t": "12-01 00:57",
+   "src": "财联社",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "英伟达股价转涨 抹去2.4%跌幅",
+   "zh_sum": "英伟达股价转涨，抹去此前一度达到2.4%的跌幅。",
+   "url": "http://finance.eastmoney.com/news/1351,202612013943324798.html"
+  }
+ ]
+}
