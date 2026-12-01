@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01 22:35",
+ "generated_at": "2026-12-01 22:39",
  "slot": "2026-12-01 22:00",
  "window_hours": 2.5,
- "count": 72,
+ "count": 86,
  "items": [
   {
    "uid": "b18e3e1fb56b49bc",
@@ -795,6 +795,160 @@
    "zh_title": "能源业ETF美股盘初涨2.4%领跑",
    "zh_sum": "美股盘初能源业ETF涨2.4%领跑行业ETF，半导体ETF涨1.9%，科技行业ETF涨0.98%，全球航空业ETF跌1.57%。",
    "url": "https://wallstreetcn.com/livenews/3208745"
+  },
+  {
+   "uid": "10a7de8455fe17a9",
+   "t": "12-01 22:36",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "小鹏机器人IRON弃用激光雷达",
+   "zh_sum": "知情人士称，小鹏机器人IRON不使用激光雷达，与小鹏自动驾驶一致采用纯视觉方案，以降低成本、减少标定复杂度并追求更快实现规模法则。今年下半年已卸掉深度相机，彻底转向纯视觉。",
+   "url": ""
+  },
+  {
+   "uid": "8572556664d70d0f",
+   "t": "12-01 22:38",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "小鹏机器人IRON转向纯视觉方案",
+   "zh_sum": "知情人士称，小鹏机器人IRON不使用激光雷达，与小鹏自动驾驶一样采用纯视觉方案。其起初用深度相机代替激光雷达越障，今年下半年已卸掉深度相机彻底转向纯视觉，原因之一是普通相机成本更低。",
+   "url": "https://wallstreetcn.com/livenews/3208748"
+  },
+  {
+   "uid": "65e0d4a178e24a48",
+   "t": "12-01 22:33",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "酒泉戈壁风电基地发展观察",
+   "zh_sum": "1997年首台风机在酒泉玉门三十里井子戈壁立起，彼时酒泉尚未获批全国首个千万千瓦级风电基地。如今戈壁的风被赋予资源身份，酒泉风电产业持续发展。",
+   "url": "http://finance.eastmoney.com/news/11219,202612013944450481.html"
+  },
+  {
+   "uid": "169822354fa90993",
+   "t": "12-01 22:21",
+   "src": "中国基金报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "小米汽车11月交付超5万辆",
+   "zh_sum": "雷军称小米汽车11月交付量超5万辆，小米汽车冲上微博热搜。零跑、小鹏11月交付量分别突破11万辆、6万辆创新高；比亚迪11月销量年内首超50万辆，同比增4.16%、环比增2.04%。车企年末冲刺，新势力与头部集团分化加剧。",
+   "url": "http://finance.eastmoney.com/news/11219,202612013944451726.html"
+  },
+  {
+   "uid": "6b08d96344adf5b5",
+   "t": "12-01 21:42",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美联储加息担忧威胁标普500反弹",
+   "zh_sum": "市场对美联储进一步加息的担忧升温，标普500指数反弹势头面临考验，投资者情绪转向谨慎。",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjBhNE9tdk54c3owMjg5MW9YRVFRTDJzN2dELURhNUR1VURwLWJ0aGkxcVUyTV9Gazl0cllPWDVheFItbk9CT0EtX2dqUjNWbkZlWW5iRVFmSE90NnRPbXlEdGppWkVsaTg1enBPMWdDVTFVeUN4ZGR3RWRXOXZLWU55YjRmT0Fh?oc=5"
+  },
+  {
+   "uid": "fc403822d7b37816",
+   "t": "12-01 22:31",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "台积电营收能否扛住美出口管制",
+   "zh_sum": "分析台积电在美方持续收紧出口管制背景下的营收韧性，关注其对先进制程与客户结构的影响。",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHlSQ3pPMjFHWEJVSm9lVDlFMUhOQ2VTSGFsRkdlSnVLVjhNR0ZEMmFOTGVMc29LMUpoeW10RkdkMjNyTm9URHZQUV9EeXJwVTJfVnktYmVaWEh4MFNUSGVDY1E1dlZrN1o2S1JxTVZWVWtFUjdoekc0MkxyLThyMXFWOG9EaHpBQV9SQ0VBZi1hd1pEZkcwQ0FaQTBCZl9nR2xkbQ?oc=5"
+  },
+  {
+   "uid": "642f01a0eecb4fa6",
+   "t": "12-01 21:53",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "黄仁勋称英伟达已遵守出口管制",
+   "zh_sum": "英伟达CEO黄仁勋表示公司已合规遵守美国出口管制规定，回应外界对其对华芯片销售的关注。",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRnRRb2NJNmZMV1lwLTRmNS1xWlBqeTNUaDNiUjl6djdhY203a2VDeTRRdzZnbVFOUGV3Znp0aXVzNjBoelpuUG9objZ3azF6cGY4ZjN6OTlIeUE2V3VtZGpibDhkZlhvN01JbUxIazFTbXlYdEE?oc=5"
+  },
+  {
+   "uid": "19e60f13c929b4cf",
+   "t": "12-01 22:38",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "英伟达CFO称无证据显示AI支出见顶",
+   "zh_sum": "英伟达首席财务官表示，没有证据表明人工智能支出正见顶，AI公司的计划与增长「完好无损」，直接回应市场对算力需求放缓的疑虑。",
+   "url": ""
+  },
+  {
+   "uid": "6e37f452239b7469",
+   "t": "12-01 22:37",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "特朗普媒体完成8.835亿美元票据回购",
+   "zh_sum": "特朗普媒体科技集团完成对全部8.835亿美元未偿还可转换票据的回购，股价当日上涨5%。",
+   "url": ""
+  },
+  {
+   "uid": "8c53cd63cd9c8c8b",
+   "t": "12-01 22:37",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "12月1日美盘市场行情一览",
+   "zh_sum": "金十图示汇总2026年12月1日周二美盘市场行情，涵盖主要资产表现。",
+   "url": ""
+  },
+  {
+   "uid": "ad905056bc823408",
+   "t": "12-01 22:36",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美媒称以欲袭伊朗遭美劝阻 以方否认",
+   "zh_sum": "美联社称内塔尼亚胡过去一周寻求美国允许以色列打击伊朗，被特朗普政府劝阻，以方一度距发动打击「仅一步之遥」；以色列总理办公室回应称报道为「假新闻」。欧洲官员因担忧冬季能源价格飙升加入劝阻。",
+   "url": ""
+  },
+  {
+   "uid": "1347b9df3a80a62c",
+   "t": "12-01 22:36",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "12月1日美股热门股票行情一览",
+   "zh_sum": "金十图示汇总2026年12月1日周二美股热门股票行情表现。",
+   "url": ""
+  },
+  {
+   "uid": "1595a0319436e4e1",
+   "t": "12-01 22:35",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "FAA局长吁增加空管系统资金",
+   "zh_sum": "美国联邦航空管理局局长贝德福德将在提交国会的书面证词中表示，若不增加空中交通管制系统资金投入，乘客将面临更多航班延误、取消和不满。",
+   "url": ""
+  },
+  {
+   "uid": "40c7e6e86436d735",
+   "t": "12-01 22:29",
+   "src": "中国证券报·中证金牛座",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达拟在美生产5000亿美元AI基础设施",
+   "zh_sum": "英伟达计划与台积电、富士康、纬创、康宁、Lumentum、Coherent及Amkor等合作，在美国生产价值最高达5000亿美元的AI基础设施。其援引研究称2026年美国数据中心投资预计支撑超30万个制造业岗位。英伟达还与SpaceX合作，基于Vera Rubin NVL72系统推出太空计算平台。",
+   "url": "http://finance.eastmoney.com/news/11219,202612013944448544.html"
   }
  ]
 }
