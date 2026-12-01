@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01 22:39",
+ "generated_at": "2026-12-01 22:51",
  "slot": "2026-12-01 22:00",
  "window_hours": 2.5,
- "count": 86,
+ "count": 105,
  "items": [
   {
    "uid": "b18e3e1fb56b49bc",
@@ -949,6 +949,215 @@
    "zh_title": "英伟达拟在美生产5000亿美元AI基础设施",
    "zh_sum": "英伟达计划与台积电、富士康、纬创、康宁、Lumentum、Coherent及Amkor等合作，在美国生产价值最高达5000亿美元的AI基础设施。其援引研究称2026年美国数据中心投资预计支撑超30万个制造业岗位。英伟达还与SpaceX合作，基于Vera Rubin NVL72系统推出太空计算平台。",
    "url": "http://finance.eastmoney.com/news/11219,202612013944448544.html"
+  },
+  {
+   "uid": "713ef28b88720070",
+   "t": "12-01 22:44",
+   "src": "人民财讯",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "上海电力哈萨克20万千瓦风电并网",
+   "zh_sum": "当地时间11月30日，上海电力哈萨克斯坦阿克托别20万千瓦风电项目全容量并网，为其在中亚首个并网新能源项目。",
+   "url": "http://finance.eastmoney.com/news/11219,202612013944468321.html"
+  },
+  {
+   "uid": "2c055f941272bbd7",
+   "t": "12-01 22:36",
+   "src": "中国证券报·中证网",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "田湾核电7号机组正式投产",
+   "zh_sum": "田湾核电7号机组具备商运条件正式投产，为国内首台投运的VVER-1200型三代核电机组，单机容量126.5万千瓦，年发电量近100亿千瓦时。",
+   "url": "http://finance.eastmoney.com/news/1355,202612013944469569.html"
+  },
+  {
+   "uid": "341cb505b2d069da",
+   "t": "12-01 22:26",
+   "src": "文汇报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "新一轮油价12月10日24时调整",
+   "zh_sum": "今年成品油调价窗口共25轮，已落地23轮，第24轮计价周期开启，新一轮油价将于12月10日24时进行调整。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxcw2944082.shtml"
+  },
+  {
+   "uid": "97b2f63272686713",
+   "t": "12-01 22:23",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "山西发布反不正当竞争典型案例",
+   "zh_sum": "山西省市场监管系统聚焦网络平台、「内卷式」竞争、民生消费等突出领域，发布反不正当竞争典型案例，优化营商环境。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarxcw7393108.shtml"
+  },
+  {
+   "uid": "5e928193a6757927",
+   "t": "12-01 22:50",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "华尔街恐惧与贪婪指数美盘初公布",
+   "zh_sum": "金十图示2026年12月1日美盘初华尔街恐惧与贪婪指数。",
+   "url": ""
+  },
+  {
+   "uid": "c140c82afa993e20",
+   "t": "12-01 22:50",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "美国11月ISM制造业PMI等数据即将公布",
+   "zh_sum": "美国11月ISM制造业PMI、10月JOLTs职位空缺、10月营建支出月率及美联储理事鲍曼众议院作证将于十分钟后公布，市场关注就业与制造业景气度。",
+   "url": ""
+  },
+  {
+   "uid": "e28e0504d77d1688",
+   "t": "12-01 22:49",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达CFO称公司竞争地位未削弱",
+   "zh_sum": "英伟达首席财务官表示公司竞争地位并未削弱。",
+   "url": ""
+  },
+  {
+   "uid": "027bfca6555c642c",
+   "t": "12-01 22:46",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "标普全球：美11月制造业增速放缓",
+   "zh_sum": "标普全球称美国11月制造业产出与新订单继续增长但增速放缓，供应短缺加剧，价格压力仍处高位。",
+   "url": ""
+  },
+  {
+   "uid": "46d4c67eecb150f1",
+   "t": "12-01 22:45",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "古特雷斯称美可协助制定AI规则",
+   "zh_sum": "联合国秘书长古特雷斯表示，美国可利用其主导地位协助制定人工智能规则。",
+   "url": ""
+  },
+  {
+   "uid": "683ede1fbd6f2c74",
+   "t": "12-01 22:45",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达CFO：新出口管制未改增长预测",
+   "zh_sum": "英伟达首席财务官表示，美国新出台的出口管制措施未改变公司对下一财年的增长预测，当前市场需求仍超过供应能力。",
+   "url": ""
+  },
+  {
+   "uid": "ecdde4bdf02df53c",
+   "t": "12-01 22:44",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "西方盟友拟讨论加强俄影子船队检查",
+   "zh_sum": "一份概念文件显示，西方盟友将在部长级会议前讨论是否加强对俄罗斯「影子船队」油轮的登船检查和搜查力度。",
+   "url": ""
+  },
+  {
+   "uid": "47465910833f5900",
+   "t": "12-01 22:43",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "古特雷斯：AI需建立风险管理框架",
+   "zh_sum": "联合国秘书长古特雷斯表示，人工智能需要建立风险管理框架，包括监督机制。",
+   "url": ""
+  },
+  {
+   "uid": "40f435938305d7b2",
+   "t": "12-01 22:42",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "古特雷斯：AI权力正向少数公司集中",
+   "zh_sum": "联合国秘书长古特雷斯表示，人工智能领域权力正从西方国家民主机构转移到少数几家公司手中。",
+   "url": ""
+  },
+  {
+   "uid": "7405f9ba7ba35671",
+   "t": "12-01 20:38",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股收涨 英伟达走高带动AI板块",
+   "zh_sum": "美股周二上涨，科技股反弹，英伟达股价走高，黄仁勋现身国会作证，人工智能相关股票普遍上涨。",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
+  },
+  {
+   "uid": "ab4be1d812e370c7",
+   "t": "12-01 22:50",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美国11月ISM制造业等数据今晚发布",
+   "zh_sum": "北京时间23:00将发布美国11月ISM制造业指数、10月JOLTS职位空缺及10月营建支出数据。",
+   "url": "https://wallstreetcn.com/livenews/3208756"
+  },
+  {
+   "uid": "03dc50778d5e7c42",
+   "t": "12-01 22:48",
+   "src": "东方财富Choice数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股三大指数小幅上涨 芯片股普涨",
+   "zh_sum": "美东时间周二美股三大指数集体高开，道指涨0.15%，标普500涨0.36%，纳指涨0.28%；芯片股普涨，Cerebras大涨22.43%。",
+   "url": "http://finance.eastmoney.com/news/1345,202612013944444896.html"
+  },
+  {
+   "uid": "7821fb67469e07e1",
+   "t": "12-01 22:40",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "英伟达CFO称AI支出未见顶",
+   "zh_sum": "英伟达CFO Kress表示，没有证据表明AI支出正在见顶，AI企业计划与增长完好无损，也没有数据显示超大规模企业AI资本支出将在2027或2028年达峰。",
+   "url": "https://wallstreetcn.com/livenews/3208751"
+  },
+  {
+   "uid": "44be290ea0f61f24",
+   "t": "12-01 22:40",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美媒称特朗普政府劝阻以色列打击伊朗",
+   "zh_sum": "美联社援引中东官员称，内塔尼亚胡过去一周寻求美国允许以色列打击伊朗，遭特朗普政府劝阻；以总理办公室回应称报道为「假新闻」。",
+   "url": "https://wallstreetcn.com/livenews/3208750"
+  },
+  {
+   "uid": "52c5bc5a74f41ffa",
+   "t": "12-01 22:37",
+   "src": "财联社",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美国人口今年料首次下降",
+   "zh_sum": "AEI与布鲁金斯学会分析显示，受特朗普移民收紧政策推动移民净流出约61.5万人影响，美国人口今年或迎有统计以来首次下降，拐点比预期提前半个多世纪。",
+   "url": "http://finance.eastmoney.com/news/1352,202612013944457163.html"
   }
  ]
 }
