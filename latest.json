@@ -1,12 +1,12 @@
 {
  "day": "2026-12-01",
- "generated_at": "2026-12-01 22:33",
+ "generated_at": "2026-12-01 22:35",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 66,
+ "count": 72,
  "by_zone": {
-  "domestic": 29,
-  "international": 37
+  "domestic": 32,
+  "international": 40
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -735,6 +735,72 @@
    "zh_title": "Whoop手环可自动识别力量训练",
    "zh_sum": "Whoop健身手环新增自动检测力量训练功能，基于其收购Motra的技术，将于明年2月向用户开放。",
    "url": "https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/"
+  },
+  {
+   "uid": "75719b56bc334b74",
+   "t": "12-01 22:35",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "12月1日热门中概股行情一览",
+   "zh_sum": "金十数据图示2026年12月1日热门中概股行情表现。",
+   "url": ""
+  },
+  {
+   "uid": "c912bd6088bdde5a",
+   "t": "12-01 22:35",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "蔚来CFO：投资长鑫科技获超8亿收益",
+   "zh_sum": "蔚来CFO曲玉在2026年Q3业绩电话会上表示，三季度实现10.5亿元正向投资收益，其中8.4亿元来自对长鑫科技的投资，其余来自产业链零星投资回报。",
+   "url": ""
+  },
+  {
+   "uid": "fb9f3d377c105217",
+   "t": "12-01 22:33",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "纳斯达克金龙中国指数盘初转涨",
+   "zh_sum": "纳斯达克金龙中国指数美股盘初转涨。日月光半导体涨3.8%，百胜中国涨1.6%，百度涨1%，阿里巴巴涨超0.4%；小鹏、新东方、京东跌超1%，理想跌3%，蔚来跌6.2%。",
+   "url": "https://wallstreetcn.com/livenews/3208747"
+  },
+  {
+   "uid": "e1d8022a310dfcf5",
+   "t": "12-01 22:35",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美国11月标普全球制造业PMI终值即将公布",
+   "zh_sum": "美国11月标普全球制造业PMI终值将于十分钟后公布。",
+   "url": ""
+  },
+  {
+   "uid": "d0736bcd8eb02a71",
+   "t": "12-01 22:33",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "特朗普考虑收购英伟达股权",
+   "zh_sum": "特朗普考虑收购英伟达股权；韩股维稳基金启动门槛初定；英伟达携SpaceX布局太空算力；OpenAI推迟上市；Anthropic量子新算法暂不威胁现行密码标准。",
+   "url": "https://xnews.jin10.com/details/236579"
+  },
+  {
+   "uid": "30732c079788cf58",
+   "t": "12-01 22:33",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "能源业ETF美股盘初涨2.4%领跑",
+   "zh_sum": "美股盘初能源业ETF涨2.4%领跑行业ETF，半导体ETF涨1.9%，科技行业ETF涨0.98%，全球航空业ETF跌1.57%。",
+   "url": "https://wallstreetcn.com/livenews/3208745"
   }
  ]
 }
