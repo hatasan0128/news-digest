@@ -1,12 +1,12 @@
 {
  "day": "2026-12-02",
- "generated_at": "2026-12-02 20:50",
+ "generated_at": "2026-12-02 20:52",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 122,
+ "count": 123,
  "by_zone": {
   "domestic": 62,
-  "international": 60
+  "international": 61
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -1351,6 +1351,17 @@
    "zh_title": "日本拟将防卫相关经费提至GDP约3%",
    "zh_sum": "据日本方面12月2日消息，日本政府考虑将「安全保障相关经费」范围扩大至经济安全保障领域，计划在2031财年将防卫相关经费合计提高至占GDP的3%左右。",
    "url": "http://finance.eastmoney.com/news/1351,202612023945477784.html"
+  },
+  {
+   "uid": "2ae4b740d73a7777",
+   "t": "12-02 18:59",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达CEO黄仁勋出席听证会作证",
+   "zh_sum": "NPR报道，英伟达CEO黄仁勋就相关议题出席听证会作证，同期节目还涉及加州风暴及巴菲特纪念内容。",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGlJam5MeWVXUnRPbUIzbzhabkFaRTdWR1dSWWFDYXRXbm9mTFZvbDBVVDRDdDZUT2hPLXFrTlE5X1Zpdk9udEQwX004dlBRZU9EYjBzRGlhbEVsb1llSGFheDNuYm9GLUJSSWJrVU5jT205ZGYzcVpFazZObnkwbE9QbHlfWkh6b3poSzFibnBWU3daZk1wTi04ZkIzTkhBaXV2M1A2Z19VTzQ3MnVSMU5yem5yeHhRUUFIUVFn?oc=5"
   }
  ]
 }
