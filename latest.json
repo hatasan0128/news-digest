@@ -1,12 +1,12 @@
 {
  "day": "2026-12-03",
- "generated_at": "2026-12-03 23:33",
+ "generated_at": "2026-12-03 23:36",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 674,
+ "count": 683,
  "by_zone": {
-  "domestic": 308,
-  "international": 366
+  "domestic": 309,
+  "international": 374
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -7423,6 +7423,105 @@
    "zh_title": "英伟达129亿美元收购Hugging Face",
    "zh_sum": "英伟达以129亿美元收购开源AI平台Hugging Face，为AI领域标志性交易，将强化其在开源模型生态与开发者社区的布局。",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lbGFUcGZEOWN6NU16M0ZXUVF0bmpJaFR0aWtnVFpyT0RmWHBNUVJ6cDd2dVpSZ3NLU2JDamFTWl9tMmJMcHhpaXMwOV9ra3dFWlVWSy1IQQ?oc=5"
+  },
+  {
+   "uid": "ee799118e88cbd9a",
+   "t": "12-03 23:34",
+   "src": "每日经济新闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "澳门接入全国高铁网迎新进展",
+   "zh_sum": "广东广珠澳铁路有限公司在横琴揭牌成立，广珠（澳）高铁建设推进，澳门接入全国高铁网迈出关键一步。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkawrrw8903668.shtml"
+  },
+  {
+   "uid": "0d3680efadfabdf0",
+   "t": "12-03 22:48",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "美对华管制重塑英伟达芯片市场",
+   "zh_sum": "CNBC报道，美国对华芯片出口管制正在重塑英伟达芯片的市场格局，涉及可售产品范围、客户结构与收入来源变化。",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wUDhiMml4UDBBaTZ2bm1GVnBucU9DZGFCQXRMOGM5Mlg3QWFOTWJrN1pubHdWclhYRzh2Q3dMdkpnNFNDWE1xN2IybElQZ3I1N0FLajU3dGZKY3hLSHdyVGRrdVI1WDFrOW12dVdzQlU2emQtQkHSAXtBVV95cUxNeU84RHByY3ZEZmN0aTMyNjJLZExGbnRJMU5XSVFqdUQ1cVJKUTAwVVExUHBqNkpiaEl2T3FTTmlDd3dMQlM0eU9IQzhmdFZzb1phWl9Jd054RF9KVkFmOC02ZkI0dTFoODdoUnFBSE9RUlZXWTFBeEdQQlE?oc=5"
+  },
+  {
+   "uid": "38b4a509cf2b8b45",
+   "t": "12-03 21:55",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "维密关闭Adore Me业务聚焦核心品牌",
+   "zh_sum": "维多利亚的秘密宣布关闭Adore Me业务，以集中资源发展核心品牌。",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1lQWVNBbEZrcndFS3BQWEg5NnRZejRWR2Z2Vmo2YVF6R3ZPQ2I3cXlNMGNTbzdBMTlFdVh5YUZUSnA0NlcxVjJFUndsSzNaLTc0eGJHUVJDdU1lS3lxR1VPS1gxSDBENVBsaGwycWhtQnEweWZTYVpNcnI2NlpWbFlVc0N6VkxnZ01vR0NRZ0lQOXMweDNZbzJaR1l4RkhVQjgtMUxQQndCRmg5SXdjQjRsMFFPSlk?oc=5"
+  },
+  {
+   "uid": "5b6862cee2c0fc8f",
+   "t": "12-03 23:34",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "黄仁勋称所作陈述真实",
+   "zh_sum": "英伟达CEO黄仁勋表示自己所作的陈述是真实的，回应外界对其在国会作证及对华芯片相关表态的质疑。",
+   "url": ""
+  },
+  {
+   "uid": "d95a48528b5b09ae",
+   "t": "12-03 23:34",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "共和党参议员要求传唤卢特尼克",
+   "zh_sum": "美国共和党参议员蒂利斯要求参议院银行委员会向商务部长卢特尼克发出传票，确保其出席12月17日听证会；商务部主管出口管制事务。",
+   "url": ""
+  },
+  {
+   "uid": "93a2c6499e66c06a",
+   "t": "12-03 23:33",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "沃伦指责黄仁勋对公众投资者撒谎",
+   "zh_sum": "美国民主党参议员沃伦指责英伟达CEO黄仁勋对公众和投资者撒谎，围绕其对华芯片与国会作证表态的争议升级。",
+   "url": ""
+  },
+  {
+   "uid": "630246e064141e7b",
+   "t": "12-03 23:35",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "GE Vernova预计明年订单超2500亿美元",
+   "zh_sum": "GE Vernova CEO称预计明年总积压订单至少2500亿美元，2027年底在手燃气发电装机至少150吉瓦，风电业务利润率将显著提升，软银电力合同已收回逾50%现金。",
+   "url": "https://wallstreetcn.com/livenews/3210167"
+  },
+  {
+   "uid": "240d726d53746390",
+   "t": "12-03 13:09",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "黄仁勋将公开作证 英伟达审查加深",
+   "zh_sum": "英伟达CEO黄仁勋将在国会公开作证，随着议员对英伟达对华芯片及出口管制相关问题审查加深，公司面临的政治压力上升。",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkl4bnpRck8xSFVYcnZqUms0UXh0RDhpMUw3NHZZSF9ldWVfVXRWNk1ZZk5WeTlTTjJ6aUhGRm04ZVd4SGpMNzhnTmJKMm11SHZZdkxJNXRSVWc0RW9ONUVKLXUxc0pOSVRjS2Q0M1N3VmhqM2U1WHRUd0F3U3ZVN2hQVjV6cG0wMVRxM1JzZl91YlI4cUFyZkE0U2ZmNms?oc=5"
+  },
+  {
+   "uid": "f60452c35d89fa78",
+   "t": "12-03 02:20",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达遭调查扩大 议员要求答复",
+   "zh_sum": "英伟达CEO黄仁勋面临范围扩大的调查，愤怒的议员要求其就相关问题作出答复，国会审查持续升温。",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUkJNUUZyTVdpTE43YWpLZV9UaFBUX1dlV0JvQktNZnVNNGN5RW5HdlRJUTFPaHdZcldYWEpQTXZwSnQ3b2VuaFg4ekFTeUNmalUzN3JXdFkxbjl0Q2Z2X1dkb3h5dzNSdzJQZmJnSXd2QWV0bzN1cDNyM2FkT29GYmtDWUdGc1ZKNVZzbi0weDF0T0lYNllpTEZUSGJPQXdDM0ZVbnFXZllWcU9vc2VZbDFVWDM0OFZ5MmtUWDluYWNuZjZoZ2ppdzViemw?oc=5"
   }
  ]
 }
