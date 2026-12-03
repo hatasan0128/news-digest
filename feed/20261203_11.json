@@ -1,0 +1,74 @@
+{
+ "generated_at": "2026-12-03 11:00",
+ "slot": "2026-12-03 11:00",
+ "window_hours": 2.5,
+ "count": 6,
+ "items": [
+  {
+   "uid": "1afb42e0084310ad",
+   "t": "12-03 10:58",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "里昂：CRO/CDMO完成重估，首选药明康德",
+   "zh_sum": "里昂研报指CRO/CDMO已完成重估，明年全球医疗保健供应链受制药研发开支上升与美国制造回流驱动，板块估值回到合理水平，回报将主要来自每股盈利与积压订单增长。偏好CDMO/CMO及生命科学工具多于CRO，首选赛默飞世尔与药明康德，均予跑赢大市。",
+   "url": ""
+  },
+  {
+   "uid": "4a101ac069a848a3",
+   "t": "12-03 10:57",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "税收数据显示长江中游城市群发展向好",
+   "zh_sum": "国家税务总局数据显示，1—10月长江中游城市群装备制造业销售收入同比增长13.4%，高于全国装备制造业平均增速3.5个百分点；计算机通信和其他电子设备制造业、通用设备制造、电气机械和器材制造销售收入分别增长45.3%、18.3%、16.2%。",
+   "url": ""
+  },
+  {
+   "uid": "dcc3debac5550024",
+   "t": "12-03 10:56",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "花旗大削建滔积层板目标价至53港元",
+   "zh_sum": "花旗指12月中国电子级玻璃纤维布均价环比升7%至13%，连续第12个月上涨，薄布供应短缺或持续至2027至2028年。预期建滔积层板本月上调覆铜面板售价，薄布产品加幅料超10%。因采用较低10倍远期市盈率，目标价由96港元下调44.8%至53港元。",
+   "url": ""
+  },
+  {
+   "uid": "1c8f78b2049c31d5",
+   "t": "12-03 11:00",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "A股早盘横盘震荡，三大指数小幅上涨",
+   "zh_sum": "市场早间横盘震荡，三大指数小幅上涨，黄白二线分化，微盘股指数涨超2%。电子特气概念活跃，中船特气20cm涨停，光刻胶概念拉升，百合花涨停，约4200股飘红，开盘一个半小时成交9392亿元，较上日同期缩量近400亿元。",
+   "url": "https://wallstreetcn.com/livenews/3209779"
+  },
+  {
+   "uid": "d3a43a72515a8e39",
+   "t": "12-03 10:57",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "传与黄仁勋有婚外情的英伟达高管休假",
+   "zh_sum": "《华盛顿邮报》报道，一名被指与英伟达CEO黄仁勋存在婚外情的英伟达高管已休假。事件涉及公司高层人事，或对英伟达治理形象带来一定关注。",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3p5Yk9YdDNJTmtEUGNPX3EwX21Ec0ZOVzR4THk3cUZReERnNExUcmhBQ0NXdm9CTG5iQ0RGeV9SRWp4ZW9lcTVjNnV2QWFUOU1kNzcxWEFWbk9CbWNjdllUeGYxRU9JWnROa2EzVV9odEl3RldGNTRlb1ZQTG5KRnF3VVlQOXdJb2JWX19CNXhFZ3FaRUxEOXdNWGwza245X2RPY1lpRG4tanpTbGhCZXVkcUdMdmJsSDlGeFFoQQ?oc=5"
+  },
+  {
+   "uid": "5b8bfa39c99e78da",
+   "t": "12-03 08:49",
+   "src": "白宫",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "白宫发文批民主党州长阻学生奖学金",
+   "zh_sum": "白宫官网发文，指责民主党州长阻挠学生奖学金与寄养儿童储蓄账户项目，属两党政策对立下的政治表态，实质政策影响有限。",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTW9WQ3FlbC1QQ3lUVmtpUHVIT3RwTUJKUGRoa3VPUnJMTmNGZFFUUWZqR1B4NFdrVjhUaWR0NnpFMXV1aE1rOWw3M1ZWMzFWelpPajItSjdqQnB5cWUyMHhzVGNMcFhMV3JmNnN3aHVMcFNjaTN4QzdLTGZrN182M1NOT3JFVjVuNTVDeWttQzlPVW9qa2MxX2ZnOE9adTM2eGNUOHliZDFYSElnZkhnelVjbXFRaURWUmFoanJseGk2aHVWdmxF?oc=5"
+  }
+ ]
+}
