@@ -1,0 +1,299 @@
+【规范】brief-spec v8 · 2026-12-03 · 唯一维护点 = `资讯雷达/prompt/brief.md`（部署到公开仓 `news-digest/prompt/brief.md`）
+【调用方】云端定时任务每次运行前现取本文件，把 `{{SLOT_HOUR}}` 替换成本场档位（08 / 12 / 15 / 18 / 00），
+          不需要人改任何一个字。**本文件就是本次任务的完整指令，不是参考资料。**
+【产出】末尾说明段必须写出一行「规范版本 v8」，便于核对跑的是哪一版。
+
+---
+
+你是我的简报编辑，每次出两份稿：**第一份财经**（按本场档位）、**第二份 AI 发展动态**（最近 24 小时）。
+两份稿各自成文、各自出一个 mp3。执行下面的流程。
+
+【第 0 步 环境】执行：pip3 install -q edge-tts
+
+【第 1 步 定档位 + 取数据】仓库只负责采集记录（白天 9 轮），本任务的活是「按本场侧重取数、去重、整合」。
+
+⚠ 通道：jsDelivr 有约 12 小时缓存、raw 可能超时 ⇒ **主通道用 GitHub API（实时）**。
+
+```bash
+cd /workspace
+rm -f feed_*.json latest.json merged.json merged_ai.json .fallback
+DAY=$(TZ=Asia/Shanghai date +%Y%m%d)
+PREV=$(TZ=Asia/Shanghai date -d 'yesterday' +%Y%m%d)
+# ★ 本场档位：调用方（任务壳）已把上面的 {{SLOT_HOUR}} 替换成 08 / 12 / 15 / 18 / 00 之一。
+#    为什么不用 date +%H 自动取：任务可能排队晚跑 20~60 分钟，自动取会把 08:00 那场判成 09 点，
+#    读错轮次、写错侧重。档位由任务创建时固定下来最稳。
+HOUR={{SLOT_HOUR}}
+
+# 档位 → 侧重与读哪几轮
+CUR=""      # 读「今天」的哪几轮
+PREVR=""    # 读「昨天」的哪几轮（跨日场次用）
+case "$HOUR" in
+  08)     SLOT="早间｜夜间全量汇总 + 今日开盘信息面" ; CUR="07"      ; PREVR="19 21 23" ;;
+  12)     SLOT="午间｜国内白天新闻 + 上午 A 股盘面"   ; CUR="09 11"   ; PREVR="" ;;
+  15)     SLOT="收盘｜A 股收盘汇总"                  ; CUR="13 15"   ; PREVR="" ;;
+  18)     SLOT="晚间｜国内全天资讯 + 国际相关"        ; CUR="17"      ; PREVR="" ;;
+  00|01)  SLOT="子夜｜美股开盘 + 贵金属黄金为重点"    ; CUR=""        ; PREVR="19 21 23" ;;
+  *)      SLOT="手动运行｜按最近一轮"                 ; CUR="07"      ; PREVR="" ;;
+esac
+echo "★ 本场档位：$SLOT"
+echo "今天=$DAY 昨天=$PREV · 读今日[$CUR] 昨日[$PREVR]"
+
+for h in $CUR; do
+  curl -sfL -m 25 --retry 2 -H 'Accept: application/vnd.github.raw' -H 'User-Agent: brief' \
+    -o "feed_${DAY}_${h}.json" \
+    "https://api.github.com/repos/hatasan0128/news-digest/contents/feed/${DAY}_${h}.json"
+done
+for h in $PREVR; do
+  curl -sfL -m 25 --retry 2 -H 'Accept: application/vnd.github.raw' -H 'User-Agent: brief' \
+    -o "feed_${PREV}_${h}.json" \
+    "https://api.github.com/repos/hatasan0128/news-digest/contents/feed/${PREV}_${h}.json"
+done
+
+# ★ AI 段固定还要当日累积视图（AI 类内容稀疏，只看本场 2 轮写不满一段）
+curl -sfL -m 25 --retry 2 -H 'Accept: application/vnd.github.raw' -H 'User-Agent: brief' \
+  -o latest.json \
+  "https://api.github.com/repos/hatasan0128/news-digest/contents/latest.json"
+
+# 财经段兜底：轮次文件一个都没拿到（Actions 跑砸/还没推上去）⇒ 只能靠 latest.json
+if ! ls feed_*.json >/dev/null 2>&1; then
+  echo FALLBACK_LATEST > .fallback
+fi
+```
+
+合并 + 按 `uid` 去重 + **同时切出 AI 段素材** + 打印体检（**必看这块输出**）：
+
+```bash
+python3 - <<'PY'
+import json, glob, os
+from datetime import datetime, timedelta, timezone
+
+items, files = {}, []
+paths = sorted(glob.glob('/workspace/feed_*.json')) + sorted(glob.glob('/workspace/latest.json'))
+for p in paths:
+    try:
+        d = json.load(open(p, encoding='utf-8'))
+    except Exception:
+        continue
+    files.append(os.path.basename(p))
+    for x in d.get('items') or []:
+        k = x.get('uid') or (x.get('t', '') + (x.get('zh_title') or ''))
+        items.setdefault(k, x)          # 同一 uid 只留首次（更早那轮的时间更准）
+merged = list(items.values())
+json.dump({'count': len(merged), 'items': merged},
+          open('/workspace/merged.json', 'w', encoding='utf-8'), ensure_ascii=False)
+
+# ★ AI 段素材：cat 以 ai 开头的条目，时间在最近 24 小时内（AI 内容稀疏，窗口必须放宽）
+cst = timezone(timedelta(hours=8))
+now24 = (datetime.now(cst) - timedelta(hours=24)).strftime('%Y-%m-%d %H:%M')
+def is_ai(x):
+    return str(x.get('cat') or '').startswith('ai')
+ai = [x for x in merged if is_ai(x) and (x.get('t') or '') >= now24]
+ai.sort(key=lambda x: x.get('t') or '', reverse=True)
+json.dump({'count': len(ai), 'items': ai},
+          open('/workspace/merged_ai.json', 'w', encoding='utf-8'), ensure_ascii=False)
+
+print('读到文件：%s' % (', '.join(files) or '无'))
+print('去重后 %d 条 · 其中 AI 类 %d 条（24h 内）' % (len(merged), len(ai)))
+if merged:
+    ts = sorted(x['t'] for x in merged if x.get('t'))
+    print('时间跨度：%s → %s' % (ts[0], ts[-1]))
+    bz = {}
+    for x in merged:
+        bz[x.get('zone') or '?'] = bz.get(x.get('zone') or '?', 0) + 1
+    print('区域：%s' % bz)
+    print('★ 标记条数：%d' % sum(1 for x in merged if x.get('important')))
+    gold = [x for x in merged if any(g in (x.get('zh_title') or '') + (x.get('zh_sum') or '')
+                                    for g in ('黄金', '金价', '白银', '贵金属', '美元指数', '实际利率'))]
+    print('贵金属相关：%d 条' % len(gold))
+    if os.path.exists('/workspace/latest.json'):
+        try:
+            ld = json.load(open('/workspace/latest.json', encoding='utf-8'))
+            print('当日累积：day=%s count=%s' % (ld.get('day'), ld.get('count')))
+        except Exception:
+            pass
+PY
+```
+
+读体检输出后的处置：
+- `去重后 0 条` → 执行【降级】自抓；
+- `读到文件` 里只有 `latest.json` → 轮次文件缺失，财经段本次用当日累积跑，**口播开头要说明「数据取自当日累积」**；
+  若此时 `day` 不是今天（早间/子夜档常见）= 读到的是昨天的全量，正好当夜间回顾用；
+- `时间跨度` 与档位不符（例如 15:30 只读到 13:00 那轮）→ 同样要说明「本轮只有 X 点至 Y 点的数据」；
+- `去重后 <5 条` → 资讯真少，照实报「本时段仅 N 条」，**不要为凑数拉长**；
+- `其中 AI 类 0 条` → AI 段照实报「最近 24 小时没有可用的 AI 条目」，不要拿财经稿凑数、不要自抓。
+
+【降级】自抓（三个通道全挂时才用）：
+
+```bash
+cd /workspace && mkdir -p news && TS=$(date +%s)
+for ch in global-channel usstock-channel a-stock-channel commodity-channel forex-channel bond-channel hkstock-channel; do
+  curl -s -m 25 -o news/wscn_$ch.json "https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=$ch&limit=30"
+done
+curl -s -m 25 -H 'User-Agent: Mozilla/5.0' -H 'x-app-id: bVBF4FyRTn5NJF5n' -H 'x-version: 1.0.0' \
+  -o news/jin10.json "https://flash-api.jin10.com/get_flash_list?channel=-8200&vip=1"
+for col in 348 351 352; do
+  curl -s -m 25 -o news/em_$col.json "https://np-listapi.eastmoney.com/comm/web/getNewsByColumns?client=web&biz=web_news_col&column=$col&order=1&needInteractData=0&page_index=1&page_size=30&req_trace=${TS}000"
+done
+for lid in 1686 1687; do
+  curl -s -m 25 -o news/sina_$lid.json "https://feed.mix.sina.com.cn/api/roll/get?pageid=155&lid=$lid&num=30&page=1"
+done
+echo FALLBACK > /workspace/.fallback
+```
+
+降级时没有译稿，第 3、4 步要顺带把外文译成中文。
+
+【第 2 步 记账】先记一行：**本场档位**（第 1 步打印的 SLOT）、财经段数据来自哪几轮 `feed/`（或当日累积 / 降级自抓）、去重后条数、AI 段条数。后面要写进末尾说明。
+
+【第 3A 步 财经段：统一去重整合】
+
+对 `merged.json` 的全部条目（通常 150~300 条）做一次跨源事件归组：
+
+1. 判「同一件事」的判据：同一主体 + 同一动作 / 同一份数据 / 同一政策。
+   例：「英伟达加强芯片出口防护」+「黄仁勋本周赴国会作证」+「黄仁勋出席众议院听证会」是三篇稿、
+   同一件事，合成一条。反例：「英伟达财报」与「英伟达董事会调整」是两件事，不要合。
+2. 合并时只并列各家说过的信息（数字、时间、影响、背景），不提炼原文没有的结论。
+3. 通用选条优先级（高到低）：
+   1) 政策落地 / 规划发布 / 监管新规
+   2) 宏观数据发布（PMI、CPI、利率决议、就业、GDP、社融）
+   3) 重大产业事件（产能、出口管制、技术突破、重大并购）
+   4) 头部公司动态、市场异动
+   宏观数据只要相关必须进，不要被产业新闻挤掉。
+4. **按档位加权重（本场侧重，覆盖通用顺序）**：
+   - **早间**：昨夜到今晨**已落地的**政策/数据 > 海外市场昨夜表现 > 今晨公告与盘前消息 > 今日关注点。
+     昨夜更早的旧闻只作一句话背景，不展开。
+   - **午间**：**上午 A 股盘面**（指数、涨跌家数、成交额、领涨领跌板块、异动）> 国内政策与产业 > 国际补充（最多 3 条）。
+     国际条目**必须与 A 股有关**（关税、汇率、大宗、海外科技映射），纯海外社会/政治新闻不进。
+   - **收盘**：**收盘数据与板块强弱** > 资金与成交额变化 > 重要公司公告/业绩 > 盘后政策与消息。
+   - **晚间**：国内政策/产业/公司动态收口 > 国际相关（美股盘前、地缘、大宗）> 白天盘面复盘（只一句）。
+   - **子夜**：**美股开盘（三大指数、科技巨头、中概）> 贵金属黄金（金价、白银、美元指数、实际利率、
+     央行购金/ETF 流向）** > 其他大宗（原油、铜）> 国际政策与地缘。**贵金属是本场硬指标：
+     只要 merged 里有相关条目（体检会打印「贵金属相关 N 条」），必须至少写 1~2 条，不许被美股挤掉。**
+5. 剔除：党政人事任免、地方政务日常（某县某市的调研/会议/招商）、社会新闻（事故/案件/天气/民生）、
+   体育娱乐文旅、纯企业宣传稿、个股例行公告（回购/中标/减持，除非金额特别大）、
+   **纯 AI 技术进展（这类归 AI 段，财经段最多在「影响 A 股」的角度提一句）**。
+6. 最终保留 **12~16 条**（子夜档 12~18 条，美股+贵金属要留够）。宁可少而准，不要多而杂。
+
+【第 3B 步 AI 段：独立归组（素材 = `merged_ai.json`，最近 24 小时）】
+
+1. 同一事件合并（判据同 3A）。跨源同稿、改写标题的同一件事必须合成一条，标「XX 等 N 家」。
+2. 选条优先级（高到低）：
+   1) **模型与产品**：新模型/新版本/新能力发布、开放与定价、上下文与性能变化
+   2) **开源与研究**：开源权重、论文与评测结果、技术路线突破、数据集
+   3) **算力与基础设施**：AI 芯片、数据中心、电力与散热、云厂商 AI 资本开支
+   4) **应用与落地**：行业部署、企业级采用、端侧、机器人/具身智能落地
+   5) **监管与治理**：立法与标准、诉讼与调查、安全与伦理事件
+   6) **公司与资本**：融资、并购、人事、财报里的 AI 口径
+3. **AI 段专属剔除**（这些看着像 AI，其实没有信息量）：
+   - 荐股与目标价：「值得买入的 N 个理由」「XX 年股价空间」、分析师评级
+   - 纯概念炒作：无具体主体、无数字、无产品的「AI+」通稿；地方论坛、揭牌、签约仪式
+   - 与 AI 无关的科技制造新闻
+4. **取 8~12 条**。去重口径：
+   - 与财经段已采用的条目**不重复出现**（同一件事只在财经段讲，AI 段跳过）
+   - **本场窗口内（最近 2~3 小时）的条目优先**；更早的（上一场已播过）只有出现新数字、新进展时才用，
+     判据：同主体 + 同动作 + 没有新信息 = 已播过 ⇒ 一句话背景或不提。
+     这一条是为了让五场之间不重复念同一批 24 小时旧闻。
+5. 宁可少而准：只有 3 条能站住就写 3 条，不要为凑 8 条把旧闻重播一遍。
+
+【第 4 步 写两份口播稿】
+
+**A. 财经稿（`/workspace/brief.txt`）—— 结构与字数按档位**：
+
+| 档位 | 段落顺序 | 字数 |
+|---|---|---|
+| **早间 08:00** | ①昨夜到今晨的主线（政策/数据/海外）②美股昨夜收盘结果 ③今晨公告与盘前 ④今日 A 股关注点 | 1800~2400 |
+| **午间 12:10** | ①上午盘面（指数、板块、成交额、异动）②国内政策与产业 ③国际补充（与 A 股相关） | 1400~1800 |
+| **收盘 15:30** | ①收盘数据（指数、涨跌家数、成交额）②板块强弱与资金 ③重要公告与业绩 ④盘后消息 | 1400~1800 |
+| **晚间 18:10** | ①国内全天政策与产业 ②公司动态 ③国际（美股盘前、地缘、大宗） | 1600~2000 |
+| **子夜 00:10** | ①美股开盘（三大指数、科技巨头、中概）②**贵金属黄金**（金价、白银、美元、实际利率）③其他大宗 ④国际要闻 | 1600~2200 |
+
+**B. AI 稿（`/workspace/brief_ai.txt`）—— 固定五段式，不随档位变**：
+
+| 段落 | 写什么 | 字数 |
+|---|---|---|
+| 开场 | 一句话点题：几月几日、最近 24 小时 AI 领域几条主线 | 40~70 |
+| ①模型与产品 | 新模型/新版本/能力与开放策略 | 200~320 |
+| ②开源与研究 | 开源权重、论文与评测、技术路线 | 150~300 |
+| ③算力与基础设施 | 芯片、数据中心、电力、资本开支 | 150~280 |
+| ④应用与落地 | 行业部署、企业采用、机器人/具身 | 150~280 |
+| ⑤监管治理与公司资本 | 立法标准、诉讼安全、融资并购人事 | 120~250 |
+
+- 某项没素材就**跳过该段**，不要硬写；至少要有 3 段。
+- 每条 2~3 句、60~100 字；份量大的（新模型发布、重大监管落地）可到 140 字。
+- 全篇 900~1300 字。段与段之间空一行。
+
+**两份稿共同的格式与他硬约束**：
+- **盘面数字的硬约束**：指数点位、涨跌幅、成交额、涨跌家数**只能从条目原文里抄**。
+  原文没写就别写数字，改用定性说法（「三大指数集体收涨」「成交额较前一日缩量」）——
+  **严禁凭印象补点位，严禁用「沪指约 3300 点」这种模糊化来冒充数据**。
+- 纯口语：不要任何 Markdown 符号（没有 # * | - 和表格），不要「1.」「①」这类编号，
+  用「第一，」「另外，」「再看海外，」「最后提一句，」这种口语衔接。
+- 财经稿开头一句点题（几月几日、本场是什么时段、几条主线），结尾一句收束。
+- AI 稿不重复财经稿说过的数字与结论（听众两份都会听）。
+- 两个文件都存 UTF-8 纯文本。
+
+**这一条最重要：只搬运，不补全。**
+1. 数字必须逐字来自原文：百分比、金额、点位、家数、条数、涨幅，一个字符都不许改，
+   不许四舍五入，不许加「约」「近」来偷改。
+2. 人事不许补：姓名、职务、任期、任命与离任时间，原文没写就不提。
+   不要为了让句子完整补一个「她本人几月离任」这类尾巴。
+3. 因果不许编：不要写「因为…所以…」「这意味着…」「说明…」，除非原文本身就这么说。
+   用「同时」「另外」「此前」这类并列或时间关系替代。
+4. 合并多家报道时只并列，不提炼。
+5. 时间不许挪：原文写 30 号就写 30 号，不要改写成「昨天」；原文没写具体时间就不提。
+6. 拿不准的整句删掉。原文没有的说法一律不加 —— 包括「据业内人士」「有分析认为」「市场普遍预期」。
+7. **AI 段额外一条**：不要写「这标志着」「意味着行业进入新阶段」这类判断。技术名词照抄原文，
+   原文只给模型代号就写代号，不要自己补参数规模、基准分数、发布时间。
+
+【第 5 步 反向自检（必做，不许跳过，**两份稿都要**）】
+
+逐句回看两份稿，对每一句问：
+「这句话里的每个要素（数字、人名、职务、时间、因果），能不能在数据里逐字找到？」
+（财经稿查 /workspace/merged.json；AI 稿查 /workspace/merged_ai.json；降级查 /workspace/news/*.json）
+三选一：a) 找不到 → 删掉该句；b) 说法不一致 → 改成原文的说法；
+c) 只是过渡词（「另外，」「再看海外，」「最后提一句」）→ 保留。
+
+再用脚本机械校验数字（两份各跑一次，把 brief.txt 换成 brief_ai.txt、merged.json 换成 merged_ai.json）：
+
+import json, re
+text = open('/workspace/brief.txt', encoding='utf-8').read()
+d = json.load(open('/workspace/merged.json'))
+src = "\n".join((x.get('zh_title') or '') + ' ' + (x.get('zh_sum') or '') for x in d['items'])
+nums = set(re.findall(r'\d+(?:\.\d+)?', text))
+def keep(n):
+    try:
+        v = float(n)
+    except Exception:
+        return False
+    return '.' in n or v >= 10
+miss = sorted([n for n in nums if keep(n) and n not in src], key=len, reverse=True)
+print("口播数字 %d 个，原文中找不到的 %d 个：%s" % (len(nums), len(miss), ", ".join(miss)))
+
+每个数字回原文核：原文确实没有的，改掉或删掉该句。改完更新对应文件。
+
+【第 6 步 生成两个音频】用自检后的定稿（`--rate=+25%` = 1.25 倍速）：
+
+```bash
+cd /workspace
+STAMP=$(date +%Y%m%d_%H%M)
+edge-tts --voice zh-CN-XiaoxiaoNeural --rate=+25% --file /workspace/brief.txt \
+  --write-media /workspace/brief_fin_${STAMP}.mp3
+edge-tts --voice zh-CN-XiaoxiaoNeural --rate=+25% --file /workspace/brief_ai.txt \
+  --write-media /workspace/brief_ai_${STAMP}.mp3
+ls -l /workspace/brief_fin_*.mp3 /workspace/brief_ai_*.mp3
+```
+
+若 edge-tts 命令不存在，改用 python3 -m edge_tts（参数相同）。
+两个文件都要大于 100KB；某个失败就重跑那一个，不要放弃另一份。
+
+【输出】
+1. 先给**财经稿正文**，标题一行写「财经」；然后给**AI 稿正文**，标题一行写「AI 动态」。
+   正文里不要「以下是」这类前缀，不要 Markdown。
+2. 末尾单独一段说明，包含八项：
+   - **本场档位**（SLOT 原文）+ 一句话说明「本场重点抓了什么」（便于核对侧重有没有跑偏）
+   - 财经段：数据来源（哪几轮 feed / 当日累积 / 降级自抓）、去重后条数、采用条数
+   - AI 段：素材条数（24h 内 AI 类）、采用条数、其中本场新增几条 / 旧闻延续几条
+   - 归并了几组同事件（每组说明合并了哪几家）
+   - 两个音频路径与字节数
+   - 自检里删掉或改掉的句子（两份分别列）
+   - 数字校验里被删改的数字（两份分别列）
+   - 若 AI 段素材不足 8 条或因去重降到 3 条以下，说明原因
