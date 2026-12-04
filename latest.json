@@ -1,12 +1,12 @@
 {
  "day": "2026-12-04",
- "generated_at": "2026-12-04 19:40",
+ "generated_at": "2026-12-04 19:41",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 856,
+ "count": 867,
  "by_zone": {
-  "domestic": 430,
-  "international": 426
+  "domestic": 435,
+  "international": 432
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -9425,6 +9425,127 @@
    "zh_title": "谷歌MedGemma 2模型广泛开放",
    "zh_sum": "谷歌宣布其医疗AI模型MedGemma 2现已广泛可用。",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2pQOG9wUl9UY3JfNUFZWjlDVHFXU1I5YlFEME1lTk1velFCc2VmYjllSU5ublR0N3NkQ20wSHpjT0JUd2J5YWYzUVVIU05seGtDSVFwbDBrN1pUOF9laXNVZGI1SUtrZHE1a0pPbjFOQnl2aDZqNU1wYU5zV3Q2VjJtZHFyU0Z2T243eW9ZYW5hWkU5QUV4VFhaVnk1eFJwNGE0S1BFSzlkQzJWdm9XNWtPR3hSdw?oc=5"
+  },
+  {
+   "uid": "df073d13dd8315a6",
+   "t": "12-04 19:29",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "48小时机器人赛事折射具身智能大模型短板",
+   "zh_sum": "一场48小时机器人赛事引发讨论：具身智能大模型在数据、泛化能力与工程落地之间仍存差距，行业关注其下一步突破方向。",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMENsN3pVb0FmQzZwb042dkdIOE1TWVJleGdFWWxJUDhUNWlMbUxtOU9NRlo5OXpmMnRxSElEV2Z5US11MTFjVDVQZlZlSEpGMDVkdmd5SnB2YlJqVExvcDN5OEgwTWZMMzE0dWN2UGQyN19QQjJiRXNhSkc0LV9ISnk0U2dESm5xV3N5TGk5Zw?oc=5"
+  },
+  {
+   "uid": "a71160aed72d82e7",
+   "t": "12-04 17:31",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "工信部要求跟踪监测附条件准入车辆运行状态",
+   "zh_sum": "工信部发文要求道路机动车辆生产企业持续跟踪和监测附条件准入产品的运行状态，强化准入后监管与安全责任，涉及智能网联等相关产品管理。",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOEplMHZ5VFpmQ1hYUEJZZF9qT0ItclBEdVh1Qlp3c3V6QXViLW5BcVRjbEF2TjBzZXVCQUVaTUFSeGwyU1RPWHZEYlVNazB5OUVncjJaSUVxU256VmJBRQ?oc=5"
+  },
+  {
+   "uid": "ad57cfc2611d542f",
+   "t": "12-04 19:35",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "三联虹普及4名高管因信披内控问题被警示",
+   "zh_sum": "三联虹普公告称，公司及董事长刘迪、董事张敏喆、财务总监刘晨曦、董秘张碧华因财务核算、信息披露与内控不规范被出具警示函。",
+   "url": "https://finance.sina.com.cn/china/2026-12-04/doc-inkayqim5123279.shtml"
+  },
+  {
+   "uid": "0873ab49de480f76",
+   "t": "12-04 19:31",
+   "src": "第一财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "国际科创合作环境趋复杂中国转向规则共创",
+   "zh_sum": "在2026年读懂中国国际会议广州平行研讨会上，与会嘉宾认为中国已从技术引进国转向全球创新网络共建者与科技公共产品提供者，但国际科技合作格局更趋复杂。",
+   "url": "https://finance.eastmoney.com/news/1352,202612043947840628.html"
+  },
+  {
+   "uid": "8124426af00da80a",
+   "t": "12-04 19:12",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "上海管好8421亿元农村集体资产",
+   "zh_sum": "上海农村集体「家底」达8421.25亿元，经十多年探索，上海在管住巨额集体资产的同时，蹚出城乡融合、全域盘活的乡村振兴新路径。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkayqip1900958.shtml"
+  },
+  {
+   "uid": "0ce4f46fe31904f1",
+   "t": "12-04 18:52",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "强劲就业市场或令美联储优先控通胀并加息",
+   "zh_sum": "有分析称，美国劳动力市场表现强劲，使美联储得以将控制通胀置于优先位置，并保留加息选项，市场对货币政策路径的预期随之调整。",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21peDVQUE1zWEJRNXdlcEdfRWpQMWJ4SEJxVHVDaDlmeFNfdGpBV0REdUZpcmtEZWtn?oc=5"
+  },
+  {
+   "uid": "d99e8e337780e2cf",
+   "t": "12-04 16:21",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "雅虎财经更新英伟达股价与行情信息",
+   "zh_sum": "雅虎财经英国站提供英伟达（NVDA）股价、新闻与历史行情页面，属于常规行情信息更新，无新增公司层面消息。",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5"
+  },
+  {
+   "uid": "cff1de5a2dc07c60",
+   "t": "12-04 19:40",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "泰国推汽车置换补贴鼓励使用生物燃料",
+   "zh_sum": "泰国总理阿努廷表示，将下调生物燃料消费税、扩大加注网络并推出老旧车辆置换激励，预计B20柴油和E20汽油消费每年可为农业部门带来逾1150亿泰铢收益。",
+   "url": ""
+  },
+  {
+   "uid": "cc51f587e1b9fae6",
+   "t": "12-04 16:36",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "Qwen4-35B-A3B权重上线支持百万上下文",
+   "zh_sum": "Qwen4-35B-A3B模型权重在Hugging Face发布，采用MoE架构并支持100万token上下文，属开源大模型的重要进展，受到开发者社区关注。",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1lJcDQtanVva2dqOVEzQUJJdm92MDNPMWtwMlM3anRSbkxkd00zZFVhRHZwZHVFbFBDU181ZU5aRHhINi1jM0QzdFpVMFV4TlY0ZndaSjhYeXVvZU1YUW1vZE1odFRKM2lKa1F1dnhVM051UTRQR1VwaTN3TkZEcnlwbXVmMU0?oc=5"
+  },
+  {
+   "uid": "c9586e061427a8fb",
+   "t": "12-04 05:42",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "雅虎财经加拿大站更新英伟达行情",
+   "zh_sum": "雅虎财经加拿大站提供英伟达（NVDA）股价、新闻与历史行情页面，为常规行情信息展示，无新增公司层面消息。",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5"
+  },
+  {
+   "uid": "0b9e0744cf5d3241",
+   "t": "12-04 09:42",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "黄仁勋在美参议院听证会遭尖锐质询",
+   "zh_sum": "英伟达CEO黄仁勋出席美国参议院听证会，就个人事务及芯片走私等问题遭到尖锐质询，听证会气氛紧张，涉及AI芯片出口流向议题。",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONndEamkzR2RpOE81cFEtb1FiOVlXN1kyQ0FBZ0ZOZDI5MGdBNGJwdE5jTTl0QWZHYVMxazBId3JrdE1nR0VHV0NvaHBzUENxX2l5WEJNN1R2QWc4cUJTSDRHZGplYjRlRnQzY2U2aVlxMEZWQ2pGQWxRTFZHTnJpWHBLZzN5TU5OWXFvOGN1QnlsYTZBWDFrOVpSQkt6OE54elJGTUVUY2Rub2RkYlJURlU1RmNCbGhVWnREVVVHekk1ZzAwZjU0YWJMRTNVRGF3QU51eElfRzB5UlNQVGRhNy1CUE9oZm5RZ0huVTVmZ0JNSDM3Z1ltX0k3VmxPZWxKWnVyWGlFajZIcDk0Zzdj?oc=5"
   }
  ]
 }
