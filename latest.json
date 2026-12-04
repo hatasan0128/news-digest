@@ -1,12 +1,12 @@
 {
  "day": "2026-12-04",
- "generated_at": "2026-12-04 12:42",
+ "generated_at": "2026-12-04 12:44",
  "cumulative": true,
- "window_hours": 4.2,
- "count": 509,
+ "window_hours": 2.5,
+ "count": 516,
  "by_zone": {
-  "domestic": 210,
-  "international": 299
+  "domestic": 214,
+  "international": 302
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -5608,6 +5608,83 @@
    "zh_title": "特朗普签署法案 加快能源与基建项目审批",
    "zh_sum": "当地时间12月3日，美国总统特朗普在内政部签署《2026年两党美国可负担性与就业法案》，旨在加快能源和相关基础设施项目建设，被市场视为AI产业链万亿赛道的利好。",
    "url": "http://finance.eastmoney.com/news/1344,202612043947327530.html"
+  },
+  {
+   "uid": "7c6d5fb661682935",
+   "t": "12-04 12:44",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "京津冀科技成果转化对接活动在邯郸举办",
+   "zh_sum": "京津冀协同创新科技成果转化与场景对接系列活动在河北邯郸举办冀中南重点企业技术供需「进厂入企」专场，推动科技成果与地方企业需求对接。",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWGpSTGd0aFJRUHU2dEQ2cGY4NW9xUW15NWQ4WUdweDl0d0Q0Q3JDUG5SYS0tb1N4ckdvLWN3MWp4RWdkTTBrVjZhbGlDbzA2QXMyQzRnSTVFdEhzRmN0UExtcEtndV9SRFJxRnZoZll5VVU?oc=5"
+  },
+  {
+   "uid": "f2ad7c284543a653",
+   "t": "12-04 12:15",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "智东西12月15日直播智能体八大方向",
+   "zh_sum": "智东西将于12月15日举办直播，讨论智能体最前沿的八大方向。",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTZVI0dmNiY2M1QnNoUjRJMlBYTDZLZ1BHWjNHVU9oUk0tY2R4RmhjMmxTVHpCdEtFN29zTlh5SEc5dXI1c2pORQ?oc=5"
+  },
+  {
+   "uid": "0a7bfd66ea315e55",
+   "t": "12-04 12:41",
+   "src": "格隆汇",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "安徽省属企业资产总额达5.5万亿元",
+   "zh_sum": "安徽省国资委副主任李向阳介绍，截至今年10月末，安徽省属企业资产总额达5.5万亿元。",
+   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-04/doc-inkaxxmn9629577.shtml"
+  },
+  {
+   "uid": "9a99394c87ec97ef",
+   "t": "12-04 12:26",
+   "src": "大河财立方",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "涉企收费违法行为处理办法发布",
+   "zh_sum": "市场监管总局、财政部联合印发《涉企收费违法行为处理办法》，为首部系统规制涉企收费违法行为的部门规章，旨在规范收费行为、方便企业维权。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxxmn9630366.shtml"
+  },
+  {
+   "uid": "d33de05ad9eabe3b",
+   "t": "12-04 09:57",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达称黄仁勋作证体现国家安全承诺",
+   "zh_sum": "英伟达表示，黄仁勋的作证内容体现了公司对国家安全方面的承诺。",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5"
+  },
+  {
+   "uid": "9d48a19bb0e30baf",
+   "t": "12-04 07:28",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达因Megaspeed拒开箱将其列入黑名单",
+   "zh_sum": "据报道，英伟达因Megaspeed拒绝打开部分箱子而将其列入黑名单，黄仁勋仍继续与其往来。",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZWVRMUlsX2tYd3k3ekJWelBybm9fY0pFcXoyT0FXQ005cGdkMFJnWFE4TXdBdzVHeDBfWXpHTmVHd3o1ek1HMGZST2pxdkRIVVJhUk1Qa0RpM1p4SGphYURPaU91Ql90QkFhb1NXdFdyOXE4VzV1ang2MHg3VFZ4dlpLUmJ2U1VnRk1VSURaSHBQNUJmdWd0M2RpNzM3dlAxS1ptMFZqMDRpVjdJcmhWZDhIbjJTaHZneGItbUY1NEUxaXpzeUFXY25aTWRNSm0xaFUxVFk3TjdWakx5WUJFSlg3Smo4QUN1XzN6b1lUNA?oc=5"
+  },
+  {
+   "uid": "34e0b637fd59733f",
+   "t": "12-03 23:44",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI因气候排放面临人权投诉",
+   "zh_sum": "OpenAI因气候排放问题面临人权投诉。",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVqOGlhcEZwd1pmcWxYMVY0YUFGX1Q0S1R6V0hBT25ZdkhOR1UySExlVjRoVTU2TlQ4eEYxMWdwV2NIUFVHWFNkdHh6QmthUWxnN3VnOFBfRTRzcVVwWlJJNm1BTEU5R3pxeUFqbjVCczVyQTdreHBFalVCcURab0xqOHJvR0VLTmU1VkRORmxBMWozWU82ZHFlbW56eDkzNUhBandIRjZGN09XaWc?oc=5"
   }
  ]
 }
