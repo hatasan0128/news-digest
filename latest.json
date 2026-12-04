@@ -1,12 +1,12 @@
 {
  "day": "2026-12-04",
- "generated_at": "2026-12-04 08:54",
+ "generated_at": "2026-12-04 09:02",
  "cumulative": true,
- "window_hours": 9.4,
- "count": 337,
+ "window_hours": 2.5,
+ "count": 358,
  "by_zone": {
-  "domestic": 100,
-  "international": 237
+  "domestic": 115,
+  "international": 243
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -3716,6 +3716,237 @@
    "zh_title": "Claude攻克希尔伯特空间不变子空间难题",
    "zh_sum": "Claude攻克悬置数十年的数学悬案——希尔伯特空间不变子空间问题，被视为AI在数学研究领域的又一突破性进展。",
    "url": "https://www.qbitai.com/2026/12/514860.html"
+  },
+  {
+   "uid": "78b3908cb9e2ac49",
+   "t": "12-04 08:39",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "广发证券：AI推理驱动产业变革",
+   "zh_sum": "广发证券彦建宇表示，AI推理正驱动产业变革，「AI+并购」将重构传统产业价值，看好相关应用落地与产业整合机会。",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWNoSmlzcy1tVGZjS3lMNkdVTS1qS2t5ZUNULWV2Z0g4RWQzaHNhVXdhaWZuOFBueXRDaEkyZDA3a0JYMHR4UFZDTk51akZoeG1xNmJrN2d3YzRRLVFfREExUnRtcWR6QWJxdEVOWjdXSGFvVy1jcEJWVV9mbEhNbTZSU0tDelZtV2U1VVpNNA?oc=5"
+  },
+  {
+   "uid": "c94f30788151028e",
+   "t": "12-04 08:07",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "潘功胜：完善AI企业融资支持体系",
+   "zh_sum": "中国人民银行行长潘功胜表示，央行将进一步完善人工智能企业融资支持体系，加大对AI企业的金融资源倾斜，助力科技产业与实体经济融合。",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zT3c3Mnc4ZlZpY21qRDBtV21tQm1YckNYNDhUMVJDLVhEanFzZWNHekoxNk4wU1N5NmoydVJ1eE5GMDMzanRZXzFHUDdkc2lvR0Z5MGhlV2d6M3dqNGRXbXBmR3NaVjFBX2tfb1FR?oc=5"
+  },
+  {
+   "uid": "6a4d0544d7423c60",
+   "t": "12-04 07:59",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "综述：AI赋能医学教育与临床实践",
+   "zh_sum": "一篇综述系统梳理人工智能在医学教育与临床实践中的应用，涵盖能力培养、治理、评估及未来议程等方向。",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03STJka3FoSXQtTm9BRlJwclJReTlqRHhrNzNsTWFaMV9rQTJsaXAyaDZTbmdqT003cUY0OS0yVXNLWGJVd2p5V2tmeG5qbmFHYzBDN0xWOXJ0R1llSFdSeVZydzVVZFo1YzJQbW93?oc=5"
+  },
+  {
+   "uid": "168ad07381d976b9",
+   "t": "12-04 09:01",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "台湾加权指数开盘涨0.98%",
+   "zh_sum": "台湾加权指数12月4日开盘上涨412.09点，涨幅0.98%，报42455.18点。",
+   "url": ""
+  },
+  {
+   "uid": "8570a610a71381d0",
+   "t": "12-04 09:00",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "上金所黄金T+D早盘涨2.42%",
+   "zh_sum": "上海黄金交易所黄金T+D 12月4日早盘盘初上涨2.42%，报803.42元/克；白银T+D上涨1.52%，报10906.0元/千克。",
+   "url": ""
+  },
+  {
+   "uid": "d320e18f9a8801a2",
+   "t": "12-04 09:00",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "国内商品期货早盘跌多涨少 沪银涨超3%",
+   "zh_sum": "12月4日早盘，国内期货主力合约跌多涨少：燃料油、SC原油跌近3%，低硫燃料油、氢氧化锂、棕榈油、纯苯跌近2%；沪银涨超3%，沪金涨超2%，焦炭涨近2%。",
+   "url": ""
+  },
+  {
+   "uid": "729b7a1f2cf75268",
+   "t": "12-04 06:35",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI员工开始「三班倒」",
+   "zh_sum": "北京商报报道，AI员工已开始「三班倒」模式投入实际工作，反映AI应用落地加速。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90R3dkSEQ2bjdzUXNmUGJOMGJwSE9FeVctYVliZElaUmV1WjdNVmNEVGdoZTZ5cU5DWTE2WVlIazNJbjVuZm9FMEh3VHAzNlliUXN5cTRsM09tUE55blE?oc=5"
+  },
+  {
+   "uid": "26c5a7342093ea77",
+   "t": "12-04 05:36",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "长城人寿发布「知客」智能体",
+   "zh_sum": "长城人寿发布「知客」智能体，以AI重塑保险服务模式，推动保险服务智能化落地。",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jSDBEQzh1YjBCOWdja1dESFZLSElGZGgzUzF2eHhMQ3ROM3RQeDJQX1NBUnF4UG9HTGJKRVNyQWJ1NkNkcENSSUFoZmNhRnpQaGNiUWVmWFE0R0JCQzNoMTM3dVB1M1J1cjdhNnRLRUtkdw?oc=5"
+  },
+  {
+   "uid": "0ba9f29bd92ebd13",
+   "t": "12-04 09:01",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "国内商品期货开盘多数下跌 原油跌超2%",
+   "zh_sum": "12月4日国内商品期货开盘多数下跌，原油、燃料油跌超2%，棕榈油、纯苯、沥青、苯乙烯、橡胶跌超1%。",
+   "url": "https://wallstreetcn.com/livenews/3210337"
+  },
+  {
+   "uid": "9b069bf2494d2cac",
+   "t": "12-04 09:01",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "台湾证交所加权股价指数盘初涨1%",
+   "zh_sum": "12月4日，台湾证交所加权股价指数盘初上涨1%。",
+   "url": "https://wallstreetcn.com/livenews/3210336"
+  },
+  {
+   "uid": "c40c06b633b9bbb5",
+   "t": "12-04 09:00",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "富时中国A50指数期货盘初涨0.03%",
+   "zh_sum": "12月4日，富时中国A50指数期货盘初涨0.03%，上一个交易日夜盘收跌0.06%。",
+   "url": "https://wallstreetcn.com/livenews/3210334"
+  },
+  {
+   "uid": "5be215c14781b832",
+   "t": "12-04 08:56",
+   "src": "界面新闻",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "中美低碳电力市场对话在西安举行",
+   "zh_sum": "2026冬季中美低碳电力市场发展对话会议12月3日在陕西西安举行，中美加强低碳电力对话被认为有助全球能源转型。",
+   "url": "http://finance.eastmoney.com/news/1352,202612043947280161.html"
+  },
+  {
+   "uid": "d934ddbce28af3d0",
+   "t": "12-04 08:51",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "溜溜梅及控股股东增资爱开食2500万",
+   "zh_sum": "溜溜梅12月3日与控股股东聚润投资及爱开食签增资协议，分别增资1545万元和955万元，合计2500万元，张俊接任财务总监。",
+   "url": "https://finance.sina.com.cn/china/2026-12-04/doc-inkaxnvn8665425.shtml"
+  },
+  {
+   "uid": "346ea306bcba30c9",
+   "t": "12-04 08:50",
+   "src": "人民财讯",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "新奥聚变玄龙50U实现亿度热离子运行",
+   "zh_sum": "新奥聚变「玄龙-50U」球形环装置弦平均离子温度达9.4keV（超1亿度），标志我国球形环氢硼聚变进入亿度热离子模运行新阶段；该装置2026年9月已实现氢硼聚变反应。",
+   "url": "http://finance.eastmoney.com/news/1355,202612043947255625.html"
+  },
+  {
+   "uid": "1e4fdaf4f023c50f",
+   "t": "12-04 08:49",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "瑞浦兰钧提名蔡莹聪为非执行董事",
+   "zh_sum": "瑞浦兰钧董事会12月3日决议提名蔡莹聪为第二届董事会非执行董事，其现任上汽集团产业投资控股副总经理。",
+   "url": "https://finance.sina.com.cn/china/2026-12-04/doc-inkaxnvm1888836.shtml"
+  },
+  {
+   "uid": "3d31527b839fe1e9",
+   "t": "12-04 08:38",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "马斯克警示Cybercab量产风险",
+   "zh_sum": "马斯克在特斯拉股东会上表示，公司尚未准备好向大众销售Cybercab无人驾驶出租车，并称「出租车生意很难做」，提示商业化风险。",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+  },
+  {
+   "uid": "539580700db390ad",
+   "t": "12-04 08:23",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "OpenAI也面临融资难题",
+   "zh_sum": "36氪报道称，OpenAI当前也面临融资挑战，反映头部AI公司在算力投入高企背景下的资金压力，或影响其模型研发与扩张节奏。",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YbFN0NDBQamo1ZXZVdXpkMzRPTzNtZ0lUdTNWbUZ5VlJIc1d2MGFIcW40d3VEMnI4UTZBYzFIUl9RU21LR1RQRkhqUDN3N3R0TVFv?oc=5"
+  },
+  {
+   "uid": "b706eafff7a00ca8",
+   "t": "12-04 08:55",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "高盛：波动趋稳后资金回流或支撑美股",
+   "zh_sum": "11月美股抛售期间对冲基金大幅削减股票持仓，投资者整体风险敞口降至低位。高盛表示，若市场波动趋稳，资金回流与回购需求可能共同为美股提供支撑。",
+   "url": "https://xnews.jin10.com/details/236820"
+  },
+  {
+   "uid": "6fea71ac474cd501",
+   "t": "12-04 08:55",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "英国NCSC确认发现新加密威胁",
+   "zh_sum": "英国国家网络安全中心证实存在一种影响现行算法的新加密威胁，与Anthropic警告的下一代密码学理论攻击无关，细节来自美国合作伙伴。NCSC称目前无迫在眉睫威胁，未调整后量子密码部署时间表。",
+   "url": ""
+  },
+  {
+   "uid": "41eacc3ec2315a54",
+   "t": "12-04 09:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "Anthropic将被纳入纳斯达克100指数",
+   "zh_sum": "AI公司Anthropic将被纳入纳斯达克100指数，标志其市值与市场影响力获得指数层面认可，将带来被动资金配置需求。",
+   "url": "https://wallstreetcn.com/livenews/3210335"
+  },
+  {
+   "uid": "b114e0c9fa522a19",
+   "t": "12-04 06:59",
+   "src": "The Verge",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI破解加密算法传闻引发担忧",
+   "zh_sum": "Cloudflare CEO等警告需尽快升级加密标准，市场流传AI可能攻破现有加密体系、危及比特币的说法，相关传闻持续发酵。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
   }
  ]
 }
