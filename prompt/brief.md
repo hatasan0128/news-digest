@@ -361,26 +361,32 @@ async def one(txt, mp3):
     dur, size, tail = 0.0, 0, ''
     with open(mp3, 'wb') as f:
         async for ch in c.stream():
-            if ch['type'] == 'audio':
+            t = str(ch.get('type') or '').lower()
+            if t == 'audio':
                 f.write(ch['data']); size += len(ch['data'])
-            elif ch['type'] == 'WordBoundary':
+            elif t == 'wordboundary':
                 dur = max(dur, (ch['offset'] + ch['duration']) / 1e7)
                 tail = (tail + (ch.get('text') or ''))[-40:]
-    return n, dur, size, tail
+    est = dur <= 0
+    if est:                       # 这个版本不给边界事件 ⇒ 按 48kbps 估时长，别当成异常
+        dur = size / 6000.0
+    return n, dur, size, tail, est
 
 async def main(pairs):
     for txt, mp3 in pairs:
-        n, dur, size, tail = await one(txt, mp3)
+        n, dur, size, tail, est = await one(txt, mp3)
         cps = n / dur if dur else 0
         bad = []
         if size < 100 * 1024: bad.append('体积过小(<100KB)')
         if not (3.2 <= cps <= 9.5): bad.append('语速异常 %.2f 字/秒' % cps)
         if tail and '就到这里' not in tail: bad.append('音频没念到结束语')
-        print('%s | %d字 %.0fKB %.1f秒 %.2f字/秒 | %s' %
+        print('%s | %d字 %.0fKB %.0f秒 %.2f字/秒%s | %s' %
               (os.path.basename(mp3), n, size / 1024, dur, cps,
+               '（估算）' if est else '',
                'OK' if not bad else 'SUSPECT：' + '、'.join(bad)))
 
-asyncio.run(main([(sys.argv[1], sys.argv[2]), (sys.argv[3], sys.argv[4])]))
+pairs = [(sys.argv[i], sys.argv[i + 1]) for i in range(1, len(sys.argv) - 1, 2)]
+asyncio.run(main(pairs))
 PY
 
 STAMP=$(date +%Y%m%d_%H%M)
@@ -393,8 +399,9 @@ ls -l /workspace/brief_fin_*.mp3 /workspace/brief_ai_*.mp3
 
 - 两行都 `OK` ⇒ 进【输出】。
 - 某份 `SUSPECT` ⇒ 判定合成被截断（长文本断流、或结束语没念出来），
-  **删掉该 mp3，单独重跑该份一次**：
-  `python3 /workspace/tts.py <同一稿> <新mp3> <同一稿> <临时mp3>`，取第一个产物。
+  **删掉该 mp3，单独重跑该份一次**（脚本支持只传一对参数）：
+  `python3 /workspace/tts.py /workspace/brief.txt /workspace/brief_fin_新时间戳.mp3`
+  （AI 稿同理，换文件路径）；只看这一份的那行输出。
 - 重跑仍 `SUSPECT` ⇒ 末尾说明必须写「<财经/AI> 音频体检未过：<原因>，已重跑 N 次」，
   **不许当正常交付**，也不许把「已生成」说成「已正常」。
 - 若 `edge_tts.Communicate` 报错（版本 API 不同）⇒ 回退 CLI：
