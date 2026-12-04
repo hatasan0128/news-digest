@@ -1,4 +1,7 @@
-【规范】brief-spec v9 · 2026-12-04 · 唯一维护点 = `资讯雷达/prompt/brief.md`（部署到公开仓 `news-digest/prompt/brief.md`）
+【规范】brief-spec v10 · 2026-12-04 · 唯一维护点 = `资讯雷达/prompt/brief.md`（部署到公开仓 `news-digest/prompt/brief.md`）
+【v10 变更】**两份稿必须带档位固定结束语**，并新增**音频完整性体检**。
+        上一版没有结束语要求（AI 稿只限字数），稿子说完最后一条就停，音频听感等同断流。
+        v10 起：结束语是硬门槛，缺了不许合成；合成后必须体检，判定截断就重跑。
 【v9 变更】把云端任务里已有的两项能力并入规范：**缺轮必补（自抓补采）**、**档位自动判定 + 晚跑修正**。
         换壳时不许丢这两条 —— 采集端夜间常整段漏跑，早报的 07 轮十次有七八次不存在。
 【调用方】云端定时任务每次运行前现取本文件，把 `{{SLOT_HOUR}}` 替换成本场档位（08 / 12 / 15 / 18 / 00），
@@ -251,9 +254,34 @@ echo FALLBACK > /workspace/.fallback
   **严禁凭印象补点位，严禁用「沪指约 3300 点」这种模糊化来冒充数据**。
 - 纯口语：不要任何 Markdown 符号（没有 # * | - 和表格），不要「1.」「①」这类编号，
   用「第一，」「另外，」「再看海外，」「最后提一句，」这种口语衔接。
-- 财经稿开头一句点题（几月几日、本场是什么时段、几条主线），结尾一句收束。
+- 财经稿开头一句点题（几月几日、本场是什么时段、几条主线）；正文最后一句做内容收束，
+  **然后另起一段接固定结束语**（见下条）。
 - AI 稿不重复财经稿说过的数字与结论（听众两份都会听）。
 - 两个文件都存 UTF-8 纯文本。
+
+**结尾必须有固定结束语（v10 硬约束，缺了不许合成音频）**
+
+两份稿的最后一段都是结束语，独立成段、**逐字照抄**，不许改写、不许省略、不许自创。
+（下表只是本规范的排版；稿子里只写那一句纯文字，不要带竖线、不要带表头。）
+
+财经稿按本场档位取：
+
+| 档位 | 结束语（照抄这一整句） |
+|---|---|
+| **早间 08:00** | 本场早间财经简报就到这里，开盘见。 |
+| **午间 12:10** | 本场午间财经简报就到这里，下午盘面收盘场再对。 |
+| **收盘 15:30** | 本场收盘财经简报就到这里，晚间场继续跟。 |
+| **晚间 18:10** | 本场晚间财经简报就到这里，子夜场接着说美股和贵金属。 |
+| **子夜 00:10** | 本场子夜财经简报就到这里，早间场一并汇总。 |
+
+AI 稿五场通用：**本场 AI 动态就到这里，下一场继续跟进。**
+
+三条细则：
+1. 结束语就是**音频的最后一句**。它后面不许再挂「谢谢收听」「以上是今天的内容」这类话，
+   也不许和正文最后一句并成同一段（并了会连读成一句，收尾感消失）。
+2. **全文最后一个字符必须是「。」**。写半句就停、或以逗号/顿号/引号收尾，音频会在半句上
+   突然静音 —— 这就是断流感的来源。
+3. 结束语前那句必须是完整句（有句号），不许在句子中间切过来接结束语。
 
 **这一条最重要：只搬运，不补全。**
 1. 数字必须逐字来自原文：百分比、金额、点位、家数、条数、涨幅，一个字符都不许改，
@@ -276,6 +304,26 @@ echo FALLBACK > /workspace/.fallback
 三选一：a) 找不到 → 删掉该句；b) 说法不一致 → 改成原文的说法；
 c) 只是过渡词（「另外，」「再看海外，」「最后提一句」）→ 保留。
 
+**结尾检查（v10 硬门槛，两份都查，缺了不许进第 6 步）**
+
+先把两份稿的最后 100 个字符打印出来看：
+
+```bash
+cd /workspace && python3 -c "
+for p in ('brief.txt','brief_ai.txt'):
+    s = open(p, encoding='utf-8').read().rstrip()
+    print('==', p, '| 最后一字：', repr(s[-1:]))
+    print(s[-100:])
+"
+```
+
+三条逐项核：
+1. 最后一行是否与上表本场档位那句**逐字相同**（AI 稿比对通用那句）。
+2. 最后一行是独立的一段，它前面那句是完整句（有句号）。
+3. 全文最后一个字符是「。」—— 不是逗号、顿号、冒号、引号，也不是空白。
+
+任一条不满足 ⇒ 当场补正结束语，再继续；不许带着缺结尾的稿子进第 6 步。
+
 再用脚本机械校验数字（两份各跑一次，把 brief.txt 换成 brief_ai.txt、merged.json 换成 merged_ai.json）：
 
 import json, re
@@ -294,20 +342,64 @@ print("口播数字 %d 个，原文中找不到的 %d 个：%s" % (len(nums), le
 
 每个数字回原文核：原文确实没有的，改掉或删掉该句。改完更新对应文件。
 
-【第 6 步 生成两个音频】用自检后的定稿（`--rate=+25%` = 1.25 倍速）：
+【第 6 步 生成两个音频 + 完整性体检】用自检后的定稿（`--rate=+25%` = 1.25 倍速）。
+
+先落一个合成脚本：一次生成两份，顺手量时长、核结束语是否真的念到了。
 
 ```bash
 cd /workspace
+cat > /workspace/tts.py <<'PY'
+import asyncio, os, sys
+import edge_tts
+
+VOICE, RATE = 'zh-CN-XiaoxiaoNeural', '+25%'
+
+async def one(txt, mp3):
+    text = open(txt, encoding='utf-8').read()
+    n = len(''.join(text.split()))
+    c = edge_tts.Communicate(text, VOICE, rate=RATE)
+    dur, size, tail = 0.0, 0, ''
+    with open(mp3, 'wb') as f:
+        async for ch in c.stream():
+            if ch['type'] == 'audio':
+                f.write(ch['data']); size += len(ch['data'])
+            elif ch['type'] == 'WordBoundary':
+                dur = max(dur, (ch['offset'] + ch['duration']) / 1e7)
+                tail = (tail + (ch.get('text') or ''))[-40:]
+    return n, dur, size, tail
+
+async def main(pairs):
+    for txt, mp3 in pairs:
+        n, dur, size, tail = await one(txt, mp3)
+        cps = n / dur if dur else 0
+        bad = []
+        if size < 100 * 1024: bad.append('体积过小(<100KB)')
+        if not (3.2 <= cps <= 9.5): bad.append('语速异常 %.2f 字/秒' % cps)
+        if tail and '就到这里' not in tail: bad.append('音频没念到结束语')
+        print('%s | %d字 %.0fKB %.1f秒 %.2f字/秒 | %s' %
+              (os.path.basename(mp3), n, size / 1024, dur, cps,
+               'OK' if not bad else 'SUSPECT：' + '、'.join(bad)))
+
+asyncio.run(main([(sys.argv[1], sys.argv[2]), (sys.argv[3], sys.argv[4])]))
+PY
+
 STAMP=$(date +%Y%m%d_%H%M)
-edge-tts --voice zh-CN-XiaoxiaoNeural --rate=+25% --file /workspace/brief.txt \
-  --write-media /workspace/brief_fin_${STAMP}.mp3
-edge-tts --voice zh-CN-XiaoxiaoNeural --rate=+25% --file /workspace/brief_ai.txt \
-  --write-media /workspace/brief_ai_${STAMP}.mp3
+python3 /workspace/tts.py /workspace/brief.txt /workspace/brief_fin_${STAMP}.mp3 \
+                          /workspace/brief_ai.txt /workspace/brief_ai_${STAMP}.mp3
 ls -l /workspace/brief_fin_*.mp3 /workspace/brief_ai_*.mp3
 ```
 
-若 edge-tts 命令不存在，改用 python3 -m edge_tts（参数相同）。
-两个文件都要大于 100KB；某个失败就重跑那一个，不要放弃另一份。
+**体检判读（必看这块输出）**：
+
+- 两行都 `OK` ⇒ 进【输出】。
+- 某份 `SUSPECT` ⇒ 判定合成被截断（长文本断流、或结束语没念出来），
+  **删掉该 mp3，单独重跑该份一次**：
+  `python3 /workspace/tts.py <同一稿> <新mp3> <同一稿> <临时mp3>`，取第一个产物。
+- 重跑仍 `SUSPECT` ⇒ 末尾说明必须写「<财经/AI> 音频体检未过：<原因>，已重跑 N 次」，
+  **不许当正常交付**，也不许把「已生成」说成「已正常」。
+- 若 `edge_tts.Communicate` 报错（版本 API 不同）⇒ 回退 CLI：
+  `edge-tts --voice zh-CN-XiaoxiaoNeural --rate=+25% --file /workspace/brief.txt --write-media /workspace/brief_fin_${STAMP}.mp3`
+  （AI 稿同理），只卡「> 100KB」，并在末尾说明注一句「体检回退为体积校验」。
 
 【输出】
 1. 先给**财经稿正文**，标题一行写「财经」；然后给**AI 稿正文**，标题一行写「AI 动态」。
@@ -318,7 +410,7 @@ ls -l /workspace/brief_fin_*.mp3 /workspace/brief_ai_*.mp3
    - **缺轮补采情况**：应读几轮、实到几轮、缺了哪轮、是否已补采、补回多少条、数据实际截止时间
    - AI 段：素材条数（24h 内 AI 类）、采用条数、其中本场新增几条 / 旧闻延续几条
    - 归并了几组同事件（每组说明合并了哪几家）
-   - 两个音频路径与字节数
-   - 自检里删掉或改掉的句子（两份分别列）
+   - 两个音频路径、字节数、时长与**体检结果**（OK / 重跑后 OK / 未过＋原因）
+   - 自检里删掉或改掉的句子（两份分别列）；**结尾检查有没有补过结束语**
    - 数字校验里被删改的数字（两份分别列）
    - 若 AI 段素材不足 8 条或因去重降到 3 条以下，说明原因
