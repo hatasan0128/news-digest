@@ -1,12 +1,12 @@
 {
  "day": "2026-12-05",
- "generated_at": "2026-12-05 05:19",
+ "generated_at": "2026-12-05 05:22",
  "cumulative": true,
- "window_hours": 3.8,
- "count": 254,
+ "window_hours": 2.5,
+ "count": 259,
  "by_zone": {
   "domestic": 65,
-  "international": 189
+  "international": 194
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -2803,6 +2803,61 @@
    "zh_title": "瑞银报告：亿万富翁财富创新高，重仓AI",
    "zh_sum": "瑞银《亿万富翁雄心报告》显示，全球亿万富翁财富增长近25%至19.7万亿美元；440位「登月」型富豪将近40%资本投向AI，其财富增速为整体两倍，近四分之三计划加大风险投资。",
    "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/"
+  },
+  {
+   "uid": "ff26d7bbb72b7977",
+   "t": "12-05 05:12",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "美国11月就业市场收缩，美联储权衡加息",
+   "zh_sum": "美国11月就业市场出现收缩，美联储正在评估利率路径。市场关注即将公布的非农数据，负增长预期升温，加息与降息前景存在不确定性。",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMDQtcU82YkNxUjltSGhOLW55ZXZScjZMNjBxQmMta0ZRekd1aW5xa1F0dFJoXzdsaXFjeVZPaUNaUzB4RUh4bEVCTXJzbGFDczRxWkJvM0dYYVYyUWxFT1ZKVzNlTFlGTTZ3Mld4WG4xMXdJZ1A2OS1mbzBNM3o0Z1Q0a2Fsdm9zVFJJ?oc=5"
+  },
+  {
+   "uid": "9e78407546b148c9",
+   "t": "12-05 05:19",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "listed",
+   "important": 1,
+   "zh_title": "SpaceX与Apollo签513亿美元设备租赁协议",
+   "zh_sum": "SEC文件显示，SpaceX于12月1日与Apollo关联公司签署主设备租赁协议，后者将购买最高513亿美元设备；若全部购入，SpaceX首期租金77亿美元，融资成本相关租金累计约436亿美元。",
+   "url": ""
+  },
+  {
+   "uid": "f53e8197fb05aab4",
+   "t": "12-05 02:40",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Sico-GUI-9B悄然发布，61.5%需上下文",
+   "zh_sum": "Sico-GUI-9B模型在未预告情况下发布，评测显示61.5%的场景需要额外上下文支持，产品定位与能力边界引发讨论。",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OQjJPZkNoRjY2MV9ZMVVGYXBQYlNjd25tS0M5WGk4OHpQbWZvQmN0R1llOUhFTFowV1ZCclpsTE13dkE0WG9CLVBzQUVfMUxDbmUybHV0dlRmeUZ3OVAwaGRqT1l1a00?oc=5"
+  },
+  {
+   "uid": "5757a0069965712d",
+   "t": "12-05 02:00",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "OpenAI与英伟达动向加剧AI担忧",
+   "zh_sum": "在负增长非农数据公布前，OpenAI与英伟达的相关动向加剧市场对AI板块的担忧情绪，投资者关注AI投资回报与估值压力。",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekNfNlJ0d04xZWFTZlo5QmxUcTlDTDVCR1IyU2hUMmEtZkg1ejNfWl9pZnpmYV9HSVV3YXdjQUE4aHJkSkZPWS1rQnZFMnVUZlRqb05lekhMOUxmd2YzemkzNTJHenptM3ZNMVFJUGxQN01WaUxnQnUwTlY1ZzkxQUdMN0tNaVpsc2hKaXF0cFk?oc=5"
+  },
+  {
+   "uid": "5f9717dc974063a4",
+   "t": "12-05 05:15",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "listed",
+   "important": 1,
+   "zh_title": "SpaceX与Apollo关联方达成513亿美元设备采购",
+   "zh_sum": "SEC文件显示，SpaceX与Apollo关联方将采购设备，金额最高513亿美元，融资成本相关租金预计436亿美元；若全部设备购入，首期租金支付总额达77亿美元，协议于12月1日签署。",
+   "url": "https://wallstreetcn.com/livenews/3210889"
   }
  ]
 }
