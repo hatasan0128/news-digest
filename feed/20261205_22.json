@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05 22:01",
+ "generated_at": "2026-12-05 22:11",
  "slot": "2026-12-05 22:00",
  "window_hours": 2.5,
- "count": 43,
+ "count": 54,
  "items": [
   {
    "uid": "f65a56af1a01349e",
@@ -476,6 +476,127 @@
    "zh_title": "民调显示美国人对美军信心跌至新低",
    "zh_sum": "罗纳德·里根研究所11月4日至12日调查逾2500人显示，仅41%美国人对美军「很有信心」，较2018年调查启动时的70%下降近30个百分点，越来越多人怀疑美军能否打赢战争。",
    "url": "https://finance.eastmoney.com/news/1351,202612053948449776.html"
+  },
+  {
+   "uid": "78dc1c70042d236e",
+   "t": "12-05 21:57",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "大学抬头率下降学生AI能力反超教师",
+   "zh_sum": "上观新闻报道，中外学者热议大学课堂「抬头率」下降、学生AI能力反超教师，讨论AI冲击下大学的生存与转型。",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZUkV3N2k4SVotSS1KRW9lcHFreHFEV2s1QXhKcTNqY19PY2I5UlN2RExtRWNXNTNlUTNjb2kxTWJwU24tV3ktWWIzNFVPMGRneVVrXzh1TmRMQQ?oc=5"
+  },
+  {
+   "uid": "9d9c7613b37af757",
+   "t": "12-05 22:02",
+   "src": "羊城晚报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "广电总局推进微短剧专项治理",
+   "zh_sum": "广电总局召开微短剧专项治理推进会，发布八项措施，纠治有害低俗内容与同质化问题，强化UGC上传管理并加大处罚力度。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-05/doc-inkcaxqq4728855.shtml"
+  },
+  {
+   "uid": "c80e9899a54de7e9",
+   "t": "12-05 21:57",
+   "src": "上观新闻",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "学者热议大学课堂抬头率下降与AI",
+   "zh_sum": "同济大学主办的高等教育国际论坛上，浙江大学党委书记任少波透露大学课堂抬头率下降、学生AI应用能力反超部分教师，中外学者热议大学存亡。",
+   "url": "https://finance.eastmoney.com/news/1355,202612053948454945.html"
+  },
+  {
+   "uid": "839d3c542da5c79e",
+   "t": "12-05 21:53",
+   "src": "第一财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "人形机器人落地待磨合 机器人电池已小批出货",
+   "zh_sum": "12月4日AIE电子展珠海展区消息，人形机器人、灵巧手企业仍在与客户需求磨合、探索落地场景，而具身智能机器人电池企业已实现相关产品小批量出货，上游「卖水者」率先尝到甜头。",
+   "url": "https://finance.eastmoney.com/news/11219,202612053948454355.html"
+  },
+  {
+   "uid": "c638a9f6a72f79f9",
+   "t": "12-05 21:52",
+   "src": "农业农村部",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "农业农村部召开十五五渔业高质量发展推进会",
+   "zh_sum": "12月4日，农业农村部召开「十五五」渔业高质量发展推进视频会，学习贯彻习近平总书记重要指示精神，总结「十四五」渔业发展成效经验，部署下一阶段渔业高质量发展重点工作。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4729719.shtml"
+  },
+  {
+   "uid": "9988001b2eeeaf1c",
+   "t": "12-05 21:08",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达CEO称特朗普访华后会见Alice Huang",
+   "zh_sum": "《纽约时报》报道，英伟达CEO表示在特朗普5月访华后会见了Alice Huang，涉及英伟达在华业务与芯片出口相关沟通。",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUo0RE1leDduZ19GWVlZenQ2VGpZaHI0dWk4ZXFVWVRLQ2dXZjBkaVpRUXBlTDJQVDYwNko2cUR4R1ZsZVdaWFVXdDNtcU5BbXRaRXIxS1V5azdiQnE1dVZaa1B1d210NDA5WlRJZzdnWjhpa0RBTWJENVN1SDF3a3ppVkNZMUZVUGc?oc=5"
+  },
+  {
+   "uid": "6f4c90bb5994bae0",
+   "t": "12-05 22:00",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI会议记录工具普及带来法律风险",
+   "zh_sum": "Otter、Zoom、Granola等AI会议记录工具在企业普及，但同意、隐私、生物识别及劳动法风险可能被低估，合规压力上升。",
+   "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+  },
+  {
+   "uid": "bbe1dc9b23eef098",
+   "t": "12-05 21:54",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 1,
+   "zh_title": "特朗普签署法案加速能源项目审批",
+   "zh_sum": "特朗普签署法律加快联邦许可流程，缩短能源项目审批时间，相关行业与消费者或受益，具体影响取决于实施细节。",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+  },
+  {
+   "uid": "7098f88e78f68372",
+   "t": "12-05 22:01",
+   "src": "The Decoder",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "YouTube将纯AI歌曲排除订阅分成",
+   "zh_sum": "YouTube宣布纯AI生成歌曲不再参与音乐订阅分成，收益更多流向真人艺术家，并推出检测AI模仿歌手声音的新工具。",
+   "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+  },
+  {
+   "uid": "32de2992228de123",
+   "t": "12-05 22:00",
+   "src": "证券时报",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "传三星150亿美元收购摩丁制造",
+   "zh_sum": "外媒报道三星电子进入收购数据中心冷却系统制造商摩丁制造的最后谈判阶段，交易约150亿美元全现金，最早下周宣布，摩丁美股盘后一度涨63.76%。",
+   "url": "https://finance.eastmoney.com/news/11228,202612053948455461.html"
+  },
+  {
+   "uid": "b64e5c4c356b5c52",
+   "t": "12-05 21:56",
+   "src": "中国新闻网",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "中澳携手推动皮尔巴拉矿山绿色转型",
+   "zh_sum": "记者探访澳大利亚皮尔巴拉艾利瓦纳矿区，福德士河集团运营项目展示中澳在铁矿石开采绿色化方面的合作。",
+   "url": "https://finance.eastmoney.com/news/11219,202612053948455711.html"
   }
  ]
 }
