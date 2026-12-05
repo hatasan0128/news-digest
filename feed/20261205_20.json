@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05 20:28",
+ "generated_at": "2026-12-05 20:32",
  "slot": "2026-12-05 20:00",
- "window_hours": 9.0,
- "count": 158,
+ "window_hours": 2.5,
+ "count": 160,
  "items": [
   {
    "uid": "3ea671a0e8a0cf2d",
@@ -1741,6 +1741,28 @@
    "zh_title": "英伟达CUDA在GitHub被开源复刻",
    "zh_sum": "开发者开源复刻英伟达CUDA，同一块英伟达板子上手搓方案反超官方TensorRT，引发对CUDA生态壁垒与算力软件栈的讨论。",
    "url": "https://www.qbitai.com/2026/12/515097.html"
+  },
+  {
+   "uid": "92d0d8ad17897a86",
+   "t": "12-05 19:21",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "伦铜收跌 受AI类股跌势拖累",
+   "zh_sum": "12月4日LME铜价收跌，主要受人工智能类股下跌拖累，市场风险偏好走弱压制基本金属表现。",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DRENoSDZxMS1EdGs5U2VKQWRhbG5YODRhNXhKSDVyWjJVRW9XOVBUVHp5emU4V3hxQXRIUUMtTVRadW83emdQbWRQVWF6SUE2UXpBRnYwZzBJVVo1clU1dUFHd3lNSGhZdW9nS1A0NUFhQQ?oc=5"
+  },
+  {
+   "uid": "a895203f078dc3f6",
+   "t": "12-05 20:11",
+   "src": "证券时报网",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 1,
+   "zh_title": "传三星150亿美元收购Modexus 股价飙63%",
+   "zh_sum": "有外媒报道称三星电子拟以约150亿美元收购美国数据中心冷却系统制造商Modexus，后者收盘市值76亿美元；消息刺激其美股盘后直线拉升，涨幅达63.76%。",
+   "url": "https://finance.eastmoney.com/news/11228,202612053948445468.html"
   }
  ]
 }
