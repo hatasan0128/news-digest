@@ -1,0 +1,239 @@
+{
+ "generated_at": "2026-12-06 07:02",
+ "slot": "2026-12-06 07:00",
+ "window_hours": 2.5,
+ "count": 21,
+ "items": [
+  {
+   "uid": "a04db4a7024c1983",
+   "t": "12-06 05:00",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI代劳莫轻信 把关不严企业担责",
+   "zh_sum": "联合早报文章提示人工智能代劳不可轻信，企业若把关不严需承担相应责任，涉及AI应用治理。",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10MHhBZzBBMzRrSzVlbDV2R1YtVTBxaE5WYUpnSkg4aDY1Y05EVWFSNUlESDI5RXN2OUh0M1EzdEI0Z2NjMHZkakFGcGZVVVlOamhPbUpBQUt1SGVSU24zdXZacjJ6SzJtcW10VElOOFk?oc=5"
+  },
+  {
+   "uid": "a4401c95b26175bf",
+   "t": "12-06 06:50",
+   "src": "每日经济新闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "国产9000公斤级涡扇发动机首次亮相航展",
+   "zh_sum": "第十六届中国航展上，中国航发展出首次亮相的9000公斤级中等推力涡扇发动机，由我国自主研制、具完全自主知识产权，是航空发动机自主创新与系列化发展的最新成果之一。",
+   "url": "https://finance.eastmoney.com/news/1355,202612063948478334.html"
+  },
+  {
+   "uid": "37d71bef64040159",
+   "t": "12-06 06:48",
+   "src": "经济日报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "经济日报：强化市场驱动落实全面节约",
+   "zh_sum": "国家发改委等部门印发《实施全面节约战略行动方案》，从能源、水、粮食、土地、矿产、原材料等资源节约提出重点任务；经济日报金观平称既要用法治理行政手段，也要发挥市场作用，粗放增长模式不可持续。",
+   "url": "https://finance.eastmoney.com/news/11383,202612063948478092.html"
+  },
+  {
+   "uid": "cb98ddbd79b202aa",
+   "t": "12-06 06:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "海宁以旧换新补贴申领将截止",
+   "zh_sum": "浙江省商务厅公告2026年家电、数码智能家居产品以旧换新补贴截止日期，提醒市民及时申领。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkccuuv7857013.shtml"
+  },
+  {
+   "uid": "0dfe208ab468ce79",
+   "t": "12-06 06:20",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "中央部署中小学生每天一节体育课",
+   "zh_sum": "中办、国办印发《关于深入推进基础教育高质量发展的意见》，要求全面实行中小学生每天一节体育课，并健全适应人口变化的教育资源配置机制。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkccutx4231497.shtml"
+  },
+  {
+   "uid": "a7e05d1cbb62523a",
+   "t": "12-06 06:10",
+   "src": "央视财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "算力金属铟价六年涨3.5倍",
+   "zh_sum": "AI算力产业链带动铟需求，价格从2020年不到每吨100万元涨至约450万元；有头部企业拿下不低于6.01亿美元磷化铟衬底海外订单，排产至数年后，PCB微钻针企业月产能从7000万支升至近1.1亿支。",
+   "url": "https://finance.eastmoney.com/news/1348,202612063948474813.html"
+  },
+  {
+   "uid": "e5d2dca63a4fe3af",
+   "t": "12-06 06:07",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "北京出台方案扩大入境消费",
+   "zh_sum": "北京市商务局发布促进旅行服务出口、扩大入境消费工作方案，从拓供给、优环境、强支撑三方面部署文旅等举措。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkccuua7577597.shtml"
+  },
+  {
+   "uid": "bb23cc1315c5ea39",
+   "t": "12-06 06:02",
+   "src": "南京日报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "江苏首批5家未来产业集聚区公布",
+   "zh_sum": "江苏公布首批未来产业先行发展集聚区共5家，南京2家入选，分别为鼓楼脑机智能科创园和生物医药谷细胞与基因产业园。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkccuuv7846535.shtml"
+  },
+  {
+   "uid": "2d23840bd0cc97e8",
+   "t": "12-06 06:00",
+   "src": "上观新闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "脑机接口患者现场书写引关注",
+   "zh_sum": "12月5日浦江创新论坛脑机接口大会上，三位植入脑机接口的患者在平板电脑上接力书写「脑机接口临床应用元年」，展示技术临床应用进展。",
+   "url": "https://finance.eastmoney.com/news/1348,202612063948475023.html"
+  },
+  {
+   "uid": "f8035eb4df2748ac",
+   "t": "12-06 06:00",
+   "src": "扬州发布",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "江苏首单OPC企业数据产品落地扬州",
+   "zh_sum": "扬州人工智能产业园企业江苏雪山数据通过江苏省数据交易所完成全省首单OPC企业数据产品场内交易，公司仅一人一桌一电脑运营。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkccuuv7845384.shtml"
+  },
+  {
+   "uid": "819fef444c7d2b2f",
+   "t": "12-06 06:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "奥乐齐广陵首店开业客流不断",
+   "zh_sum": "12月5日德国硬折扣零售品牌奥乐齐广陵首店在扬州广陵区汤汪街道玖润邻里中心开业，开业首日客流不断。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkccuue4354447.shtml"
+  },
+  {
+   "uid": "7923983dfa125897",
+   "t": "12-06 06:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "全省首单OPC数据产品交易落地扬州",
+   "zh_sum": "扬州人工智能产业园企业江苏雪山数据通过江苏省数据交易所完成全省首单OPC企业数据产品场内交易，负责人刘丹一人一桌一电脑处理业务。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkccuua7577272.shtml"
+  },
+  {
+   "uid": "87040d1811c3cfe9",
+   "t": "12-06 06:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "四川将全面实施退休预服务",
+   "zh_sum": "四川将全面实施退休预服务，明确服务对象范围，达州融媒同步发布早安达州资讯。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkccuuv7842812.shtml"
+  },
+  {
+   "uid": "23ff593c0e3c6c22",
+   "t": "12-06 05:57",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "北京公布第二批营商环境典型经验",
+   "zh_sum": "北京公布今年第二批22个营商环境改革创新典型经验做法，将企业「痛点清单」转化为政府「改革清单」，覆盖惠企政策、办事流程、通关效率、跨城办理等。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkccutx4227559.shtml"
+  },
+  {
+   "uid": "f2cd2261bde97470",
+   "t": "12-06 06:14",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "巴伦周刊总结黄仁勋闭门访谈五大要点",
+   "zh_sum": "巴伦周刊刊文梳理英伟达CEO黄仁勋闭门访谈的五大要点，涉及AI芯片需求、公司战略与行业前景等话题。",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5"
+  },
+  {
+   "uid": "5c5290b224433f0b",
+   "t": "12-06 05:30",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Anthropic与英伟达谁更值得投资",
+   "zh_sum": "纳斯达克刊文对比Anthropic与英伟达两只AI标的，从业务模式、估值与增长前景分析哪只更值得买入。",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5"
+  },
+  {
+   "uid": "45a1fbccb7b365a3",
+   "t": "12-06 06:52",
+   "src": "东西问",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "伊朗外长称伊美局势仍危险 谈判取决于美方",
+   "zh_sum": "伊朗外长阿拉格齐在多哈论坛表示，伊美建立一定信任前局势仍危险，下一步谈判取决于美方；伊方坚持结束战争方案，称制裁造成损失但为维护主权将继续承受，并强调有权自卫。",
+   "url": "https://finance.eastmoney.com/news/1959,202612063948477921.html"
+  },
+  {
+   "uid": "82a649ec0e16193f",
+   "t": "12-05 21:33",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "14岁少年用单张RTX 3060 Ti训练LLM",
+   "zh_sum": "一名14岁少年从零开始训练出Lyra-326M大语言模型，全程仅使用一张RTX 3060 Ti显卡，展示低成本训练小参数模型的可行性。",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmZvTXVqckNUUXhyZFhyTlNvb0d3NUFLYWFTR0JUT29FbmszU1E3bmJiZFRKU01fWk9IcE5GZEtTQnhhRE9raUZydnhrSUt5alR5czJuYWZyZDhGdDEwQzMzMm9jdnBzRHZzcEU0N29BRDdMOUI0N1ZDLWNGaTNhdFFTQ1h2QkU?oc=5"
+  },
+  {
+   "uid": "a5c7344cb5fdf9c7",
+   "t": "12-05 16:48",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Black Forest Labs推出首个文本模型FLUNG 8B",
+   "zh_sum": "以图像生成模型闻名的Black Forest Labs发布其首个文本模型FLUNG 8B，正式进军语言模型领域，标志该公司从多模态生成向通用文本能力扩展。",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5"
+  },
+  {
+   "uid": "161cd9c9ecd01180",
+   "t": "12-05 14:52",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Anthropic与OpenAI模型面临国家级黑客攻击风险",
+   "zh_sum": "安全研究显示Anthropic与OpenAI的AI模型存在可被国家级黑客利用的安全漏洞，引发对前沿模型在对抗性攻击下防护能力的关注。",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONkwxY1RkTWdpYnRyYy1sQzgtTlc5UlJlalRUaWtyVTdJXzFURWpvSDNLZDNOSzBLSTI1bGh0b1o4OWRZQU5udFFuZGFwS2g0eW5vbnBGZTN3RHFvRmlSMlBVU0xvOU0zUEZMRlVGcTlhNUY4UUpPTHA5WENjcjdaWHVmNkVDVkhWRHZFVlZLNnhoWmlkMndLMXBXS21xYUV3dkRlQ0Z0WGNsdWVSZnQzY3p5VEo3dFVfZGw5dVJfUFp5a2h2S0luUzZ5clZIQWU1Ny1ET0pyU1U3dUxjcG9QUzI0bFlDamZUSlZNa3BhVlBMZjNPZ3liVFh30gH_AUFVX3lxTE1KWXVsLW81WG15RzdLX29VT0E1a2JEa2ZJZk1fUU1LT3l0RGEwSDRIV2ZGZGwtOHd4WGl4UTZyNXc5TzRNMXdaOWxEUUZxVU5uWWplMFo4T1E5Z0pFTHFHcVkwWjVTR3ZDNmJKNHdCYWRYQzE5X3hON1d1RW1aaFZXOXRzU3lPXzdnYWFJUTNxNHRHVEw0bV9ydDh6QnAyc01HU3pUZENaN0ZTd3ZzNjZtTlRrWkFjOE9sR0N2bUJyTmV2aUpNMjdiUjlSdk5KT1FNd2VfMUlxcHFYUjM4LUJDUmRlbjlPc1ZmVm9HSktQNEtwYk5EemV4MlFUOFlPWQ?oc=5"
+  },
+  {
+   "uid": "152ec429788e73e2",
+   "t": "12-05 11:03",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "欧盟AI相关请求获OpenAI与Anthropic回应",
+   "zh_sum": "OpenAI与Anthropic就欧盟方面提出的AI相关请求作出回应，涉及监管合规与信息提供，反映欧盟对前沿AI企业的审查持续加强。",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcy1wX3ZCX1hLM0Frc254Z09SOFNGb3hfNkY2b1l4b1NmRVZTRVZtUkNrbk9MSEFyTkJJSmUxTWswalVOSV80NGhwUFNTMFNzY2JEaTJFRDBDUkw2elpWNG9WR1N6bjQwcF84UnA3WFd3LXBDd3lELXBhSTFUbGYwM2oweXBFQmxrc3p5VUFyeVk2YlNOYUZ0ZC13OEZETkU3M3U4UHU5RzVuN0hOSVI0?oc=5"
+  }
+ ]
+}
