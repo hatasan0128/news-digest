@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05 12:01",
+ "generated_at": "2026-12-05 12:03",
  "slot": "2026-12-05 12:00",
  "window_hours": 2.5,
- "count": 18,
+ "count": 19,
  "items": [
   {
    "uid": "106baadd2cf9dedb",
@@ -201,6 +201,17 @@
    "zh_title": "特朗普公开抨击民主党人卡维尔",
    "zh_sum": "美国总统特朗普在社交平台抨击民主党策略师詹姆斯·卡维尔，称其为政界最愚蠢疯狂之人，并要求公开谴责其言论。",
    "url": ""
+  },
+  {
+   "uid": "726f54a84baed1f2",
+   "t": "12-05 11:51",
+   "src": "环球网",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "涉企乱收费治理办法出台",
+   "zh_sum": "人民日报经济时评指出，涉企收费监管受党中央、国务院高度重视，相关办法明确企业面对乱收费可更有底气拒绝，不必再为「该不该交、能不能拒」反复权衡。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcaamk8375118.shtml"
   }
  ]
 }
