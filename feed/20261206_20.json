@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06 20:25",
+ "generated_at": "2026-12-06 20:30",
  "slot": "2026-12-06 20:00",
- "window_hours": 4.9,
- "count": 118,
+ "window_hours": 2.5,
+ "count": 130,
  "items": [
   {
    "uid": "cbf5ae9312d8629d",
@@ -1301,6 +1301,138 @@
    "zh_title": "美股五交易所今日启动23小时交易",
    "zh_sum": "自北京时间12月7日上午10点起，纳斯达克、纽交所等五家美国交易所正式启动每周五天、每天23小时交易机制，隔夜时段填补盘前盘后空白；SEC数据显示2026年8月美股夜盘日均成交1.446亿股，同比增359%。",
    "url": "https://finance.eastmoney.com/news/11215,202612063948526362.html"
+  },
+  {
+   "uid": "0b37980b262fe82f",
+   "t": "12-06 18:21",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "国家航天局发布首批商业航天公共试验平台目录",
+   "zh_sum": "国家航天局印发《商业航天公共试验与中试验证平台目录（首批）》，为商业航天企业提供公共试验与中试验证资源，属产业支持政策落地。",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05QlVfdlBBamxOT0hTdHQ1Q190a28xcmVYQV85NjJOYTc3Z3hFMmtqS0duc05McUF3c281Y1RuMF9aMVAyVFZPdUx1VWN4T0g5TFZwdk1YLXExc2VPbW1VeFg2VlFqQ25wbUJZeFhFUW5DUQ?oc=5"
+  },
+  {
+   "uid": "045a29245d6ed08a",
+   "t": "12-06 18:06",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "两万卡国产GPU集群落地点亮，用于大模型训练",
+   "zh_sum": "一座2万卡规模的国产GPU算力集群落地点亮，将用于大模型训练，体现国产算力在AI训练场景的规模化应用进展。",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fZ1ZfOWMzVmhFS1llazd5VDBhSGlYNDNuSEhxZDhwZTRwNjhXcmJDQmlqSzFxeVZwUEZRakhoR2VyQlF3UWx5MA?oc=5"
+  },
+  {
+   "uid": "671fe693f7c19b49",
+   "t": "12-06 20:25",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "联讯仪器合肥新设公司 注册资本2000万",
+   "zh_sum": "联讯仪器在合肥新设全资子公司合肥联讯仪器有限公司，注册资本2000万元，经营范围含光学仪器、通信设备、光通信设备及半导体器件专用设备制造，法定代表人为创始人胡海洋。",
+   "url": "https://finance.eastmoney.com/news/11134,202612063948570935.html"
+  },
+  {
+   "uid": "970cb8c7c763933b",
+   "t": "12-06 20:24",
+   "src": "券商中国",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "摩尔线程MTTS5000实现2万卡集群交付",
+   "zh_sum": "摩尔线程公告，全功能GPU产品MTTS5000首次在单体智算集群层面实现20000卡交付，客户侧集群已全部上架点亮，为国产GPU在大规模训练场景的重要进展，机构看好国产算力向自主可控、集群化发展。",
+   "url": "https://finance.eastmoney.com/news/11134,202612063948571133.html"
+  },
+  {
+   "uid": "733a652a4eb8e62b",
+   "t": "12-06 20:10",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 1,
+   "zh_title": "我国建成11000阶地球重力场模型",
+   "zh_sum": "中国测绘科学研究院联合武汉大学构建11000阶地球重力场模型，空间分辨率约1.85公里，局部精度较国际最高水平5540阶模型最多提升约37%，已通过国际地球重力场模型中心评测并公开发布。",
+   "url": "https://wallstreetcn.com/livenews/3211099"
+  },
+  {
+   "uid": "a3c4f7aa22b26c14",
+   "t": "12-06 19:41",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 1,
+   "zh_title": "股票型ETF净申购近8000亿元",
+   "zh_sum": "10月初以来A股波动中股票型ETF净申购近8000亿元，总规模增至3.1万亿元，11月27日国常会以来增加超2000亿元。机构认为随着加力发挥「国家队」稳市作用、优化中央汇金类「平准基金」功能、提供充足流动性等落地，各类资金正加大入市力度。",
+   "url": "https://wallstreetcn.com/livenews/3211090"
+  },
+  {
+   "uid": "6be96e90ef048831",
+   "t": "12-06 19:32",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "华尔街分析师看多博通，目标价隐含60%涨幅",
+   "zh_sum": "有华尔街分析师认为博通股价仍有约60%上行空间，看好其在AI芯片与定制算力领域的增长前景。",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWptSnZFTm9nejE4Z21lVk1MQ1VhUmpwODVZSFpSWThFLXR2ZjNlLU1uaUdYOTVlY0RzM0tVdEpBUTVQY1NQT0RzWEg4X3ctNVl5a1luYk44VnZ3UmRLb2pUOW1MNjJBa2lCSHlnOHNvQXZKRTV2aENJSEtka09IYzFKemV3cjhRSnA2WHYxbGhLT1ZmdjBN?oc=5"
+  },
+  {
+   "uid": "410b6796e221725f",
+   "t": "12-06 19:05",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "特朗普称自己「促成」英伟达董事会挽留黄仁勋",
+   "zh_sum": "特朗普表示曾说服英伟达董事会让CEO黄仁勋继续留任，并称这笔「交易」由他促成，言论涉及公司治理与政商关系。",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1BycWdUdWhjNlNFMEs0YlM3NWQ0WnFoSXg3bXFwMW45cUQtNnVzNFZ3Y2pEV2RYMVVzN2JUbXI4ZTFLa2cwc3NMWHlxbXN3NXFGa1dfOGpvR09rRjFqaHZucDVvWFFhOERZbTFCWXVrNGxQUmphWFNrdnRkbFN1OWtNQUdtdWxyODZhZlluUk1aSUtFRUViQ09mZ2h6Xy1FQmZUVTVn?oc=5"
+  },
+  {
+   "uid": "db94363578b9eff5",
+   "t": "12-06 18:45",
+   "src": "路透",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "美参院民主党领袖舒默称将于2028年退休",
+   "zh_sum": "美国参议院民主党领袖舒默向《纽约时报》表示将在2028年退休，此举将引发民主党高层人事与领导权更替。",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5"
+  },
+  {
+   "uid": "816955f7056ef80a",
+   "t": "12-06 13:43",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "CIA局长被追问黄仁勋安全许可与涉华关切",
+   "zh_sum": "CIA局长在听证中被追问英伟达CEO黄仁勋的安全许可问题及对华相关担忧，凸显AI芯片与国家安全议题交织。",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMURYNGUzNWdfYkgxa2kxWFNTZnJtQ1Z6MXFETmVXa0JYWDA0TW42Njcwc19GZEFsdjJnc1YtbjFJTkpSNnhLak1Qb1RRekdNb2FWTkI2bmlfN0tXWnp1c2FkdjRQNjBTLWYxUW15anpGYnVIZ0JHQTFtcnZLem90OFBtT29Va2xGU3poYm8tZ3FVdXhhVzV4TDBBMEdtVWRKUjduaVZRWXRyemlBanFVUDEzTzUxWGfSAbwBQVVfeXFMUGNoakU3eHI0R3lyZzVpV0xLS3RkT1JsU05wdjhOcWt1NFJQOWNVNkZzUEhTYjM5WXVHTlhZLXhBOGhuM0ZTV3NOdWNNdnlaVVV1TlRrR3FWVFNzQ2ZNaHFsbU43cDVERW1nUnNKSlhQdDg3SjN4Vl9UY1hKekRkR21XenY5OHYtbDdGZmhWMUpwZEJuY29haVRaVkJZZ3p2WnE4bnFhLTVQaXNxZ092Z1hGY0pZQTJibTl2dWs?oc=5"
+  },
+  {
+   "uid": "4fc58b81604038d3",
+   "t": "12-06 20:26",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "美国国防部告知日本防卫开支计划不充分",
+   "zh_sum": "市场消息称美国国防部告知日本其防卫开支计划不充分，或对日方提高防务预算形成压力，涉及美日同盟防务分担。",
+   "url": ""
+  },
+  {
+   "uid": "5970118402044978",
+   "t": "12-06 18:30",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股交易所将推全天候交易，交易员仍倾向早盘操作",
+   "zh_sum": "美国股票交易所将延长至全天候交易，但报道称多数交易员计划仍等到早晨时段再操作，反映新机制下的流动性顾虑。",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlHVVhReFQ0TEN2TlFHUHRzN1dzUzZNMUk4NkNxdTQweUZZY3NCLXpSSGZEczNYcHlxVDg1NThxdHd5clVQUVRTNVowOXlnNnpHTHpuV3FRVXpHQm43RDNLWkd3NzExdmozT092OVM3OThndGlOTFlxYWVQblVtTV9DMzN3bGdLSUFBUGM0dklfbklfSkkzWEpVWmNkVkVEdUdEU3pFeXBhTnJXenpLTUh3NjEyYm1k?oc=5"
   }
  ]
 }
