@@ -1,20 +1,9 @@
 {
- "generated_at": "2026-12-06 11:40",
+ "generated_at": "2026-12-06 11:41",
  "slot": "2026-12-06 11:00",
  "window_hours": 5.2,
- "count": 106,
+ "count": 103,
  "items": [
-  {
-   "uid": "69e5b9e94119d72f",
-   "t": "12-06 11:23",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 1,
-   "zh_title": "中国电信发布星辰大模型Xing4.1预览版",
-   "zh_sum": "中国电信发布全国产全自主星辰大模型Xing4.1-Preview，使用8192张昇腾910C训练，实现国产算力全链路自主。",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ca1RrX3lySldRTFVncTRVajJLZnJhSFJ0ZU5JSUZZM1p2bWN1c3pWWHphUWduUnl5ZDlUZEJTNnE3dWRJc3F0dVItRGVoMHY2cFlGY3JzTl8?oc=5"
-  },
   {
    "uid": "77d31673780ac268",
    "t": "12-06 10:11",
@@ -22,9 +11,20 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "君逸数码入选四川2026年度AI应用服务商",
-   "zh_sum": "君逸数码入选四川省2026年度人工智能应用服务商名单，获权威认证，属企业宣传类AI应用落地信息。",
+   "zh_title": "君逸数码入选四川省2026年度AI应用服务商",
+   "zh_sum": "君逸数码入选四川省2026年度人工智能应用服务商名单，属企业宣传类AI应用落地信息。",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kRG5UeFUxbkI5UVRxdWlvaGRYYkZhZFRVYzhSQlpxUzlNTWdLMUxNRVd0N1ZsakVSQUR3ZUJtWERWckZwa3Z2UFRmMy1ZSl9KN1I2Vmg2M2UyV1F4SW9pMnZR?oc=5"
+  },
+  {
+   "uid": "f75e3c100ff9b05f",
+   "t": "12-06 10:10",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Quick BI数据分析智能体的可靠工程实践",
+   "zh_sum": "InfoQ介绍Quick BI数据分析智能体的可靠工程实践，涉及AI应用落地与工程实现。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52NjhfQkZJb1lXZ0JpSDdtZTZTSjFDdWVsR1Fvb2FzXzBaSVVjNkFHdE1pekxrUFcySmF2NjZDR19ZbHNhM0o1UFVma08tM2FFbGhrdzRiOGNQT0tiRmc?oc=5"
   },
   {
    "uid": "27e683ab2eaffb24",
@@ -33,8 +33,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "AICon北京：AReno训推一体架构设计",
-   "zh_sum": "AICon北京分享大模型后训练场景下AReno训推一体架构设计，涉及AI训练与推理工程优化。",
+   "zh_title": "大模型后训练：AReno训推一体架构设计",
+   "zh_sum": "AICon北京分享大模型后训练中的AReno训推一体架构设计，属AI前沿技术研究内容。",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMEJ2M2FJb3FrRU5rX3UtVmxzbF9zZnRYSW9Gcm91d3hCRW1hVVpRVUtZUEhNMC1zQ1pEOTlYX19mYzlZeVVzYWFMQWUzVDdjSjZITDBkWGVFMUxRaEE?oc=5"
   },
   {
@@ -67,7 +67,7 @@
    "cat": "ai_leader",
    "important": 1,
    "zh_title": "中电信发布千亿参数MoE大模型Xing4.1",
-   "zh_sum": "中电信人工智能公司星辰实验室发布MoE语言模型Xing4.1-Preview，总参数285B、推理激活17B，原生支持1M上下文，基于8192张昇腾NPU与MindSpore框架训练完成，具备智能体与编程能力。",
+   "zh_sum": "中电信人工智能公司发布MoE语言模型Xing4.1-Preview，总参数285B、推理激活17B，原生支持1M上下文，基于昇腾超节点8192张NPU与MindSpore框架训练完成，具备智能体与编程能力。",
    "url": ""
   },
   {
@@ -78,7 +78,7 @@
    "cat": "cn_policy",
    "important": 1,
    "zh_title": "多地出台智能网联汽车新政布局L3/L4",
-   "zh_sum": "广东12月8日就智能网联汽车发展促进条例征求意见稿召开听证会，小马智行、文远知行、小鹏、广汽等将出席；山东、浙江近期也出台行动计划，加快L3、L4级高阶自动驾驶研发布局与车型排产。",
+   "zh_sum": "广东12月8日就智能网联汽车发展促进条例征求意见稿召开听证会，小马智行、文远知行、小鹏、广汽等将出席；山东、浙江近期也出台行动计划，加快L3、L4级高阶自动驾驶研发布局。",
    "url": ""
   },
   {
@@ -88,8 +88,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 1,
-   "zh_title": "字节Seed分享研发路线 国产芯片跑通预训练",
-   "zh_sum": "字节跳动Seed团队披露模型研发路线：不依赖蒸馏，坚持自研并扩大预训练规模，通过数据与训练效率提升能力。字节已在国产卡上完整跑通预训练，DeepSeek与昇腾推进底层算子优化，MiniMax新模型完成昇腾等国产平台部署，国产大模型与国产芯片适配从能运行走向深度协同。",
+   "zh_title": "字节Seed坚持自研扩大预训练，国产芯片跑通",
+   "zh_sum": "字节跳动Seed团队分享模型研发路线，不依赖蒸馏、坚持自研并扩大预训练规模，已在国产卡上完整跑通预训练。DeepSeek与昇腾优化底层算子，MiniMax新模型完成国产平台部署，行业竞争转向数据、算法、算力与工程体系的长期积累。",
    "url": ""
   },
   {
@@ -99,8 +99,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "AI改写就业市场：岗位消失还是重组",
-   "zh_sum": "21财经报道讨论AI对就业市场的影响，聚焦岗位消失与工作重组两种路径，分析AI技术落地对劳动力结构的冲击与调整。",
+   "zh_title": "AI改写就业市场：岗位消失还是工作重组",
+   "zh_sum": "21财经报道探讨AI对就业市场的影响，聚焦岗位消失与工作重组两种路径，分析AI技术落地对劳动力结构的冲击与调整。",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUtTZU1va05HR09yTnUxek5yUnNhNFNacTJnRWZhOUhBZEI4UDFEV1FuZkI5cXc3MmJnVWhsZV9GN05lc2h5T0JuTS1mSUptRHZUdVpnZGtEVkR4NnVxZk5OdGVXUy1LTmg2Z2NvTHhLX0FUNVhVdWxSV3QtNFc4T0dGY2V1cFlURFhRMW1HVQ?oc=5"
   },
   {
@@ -110,7 +110,7 @@
    "zone": "domestic",
    "cat": "cn_dept",
    "important": 1,
-   "zh_title": "央行副行长：扩大内需 大力提振消费",
+   "zh_title": "央行副行长：扩大内需大力提振消费",
    "zh_sum": "中国央行副行长表态将进一步扩大内需、大力提振消费，释放货币政策配合促消费的政策信号。",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZNVJKZnRkN3cwUTFkVlpERmo3RzZ0M3VjSF9UWnZFXzJkdmEzUlM4U3YzWHRibXNyN1NtbHNJLTJzRmp3d1RjYTBkU2M0TUdua1pWNjd5SWE2NzItRURTSFZ5TDYzUTRIXzBZ?oc=5"
   },
@@ -121,7 +121,7 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "AI赋能中小企业全国行启动 拟服务超2万家",
+   "zh_title": "人工智能赋能中小企业全国行启动，拟服务超2万家",
    "zh_sum": "人工智能赋能中小企业全国行活动启动，计划服务超过2万家中小企业，推动AI应用落地。",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05b0o3SGl4eEVyM2FzQjlrSzMzbktLSjJQWEgwa190SXFmNUo0RGJOR3pUWlY1T0MyeUdCYnYxcXpoQkUySko1VHphTXZES2NjS1N4Z2xNWDhqN1l1ODVyRHYzZ1JEdk5yTFVrbg?oc=5"
   },
@@ -132,8 +132,8 @@
    "zone": "domestic",
    "cat": "listed",
    "important": 0,
-   "zh_title": "财通证券一天收三张警示函 App被工信部点名",
-   "zh_sum": "财通证券同日收到三张警示函，其App被工信部点名，涉及合规与信息安全问题。",
+   "zh_title": "财通证券一天收三张警示函，App被工信部点名",
+   "zh_sum": "财通证券同日收到三张警示函，其App被工信部点名通报。",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GYUp0VmFyYXVtcDhjQldBdzRuU0xSUTdUWldXeUZ6bV9hTG9ndGlyaG52OGpWTU9VY2VncHlQNHowQUd0eGVETUo0blpjOFNTbFRYaVp4YXRlWWR0Y2w1WExR?oc=5"
   },
   {
@@ -177,7 +177,7 @@
    "cat": "cn_policy",
    "important": 0,
    "zh_title": "北京公布第二批22个营商环境改革典型经验",
-   "zh_sum": "北京公布今年第二批22个营商环境改革创新典型经验做法，推动企业「痛点清单」转化为政府「改革清单」。",
+   "zh_sum": "北京公布今年第二批22个营商环境改革创新典型经验做法，将企业「痛点清单」转化为政府「改革清单」。",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSzdWcEh2RFZoU3Q3TzBOT3F0Vzd3dFlQYmNleFhwNnBNenRCckJ6cjh4NTFpLTZkajRSd216dlV4eERNbWdVSWowU0NhbWpBUndFR0N4aDVZZkFuaEU5S0Y4cTd4cVJERGJ3TVdfRlhuVktV?oc=5"
   },
   {
@@ -188,7 +188,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "福州发布城市服务机器人运营平台",
-   "zh_sum": "福州发布城市服务机器人运营平台，推动服务机器人在城市管理场景中的运营落地。",
+   "zh_sum": "福州市发布城市服务机器人运营平台，推动服务机器人在城市管理场景中的运营落地。",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jYlRPLVUzTktjeDNaZThrZThEdUV0ZzRZajA2QWd4QlNDSlUxNng2M2VJTTNTRTdSRVU5dUZYeFJPZ2RQWHZMb1A2SE1VT3NGZHlOV1hGZXNEbTVxUjlBc0hFSk5BdDU1WGNvZkwzSVpDcktoT2RYYQ?oc=5"
   },
   {
@@ -198,8 +198,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "福州完善零工就业保障",
-   "zh_sum": "福州推进零工市场建设与就业服务保障，提升灵活就业人员的就业稳定性与底气。",
+   "zh_title": "福州完善零工就业服务保障",
+   "zh_sum": "福州推进零工市场建设与就业服务，提升灵活就业人员的就业保障水平。",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4S0I5djA0dVhFOU0yZnNiWm9xV2hZT1JyUmw0R1F6WnRsS0dadkFYQ2RhYVhMaXlpeUZIV1dERnVKY3BqYVQ1eVl0TnVGenI0bllQcWQxYTlBemtOZ2pkaWl6VVphMmgzc2lfRE9TX1A0RjBiNkE5TQ?oc=5"
   },
   {
@@ -209,8 +209,8 @@
    "zone": "domestic",
    "cat": "cn_market",
    "important": 0,
-   "zh_title": "中国顶尖基金经理在AI反转后分散布局",
-   "zh_sum": "经历AI行情大起大落后，中国业绩领先的基金经理开始分散投资，同时仍看好该技术将催生新的赢家。",
+   "zh_title": "中国顶尖基金经理在AI行情反转后分散布局",
+   "zh_sum": "彭博报道称，经历AI行情大起大落后，中国业绩领先的基金经理正分散投资组合，降低对单一AI主题的集中押注，同时仍看好该技术长期机会。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal"
   },
   {
@@ -220,8 +220,8 @@
    "zone": "domestic",
    "cat": "cn_dept",
    "important": 1,
-   "zh_title": "多家银行开售大额存单央行新规助扩容",
-   "zh_sum": "多家银行官宣开售大额存单，央行新规有望加速大额存单市场扩容，涉及存款产品供给与居民资产配置。",
+   "zh_title": "多家银行开售大额存单 央行新规有望扩容",
+   "zh_sum": "多家银行宣布开售大额存单，央行相关新规有望加速大额存单市场扩容，涉及存款类产品供给与银行负债端管理，值得关注。",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ra3BNOGx3NW91ZXc1bERYcDBRMkFfRTdCYUp0RHRqR20ta0g5aTJjVmJ3YTlqTjFHanZLUkk1eFY0cklfOGs0MU5fRmsyNzRUOFFtc0J6UW5jSWtvMHFOZQ?oc=5"
   },
   {
@@ -231,8 +231,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "盖茨警告重大网络攻击将频繁登头条",
-   "zh_sum": "盖茨就网络安全发出重磅警告，称未来几年重大网络攻击可能每周登上头条，AI时代安全风险上升。",
+   "zh_title": "盖茨警告未来重大网络攻击将频登头条",
+   "zh_sum": "盖茨就AI时代网络安全风险发出警告，称未来几年重大网络攻击可能每周登上头条，涉及AI应用与安全治理议题。",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0MXB5Y1ZVWGZpNkMtTnlRTkNTOXFINXdkanZNeE9UZFliWnJmUkFaSDF1RTdHNTJKTXNVdThVZG9DWWVSYWZnVA?oc=5"
   },
   {
@@ -242,8 +242,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "施小琳听取院士专家AI发展建议",
-   "zh_sum": "施小琳听取院士、专家、企业家对四川人工智能发展的意见建议，提出汇聚智慧、联动促进创新，培育新质生产力、打造智能经济新形态。",
+   "zh_title": "施小琳听取专家对四川AI发展建议",
+   "zh_sum": "四川省长施小琳听取院士、专家和企业家对四川人工智能发展的意见建议，提出汇聚智慧、联动促进创新，培育新质生产力与智能经济形态。",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OTWZnbDFoYTYzUG5ZTjJwVmVYclRjZFI3RjJZdGxFQUZxdmRpWmNfMndtRHpsOW5oVF9SN3BKel9MRVVranF1ZDdWQUt4UE9YM1NiTFhhWlVxd1MwZ3h1bjRB?oc=5"
   },
   {
@@ -254,7 +254,7 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "AI时代密码安全引发关注",
-   "zh_sum": "报道讨论AI时代个人密码是否仍然安全，涉及AI带来的账户与身份认证风险。",
+   "zh_sum": "报道讨论AI技术发展背景下个人密码与账户安全面临的新风险，属AI应用落地与安全治理话题。",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12WDB2ak9OMm9FazdWSjJndWZIclJ0SEJfQk0yUVMweXJjd1R6eFNHMTVTeUtqZEZrZU4yS0E4QzViTVU3WmJkVU5uSXNsM2lsT01hTG8xbl9Mcl9jWVk2TGZTcTV5RHRiZE9VVHNYVWtKZw?oc=5"
   },
   {
@@ -265,19 +265,8 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "吉林AI产业规模翻3.7倍算力翻25倍",
-   "zh_sum": "吉林人工智能产业规模增长3.7倍、算力增长25倍，报道解析其发展路径与支撑因素。",
+   "zh_sum": "报道称吉林人工智能产业规模增长3.7倍、算力增长25倍，介绍当地AI产业与算力基础设施建设进展。",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lLTFQRHhONXhaMzhiVzYxeFp5NHZoOUJiN3IxQlZuVlVHd1NkWnZMRXZ1enBXZFk2UTRoQnlCUE9yWHUwYWVNcUVxcDRhdDZVTEhKZzVNQWRQTEw4NmpFQg?oc=5"
-  },
-  {
-   "uid": "a979a9e78fc160a2",
-   "t": "12-06 03:41",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "GitHub热榜：金融与文档工程崛起",
-   "zh_sum": "CSDN观察GitHub热榜显示，金融与文档工程类项目热度上升，智能体正从演示走向工程化落地，反映AI应用开发趋势。",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xQ2VsN1k1dlJJNHU2WW0yQ25Wd2pVTnhqUWpSaHh5TmpDUk9CX05XY18wWUJlcG14NUxteWdQVndMYTI3RDdRdjFJbjRjT0s3cDRIcW1aa1QzQlhVdHc?oc=5"
   },
   {
    "uid": "4206c3b40fea3586",
@@ -286,7 +275,7 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 0,
-   "zh_title": "以星美西电商快线ZX3首航厦门港",
+   "zh_title": "以星美西电商快线ZX3首航厦门",
    "zh_sum": "以星航运美西电商快线ZX3首航厦门港，投入6艘4200至4400标准箱船舶周班运行，仅挂靠洛杉矶、厦门、上海三港，主要承运电商产品。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948502269.html"
   },
@@ -296,8 +285,8 @@
    "src": "央视新闻客户端",
    "zone": "domestic",
    "cat": "cn_policy",
-   "important": 1,
-   "zh_title": "税务总局回应二手平台卖闲置是否缴个税",
+   "important": 0,
+   "zh_title": "税务总局回应二手平台卖闲置是否交税",
    "zh_sum": "针对闲鱼、转转交易记录同步个税App引发担忧，税务总局12366回应：个人折价出售自有闲置物品不缴个税，个税以有所得为前提。",
    "url": "https://finance.eastmoney.com/news/1352,202612063948502012.html"
   },
@@ -319,7 +308,7 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 1,
-   "zh_title": "广西：2030年平陆运河经济带物流体系建成",
+   "zh_title": "广西印发平陆运河经济带十五五方案",
    "zh_sum": "广西印发《平陆运河经济带建设「十五五」实施方案》，提出到2030年经济带现代化交通物流体系基本建成，完善江海连通网络，打造中国与东盟互联互通新纽带。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948503640.html"
   },
@@ -330,8 +319,8 @@
    "zone": "domestic",
    "cat": "listed",
    "important": 0,
-   "zh_title": "电子布景气上行 光远新材再冲创业板",
-   "zh_sum": "AI算力热潮带动特种玻纤需求大增，电子布行业进入景气周期，A股玻纤板块火热；光远新材借势再冲创业板，其创新性与成长性受关注。",
+   "zh_title": "光远新材业绩暴涨再冲创业板",
+   "zh_sum": "AI算力热潮带动电子布需求大增，E玻纤价格周期上行，光远新材业绩暴涨并再冲创业板IPO，其创新性与成长性受市场关注。",
    "url": "https://finance.eastmoney.com/news/1354,202612063948501713.html"
   },
   {
@@ -342,7 +331,7 @@
    "cat": "cn_policy",
    "important": 1,
    "zh_title": "广西完善平陆运河江海连通网络",
-   "zh_sum": "广西印发《平陆运河经济带建设「十五五」实施方案》，将构建以平陆运河为牵引的集疏运与物流网络，提升物流组织效率，把西部陆海新通道建成江海联运出海大通道。",
+   "zh_sum": "广西将完善以平陆运河为牵引的江海连通网络与集疏运体系，提升物流组织效率，把西部陆海新通道建成江海联运出海大通道，打造中国与东盟互联互通新纽带。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948503129.html"
   },
   {
@@ -363,7 +352,7 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 1,
-   "zh_title": "广西印发平陆运河经济带十五五方案",
+   "zh_title": "广西印发平陆运河经济带建设方案",
    "zh_sum": "广西自治区政府印发《平陆运河经济带建设「十五五」实施方案》，部署江海连通网络、集疏运体系与物流网络建设。",
    "url": "https://finance.eastmoney.com/news/1352,202612063948501933.html"
   },
@@ -375,7 +364,7 @@
    "cat": "listed",
    "important": 1,
    "zh_title": "中钨高新控股主体拟变更",
-   "zh_sum": "中国五矿拟将中钨高新30.60%股份无偿划转至湖南金属矿产公司，新控股平台将接棒，实际控制人不变。市场由此升温钨资产整合预期，钨价上涨叙事或由资源与高端业务接续。",
+   "zh_sum": "中国五矿拟将中钨高新30.60%股份无偿划转至湖南金属矿产公司，新控股平台将产生，实际控制人不变，市场预期钨资产进一步整合，钨价上涨叙事或由资源与高端业务接棒。",
    "url": "https://finance.eastmoney.com/news/11215,202612063948501661.html"
   },
   {
@@ -386,7 +375,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "黑龙江北粮南运进入关键窗口期",
-   "zh_sum": "中国铁路哈尔滨局称，抢抓秋收外运窗口期，粮食运量持续走高，10月运量333万吨，11月增至339万吨。",
+   "zh_sum": "中国铁路哈尔滨局集团抢抓黑龙江秋收外运窗口期，粮食运量持续走高，10月运量333万吨，11月增至339万吨。",
    "url": "https://finance.sina.com.cn/wm/2026-12-06/doc-inkcefkr7747679.shtml"
   },
   {
@@ -396,20 +385,9 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 0,
-   "zh_title": "冷泉研究装置水面保障母船开工",
-   "zh_sum": "12月4日，中科院南海海洋研究所「冷泉生态系统研究装置」国家重大科技基础设施项目水面保障母船开工，建成后可实现600吨级载人海底实验室布放回收作业。",
+   "zh_title": "冷泉生态系统研究装置水面保障母船开工",
+   "zh_sum": "12月4日，中科院南海海洋研究所冷泉生态系统研究装置国家重大科技基础设施项目水面保障母船开工，可实现600吨级载人海底实验室布放回收作业。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948500883.html"
-  },
-  {
-   "uid": "ef9438ccbc675d3c",
-   "t": "12-06 11:07",
-   "src": "新浪财经",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 1,
-   "zh_title": "重庆：农民工工资由建设单位直发",
-   "zh_sum": "重庆推行农民工工资由建设单位直接打入工人银行卡，跳过总包和包工头环节，以治理建筑行业欠薪，但分包链条中的隐蔽风险仍待关注。",
-   "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcefiw7437298.shtml"
   },
   {
    "uid": "4ec4443d6cdbc73f",
@@ -419,7 +397,7 @@
    "cat": "industry",
    "important": 1,
    "zh_title": "中国海上风电拿下全球半壁江山",
-   "zh_sum": "国家能源局数据显示，截至2026年10月底，中国海上风电累计装机达5127万千瓦，新增与累计装机连续5年全球第一，占全球比重超一半；年发电量突破1000亿千瓦时，可满足超3000万户家庭全年用电。",
+   "zh_sum": "国家能源局数据显示，截至2026年10月底，中国海上风电累计装机达5127万千瓦，新增与累计装机连续5年全球第一，累计占全球比重超一半；年发电量突破1000亿千瓦时，可满足超3000万户家庭全年用电。",
    "url": "https://finance.eastmoney.com/news/1352,202612063948500174.html"
   },
   {
@@ -429,8 +407,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "首届潮生大会12月8日杭州举行",
-   "zh_sum": "中国基金报与浙商证券联合主办的首届潮生大会（浙港科创论坛）将于12月8日在杭州举行，为2026香港AI科普周核心分论坛，主题聚焦AI从技术突破走向产业落地。",
+   "zh_title": "首届潮生大会12月8日在杭州举行",
+   "zh_sum": "12月8日下午，中国基金报与浙商证券联合主办的首届潮生大会（浙港科创论坛）将在杭州举行，为「2026香港AI科普周」核心分论坛之一，主题为「科创千帆竞，浙港共潮生」。",
    "url": "https://finance.eastmoney.com/news/1348,202612063948502393.html"
   },
   {
@@ -441,7 +419,7 @@
    "cat": "cn_market",
    "important": 1,
    "zh_title": "科创板累计披露244单并购交易",
-   "zh_sum": "自「科八条」「并购六条」发布以来，截至2026年10月底，科创板累计新披露并购交易244单，其中23单为海外资产收购，产业链整合与全球化布局成为重要方向。",
+   "zh_sum": "「科八条」「并购六条」发布以来，截至2026年10月底，科创板累计新披露并购交易244单，其中海外资产收购23单，产业链整合与全球化布局成为重要方向，企业加速整合全球资源。",
    "url": "https://finance.eastmoney.com/news/11134,202612063948499492.html"
   },
   {
@@ -451,8 +429,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "北京2028年建成200个高精尖数据集",
-   "zh_sum": "北京明确七大重点领域，计划到2028年建成200个高精尖产业高质量数据集，推动人工智能与产业数据要素供给。",
+   "zh_title": "北京2028年建成200个高质量数据集",
+   "zh_sum": "北京明确七大重点领域，计划到2028年建成200个高精尖产业高质量数据集，推动数据要素赋能产业发展。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948500274.html"
   },
   {
@@ -461,9 +439,9 @@
    "src": "中国经营报",
    "zone": "domestic",
    "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "平台涉税信息报送引二手卖家缴税讨论",
-   "zh_sum": "《互联网平台企业涉税信息报送规定》施行后，平台经营者与从业人员身份、收入信息纳入报送范围，个人折价卖闲置是否缴税、溢价转让与二手经营是否需申报引发广泛讨论。",
+   "important": 1,
+   "zh_title": "平台涉税信息报送引发二手卖家关注",
+   "zh_sum": "《互联网平台企业涉税信息报送规定》施行后，平台内经营者与从业人员身份、收入信息纳入报送范围。个人折价卖闲置是否缴税、溢价转让或二手经营是否需申报引发热议，二手平台卖家案例成为规则实施后的典型代表。",
    "url": "https://finance.eastmoney.com/news/1352,202612063948499974.html"
   },
   {
@@ -474,7 +452,7 @@
    "cat": "cn_policy",
    "important": 0,
    "zh_title": "罗志恒：深化改革激活经济内生动力",
-   "zh_sum": "粤开证券首席经济学家罗志恒在广州投资顾问大会上表示，我国经济正处「增速换挡」寻底周期，转型与分化是核心特征，对宏观调控带来新挑战，需以深化改革激活内生动力。",
+   "zh_sum": "粤开证券首席经济学家罗志恒在广州投资顾问大会上表示，我国经济正处在「增速换挡」寻底周期，转型与分化是当前阶段核心特征，对宏观调控带来新挑战，需以深化改革激活内生动力。",
    "url": "https://finance.eastmoney.com/news/11383,202612063948500354.html"
   },
   {
@@ -485,7 +463,7 @@
    "cat": "gold",
    "important": 0,
    "zh_title": "2026国际黄金市场大会筹备推进",
-   "zh_sum": "中国黄金协会与海南省工信厅在北京举行专项工作会谈，对2026国际黄金市场大会暨海南自贸港黄金产业发展大会筹备工作再部署、再对接、再推进。",
+   "zh_sum": "中国黄金协会与海南省工信厅在北京举行专项工作会谈，对2026国际黄金市场大会暨海南自贸港黄金产业发展大会筹备工作再部署、再对接、再推进，压实筹备责任、凝聚协同合力。",
    "url": "https://finance.eastmoney.com/news/1348,202612063948503517.html"
   },
   {
@@ -496,7 +474,7 @@
    "cat": "industry",
    "important": 1,
    "zh_title": "鸿蒙终端设备数突破1亿台",
-   "zh_sum": "2026鸿蒙星光盛典在深圳举行，鸿蒙生态终端设备数突破1亿台，开源鸿蒙加速进入产业场景。盛典采用22机位全手机直播，首次实现大型活动全流程手机制作。",
+   "zh_sum": "2026《鸿蒙星光盛典》在深圳举行，鸿蒙生态从突破走向亿级规模，终端设备数破1亿台，开源鸿蒙加速进入产业场景。盛典采用22机位全手机直播，首次实现大型活动全流程手机制作。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948499859.html"
   },
   {
@@ -505,9 +483,9 @@
    "src": "新华财经",
    "zone": "domestic",
    "cat": "industry",
-   "important": 0,
-   "zh_title": "海底数据中心建设升温 产业化面临多重挑战",
-   "zh_sum": "新华财经调查显示，海底数据中心建设升温，被列为「十五五」前瞻布局的未来产业方向之一，但产业化仍面临技术、成本与生态培育等多重挑战。",
+   "important": 1,
+   "zh_title": "海底数据中心建设升温 产业化面临挑战",
+   "zh_sum": "新华财经调查显示，海底数据中心建设升温，作为新兴产业前沿方向受到关注，但从实验室走向产业化仍面临多重挑战，涉及技术、生态培育与政策落地等关键路径。",
    "url": "https://finance.eastmoney.com/news/1354,202612063948499158.html"
   },
   {
@@ -517,20 +495,9 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 0,
-   "zh_title": "具身智能多笔融资落地 国资与产业资本入场",
-   "zh_sum": "11月30日，RhOS完成天使轮及Pre-A轮累计数亿元融资，清华孵化企业光象科技完成数亿元Pre-A轮；一周内章鱼动力、傲意科技等亦获数亿元融资，央企平台、地方产业母基金与制造业龙头成为出资主力。",
+   "zh_title": "具身智能多笔融资落地 国资产业资本入场",
+   "zh_sum": "11月30日，物理AI公司RhOS宣布完成天使轮、Pre-A轮融资累计数亿元，清华孵化企业光象科技同日完成数亿元Pre-A轮。一周内章鱼动力、傲意科技等多家企业获数亿元融资，央企平台、地方产业母基金与制造业龙头成为出资主力。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948498972.html"
-  },
-  {
-   "uid": "77f3f4df171d2a06",
-   "t": "12-06 10:41",
-   "src": "中国经营报",
-   "zone": "domestic",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "百强县市调研：拆解嘉兴智造升级样本",
-   "zh_sum": "中国经营报调研浙江嘉兴，探路长三角实体经济转型与新兴产业培育路径，梳理当地制造业智能化升级的实践与经验。",
-   "url": "https://finance.eastmoney.com/news/1349,202612063948497954.html"
   },
   {
    "uid": "1e9fae5f59f2a118",
@@ -550,8 +517,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 1,
-   "zh_title": "多地出台智能网联汽车产业新政",
-   "zh_sum": "广东《智能网联汽车发展促进条例（征求意见稿）》听证会将于12月8日召开，小马智行、文远知行、小鹏、广汽等出席，拟推动车规级芯片、自动驾驶算法、车路云一体化等突破；山东、浙江、重庆近期亦发布新政，杭州将单独出台三年行动方案。",
+   "zh_title": "粤鲁浙渝多地出台智能网联汽车新政",
+   "zh_sum": "《广东省智能网联汽车发展促进条例（征求意见稿）》听证会12月8日召开，小马智行、文远知行、小鹏、广汽等将出席，广东拟推动车规级芯片、自动驾驶算法、车路云一体化等突破；山东、浙江、重庆近期亦发布新政，杭州将单独出台三年行动方案。",
    "url": "https://finance.eastmoney.com/news/11219,202612063948497516.html"
   },
   {
@@ -561,8 +528,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 1,
-   "zh_title": "广东智能网联汽车条例听证会12月8日召开",
-   "zh_sum": "《广东省智能网联汽车发展促进条例（征求意见稿）》听证会12月8日召开，小马智行、文远知行、小鹏、广汽等将出席，广东拟推动车规级芯片、智能传感器、自动驾驶算法、车路云一体化等关键技术突破；山东、浙江、重庆亦发布新政，杭州将出台三年行动方案并建成高级别自动驾驶示范区。",
+   "zh_title": "广东智能网联汽车条例听证会8日召开",
+   "zh_sum": "12月8日《广东省智能网联汽车发展促进条例（征求意见稿）》听证会将召开，小马智行、文远知行、小鹏、广汽等出席，广东拟推动车规级芯片、智能传感器、自动驾驶算法、车路云一体化等突破；山东、浙江、重庆亦发布新政，杭州将出台三年行动方案并建成高级别自动驾驶示范区。",
    "url": "https://wallstreetcn.com/livenews/3211054"
   },
   {
@@ -572,20 +539,31 @@
    "zone": "domestic",
    "cat": "cn_dept",
    "important": 1,
-   "zh_title": "11月制造业PMI升至49.4% 中小企业景气回升",
-   "zh_sum": "国家统计局与物流与采购联合会数据显示，11月制造业PMI为49.4%，较上月升0.1个百分点，仍处收缩区间。东方金诚王青称回升主因季节性因素，中小型企业景气度有所回升。",
+   "zh_title": "11月制造业PMI回升至49.4%",
+   "zh_sum": "国家统计局与物流与采购联合会数据显示，11月制造业PMI为49.4%，较上月升0.1个百分点，中小型企业景气度回升。东方金诚王青称回升主因包括季节性因素等三方面，制造业景气水平略有改善。",
    "url": "https://finance.eastmoney.com/news/11383,202612063948493038.html"
   },
   {
-   "uid": "a9e22ddb5fa1b025",
-   "t": "12-06 10:06",
-   "src": "中国经营报",
+   "uid": "5ce735596720786b",
+   "t": "12-06 02:28",
+   "src": "国内AI动态",
    "zone": "domestic",
-   "cat": "cn_policy",
+   "cat": "ai_leader",
    "important": 0,
-   "zh_title": "陆利平：国有金融体系如何服务科技创新",
-   "zh_sum": "11月底中国人民大学国家发展与战略研究院与国有经济研究院联合举办中国国有企业改革论坛第15期，陆利平就国有金融体系如何更好服务科技创新作主题发言，刘瑞明主持。",
-   "url": "https://finance.eastmoney.com/news/1352,202612063948493450.html"
+   "zh_title": "2026中国人工智能大会在成都开幕",
+   "zh_sum": "2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕，由电子科技大学参与举办。",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IbkxrNDVLVnNMeVBsc2hreXlMLWtLcmhQc1pHWk0yYlotN3VDUF9JeVVNd0k0UHM5R1ZtbkxqT1J1Y1VSTE41QkVhVVhxSEFSR2xKR2p3MVU?oc=5"
+  },
+  {
+   "uid": "c6655a1fe3fb7d75",
+   "t": "12-06 09:39",
+   "src": "人民财讯",
+   "zone": "domestic",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "华泰证券预计美联储12月加息25bp",
+   "zh_sum": "华泰证券研报预计，美联储12月议息会议将加息25bp至4.00%—4.25%，因经济基本面不弱、核心通胀粘性超预期、委员普遍更鹰。预计SEP下调增长、上调通胀，点阵图显示2027年至少加息1次。基准情形下2027年1月下旬再加息1次，后续路径取决于AI融资和流动性风险。",
+   "url": "https://forex.eastmoney.com/news/11233,202612063948490230.html"
   },
   {
    "uid": "589c402f99d51dae",
@@ -595,7 +573,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "PICO Space Pro 12月6日开启预售",
-   "zh_sum": "字节旗下XR品牌PICO称，Space Pro首销期已结束，产能正全力爬坡，暂无法现货供应，将于12月6日11:00按零售价15999元（256GB）/17499元（512GB）开启预售，数量有限，预计12月20日左右到货。",
+   "zh_sum": "字节旗下XR品牌PICO宣布，Space Pro首销期已结束，产能正全力爬坡，暂无法现货供应。将于12月6日上午11时按零售价15999元（256GB）/17499元（512GB）开启预售，数量有限，预计12月20日左右到货。",
    "url": "https://wallstreetcn.com/livenews/3211052"
   },
   {
@@ -606,7 +584,7 @@
    "cat": "industry",
    "important": 1,
    "zh_title": "我国海上风电累计装机达5127万千瓦",
-   "zh_sum": "国家能源局数据显示，截至2026年10月底，我国海上风电累计装机容量达5127万千瓦，新增和累计装机连续5年居全球首位，占全球比重超一半；年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电。",
+   "zh_sum": "国家能源局数据显示，截至2026年10月底，我国海上风电累计装机容量达5127万千瓦，新增和累计装机连续5年全球第一，占全球比重超一半。年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。",
    "url": "https://wallstreetcn.com/livenews/3211051"
   },
   {
@@ -614,9 +592,9 @@
    "t": "12-06 09:02",
    "src": "中国证券报·中证网",
    "zone": "domestic",
-   "cat": "cn_policy",
+   "cat": "industry",
    "important": 0,
-   "zh_title": "一周权威数据：500强资产增9.72%",
+   "zh_title": "本周权威数据：500强资产增9.72%",
    "zh_sum": "2026中国企业500强资产总额505.63万亿元，增长9.72%；1至10月我国跨区域人员流动量573.7亿人次；前10个月服务进出口总额同比增长8.7%。",
    "url": "https://finance.eastmoney.com/news/1352,202612063948488567.html"
   },
@@ -625,10 +603,10 @@
    "t": "12-06 08:34",
    "src": "新华财经",
    "zone": "domestic",
-   "cat": "cn_policy",
+   "cat": "industry",
    "important": 0,
    "zh_title": "国内航线燃油附加费上调至150元",
-   "zh_sum": "国内航线燃油附加费12月5日起调整，800公里以上航段涨至150元；世界最快高铁列车CR450动车组完成设计定型；天问二号探测器首次成功开展小行星采样；中法高级别经济财金对话双方牵头人举行视频通话。",
+   "zh_sum": "国内航线燃油附加费12月5日起调整，800公里以上航段涨至150元；世界最快高铁CR450动车组完成设计定型；天问二号探测器首次成功开展小行星采样；何立峰与法国经济财金对话牵头人举行视频通话。",
    "url": "https://forex.eastmoney.com/news/1352,202612063948483523.html"
   },
   {
@@ -638,8 +616,8 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 1,
-   "zh_title": "全球首座百吨级植物源重组白蛋白工厂投产",
-   "zh_sum": "12月5日，武汉禾元生物年产120吨重组人白蛋白产业化基地投产，为全球首座百吨级植物源重组人白蛋白智能工厂，达产后年产创新药奥福民约1200万支，预计可替代我国约五分之一人血白蛋白进口量。公司同日与浙江贝达等经销商签约。",
+   "zh_title": "禾元生物百吨级重组人白蛋白投产",
+   "zh_sum": "12月5日，武汉禾元生物年产120吨重组人白蛋白产业化基地投产，为全球首座百吨级植物源重组人白蛋白智能工厂。达产后年产创新药奥福民约1200万支，预计可替代我国约五分之一人血白蛋白进口量。当日与浙江贝达等经销商签约，加快建成全国销售网络。",
    "url": "https://wallstreetcn.com/livenews/3211047"
   },
   {
@@ -650,7 +628,7 @@
    "cat": "cn_market",
    "important": 1,
    "zh_title": "恒生科技指数成份股扩容至50只",
-   "zh_sum": "恒生指数公司公布季度检讨结果，恒生科技指数成份股由30只扩容至50只，纳入立讯精密、中际旭创、宁德时代、澜起科技；恒生国企指数纳入智谱、MINIMAX-W，剔除邮储银行、申洲国际。变动2026年12月7日生效。",
+   "zh_sum": "恒生指数公司公布季度检讨结果，恒生科技指数成份股由30只扩容至50只，纳入立讯精密、中际旭创、宁德时代、澜起科技；恒生国企指数纳入智谱、MINIMAX-W，剔除邮储银行、申洲国际。变动2026年12月4日收市后实施，7日生效。",
    "url": "https://stock.eastmoney.com/news/1406,202612063948481792.html"
   },
   {
@@ -661,7 +639,7 @@
    "cat": "cn_policy",
    "important": 1,
    "zh_title": "城市更新投资3.2万亿 老旧小区改造提速",
-   "zh_sum": "2025年我国城市更新投资达3.2万亿元，北京危旧楼原拆原建、南京石榴新村等案例落地；「十五五」时期全国将新开工改造11.5万个城镇老旧小区，吉林将供热室温目标由18℃提至22℃。",
+   "zh_sum": "2025年我国城市更新投资达3.2万亿元，北京危旧楼原拆原建、南京石榴新村等案例落地；吉林将供热室温目标从18℃提至22℃。「十五五」时期全国将新开工改造11.5万个城镇老旧小区，超3万亿元投资助力城市更新提质增效。",
    "url": "https://finance.eastmoney.com/news/11261,202612063948481347.html"
   },
   {
@@ -671,8 +649,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 1,
-   "zh_title": "八部门印发服务贸易十五五规划",
-   "zh_sum": "商务部等8部门联合印发《服务贸易发展「十五五」规划》，含7方面25项重点任务、5个专栏10项专项行动，不设量化规模指标，重心转向结构优化与制度环境完善；大宗商品市场面临「供强需弱」、利润率微薄。",
+   "zh_title": "八部门印发服务贸易发展十五五规划",
+   "zh_sum": "商务部等8部门联合印发《服务贸易发展「十五五」规划》，含7方面25项重点任务、5个专栏10项专项行动，未设量化规模指标，重心投向结构优化、竞争力提升与制度环境完善。当前大宗商品市场「供强需弱」，企业营收可观但利润率微薄。",
    "url": "https://finance.eastmoney.com/news/1352,202612063948480585.html"
   },
   {
@@ -682,7 +660,7 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 1,
-   "zh_title": "美联储预计加息25基点以抗通胀",
+   "zh_title": "美联储预计加息25个基点以抗通胀",
    "zh_sum": "市场预期美联储将加息25个基点以应对通胀压力，货币政策继续收紧。",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82elB0NldxaDFkY0Y4N2h5WXBLS3RVdkxSNm1wUDRVdGFMWm5qWm5kaU1JWEtTTjRnTDlHajVWT0FTc252eUdRd0VMdC1rZGlqY3B4RE1jZlE?oc=5"
   },
@@ -694,7 +672,7 @@
    "cat": "ai_leader",
    "important": 1,
    "zh_title": "欧盟拟依AI法案调查OpenAI与Anthropic",
-   "zh_sum": "据彭博报道，欧盟计划依据《人工智能法案》对OpenAI和Anthropic展开调查，涉及AI监管合规问题。",
+   "zh_sum": "据彭博报道，欧盟计划依据《人工智能法案》对OpenAI和Anthropic展开调查，涉及AI监管与治理。",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5"
   },
   {
@@ -705,7 +683,7 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "Hugging Face CEO称OpenAI被黑提振AI乐观情绪",
-   "zh_sum": "Hugging Face首席执行官表示，OpenAI遭黑客攻击事件反而增强了外界对AI能力的乐观预期。",
+   "zh_sum": "Hugging Face首席执行官表示，OpenAI遭黑客攻击事件反而增强了外界对AI发展的乐观预期。",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE05SGZWMldoeV9POWJ3Nl9QeG9lYmNfNVFuck43RDBMN2V0VEwzdi1XeEUwY2g3bVhQcTlmeWZPMDRrUQ?oc=5"
   },
   {
@@ -715,8 +693,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "Meta AI代理Muse引不满 英金融业吁分担责任",
-   "zh_sum": "Meta的AI代理Muse引发不满，英国金融业要求科技公司共同承担AI欺诈责任，涉及AI治理与责任划分。",
+   "zh_title": "Meta的AI代理Muse引不满 英金融业吁分担欺诈责任",
+   "zh_sum": "Meta的AI代理Muse引发不满，英国金融业要求科技公司共同承担AI欺诈责任，涉及AI治理。",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tMHNaamFmLVFaazE4QkNMbDNNUGdza3BwR0J1VFpJZU9rVlEzUTF2RGtIZ3l3eUpOUlhVV2pxZ3YweDM2UHhyVjl0V3ZtOE9rZnI0YUFETC1ZUUxmUE44dA?oc=5"
   },
   {
@@ -727,7 +705,7 @@
    "cat": "ai_stock",
    "important": 1,
    "zh_title": "英伟达扩大国家安全与出口管制合规项目",
-   "zh_sum": "英伟达扩展国家安全与出口管制合规体系，强化对AI芯片出口的合规管理，涉及算力芯片出口政策。",
+   "zh_sum": "英伟达扩大国家安全与出口管制合规项目，强化对华芯片出口合规管理，涉及AI芯片与算力供应链。",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5"
   },
   {
@@ -738,7 +716,7 @@
    "cat": "us_president",
    "important": 1,
    "zh_title": "特朗普宣布对美国科技主导地位的历史性投资",
-   "zh_sum": "白宫发布特朗普宣布对美国科技主导地位进行历史性投资，涉及美国科技产业政策与投资方向。",
+   "zh_sum": "白宫发布特朗普宣布对美国科技主导地位的历史性投资，涉及美国科技政策与产业投资。",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI1R1kyaFRGRGZYNnhaTDVZVWttcTZEMlRQRFUzaGtOaUl3bnY1VHowR2Q2RElYT3BRQ1JqWE9Mel9aa2pTSUx1M1hSQXVEZFdpNk43cDhJUnUzaWdta09jU1RQQW9mVUE0OFlxdkJDalhvblMwRHdpS0Y5eDk5SG5Gc01SOTB0Z0hGSkFWWG1kVHFYZ1V5NlZOMGs3UkJXOU95NUVURTdLbDZDNEJHQ3N0WjJaTTQtX3laeUt2TllOY2s2eklnaVVn?oc=5"
   },
   {
@@ -748,8 +726,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 0,
-   "zh_title": "美股期货、比特币与美联储加息预期受关注",
-   "zh_sum": "投资者关注美股期货、比特币走势、美联储加息前景及23小时交易机制等市场焦点。",
+   "zh_title": "美股期货聚焦比特币英伟达与加息",
+   "zh_sum": "美股期货市场关注比特币走势、英伟达表现、美联储加息预期及23小时交易机制等议题。",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
   },
   {
@@ -759,8 +737,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 0,
-   "zh_title": "英伟达SEC文件令黄仁勋连任受审视",
-   "zh_sum": "英伟达提交的SEC文件使董事会关于黄仁勋连任的决策受到外界审视，公司治理引发关注。",
+   "zh_title": "英伟达SEC文件令黄仁勋复职受审视",
+   "zh_sum": "英伟达提交的SEC文件使董事会关于黄仁勋复职的安排受到外界审视，公司治理引发关注。",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXcweVdkVTR6MzFjZlp4SXFia2VpUDdLV3VTWUhGbmR6QVhQMlQxZHFOMEs2STlHdmVLUkUxR2RIS0VVNGE4VEFfQnNpSWk1dDlRdnpjbHVTOUxIOG9lRjZ4MmV2OEVzQ1JjWkVDaFo4RF80LTNKbFNZSDZnbHUyQ2R2ZVhyTXRnbkhBRXo4aFdfZFlfUTRnN28tUFVZUmc2YzIycjRpaEZNdFZkUjIzRmsyTXNoaTJJ?oc=5"
   },
   {
@@ -770,8 +748,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋受访承认存在芯片走私问题",
-   "zh_sum": "英伟达CEO黄仁勋在采访中表示不否认存在芯片走私，并谈及对华芯片出口等五点要点，引发市场关注。",
+   "zh_title": "黄仁勋受访承认芯片走私问题存在",
+   "zh_sum": "英伟达CEO黄仁勋在采访中表示不否认存在芯片走私，并谈及对华芯片出口等五项要点，引发市场关注。",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5"
   },
   {
@@ -793,7 +771,7 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "多哈论坛探讨AI治理国际合作",
-   "zh_sum": "第24届多哈论坛举行人工智能治理分论坛，与会代表讨论协调AI治理规则、加强多边合作及应对虚假信息等挑战。",
+   "zh_sum": "第24届多哈论坛举行人工智能治理分论坛，与会代表讨论协调AI治理规则、加强多边合作，联合国教科文组织呼吁集体行动应对虚假信息与算法偏见。",
    "url": ""
   },
   {
@@ -803,19 +781,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美代理海军部长称对伊朗开战时机必要",
-   "zh_sum": "美国代理海军部长表示若特朗普推迟对伊朗开战，伊朗将拥有大量无人机和导弹，突破其防御将变得不可能。",
-   "url": ""
-  },
-  {
-   "uid": "462a75e01825110b",
-   "t": "12-06 11:25",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "美媒称美军F-16在霍尔木兹海峡疑被误击",
-   "zh_sum": "美媒援引知情人士称，4日在霍尔木兹海峡坠毁的美军F-16战机初步迹象显示系被己方误击，调查正在进行。",
+   "zh_title": "美代理海军部长称对伊开战时机必要",
+   "zh_sum": "美国代理海军部长表示，若特朗普推迟对伊朗开战，伊朗将拥有大量无人机和导弹，突破其防御将变得不可能。",
    "url": ""
   },
   {
@@ -825,8 +792,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "亿航EH216-S完成西班牙应急响应飞行验证",
-   "zh_sum": "亿航智能在西班牙利里亚完成欧盟项目ALAIRE飞行验证，EH216-S参与应急响应场景示范，推动eVTOL与欧洲低空管理体系融合。",
+   "zh_title": "亿航EH216-S完成西班牙应急飞行验证",
+   "zh_sum": "亿航智能在西班牙利里亚完成欧盟项目ALAIRE飞行验证，EH216-S参与应急响应场景示范，推动eVTOL与欧洲U-space低空管理体系融合。",
    "url": ""
   },
   {
@@ -837,7 +804,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "报告称越南成韩国半导体供应链关键枢纽",
-   "zh_sum": "韩国产业研究院报告显示，韩国超14%半导体出口流向越南，去年对越南等四国出口358.8亿美元，占其半导体出口20.7%。",
+   "zh_sum": "韩国产业研究院报告显示，韩国超14%半导体出口流向越南，去年对越南等四国出口358.8亿美元占总额20.7%，越南为最大目的地。",
    "url": ""
   },
   {
@@ -859,7 +826,7 @@
    "cat": "us_foreign",
    "important": 0,
    "zh_title": "CIA局长警告古巴或重演马杜罗命运",
-   "zh_sum": "美国中央情报局局长拉特克利夫称，5月访问古巴时曾警告古巴领导层，若不改变，可能遭遇与委内瑞拉领导人马杜罗类似的命运。",
+   "zh_sum": "美国中央情报局局长拉特克利夫称，5月访问古巴时曾警告古巴领导层，若不让步可能遭遇与委内瑞拉领导人马杜罗类似的命运。",
    "url": ""
   },
   {
@@ -881,7 +848,7 @@
    "cat": "us_foreign",
    "important": 0,
    "zh_title": "CIA局长称伊朗革命卫队有可接触将领",
-   "zh_sum": "美国中央情报局局长称，伊朗革命卫队中存在可以接触的将领。",
+   "zh_sum": "美国中央情报局局长称，伊朗革命卫队中存在可以接触的将领，暗示美方在伊朗内部有沟通渠道。",
    "url": ""
   },
   {
@@ -892,7 +859,7 @@
    "cat": "us_foreign",
    "important": 0,
    "zh_title": "CIA局长称特朗普对伊朗采取战略耐心",
-   "zh_sum": "美国中央情报局局长表示，特朗普正在对伊朗采取「战略耐心」，伊朗的选择最终会耗尽。",
+   "zh_sum": "美国中央情报局局长表示，特朗普正对伊朗采取「战略耐心」，伊朗的选择最终会耗尽。",
    "url": ""
   },
   {
@@ -913,8 +880,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "CIA局长称美掌握伊朗浓缩铀位置",
-   "zh_sum": "美国中央情报局局长称，华盛顿掌握伊朗浓缩铀的具体位置。",
+   "zh_title": "CIA称华盛顿掌握伊朗浓缩铀位置",
+   "zh_sum": "美国中央情报局局长称，华盛顿掌握伊朗浓缩铀的具体位置，显示美方对伊朗核设施情报掌握程度。",
    "url": ""
   },
   {
@@ -924,8 +891,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "也门政府批准也沙合资电信公司",
-   "zh_sum": "也门政府批准成立也门与沙特合资的电信公司，以推进电信行业现代化、提高服务质量，项目经5个月技术与可行性研究后获内阁会议通过。",
+   "zh_title": "也门政府批准与沙特合资电信公司",
+   "zh_sum": "也门政府批准成立也门与沙特合资的电信公司，以推进电信行业现代化、提高服务质量；项目经5个月技术与可行性研究后获内阁会议通过。",
    "url": ""
   },
   {
@@ -936,7 +903,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "渣打银行数字银行服务大范围中断",
-   "zh_sum": "渣打银行数字银行服务中断数小时，影响中国香港、印度、巴基斯坦、新加坡、肯尼亚和博茨瓦纳等市场客户，中断原因及恢复时间未明。",
+   "zh_sum": "渣打银行数字银行服务中断数小时，影响中国香港、印度、巴基斯坦、新加坡、肯尼亚和博茨瓦纳等地客户，中断原因及恢复时间未说明。",
    "url": ""
   },
   {
@@ -946,8 +913,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "加州强制大企业提供人工客服转接",
-   "zh_sum": "美国加州明年1月1日起实施《享有真人客服权法案》，消费者与AI聊天机器人沟通时可要求转接人工客服，企业须15分钟内响应或1个工作日内预约咨询，并须明示AI身份。首次违规最高罚5000美元，再犯每次加罚1万美元，仅适用年销售额5亿美元以上大企业。",
+   "zh_title": "加州明年起强制大企业提供人工客服转接",
+   "zh_sum": "美国加州将于明年1月1日实施《享有真人客服权法案》，消费者可要求从AI聊天机器人转接人工客服，企业须15分钟内响应或1个工作日内预约。企业须明示AI身份，首次违规最高罚5000美元，再犯每次1万美元，仅适用年销售额5亿美元以上企业。",
    "url": ""
   },
   {
@@ -957,8 +924,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股将延长至近24小时交易",
-   "zh_sum": "美国主要交易所将交易时段延长至接近24小时，亚洲投资者可更便利地配置美股，无需再迁就华尔街时间或借道替代交易场所及亚洲相关股票进行替代押注。",
+   "zh_title": "美股将延长至近24小时交易，亚洲投资者关注",
+   "zh_sum": "美国主要交易所将交易时间延长至接近24小时，亚洲投资者此前需绕开华尔街时段、依赖替代交易场所或通过亚洲相关股票间接布局，这一格局正在改变。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know"
   },
   {
@@ -968,8 +935,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "英伟达据报暂停全部服务器出货复查出口合规",
-   "zh_sum": "TechPowerUp报道，英伟达据报暂停全部服务器出货，以重新核查出口合规情况，涉及出口管制合规审查，可能影响AI服务器供应链与相关算力交付节奏。",
+   "zh_title": "英伟达据报暂停全部服务器出货以复查出口合规",
+   "zh_sum": "据TechPowerUp报道，英伟达暂停全部服务器出货，以重新核查出口合规情况，涉及出口管制相关审查。",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3lrYllIaGhfX1NYUVFBQzFNSU5DVVJhUkhVamtRMDdMZWlxSGhMQVhfeGU4VXJ0LTFROEc4ZFZJb3dDWFdCeTRQRFJpRFhOUkJ3cE9IbGh1NWtjZGlTcGRXZGh0czM2VHFYQVdLaXNrZGFURWh4MWh1WVlNV1NnUndCWFd2THBJM3NjRF85b1JkUWhoX2ZERm9scmhTNVp4S3NGNUV4UWxhY29QN0Yzd9IBtgFBVV95cUxQODZnNnEyTjZwc1ZqZXY5Wlpjd2NHeE8xOWVRZVpmQ1kyYnpOUjdOOTlxTnhMQU5UaDZzQmZMSVlocVR2eVV1dUtOdWQzVWt2Y1poRDBJbmRQQ0dJekQydzlDZkc4eldqcWg2Q0UtUl9XTGNrWTBza1B2UjFhcGtHMDgydXhmUlZkbnBwN2RrZ2s2eHp2NGloQkhmODIxLUFsT2NuNldQTUFQdFI2S0pZZEc5THM4UQ?oc=5"
   },
   {
@@ -980,7 +947,7 @@
    "cat": "us_foreign",
    "important": 0,
    "zh_title": "美防长施压推动五角大楼大幅增加开支",
-   "zh_sum": "美国国防部长呼吁大幅提高五角大楼预算开支，相关主张涉及美国军费与对外军事政策走向。",
+   "zh_sum": "美国国防部长呼吁大幅提高五角大楼预算开支，相关主张涉及国防采购与军事投入方向。",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5"
   },
   {
@@ -991,7 +958,7 @@
    "cat": "ai_stock",
    "important": 0,
    "zh_title": "律师受命调查英伟达内部事件",
-   "zh_sum": "据WSJ报道，一名律师承担调查英伟达内部情况的棘手任务，事件涉及英伟达公司治理与合规。",
+   "zh_sum": "据WSJ报道，一名律师承担调查英伟达内部情况的棘手任务，涉及该公司相关事件的责任厘清。",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5"
   },
   {
@@ -1002,7 +969,7 @@
    "cat": "us_foreign",
    "important": 1,
    "zh_title": "CIA局长称伊朗年底将失去全部石油收入",
-   "zh_sum": "CIA局长拉特克利夫称，伊朗将在年底前47年来首次失去全部石油收入，美国经济施压将加大，迫使伊朗领导层接受美方要求。",
+   "zh_sum": "美国中央情报局局长拉特克利夫称，伊朗将在年底前首次出现47年来无石油收入的情况，经济压力将加大，迫使其领导层接受美方要求。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
   },
   {
@@ -1012,20 +979,9 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "专家促美国会令AI代理运营者担责",
-   "zh_sum": "专家敦促美国国会要求AI代理运营者对相关行为承担责任，涉及AI治理与责任归属。",
+   "zh_title": "专家促美国会追究AI代理运营者责任",
+   "zh_sum": "专家在美国国会呼吁，AI代理（AI Agent）的运营方应承担相应法律责任，涉及AI监管与治理框架的讨论。",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDd0aTRROHBmdlZZMEdNa0pLYnlYeENNZEtwYnVhejFObkVYSzlFeXpqZjFpMERjTHJNUUl4M0NzQmNFUGFKSzFhMjZEUkREWnJXRG1BR1FvVEF6aVgwWF9hLWFncUlaYmo4cjR2cWdFc2EtTE54SWpJRmFvOENUa3VBYXRhVWZTM1FlaGk3X2theHVwd0ZpdTV0M18?oc=5"
-  },
-  {
-   "uid": "81715926f046b065",
-   "t": "12-06 06:30",
-   "src": "路透",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 1,
-   "zh_title": "美上将称中国武器试验揭示太空战",
-   "zh_sum": "路透报道，美国海军上将称中国一次「明目张胆」的武器试验揭开太空战面纱，涉及中美太空军事博弈。",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5"
   },
   {
    "uid": "cfa1fc0f734bf41a",
@@ -1035,8 +991,19 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "Mistral发布物理基础模型Crashtral",
-   "zh_sum": "法国AI公司Mistral推出名为Crash Dynamics（Crashtral）的物理基础模型，面向物理仿真与动力学建模场景，属于AI前沿模型发布。",
+   "zh_sum": "Mistral发布名为Crashtral的物理基础模型（Crash Dynamics），属AI前沿研究与应用进展。",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5"
+  },
+  {
+   "uid": "e040530a1014bb7e",
+   "t": "12-06 04:05",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "联合国：统计有赖土著人民的数据主权",
+   "zh_sum": "联合国发布文章，讨论人工智能时代的数据主权问题，强调统计工作有赖于土著人民的数据权益。",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14SHVXbFJGSjhXNG1FSkdNTE9TWHBNR1RKbnBNWWxTeUdNcnl2Tm9laWdwZWFocy1IdFQxTXlSSWRucFgtMFJ2eg?oc=5"
   },
   {
    "uid": "3a10d13b87ca288e",
@@ -1045,8 +1012,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "美众议院共和党拟传唤黄仁勋",
-   "zh_sum": "美国众议院共和党人考虑就英伟达相关事宜向CEO黄仁勋发出传票，涉及芯片出口与政策审查，事态或影响英伟达在华业务预期。",
+   "zh_title": "美众院共和党考虑传唤黄仁勋",
+   "zh_sum": "美国众议院共和党人考虑就英伟达相关事宜向CEO黄仁勋发出传票，事件涉及芯片对华销售等争议。",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3pZd2VEY016a3NySzVPaWgzeTc4SWJNTXJLLV93SFlZT0I0a0g2dEQ2SkpKUmhqQ1NpUkplNXN2YVFOYVNUZk9QTVhRWjI2TWVTVXFYeVhEdlZOdnBsbWxqZHJSYldVOVZCMG1SdmlmRnhBQnpaOFowRHU5R1drNzJxUWlsT1lXV2c2dG9CZWEwcTJfRWE1Nm8tS29GRjRHMWc4enpQY1NUQdIBrwFBVV95cUxQdWxUWkMzS3RpQ0UzTXRZdEtONHprbng0TnBTRVJLY3pTN09lSWxBc2JYYVQ1Y19xYzhFbndEdDZCM1hkU3Q4bDRQR0NRLTZEMU1IcTE2Rzd2dWwzT3owTDdyQ3ZnbmpFUzRfUDFSZ05IWjRhV1lWTjloV1RoV2JkU2dzakxhT19UVUtJRWtteTBnMlVyYURvMnJEbXJ6UVYxc3dyM05sV1VCd0s2cHhF?oc=5"
   },
   {
@@ -1056,8 +1023,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 0,
-   "zh_title": "英伟达风波令特朗普圈层受审视",
-   "zh_sum": "洛杉矶时报报道，英伟达相关风波使特朗普核心圈层受到两党共同审视，事件持续发酵，牵动AI芯片政策与政治博弈。",
+   "zh_title": "英伟达风波令特朗普核心圈受审视",
+   "zh_sum": "洛杉矶时报报道，英伟达相关丑闻使特朗普核心圈层受到两党共同审视，事件持续发酵。",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRFlQWGFSdi11dDVtNEg0cW9lZkExNXhDTkpRODN1b25LS1NMMEVzVnZOVG1JbTd4TVBieFNjaGprLTE4anFnMEZrNXRWc1dzdTVrWnBCZS1zY2ZwNTJzTmwxMU14alozVndKcGFDZk9aaHhZbTZhTXZRRm9HX3dSTGhmdW5vNWR1OFgxRGt4ald1dWFYR0xnSHBEZTBsUmw1ZFhPZ1RudzdYVjl6UHVrVFY0M2ZISExQ?oc=5"
   },
   {
@@ -1065,10 +1032,10 @@
    "t": "12-06 11:03",
    "src": "华尔街见闻",
    "zone": "international",
-   "cat": "industry",
+   "cat": "listed",
    "important": 0,
-   "zh_title": "特斯拉上调Model Y L起售价",
-   "zh_sum": "当地时间12月5日，特斯拉美国官网显示，Model Y L首发版起售价上调2000美元至63990美元，Cybertruck不可退还下单费由250美元提高至1000美元。",
+   "zh_title": "特斯拉美国Model Y L涨价2000美元",
+   "zh_sum": "当地时间12月5日，特斯拉美国官网显示，Model Y L首发版起售价上涨2000美元至63990美元，Cybertruck不可退还下单费从250美元提高至1000美元。",
    "url": "https://wallstreetcn.com/livenews/3211055"
   },
   {
@@ -1078,8 +1045,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 1,
-   "zh_title": "比特币暴跌至5万美元 加密体系遭质疑",
-   "zh_sum": "12月3日晚比特币盘中一度重挫约14%至50926美元，创两年多新低，杠杆多头集中爆仓。市场恐慌源于对量子计算与AI辅助密码分析突破的担忧，部分投资者将源头归于Anthropic新公布的四篇论文。",
+   "zh_title": "比特币暴跌至5万美元 归因AI论文",
+   "zh_sum": "12月3日晚比特币盘中一度重挫约14%，跌至50926美元，创两年多新低，大量杠杆多头爆仓。市场担忧量子计算与AI辅助密码分析突破动摇加密体系根基，恐慌源头被归于Anthropic新公布的四篇论文。",
    "url": "https://finance.eastmoney.com/news/11383,202612063948499220.html"
   },
   {
@@ -1089,8 +1056,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "Quantinuum获英国政府合同建量子开发平台",
-   "zh_sum": "12月5日美国量子计算公司Quantinuum宣布获英国政府合同，将在英建设量子计算开发平台，含采用离子阱架构的试验台及全球精度最高的量子计算机Helios，并与Nu Quantum、Riverlane合作交付，计划扩大在英研发规模。",
+   "zh_title": "Quantinuum获英国政府量子计算合同",
+   "zh_sum": "12月5日，美国量子计算公司Quantinuum宣布获英国政府合同，将在英国建设量子计算开发平台，包含采用离子阱架构的试验台及全球精度最高的量子计算机Helios，并联合Nu Quantum与Riverlane整合量子硬件与纠错专长，计划扩大英国研发规模。",
    "url": "https://wallstreetcn.com/livenews/3211053"
   },
   {
@@ -1101,7 +1068,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "报告称巴西稀土产业瓶颈在加工环节",
-   "zh_sum": "巴西情报局4日发布报告指出，对外技术依赖、关键矿产竞争和人工智能领域国际竞争加剧是巴西主要战略挑战。报告认为巴西稀土储量丰富，但能否建立自主分离、精炼和零部件制造能力，将影响其产业附加值与技术自主性。",
+   "zh_sum": "巴西情报局12月4日发布报告指出，对外技术依赖、关键矿产竞争和人工智能领域国际竞争加剧是巴西主要战略挑战。报告认为巴西稀土储量丰富，但能否建立自主分离、精炼和零部件制造能力，将影响其提升产业附加值和技术自主性。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948491392.html"
   },
   {
@@ -1112,8 +1079,19 @@
    "cat": "gold",
    "important": 0,
    "zh_title": "2026年11月25日黄金价格",
-   "zh_sum": "黄金市场公布2026年11月25日黄金价格数据。",
+   "zh_sum": "2026年11月25日黄金价格行情。",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lZUdONUVrbkVWaV94bmNMRGdXRlQwMW1DdFV2aDUycUVYY1dHeVY4R2JxTEJKaS1jem02N29kZVRlN0Q1M2RaSnlSQQ?oc=5"
+  },
+  {
+   "uid": "5f181f1fa55089b9",
+   "t": "12-05 23:52",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Anthropic 2026年IPO五大投资者疑问",
+   "zh_sum": "TradingKey梳理投资者关于Anthropic 2026年IPO需要回答的五个问题。",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGlOdzRlMHplLTZ6NHZ3TVlNRlIxaTg2bU11b0lPTjRwN3NBMUtVUy1WTnBSal9tNXFCcWdxQWdmSlV2eDF5ZWxNd09mOXRIRjdSUXpSWllnUFNYdXB1MnY3aFFHXzhOUXplaUM0UjdRTGlLcEFyLUtpYXdPMnh3WkNlUURTbFIzRVBqZFY5eFhLeXVOaHF0TGhFMDUxbDNyMXE4QVN0VVZXbTA0cWgwUw?oc=5"
   },
   {
    "uid": "de3a6c48118232cd",
@@ -1122,20 +1100,9 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "Multiverse Computing发布边缘硬件紧凑机器人AI模型",
-   "zh_sum": "Multiverse Computing发布面向边缘硬件的紧凑型机器人AI模型，可在算力受限设备上运行。",
+   "zh_title": "Multiverse发布边缘硬件紧凑机器人AI模型",
+   "zh_sum": "Multiverse Computing发布面向边缘硬件的紧凑型机器人AI模型。",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnBOdzVJTDZXLUZZTDgxb2hWSS10OXVSRldWQ1ZNUTlwenBEeGlucU1ReUg2bHJXVV82V1AxOHhXRjB3eXkxMnYwRVJ1U0w1MTJzZXVxZFBudl9uRVdYTzRqUmhIZzd3dXdLaXpSU1pfSmlwX0tQRkFJNWttZE9COEcxdjhRZklRUW5NWDh1aHpfVjBEal91bmQyVkJ4V2Rn?oc=5"
-  },
-  {
-   "uid": "c6655a1fe3fb7d75",
-   "t": "12-06 09:39",
-   "src": "人民财讯",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 1,
-   "zh_title": "华泰证券预计美联储12月加息25bp",
-   "zh_sum": "华泰证券研报预计，美联储12月议息会议将加息25bp至4.00%—4.25%，因经济基本面不弱、核心通胀粘性超预期、委员普遍偏鹰。预计点阵图显示2027年至少加息1次，基准情形下2027年1月下旬再加息1次，后续路径取决于AI融资和流动性风险。",
-   "url": "https://forex.eastmoney.com/news/11233,202612063948490230.html"
   },
   {
    "uid": "f9d55e4d4f6f2634",
@@ -1145,7 +1112,7 @@
    "cat": "us_foreign",
    "important": 1,
    "zh_title": "伊朗俘获美军无人艇 美伊局势紧张",
-   "zh_sum": "12月5日伊朗称俘获一艘参与搜救坠毁美军F-16飞行员的美军无人艇，美方未证实战机坠毁原因。伊朗外长称伊美局势仍危险，「非战非和」不可接受。此前特朗普称正认真考虑对伊朗恢复大规模打击。",
+   "zh_sum": "12月5日，伊朗称俘获一艘参与搜救坠毁美军F-16战机飞行员的美军无人艇，美方尚未证实战机坠毁原因。伊朗外长称伊美局势仍危险，「非战非和」不可接受。此前一日特朗普称正认真考虑对伊朗恢复大规模打击。",
    "url": "https://finance.eastmoney.com/news/1351,202612063948488022.html"
   },
   {
@@ -1156,7 +1123,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "英国投1.4亿英镑扶持量子科技企业",
-   "zh_sum": "英国政府宣布新一轮量子科技产业扶持计划，投入1.4亿英镑专项资金扶持本土11家前沿量子企业，由英国研究与创新署牵头，覆盖伦敦、剑桥、爱丁堡等科创重镇，助推再工业化。",
+   "zh_sum": "英国政府宣布新一轮量子科技产业扶持计划，投入1.4亿英镑专项资金扶持本土11家前沿量子企业，加速科研成果产业化，助力新一轮再工业化。该资助归属今年启动的量子产业化重点项目，由英国研究与创新署牵头，覆盖伦敦、剑桥、爱丁堡等科创重镇。",
    "url": "https://finance.eastmoney.com/news/1355,202612063948479648.html"
   },
   {
@@ -1167,7 +1134,7 @@
    "cat": "us_foreign",
    "important": 1,
    "zh_title": "伊朗拒非战非和 特朗普考虑恢复打击",
-   "zh_sum": "伊朗称俘获一艘参与搜救坠毁美军F-16飞行员的美军无人艇，美方未证实战机坠毁原因；伊朗外长称「非战非和」局面不可接受，特朗普此前表示正认真考虑对伊朗恢复大规模打击，美民众不愿战事扩大。",
+   "zh_sum": "伊朗称俘获一艘参与搜救坠毁美军F-16飞行员的美军无人艇，美方未证实战机坠毁原因。伊朗外长称伊美「非战非和」局面不可接受，局势仍危险；特朗普此前表示正认真考虑对伊朗恢复大规模打击，美民众不愿战事扩大。",
    "url": "https://finance.eastmoney.com/news/1959,202612063948479098.html"
   }
  ]
