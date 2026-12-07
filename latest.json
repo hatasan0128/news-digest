@@ -1,12 +1,12 @@
 {
  "day": "2026-12-08",
- "generated_at": "2026-12-08 00:36",
+ "generated_at": "2026-12-08 00:39",
  "cumulative": true,
- "window_hours": 3.1,
- "count": 149,
+ "window_hours": 2.5,
+ "count": 155,
  "by_zone": {
   "domestic": 39,
-  "international": 110
+  "international": 116
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -1648,6 +1648,72 @@
    "zh_title": "Hugging Face发布Harness Adapters",
    "zh_sum": "Hugging Face推出Harness Adapters，为模型评测与适配提供统一接口，方便开发者复用评测框架，属AI开源工具链进展。",
    "url": "https://huggingface.co/blog/harness-adapters-for-all"
+  },
+  {
+   "uid": "7d370ed42ce4bec2",
+   "t": "12-07 23:19",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达股价跌破140美元，是否买入时机引讨论",
+   "zh_sum": "英伟达股价跌破140美元关口，市场关注当前是否为买入时机，反映AI芯片龙头股价波动与估值分歧。",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0JlNFlfRVJWUWlmUVRLZU5QT0NURHoyV09ZUmRGVXJjcE01Wk1CejhuYW9uU01wdHY2ZC1SOUYxT0c5a2JWNEVCRFlVUXdXQUJhZnNfWTlkUFFYdFlOdHlXWXJhY1F1VlRpdDktYkJUbWFNcFh4aWZFTFNOd2ZxNUhCR3lDNlI0R2w3OXVEa0RVU1o1MkdKNg?oc=5"
+  },
+  {
+   "uid": "ac855a39521ffe7b",
+   "t": "12-08 00:35",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "机构：CPI比美联储决议更影响市场",
+   "zh_sum": "Rabobank策略师Jane Foley表示，投资者应更关注本周CPI数据而非美联储利率决议，因主席Kevin Warsh预计不会给出太多前瞻指引。",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/what-matters-more-for-markets-cpi-or-fed-decision-video"
+  },
+  {
+   "uid": "d887b69a14cb8565",
+   "t": "12-08 00:39",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "荷兰承诺向乌克兰追加3.8亿美元军援",
+   "zh_sum": "荷兰承诺向乌克兰追加3.8亿美元军事支持，继续加码对乌援助。",
+   "url": ""
+  },
+  {
+   "uid": "1d40c6b65c925a93",
+   "t": "12-07 22:36",
+   "src": "路透",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "特斯拉与SpaceX暂停合并谈判，马斯克AI计划受挫",
+   "zh_sum": "路透报道，特斯拉与SpaceX暂停合并谈判，马斯克的相关AI计划因此受挫，市场关注其对AI布局与资本运作的影响。",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5"
+  },
+  {
+   "uid": "587b5d24b937384c",
+   "t": "12-08 00:34",
+   "src": "财联社",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "摩根士丹利看好美股年底反弹",
+   "zh_sum": "摩根士丹利策略师Michael Wilson团队认为，周三FOMC会议仍是2026年最后一个待消除的不确定因素，有望提振近期美股反弹并推动年底强势收官。",
+   "url": "https://forex.eastmoney.com/news/11228,202612083949312560.html"
+  },
+  {
+   "uid": "66c60edbb571003b",
+   "t": "12-07 08:00",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Cohere发布开源语音识别模型Transcribe 2",
+   "zh_sum": "Cohere推出开源ASR模型Transcribe 2，并公布基准测试结果与运行方法，属AI语音识别领域开源进展。",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LM3AxVld5aVJNRW9mNHJaTGdQUXltZjNPb2xOd256Z3BwX0FlWXFwdmRfZUpLbjEzNHN4TldSc1MtNXpmcm5MWktpbXN0TU1SQ0tMcVRPMElfTW9vdFRjYXpGVW1mS3lEbVB5dnhwTTh1UUVhLXV5YzNmaWtyUQ?oc=5"
   }
  ]
 }
