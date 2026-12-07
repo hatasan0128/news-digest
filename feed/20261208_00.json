@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08 00:39",
+ "generated_at": "2026-12-08 00:51",
  "slot": "2026-12-08 00:00",
  "window_hours": 2.5,
- "count": 155,
+ "count": 167,
  "items": [
   {
    "uid": "71a9c163a0f5b6a9",
@@ -1708,6 +1708,138 @@
    "zh_title": "Cohere发布开源语音识别模型Transcribe 2",
    "zh_sum": "Cohere推出开源ASR模型Transcribe 2，并公布基准测试结果与运行方法，属AI语音识别领域开源进展。",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LM3AxVld5aVJNRW9mNHJaTGdQUXltZjNPb2xOd256Z3BwX0FlWXFwdmRfZUpLbjEzNHN4TldSc1MtNXpmcm5MWktpbXN0TU1SQ0tMcVRPMElfTW9vdFRjYXpGVW1mS3lEbVB5dnhwTTh1UUVhLXV5YzNmaWtyUQ?oc=5"
+  },
+  {
+   "uid": "4f243bf6463a0e9e",
+   "t": "12-07 19:06",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "上海聚力AI创新生态攻坚大模型",
+   "zh_sum": "中新社报道，上海正推动大模型技术攻坚，并聚合AI创新生态资源，以提升本地人工智能产业能力。",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95QTdyWmRPalBSanI2LUo3YTE0THJLcUh3WkJFalZJbEg0YlVBcjFsZEtLaVdNQW5NUVJoLWhxcWRNUlU1X2N5bURpWkVjTlJEaFpscy1lQnBHWU9CNEN1Skc4cUNPUnNueXpCMg?oc=5"
+  },
+  {
+   "uid": "b57e67bf288d6062",
+   "t": "12-08 00:41",
+   "src": "每日经济新闻",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "MiniMax发布M4 闫俊杰复盘M3失利",
+   "zh_sum": "MiniMax发布原生多模态旗舰模型M4，港股盘中一度涨超40%、收涨17.19%；CEO闫俊杰复盘M3失利，自评M4为50分，并称Harness竞争将至。",
+   "url": "https://finance.eastmoney.com/news/11223,202612083949315296.html"
+  },
+  {
+   "uid": "ccb6f53d6273d365",
+   "t": "12-07 16:05",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "人工智能打开中国中亚合作新空间",
+   "zh_sum": "中国一带一路网报道，人工智能正为中国与中亚国家合作开辟新空间，涉及相关应用与协作方向。",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sczk5bmltWGhlaWZDWVhNNEZnaE5pQkdpV0drc2VjR0tBcy1nMnVOc1NJNXRmb2EzLWF1Y25LM2ZDcDJiaVlOU1Y4b2EydWFNS3dPMnR6MA?oc=5"
+  },
+  {
+   "uid": "c1aaa616537c8534",
+   "t": "12-08 00:22",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达被曝与北京达成秘密协议",
+   "zh_sum": "CBS报道称英伟达与北京存在一份未向美方披露的秘密协议，直至上周才曝光，涉及对华芯片业务合规问题。",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5"
+  },
+  {
+   "uid": "d8a05a7fcbdff9b6",
+   "t": "12-08 00:49",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "出口管制暴露美机器人对华依赖",
+   "zh_sum": "报道指出美国出口管制政策反衬出本国机器人产业在硬件上对中国的依赖，供应链短板显现。",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVpsSEt4VjdlZUtkcWlUMWE1dHVob1FFaGpuQzhWMk5VZWN0WXpvUjNJWjFvcWptRXNoX0dyQTBrc2xDaW5ubFlTZURzTVo1T0VpaFFjdzZtYjlvRmgwdFVwdjFfVENpZ3N0R0pvdHBkYmFEM29JTzdsT1UyTFIxaXFlN2w4WG1FWWNCMFdNSnZsbEx3ckQ5RnRFVkZhVHlZV3dWSkV3?oc=5"
+  },
+  {
+   "uid": "5e629983cf5d084f",
+   "t": "12-08 00:28",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "Bharat Forge牵头中标印度五代机",
+   "zh_sum": "由Bharat Forge牵头的联合体赢得印度国产第五代隐身战斗机原型开发合同。",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/bharat-forge-led-group-wins-bid-to-make-india-fighter-jet-models"
+  },
+  {
+   "uid": "49fbb9e596842d7d",
+   "t": "12-08 00:48",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "英伟达微软OpenAI组建智能体联盟",
+   "zh_sum": "英伟达、微软、OpenAI与Notion联合成立联盟，推动AI智能体跨平台共享数据、记忆与任务上下文，并邀请更多企业加入，以建立开放通用标准。",
+   "url": ""
+  },
+  {
+   "uid": "c2a708ba3a40be6f",
+   "t": "12-08 00:45",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "空客11月获23架订单交付88架",
+   "zh_sum": "空客11月获得23架飞机订单，当月交付88架飞机。",
+   "url": ""
+  },
+  {
+   "uid": "9e6f4e0a8f45c5d8",
+   "t": "12-08 00:46",
+   "src": "TechCrunch",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "Kindle推作者注释功能",
+   "zh_sum": "亚马逊Kindle上线「Author Notes」功能，为电子书加入类似导演评论的作者解读，科琳·胡佛等作家参与。",
+   "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/"
+  },
+  {
+   "uid": "80cbc591fa50ef0a",
+   "t": "12-08 00:44",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "空客11月交付88架飞机",
+   "zh_sum": "空客11月交付88架飞机、获23架订单，1-11月累计交付709架，全年目标870架，年底交付压力较大。",
+   "url": "https://wallstreetcn.com/livenews/3211649"
+  },
+  {
+   "uid": "d3655cdd6dc8d1ee",
+   "t": "12-08 00:44",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "欧央行审查银行AI网安计划",
+   "zh_sum": "欧洲央行监管委员会主席布赫表示，正审查各银行应对先进AI模型网络安全风险的计划，并将与业界分享发现与良好实践。",
+   "url": "https://wallstreetcn.com/livenews/3211648"
+  },
+  {
+   "uid": "498a46e336e50625",
+   "t": "12-07 10:51",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI代理暴露内部风险管控缺口",
+   "zh_sum": "Technology Decisions报道称，AI代理的部署暴露出企业在内部人员风险管控上的缺口，需补强相关治理机制。",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdGNkZHl1dTlxWFdXZWlvQUJWWi1xNTl6Qjc5NEwybVFMZ2IzdXdXQll5R1VDZWowaHpXMGRpVVdBN2hnY0lXMEhVeGg3SUxhalIxeHFXT3FNbXRoVk5HVHFZSVhzWVZJSGZuRER0M01jMTdvcTI5dHE5dkVJak5TV1NqdnowS3dSMF9QRXFBOUJNanctTnFFczktZmFpeUtneUtJYXBnbGhWZ0p3bF9WVTdINk00LWVhZ1lqU1lMbHlMRWFfUHc?oc=5"
   }
  ]
 }
