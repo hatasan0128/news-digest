@@ -1,12 +1,12 @@
 {
  "day": "2026-12-10",
- "generated_at": "2026-12-10 01:12",
+ "generated_at": "2026-12-10 01:16",
  "cumulative": true,
- "window_hours": 10.7,
- "count": 280,
+ "window_hours": 2.5,
+ "count": 285,
  "by_zone": {
-  "domestic": 83,
-  "international": 197
+  "domestic": 84,
+  "international": 201
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -3089,6 +3089,61 @@
    "zh_title": "Hugging Face推出智能体记忆评测recall-eval",
    "zh_sum": "Hugging Face发布recall-eval，用于评测AI智能体的记忆能否找到答案。",
    "url": "https://huggingface.co/blog/recall-eval"
+  },
+  {
+   "uid": "45917eaca4f67976",
+   "t": "12-09 17:22",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "陆家嘴法治论坛聚焦AI跨境法律服务",
+   "zh_sum": "第十四届陆家嘴法治论坛举办，与会者探讨人工智能时代跨境法律服务的真正竞争力所在。",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJMTViclFkZ3ByUC1sYjZZWVNZcjU4cjJCcGxVcUctRjRRZEpxTGdlY0pCYkVmaW1TOWNWQ2RJMGdwbUlfU2ktcWR5eGRUX2I4Zkhyd1F3MElYNnU2?oc=5"
+  },
+  {
+   "uid": "1fe5f439c773187b",
+   "t": "12-09 23:40",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "分析称美联储政策或引爆金价上涨",
+   "zh_sum": "福布斯报道，分析师认为即便美联储加息，也可能触发黄金价格上涨，市场关注美联储政策路径对金价的传导影响。",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGFWSEFwd3hRdHZtaEFhVjVHQWVnTkkyZnB0U2kyMm5FZHQ4Yk1kenVxai1SVmxOQXlObDJOME5lMHVTYmszeldJZC1mMnJ2LTI5a0dmY0gzRkxhYW5XdnVMcG9JMk9oMkVjRHJvcUpJNXM0Yml1ekE1YWdtTUp0UWlxZEtJTlNBZG0yTUJHN05MaTI4MUNrMTd4SXdIbnJRTnlpOUtDTnN3QQ?oc=5"
+  },
+  {
+   "uid": "e1e9ceeff7a97153",
+   "t": "12-10 01:15",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "预测平台Polymarket十亿美元融资遇阻",
+   "zh_sum": "据英国金融时报报道，预测市场平台Polymarket的10亿美元融资计划遇到阻碍，具体原因未披露。",
+   "url": ""
+  },
+  {
+   "uid": "40fb6cea2d0c7e56",
+   "t": "12-10 01:14",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "美计划2027年试验天基导弹拦截器",
+   "zh_sum": "美国空军参谋长表示，作为「金穹」计划一部分，美国计划于2027年进行天基导弹拦截器试验，前提是获得资金支持。",
+   "url": ""
+  },
+  {
+   "uid": "d8482985eef4d5c7",
+   "t": "12-10 01:16",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "法国启动2500公里陆基弹道导弹项目",
+   "zh_sum": "法国国防部宣布启动常规纵深打击弹道导弹项目筹备，委托阿丽亚娜集团开展射程2500公里陆基导弹风险评估，计划2028年进入研制、2035年前交付部队。",
+   "url": "https://wallstreetcn.com/livenews/3212922"
   }
  ]
 }
