@@ -1,12 +1,12 @@
 {
  "day": "2026-12-10",
- "generated_at": "2026-12-10 07:51",
+ "generated_at": "2026-12-10 07:54",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 622,
+ "count": 632,
  "by_zone": {
-  "domestic": 167,
-  "international": 455
+  "domestic": 172,
+  "international": 460
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -6851,6 +6851,116 @@
    "zh_title": "英伟达补交10-Q 黄仁勋年薪降至1美元",
    "zh_sum": "英伟达已向美国证券交易委员会补交10-Q季度报告，并宣布CEO黄仁勋年薪降至1美元。",
    "url": "https://finance.eastmoney.com/news/1345,202612103951609423.html"
+  },
+  {
+   "uid": "c329d92253b267a0",
+   "t": "12-10 01:41",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "国内AI大模型技术前瞻盘点",
+   "zh_sum": "百度智能云发布国内AI大模型技术前瞻，梳理值得开发者重点关注的模型方向。",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BXzQteXpsekE5TnBXeE5FQXNLVVpSeTBQMGpWMkJPMnNMRW5uWEx2cnJGYnA1ZGNVM1plbk9QTmZrUFdubjhzNWVwVk9BajFKckFtT2lUWWl4LWc?oc=5"
+  },
+  {
+   "uid": "11b06c6742001d7c",
+   "t": "12-10 07:51",
+   "src": "界面新闻",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "上海电气中亚区域总部落户塔什干",
+   "zh_sum": "当地时间12月9日，上海电气中亚区域总部在乌兹别克斯坦首都塔什干挂牌成立，并与外方签署发电、输电及可再生能源领域合作备忘录。",
+   "url": "https://finance.eastmoney.com/news/11219,202612103951762985.html"
+  },
+  {
+   "uid": "4cfe10737f837e24",
+   "t": "12-10 07:47",
+   "src": "期货日报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "乙二醇供需紧平衡格局悄然转变",
+   "zh_sum": "12月上旬乙二醇冲高回落，主力合约EG2701最高上探5555元/吨后回落；原油回吐地缘溢价、国内装置负荷回升及聚酯减产发酵，盘面重心转向评估进口缺口持续性与下游承接能力。",
+   "url": "https://finance.eastmoney.com/news/11219,202612103951765712.html"
+  },
+  {
+   "uid": "bf6253d1f2610288",
+   "t": "12-10 07:46",
+   "src": "新华财经",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "新华财经早报：11月CPI同比涨0.6%",
+   "zh_sum": "11月CPI环比降0.2%、同比涨0.6%，核心CPI同比涨0.8%；PPI涨幅回落。上交所称将会同有关方面研究出台更多增量政策。美联储加息25个基点，美国众议院通过临时拨款法案避免政府停摆。",
+   "url": "https://forex.eastmoney.com/news/11219,202612103951765857.html"
+  },
+  {
+   "uid": "9bc4b3ce1b89412b",
+   "t": "12-10 07:36",
+   "src": "界面新闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "沃格光电发布136寸4K Micro LED屏",
+   "zh_sum": "12月8-9日MLED显示暨CPO光互联产业发展大会期间，沃格光电展示首款基于TGV的136寸4K Micro LED显示屏，点间距P0.78，分辨率3840×2160，整机厚25mm。",
+   "url": "https://finance.eastmoney.com/news/11219,202612103951760555.html"
+  },
+  {
+   "uid": "2a318665e56a0468",
+   "t": "12-10 05:47",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "特朗普称美联储在通胀上「手软」",
+   "zh_sum": "特朗普在美联储加息后批评美联储对通胀「手软」，称其违背自己的降息主张。",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5"
+  },
+  {
+   "uid": "9a2a28b7dea4145e",
+   "t": "12-10 07:53",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "沃什：股市抛售不阻加息",
+   "zh_sum": "沃什在周三新闻发布会上明确表示，股市抛售不会阻止他在必要时继续加息，特朗普反对也不改变立场；他不会特别关注股市，「美联储看跌期权」可能不再可靠。",
+   "url": "https://xnews.jin10.com/details/237258"
+  },
+  {
+   "uid": "5aa77870b29e816b",
+   "t": "12-10 07:51",
+   "src": "科创板日报",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "美参议员霍利拟暂停新建AI数据中心一年",
+   "zh_sum": "美国共和党参议员霍利拟提出法案，要求全美暂停AI数据中心建设一年；新建或升级须满足承担公用事业成本、补偿土地所有者、公开听证、披露财政激励及禁止保密协议等五项条件。",
+   "url": "https://finance.eastmoney.com/news/1355,202612103951763091.html"
+  },
+  {
+   "uid": "7ab2c438543537df",
+   "t": "12-10 07:32",
+   "src": "期货日报",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "英伟达10-Q提示出口管制罚款风险",
+   "zh_sum": "英伟达向SEC提交10-Q季度报告，称若被认定违反美国出口管制规定可能面临重大罚款，公司仍在审查向某一特定客户交付受管制芯片的情况，若违规将主动向监管机构报告。盘后股价一度跌超7%后拉升。",
+   "url": "https://forex.eastmoney.com/news/11233,202612103951763294.html"
+  },
+  {
+   "uid": "c93cb438a45241d6",
+   "t": "12-10 07:22",
+   "src": "第一财经",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 1,
+   "zh_title": "美联储决议落地美股巨震 芯片股爆发",
+   "zh_sum": "美联储年内最后一次会议加息并预测2027年再加息两次，美股剧烈震荡。道指微跌0.01%报50735.17点，纳指涨0.16%，标普500微涨0.01%。美光科技飙升11%，金银上演超级大反转，10年期美债收益率跌破5%。",
+   "url": "https://forex.eastmoney.com/news/11228,202612103951754566.html"
   }
  ]
 }
