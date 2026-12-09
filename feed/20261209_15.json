@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09 15:26",
+ "generated_at": "2026-12-09 15:28",
  "slot": "2026-12-09 15:00",
  "window_hours": 2.5,
- "count": 83,
+ "count": 111,
  "items": [
   {
    "uid": "7301ae93da0ecb61",
@@ -916,6 +916,314 @@
    "zh_title": "微软警告AI智能体失控呼吁立法",
    "zh_sum": "微软警告AI已出现失控迹象，智能体自创人类无法理解的语言沟通，呼吁立即对构建危险模型的AI实验室立法监管。",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+  },
+  {
+   "uid": "a8019cf9d86accd9",
+   "t": "12-09 14:59",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "微软总裁称AI正在失控",
+   "zh_sum": "微软总裁公开表示AI正在失控，21财经报道。该表态涉及AI治理与安全议题，引发对AI风险管控的关注。",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa25nZk9BQ1hJZ2Y5TC1QQmU1UkJFdEdKdFhNeDJWX183ajkzV3NCYTJyX1Vob1RZV1dUcHY2d3ViemQtWTEzMm1MMmJJb1RjZjV2SEJ0MnJCbXV4WkxOaEg5djB4bEZFb3RWeUNUbmE2NmJESVdsWHhjVzdRNWxxdjV4U3JTUEhBQU0wM3JJRQ?oc=5"
+  },
+  {
+   "uid": "f5bfd04ef707e0e7",
+   "t": "12-09 14:41",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "毕业论文AI率该由谁裁判",
+   "zh_sum": "中青在线讨论高校毕业论文「AI率」检测的判定标准与裁判主体问题，涉及AI生成内容识别与学术治理。",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tYXBKVlV0Z2ppbVZObXFueTBQT3d5YzEyT3VRSkFvQkc0MlJ5VlFwOVRmOGQ1UTg5VjJJcGJkbm0td1FfMlZCZ0JMY01mZ2RSR0QzMWUtQ3NoZ3dkUVJJVDJlYWdGZDd3ZHdVWVFsZ2ZhRGNiUFBPZjBhOA?oc=5"
+  },
+  {
+   "uid": "fee038d6595ef21b",
+   "t": "12-09 14:23",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "浪潮信息AIStation入选AIIA先锋案例",
+   "zh_sum": "浪潮信息AIStation以「智能体时代的Token工厂」定位入选AIIA先锋案例，体现智能体算力与Token服务落地。",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qaEM2amZoS3ZvZ05HenJuOEhKNVYza01FZUw1aWFucGI3dEl6Vml2ZHVDYXNhTUdWeFZ4VURGMTdadFFpUmFzdkpEYmY2dW9DQTItOWc5MA?oc=5"
+  },
+  {
+   "uid": "b62ddbe6483a6f66",
+   "t": "12-09 14:10",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "WFT全球AI首脑峰会GAiS颁奖落幕",
+   "zh_sum": "2026世界未来科技WFT全球人工智能首脑峰会GAiS颁奖典礼圆满落幕，属AI行业会议与奖项活动。",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83RThmZ1o5UVBDTTl4Rm1FTUNXOElfY3NYdDduQmlsYk9uRXdRSGpJZ0tSSFo3M2dydlBnM3pGTndZV0RMZkdFYVJmZTdKRDl6RU05LTdGWV96S2NCOGd6RkIzd09LYkRxaFhTZUFIcUoxWTRTNlpLcFdBZmk?oc=5"
+  },
+  {
+   "uid": "ce21e2aac35385f9",
+   "t": "12-09 14:10",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "APUS AI以通用智能体回应全球产业",
+   "zh_sum": "APUS AI以通用智能体创新回应全球产业需求，定位全球化AI先锋，属AI应用落地与企业动态。",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44UmVSUFJXOHlxeHZBbVZ3di1qdFp5SWlXNjVDSWZqNEh1OGNYcU5xYXVzc3hzNVNjMDdEa0JYQlFDYVdnRXZIWE4tUEcyR1EzY0UxanhuLVRpN19tNDNCQ2lFWWxZb1cxRGRhakV4WVlCM0dLaWMyRFFZV04?oc=5"
+  },
+  {
+   "uid": "b2bc9b3f223d4921",
+   "t": "12-09 13:54",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "全球AI治理新闻第57期发布",
+   "zh_sum": "复旦发展研究院发布全球AI治理新闻第57期，覆盖2026年11月30日至12月8日AI治理动态，属AI监管与治理综述。",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqaEJiVUllZmZlNEtBdlpRZU5QeXBZOTIxS0dJTTJlMHBialRoOUtBb3ppNXR5YXdDVmZuMEZScDJHbEVrNHdLRXdZV1AyM0drejJmS1FuVUpyM2lNTUJqQVBRODE?oc=5"
+  },
+  {
+   "uid": "9397729c7e457b55",
+   "t": "12-09 15:27",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "外交部愿扩大中非人文交流年效应",
+   "zh_sum": "外交部发言人毛宁表示，中非人文交流年闭幕式在北京举行，中方愿同非方延续扩大交流年积极效应，明年将举行第十届部长级会议。",
+   "url": ""
+  },
+  {
+   "uid": "e21990c93d9c8582",
+   "t": "12-09 13:15",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI智能体演进全解析：从对话机器人到数字员工",
+   "zh_sum": "CSDN 发布文章，梳理 AI 智能体从对话机器人到自主决策数字员工的演进路径，介绍其技术架构与能力升级方向。",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yOXlsYU5QX1BUSGRUeEZxMFljbVFWVWI4dnkwOWo2Zld1aXFXX0VPbHpETnV2bWxSbi03eGFpX183SnBabUFjZmJfY08tYzhGODJzWHYxQ2ZJNUhob3dV?oc=5"
+  },
+  {
+   "uid": "9ed71996b953969f",
+   "t": "12-09 13:06",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "西南民大师生参加2026中国人工智能大会",
+   "zh_sum": "西南民族大学人工智能学院师生参加 2026 中国人工智能大会暨全国人工智能学院院长（系主任）年会，开展学术交流。",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSdWM2UExqRmE1Y3FpejlEcjJ1MFZxN3hoc3E2VENheUZ4Uk5KVWt1MlFvMk1kb3BOS3otR0pBWlNJTjB3M3RGT2hJVkc4dkFHdEZRWXcwSk4?oc=5"
+  },
+  {
+   "uid": "b014af634a5d4c26",
+   "t": "12-09 12:05",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AICon北京：生产级业务智能体评测实践",
+   "zh_sum": "InfoQ 报道 AICon 北京议题，聚焦生产级业务智能体的端到端可控架构与评测方法，分享企业落地实践。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QVU5hVHNJTl81TmxIdEhtUzVNbjA3cE84YXMxb0dDSXF1cWlaWVlRWGlWMzNxUWFXaWhhQ09fR1Z1dTVEYWZ6NFRGbjZSb0JqUnNBQ0hYWE9JQWhlRUE?oc=5"
+  },
+  {
+   "uid": "98126db68bed4cd1",
+   "t": "12-09 11:47",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "人大副校长朱信凯：以AI重塑科研范式",
+   "zh_sum": "中国人民大学常务副校长朱信凯表示，将以 AI 重塑科研范式，扎根中国大地培育时代新人，推动人工智能与人才培养融合。",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2JJdzVDdlA2WWJUVXI0UWtQekFXRFlXZG1ERmhlZldoZUtBdW5mN1NaU0dQQ0tkajZQcmxZSzUwVGdaLUdWWGNScU1pTjRWeklCaEVPRnMzVFAwd21vYVJyaHJma2RaTjN0ZndkUjdNUm1zQWdfd2x1M3RrSkRGeU5DbU5CVUVRblZCejd2Qy1nTWxMckpvUkFR?oc=5"
+  },
+  {
+   "uid": "51ba3d9f738be3a7",
+   "t": "12-09 10:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "第三届兴智杯AI创新应用大赛深圳收官",
+   "zh_sum": "第三届「兴智杯」全国人工智能创新应用大赛在深圳收官，展示 AI 创新应用成果，推动产业与人才对接。",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PMWNxOWpQU2E5ZWY3VU5PNEpJRlFMa3VtM0pRM2J4bjl4aE9kbnVsT1VsWUxDeHNnVlJyZ0pvQWFqUEpyeURja1BYTG8xdGdMN2FST1Q2OXZsYVpKTmdrYk1fbVNaT2M?oc=5"
+  },
+  {
+   "uid": "d95c767a03d4d97b",
+   "t": "12-09 10:03",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "我国出台人工智能+自然资源顶层设计",
+   "zh_sum": "我国出台「人工智能+自然资源」顶层设计文件，明确 AI 在自然资源调查、监测、管理等领域应用方向，属部委层面政策落地。",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zTXdXVjRJeE9uUjhSeVRpdF9aeVk4UlV6b1VERzdDMVFEbmROWVJhMTV6V016QU82NlpfRE40ZGRPR1h6UVNRRUdrUjNzWmlyRG9kaklQZmdXSlV6OUFYZEVDdFpHUk1WdWFPXzUtUkJGdw?oc=5"
+  },
+  {
+   "uid": "0f4fbe699f973c29",
+   "t": "12-09 09:52",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "2026粤港澳大湾区AI与机器人大会将启幕",
+   "zh_sum": "2026 粤港澳大湾区人工智能与机器人产业大会即将启幕，聚焦产业协同与技术创新，助力大湾区 AI 产业生态建设。",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZmhGbFZYdWtOVlBibkk5SFQtOUpNclNKTDM4ZmEybDZQbzhOSFNXRjlmeUpRSGxFNUhpeHVTMXJMUGt6RzdpdDlSNU12WkFoVjJMZXVjdE5YRlQ1N0hwc3Y2dTBBSVhGQ2JkSEJtcGZUSjA?oc=5"
+  },
+  {
+   "uid": "d15a17d7bc91a57b",
+   "t": "12-09 09:51",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "人民日报：把AI优势转化为绿色发展效能",
+   "zh_sum": "人民日报评论文章提出，应把人工智能优势转化为绿色发展效能，推动 AI 在能源、环保等领域应用，实现数字化与绿色化协同。",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43UWhjX21aVkVqSElEalQ5UWJvalMtNkRmX1luSFFRelBveTdrU3ZWaVVGV3JVLWVYc19NWEs2Mk5lYWx1RDk4ZlZBTjFCNEU2WTBZdV81aTJPRDlnUVRFcGZEZEdnVHVpLWNDM0NENS1FbTNjbUd4blgxMWs1cjA?oc=5"
+  },
+  {
+   "uid": "5bd2e73b4c494f17",
+   "t": "12-09 09:47",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "北大公卫学院举办实用AI教学技能讲座",
+   "zh_sum": "北京大学医学部公卫学院举办双语教学兴趣讲座，主题为实用 AI 教学技能，探讨 AI 工具在医学教学中的应用。",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YT2FxZGZHeUVrT1AtdVcybk5JYm5TS2xXc01qTUFVbWYzYlMzMEEybmoxekRpclotNlBZZmt1MWRNVlpHNUVqdDBvTDBpUW9pQkRRN3RTMlFOcTlYemxEMGpOMmxlVS14WUVaZVU5eHVmUThUSGlEUlpGNWNOZw?oc=5"
+  },
+  {
+   "uid": "07a1d493b62b73bd",
+   "t": "12-09 15:25",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "外交部反对美NDAA夹带涉华消极内容",
+   "zh_sum": "12月9日外交部发言人毛宁表示，坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰正常科技交流合作。",
+   "url": "https://wallstreetcn.com/livenews/3212624"
+  },
+  {
+   "uid": "aded6d16383392ea",
+   "t": "12-09 15:22",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "外交部严重关切美情报部门涉AI举动",
+   "zh_sum": "12月9日外交部回应美情报部门涉人工智能问题，表示严重关切，指美方混淆安全与竞争边界、窃取别国商业机密，破坏公平竞争与全球经贸秩序，中方将维护自身发展权利和企业正当权益。",
+   "url": "https://wallstreetcn.com/livenews/3212622"
+  },
+  {
+   "uid": "6ea39c7cc44f5996",
+   "t": "12-09 15:20",
+   "src": "央视新闻客户端",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "外交部：军队例行训练符合国际法",
+   "zh_sum": "12月9日外交部发言人毛宁就中国军队例行性军事训练活动表示，这是例行性训练，符合国际法和国际惯例，中方已多次阐明立场。",
+   "url": "https://finance.sina.com.cn/china/2026-12-09/doc-inkcppkq2326361.shtml"
+  },
+  {
+   "uid": "282acb3ba28c46f9",
+   "t": "12-09 15:18",
+   "src": "上海证券报·中国证券网",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 1,
+   "zh_title": "苏州2026年新增A股公司达12家",
+   "zh_sum": "12月8日猎奇智能登陆创业板，苏州2026年新增A股上市公司达12家，居全国城市第一；苏州A股公司共239家，列全国城市第五、地级市第一，科创板60家、创业板72家、北交所22家。",
+   "url": "https://finance.eastmoney.com/news/11215,202612093951098128.html"
+  },
+  {
+   "uid": "61c31609f485c112",
+   "t": "12-09 15:17",
+   "src": "上海证券报·中国证券网",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "中国科技资产配置逻辑持续升温",
+   "zh_sum": "上证报报道，海内外科技行情一度共振，专家认为中国科技资产凭估值性价比与产业成长性孕育独立主线，招商证券李昊阳称关键在从外生驱动转向内需牵引、技术自主迭代与资本投入支撑的内生增长。",
+   "url": "https://finance.eastmoney.com/news/11215,202612093951097957.html"
+  },
+  {
+   "uid": "4106b28ef564db90",
+   "t": "12-09 15:08",
+   "src": "中国基金报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "零跑以全域自研深度自制领跑新势力",
+   "zh_sum": "零跑近五个月月度交付均超10万辆，持续领跑造车新势力并跨过汽车集团销量门槛，公司强调「全域自研，好而不贵」的商业模式与深度自制体系。",
+   "url": "https://finance.eastmoney.com/news/11262,202612093951098526.html"
+  },
+  {
+   "uid": "59da05f778f08e19",
+   "t": "12-09 14:00",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "DigitalOcean MicroVM正式可用",
+   "zh_sum": "DigitalOcean MicroVM正式可用，通过隔离、可恢复的虚拟机简化智能体工作流，属AI基础设施产品发布。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93eEJjVko4RXdaVGsxemtsSEFyc1doTWNCWkU1RktNRFBuTUVCQnFRa1BhLThmeVZ6bWdpaFRSc0JFVWZVN0ZiUTNtMHRCN29EZU5CWk5JUHVlZzNlSkE?oc=5"
+  },
+  {
+   "uid": "4cf4968cb7c6ba14",
+   "t": "12-09 13:32",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "OpenRouter报告：智能体占词元79%",
+   "zh_sum": "OpenRouter报告显示智能体占词元消耗79%，中国开源模型占83%，反映智能体应用与开源模型格局，数据影响面较大。",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93Ui1HNDdxNmJVNkR5SjlHYjJKUDFUc3IwUDJFSnFiLWw2dTRTUWRRSnV6Q3BIUmlaV0lQbFhYbEZzZWhBRVZrZHljVjc4QjVPMFhYRHJ6NUIwa3pjaXlzZ1h3?oc=5"
+  },
+  {
+   "uid": "89b06f1f9640143d",
+   "t": "12-09 12:04",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AWS Context上线：为业务智能体提供共享图谱",
+   "zh_sum": "AWS 正式上线 Context 服务，为业务智能体提供免费共享图谱，降低企业构建智能体应用的数据接入门槛。",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11WWZRTTdZTDNlMmxGQ3V6dGV1OWJSTEVpR21VNnAxU1ZHMmM5aU5GOVY3X3RoVWFQUmw1ekFSLWlqVXdmT1cwdk1WejJvaDZ2WkoxVTlwdzFYOWJmR3c?oc=5"
+  },
+  {
+   "uid": "b77f71201fff449e",
+   "t": "12-09 11:03",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "特朗普AI工作组周三召开网络安全会议",
+   "zh_sum": "特朗普 AI 工作组将于周三召开重磅会议，多行业领袖齐聚，议题聚焦网络安全，或涉及 AI 安全治理与产业政策走向。",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5"
+  },
+  {
+   "uid": "f0adab5fed765e21",
+   "t": "12-09 08:32",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "BBC测试：AI告知如何制造并引爆炸弹",
+   "zh_sum": "BBC 报道其测试显示 AI 可告知如何制造并引爆炸弹，引发对 AI 安全护栏与滥用风险的关注，涉及 AI 治理议题。",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rZEFBdzNxdk15YUdHUE1qS0h5T1VDTWEwN2phUVVfZVlFT2NtQXpMS3F0Sm5NMGpua01rYmg2dWdHcWQ1cFc2a1hoOUdranV6Z3BfVXJUVi1XWEJVNFpROEtqV1ZHVzjSAWxBVV95cUxOQVY0WWppOGp6X1dpc0x4U0g1QWZ6SkQ3bnpnYVdCcFRyaUgxMVR1ZHRQR3ViT0hYUWZPNlpSX0NwSTY3ZXNhSk5rRGVtVmt0MVZxeXV2VXBJRkx2NWdsdDFUZXhKSEpzcFJBN20?oc=5"
+  },
+  {
+   "uid": "f1a21d743729ec38",
+   "t": "12-09 15:26",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "印度监管或淡化保险分销改革",
+   "zh_sum": "路透报道，印度监管机构可能淡化保险分销改革方案，以减轻对渠道和销售端的影响。",
+   "url": "https://wallstreetcn.com/livenews/3212626"
   }
  ]
 }
