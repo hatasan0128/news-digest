@@ -1,12 +1,12 @@
 {
  "day": "2026-12-10",
- "generated_at": "2026-12-10 22:59",
+ "generated_at": "2026-12-10 23:02",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 1145,
+ "count": 1163,
  "by_zone": {
-  "domestic": 393,
-  "international": 752
+  "domestic": 403,
+  "international": 760
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -12604,6 +12604,204 @@
    "zh_title": "美股盘初工业ETF领跌行业ETF",
    "zh_sum": "美股盘初行业ETF普遍走低，工业指数ETF跌1.34%领跌，半导体ETF跌超0.8%，银行业ETF跌0.6%，网络股指数ETF跌0.4%，科技行业ETF跌0.2%。",
    "url": "https://wallstreetcn.com/livenews/3213503"
+  },
+  {
+   "uid": "38535963d39f983c",
+   "t": "12-10 23:00",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "国内期货夜盘涨多跌少",
+   "zh_sum": "截至23:00收盘，国内期货主力合约涨多跌少，聚丙烯月均、合成橡胶、聚乙烯月均涨近3%，棕榈油、丙烯等涨超2%；烧碱跌超2%，铁矿石、螺纹钢、热卷跌近1%。",
+   "url": ""
+  },
+  {
+   "uid": "7d4fb405d42b2be9",
+   "t": "12-10 19:22",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "中央经济工作会议：加强AI就业影响监测评估",
+   "zh_sum": "中央经济工作会议提出，加强对人工智能就业影响的监测评估和有效应对，将AI对劳动力市场的冲击纳入宏观政策考量。",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHVlcxRk5VMm1OVlByM2hUNEpDV0xudFBZMEVwaVkxWk1iZmljZ1J5U05ZVXpvdEFLZFhtU3k1ak5NY0NYaWNsRmNYR2V1MmFsaUpXWUdDbEs4UlhaMTA2RQ?oc=5"
+  },
+  {
+   "uid": "e650cc4bd70bdfbe",
+   "t": "12-10 19:18",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "中信建投联合火山引擎发布信谛听AI智数平台",
+   "zh_sum": "中信建投证券与火山引擎联合发布信谛听AI智数平台，推动证券行业数智化转型，共建行业新标杆。",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHVoSVYzckF3Sm1tcm1IYjZrdzdwUWgyVXlKUi1LYmd6U0ZyQW9TR1J5VnBqQUR1ZHdpaFhYWGU4VGNqb1F6V2JMN1F2X184V0V1aWNoR3M3Y1VhZ3NzNWNUdF9XalZFSFdfZ2REOHBSaC16ZGtjLVk1aG5kcXVTQ05pUVlmVk0xYmtTRlViR2RPcWhUNjB1Z1Vn?oc=5"
+  },
+  {
+   "uid": "adf33f5542976555",
+   "t": "12-10 22:58",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "中央经济工作会议：财政重效、货币适度宽松",
+   "zh_sum": "中央经济工作会议12月9日至10日在北京举行，明确明年实施更加积极有效的财政政策、适度宽松的货币政策。财政政策在「更加积极」基础上新增「有效」表述，货币政策延续「适度宽松」提法。",
+   "url": "https://forex.eastmoney.com/news/1352,202612103952699170.html"
+  },
+  {
+   "uid": "372bde3a9ce3afe3",
+   "t": "12-10 22:57",
+   "src": "第一财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "吉利汽车目标2045年实现全链路碳中和",
+   "zh_sum": "吉利汽车将可持续发展嵌入企业战略，以绿色制造为核心准则，目标2045年实现全链路碳中和，应对全球碳壁垒重构。",
+   "url": "https://finance.eastmoney.com/news/11262,202612103952699569.html"
+  },
+  {
+   "uid": "06f2236886c3db0c",
+   "t": "12-10 22:57",
+   "src": "第一财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "瑞浦兰钧柳州基地获零碳工厂认证",
+   "zh_sum": "瑞浦兰钧柳州基地获TV莱茵Ⅰ型四星零碳工厂认证，成为柳州市首家零碳工厂，以数智化驱动绿色制造，构建全生命周期低碳价值链。",
+   "url": "https://finance.eastmoney.com/news/11362,202612103952700181.html"
+  },
+  {
+   "uid": "dc7e68260ca5af4f",
+   "t": "12-10 22:57",
+   "src": "第一财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "五矿新能构建新能源材料绿色产业生态",
+   "zh_sum": "五矿新能将可持续发展融入战略经营，通过绿色制造、供应链协同降碳及废旧动力电池资源化利用，推动新能源材料产业链绿色低碳发展。",
+   "url": "https://finance.eastmoney.com/news/11134,202612103952699980.html"
+  },
+  {
+   "uid": "77ecfe327d435ce4",
+   "t": "12-10 22:57",
+   "src": "第一财经",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "启诺迪以材料科技创新推动产业可持续发展",
+   "zh_sum": "半导体材料供应商启诺迪围绕「面向未来创新、韧性运营、负责任采购」三大支柱，将可持续发展理念融入企业战略与日常运营，减少生产环境影响。",
+   "url": "https://finance.eastmoney.com/news/1355,202612103952699227.html"
+  },
+  {
+   "uid": "f3d5b934359943c2",
+   "t": "12-10 22:53",
+   "src": "每日经济新闻",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "稳市机制首次写入中央经济工作会议部署",
+   "zh_sum": "中央经济工作会议提出完善资本市场稳市机制，促进资本市场平稳健康发展，为「稳市机制」首次写入会议工作部署。机构人士认为，这意味着资本市场稳定纳入宏观治理重点，稳市安排走向制度化、常态化，有望推动市场从反弹走向反转。",
+   "url": "https://finance.eastmoney.com/news/11215,202612103952697756.html"
+  },
+  {
+   "uid": "a675c58df95ff327",
+   "t": "12-10 22:46",
+   "src": "中国证券报·中证网",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "我国提出的农业生产系统电气化技术委员会成立",
+   "zh_sum": "国际电工委员会正式批准我国提出的农业生产系统电气化技术委员会（IEC/TC135），秘书处设在中国，为IEC时隔5年再次批准成立新技术委员会。",
+   "url": "https://finance.eastmoney.com/news/1355,202612103952697440.html"
+  },
+  {
+   "uid": "59bf37db24497b7f",
+   "t": "12-10 22:48",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美联储最新加息对个人钱包的影响",
+   "zh_sum": "WCAX 解读美联储最新一次加息对普通消费者钱包的影响，涉及贷款、储蓄与信用卡成本。",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVck1uaTBKdk1vdWUxUm9xOC03TDRzellBTllUazctUDJMd3l6MTRJRURjOTdlYXVfM0Q3SWpIbXhtUXcyeU54bGdpZzZjakY1QVA4TTVIbUVnZnRXSkNkdy1fb3Q1Mnhld0JJcURTWHFXYU0zbC1iU0xVNXR5ZXduQ25BZExheTcxRmZMUW1UTVB2TlFIN3ZJMA?oc=5"
+  },
+  {
+   "uid": "de02b66aba865a9b",
+   "t": "12-10 22:58",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "出口管制已赋予美政府AI关停能力",
+   "zh_sum": "Lawfare 分析指出，美国现行出口管制体系实际上已赋予政府关停AI算力与模型的能力，无需新增立法即可对AI产业实施干预。",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRF9VV0FnTmJENDJ4cUhCcmtjaFZwcFZud1Nvdl9xTnEyYU1veUpyejhYeTBJUXEtY2p6NUh4ckNBcUpKZ2tSN2w4U1ZrQ0p2M3QwZE5Ick5VbW5tdVBlb2hRXzJNdHlmMVJ4N3RlX0owVG1EY3E1MzFIWVRaVGxzVGM0Ni1oaUtUT01fcmpvT1hGQVNpTXNfU0xXUGdmUHNq?oc=5"
+  },
+  {
+   "uid": "d84a2ac2789664c3",
+   "t": "12-10 22:36",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "美联储转鹰与CPI数据后美欧债市分化",
+   "zh_sum": "美联储释放鹰派信号叠加11月CPI数据公布后，美债与欧元区国债收益率走势相反，反映两地货币政策预期分化。",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5"
+  },
+  {
+   "uid": "c960bb9ba6b001e6",
+   "t": "12-10 23:02",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "12月10日美洲股市盘初表现",
+   "zh_sum": "金十数据图示2026年12月10日美洲市场盘初全球股市指数表现。",
+   "url": ""
+  },
+  {
+   "uid": "346a205dc8854a0f",
+   "t": "12-10 23:00",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "雷神技术完成马萨诸塞州工厂扩建",
+   "zh_sum": "雷神技术（RTX.N）完成马萨诸塞州工厂5300万美元扩建项目，用于提升产能。",
+   "url": ""
+  },
+  {
+   "uid": "0e15f308802065df",
+   "t": "12-10 23:00",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 1,
+   "zh_title": "特朗普密集回应经济科技外交议题",
+   "zh_sum": "特朗普离开白宫前接受媒体群访，在美联储加息与11月通胀数据公布后，就经济、科技与外交等多项议程作出回应。",
+   "url": "https://xnews.jin10.com/details/237365"
+  },
+  {
+   "uid": "07a708ec196aa9d7",
+   "t": "12-10 23:00",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "SEC提议修订投资顾问记录规则",
+   "zh_sum": "美国证券交易委员会（SEC）提议修订投资顾问记录保存规则，涉及合规记录要求调整。",
+   "url": ""
+  },
+  {
+   "uid": "61ac4800c004fa01",
+   "t": "12-10 22:39",
+   "src": "中国新闻网",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "普京年度盘点：发展对华关系是优先方向",
+   "zh_sum": "俄罗斯总统普京10日在莫斯科举行约四小时的年度盘点活动，谈及俄美关系、俄乌局势及俄北关系等议题，并称发展对华关系是俄罗斯外交优先方向。",
+   "url": "https://finance.eastmoney.com/news/1959,202612103952697620.html"
   }
  ]
 }
