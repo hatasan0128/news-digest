@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11 08:00",
+ "generated_at": "2026-12-11 08:02",
  "slot": "2026-12-11 08:00",
  "window_hours": 6.5,
- "count": 193,
+ "count": 204,
  "items": [
   {
    "uid": "f359f141b470fe22",
@@ -12,7 +12,7 @@
    "cat": "cn_policy",
    "important": 1,
    "zh_title": "「AI美元」讨论升温 全球央行关注融资",
-   "zh_sum": "「AI美元」相关讨论升温，全球央行关注AI产业相关融资动向，涉及AI算力投资与美元融资体系的联动。",
+   "zh_sum": "「AI美元」相关讨论升温，全球央行关注AI产业相关融资及其对美元流动性与金融稳定的影响，反映AI投资热潮正进入货币政策视野。",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DRnhoRElhVHRhUWZjd0RXUExDRWgxOF9lLW5CckNHbEpkd1dxQUVrcHZjTkhVdmhJVGJZOWtmOUs4eVljUEV0MTNDUFdEb3YwWEk4?oc=5"
   },
   {
@@ -22,20 +22,9 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "「手搓论文」也有AI味 AIGC检测扰乱原创",
-   "zh_sum": "AIGC检测工具误判现象引发讨论，人工撰写论文也被检出「AI味」，检测标准与原创认定面临争议，涉及AI治理与教育应用。",
+   "zh_title": "AIGC检测误判「手搓论文」引原创争议",
+   "zh_sum": "有观点指出，人工撰写的论文也被检出「AI味儿」，AIGC检测工具的误判正在扰乱原创认定，凸显AI内容识别与学术治理的治理难题。",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3VYZUdENzFXdENXVWlvVlBSdU0xcTFhNGZqT0w5NjV4aG1CR2d3TkEzaXNuN1Qxd2FscDJub0Z2R3MxRmQ0SGxtWnVBV3kyV1hORXZWWWc0VnhsaWtXRGZjdjVOZ0Nzek1NdU9DYnhESVp6bXdncGRhVUNXOUJTdGNIdVV2ZVNtdFl0dw?oc=5"
-  },
-  {
-   "uid": "eb94ddf61b95fd3b",
-   "t": "12-11 06:58",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "一人一画像 成长有方向",
-   "zh_sum": "报道介绍以AI技术为个人构建专属画像、明确成长方向的应用实践，体现AI在教育与人才发展场景落地。",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVaDJ0TFJIYTYxVnIxUnNaRTM3a1N2c0l3MktBSnVIeDhFdXhKWUk3UHU2ejNYNWpVXzlwalRqWFBjbGdYbmZXNWYxR0pHR3pGc2poWmJjVm1lMVJQMHNqSnRPbzdXa1AtUzZ1a3ZFQ1Z4QQ?oc=5"
   },
   {
    "uid": "213964afbdb49748",
@@ -44,8 +33,8 @@
    "zone": "domestic",
    "cat": "listed",
    "important": 0,
-   "zh_title": "明略科技拟折价16%配售募资",
-   "zh_sum": "明略科技拟以折价16%配售股份，募集资金用于发展人工智能业务，属上市公司融资动作。",
+   "zh_title": "明略科技拟折价16%配售募资发展AI",
+   "zh_sum": "明略科技拟以折价16%配售股份，募集资金用于发展人工智能业务。",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OUGx2d2JtZUNWcnFOcm9Zd3ByclBnYzZ2bzh3RjZxMTFYMzdGclZZTUExTVpDWE9WdXo3TkliVkxNQjF5aU9sdG9WMlMtaUVPQVhVbDY4c0pKV0hKYktCeUF5cw?oc=5"
   },
   {
@@ -55,8 +44,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "3平方公里聚集446家AI企业",
-   "zh_sum": "报道称某「原点」区域以3平方公里集聚446家AI企业，成为人工智能创新策源地，反映AI产业集群发展。",
+   "zh_title": "3平方公里446家AI企业 原点成创新策源地",
+   "zh_sum": "京报网报道某3平方公里区域内集聚446家AI企业，「原点」成为人工智能创新策源地。",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04RDNjMC1uWnN2YWMwR3dld0tZbFdjRmJDMnBnY0dZWlBjZk4zclRkRDhsbFppWDFtVkZQd1AxZmFpYlY3Y2VlQjBCT3FQakpnZG9XMFdpRXFLZTh2c2FyMGNXdkMtVzdDV0RXNUlvVFhoQQ?oc=5"
   },
   {
@@ -67,7 +56,7 @@
    "cat": "ai_stock",
    "important": 0,
    "zh_title": "科创人工智能ETF华宝份额增1500万份",
-   "zh_sum": "12月10日科创人工智能ETF华宝基金份额增加1500万份，重仓股包括澜起科技、海光信息、寒武纪等AI芯片标的。",
+   "zh_sum": "12月10日科创人工智能ETF华宝基金份额增加1500万份，重仓澜起科技、海光信息、寒武纪。",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sMXlmRVFZZ3JWcHcyR29WbjlDamVuaWs5Q0dtdzlHU2prc01oTElnTG93bFQ5UzEzUjhYRVBhVGRLYmpPQl8tLVQ2V05LTzhaQmJDaWM2NTdSXzEyVVhxc2VR?oc=5"
   },
   {
@@ -78,19 +67,8 @@
    "cat": "ai_stock",
    "important": 0,
    "zh_title": "科创人工智能ETF南方份额增750万份",
-   "zh_sum": "12月10日科创人工智能ETF南方基金份额增加750万份，重仓股包括澜起科技、海光信息、芯原股份等AI芯片标的。",
+   "zh_sum": "12月10日科创人工智能ETF南方基金份额增加750万份，重仓澜起科技、海光信息、芯原股份。",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oaHVOSXpSYTJpcjRfU1RUeWZYRzRSb1Y4dWs0U3dScHlmeFBLOHNxZUV4RTlRb08wTnVUMzIwRV9lRkhOUVJCRDdKWi02UlpLT0NyTloxQ19LaGR6eDNSc3Nn?oc=5"
-  },
-  {
-   "uid": "79dc690865f73d33",
-   "t": "12-11 06:30",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "今日财经日程：中国智算产业大会、英国GDP等",
-   "zh_sum": "12月11日重点关注：中国智算产业大会算电协同年会在北京举行；英国公布10月GDP、工业产出与商品贸易帐；IEA公布月度原油市场报告；美联储禁默期结束，芝加哥联储主席Goolsbee、理事沃勒与库克等相继讲话。",
-   "url": "https://wallstreetcn.com/livenews/3213676"
   },
   {
    "uid": "26ce1408c3f99e10",
@@ -99,8 +77,8 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 0,
-   "zh_title": "光伏行业延续L形磨底 企业称需求平稳期或再续两年",
-   "zh_sum": "2026光伏行业年度大会上，多家企业判断光伏需求平稳期可能还将延续两年，行业磨底根本原因仍在供需错配。企业路径分化但两条清晰：控出货量、保现金流以「活下去」，以及转向光储融合、全球市场与场景创新寻找增量。",
+   "zh_title": "光伏行业延续L形磨底 企业判断需求平稳期或再续两年",
+   "zh_sum": "2026年光伏行业延续「L」形磨底阶段。多家企业在光伏行业年度大会上判断，需求平稳期可能还将延续两年，磨底根本原因仍在供需错配。企业路径清晰：一是控出货量、保现金流；二是增量转向光储融合、全球市场与场景创新。",
    "url": "https://wallstreetcn.com/livenews/3213674"
   },
   {
@@ -108,10 +86,10 @@
    "t": "12-11 05:14",
    "src": "美国贸易政策",
    "zone": "domestic",
-   "cat": "industry",
+   "cat": "cn_policy",
    "important": 1,
-   "zh_title": "台湾民代提议管制先进芯片与远程AI算力",
-   "zh_sum": "台湾立法机构民代提出出口管制提案，拟覆盖先进芯片与远程AI算力，涉及对大陆及海外的算力输出限制。",
+   "zh_title": "台湾立委提议管制先进芯片与远程AI算力",
+   "zh_sum": "台湾立法委员提出出口管制方案，拟覆盖先进芯片与远程AI算力，涉及对相关技术外流的管控。",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkxPSUlBU2VHS1hNZWJ0NUJlNU5talNxWG9nWU5ndkhJWi1DWDFVYXJpeU9naGFrRWFYdlcwQVNqTTJUNzZoMGpGWjR0UXUtWFBVbUFVV0RBUnFBNE9qUDRzVDV5Y3ZhY3ZKSy00czg5RnYxZ2VKZDNXOWNULTg2REYyMFpKOTQyam9R?oc=5"
   },
   {
@@ -122,7 +100,7 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "信华信发布人工智能转型答卷",
-   "zh_sum": "信华信以「三十而立向新行」为主题，对外展示其在人工智能领域的转型布局与阶段成果。",
+   "zh_sum": "信华信以三十周年为契机，对外展示其人工智能转型路径与成果，聚焦AI技术在企业服务领域的落地应用。",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rWmNGb1pMVTFsQXZIa3NUV1lEMEdEWFdKOXlyakFiNWdia3B6Q1JaZU9RWHljUWRacV92alh5UFc2aFRvQ2tOT2p3djItaW4tM1llVkJiMW11V1B6R2Y0eHVTZXFvZjdqdGRCOHpnQnBmVVdsN1pycFJMRkljZzQ?oc=5"
   },
   {
@@ -133,7 +111,7 @@
    "cat": "ai_leader",
    "important": 1,
    "zh_title": "灵光与阿宝整合 蚂蚁押注个人智能体",
-   "zh_sum": "蚂蚁集团将AI应用「灵光」与「阿宝」整合，加码个人智能体赛道，反映国内大厂在AI原生应用入口上的竞争升级。",
+   "zh_sum": "蚂蚁集团将灵光与阿宝两款产品整合，加码个人智能体赛道，推动AI应用在消费端落地。",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95Y0J3SkYxaWVYQzRfbFkwQ1pGTFFxOWhMbFA3blNFSl80LVpoR0RGc2ZnenpaT3ZxdEtTVmhoUFB0a0dBQV9WelAxeURGaHBuTkNqTThSRWxYNXRqTlpDNF9ZUQ?oc=5"
   },
   {
@@ -143,8 +121,8 @@
    "zone": "domestic",
    "cat": "cn_dept",
    "important": 0,
-   "zh_title": "中国即将发行或正在发行国债和政策性金融债",
-   "zh_sum": "中国国债与政策性金融债进入发行窗口，涉及财政部与政策性银行债券供给安排。",
+   "zh_title": "中国将发行国债和政策性金融债",
+   "zh_sum": "中国即将发行或正在发行国债与政策性金融债，属财政部及政策性银行常规债券供给安排。",
    "url": "https://wallstreetcn.com/livenews/3213705"
   },
   {
@@ -155,7 +133,7 @@
    "cat": "cn_dept",
    "important": 0,
    "zh_title": "进出口行发行9月期40亿及1年期30亿债券",
-   "zh_sum": "进出口行发行9月期债券40亿元、1年期债券30亿元，投标倍数均为1.00倍，发行利率显示为0.0000%。",
+   "zh_sum": "进出口行发行9月期债券40亿元、1年期债券30亿元，投标倍数均为1.00倍，边际倍数1.00倍，发行利率显示为0.0000%。",
    "url": "https://wallstreetcn.com/livenews/3213703"
   },
   {
@@ -166,8 +144,19 @@
    "cat": "cn_policy",
    "important": 1,
    "zh_title": "中信建投解读中央经济工作会议",
-   "zh_sum": "中信建投称总量目标积极务实，财政政策优化，以旧换新与新型政策性金融工具有望延续，重大工程与六张网加快推进；货币政策更重资源配置效率；AI政策扩展为发展、就业、治理三线并行；房地产调至转型章节，强化控增量去库存。",
+   "zh_sum": "中信建投称总量目标积极务实，财政政策优化，以旧换新与新型政策性金融工具有望延续，重大工程和六张网加快建设；货币政策更重资源配置效率；居民增收成就业优先下政策交汇点；AI政策扩展为发展、就业、治理三线并行；房地产调至经济转型章节，强化控增量去库存；后续关注两会增速目标、赤字率、社保改革等落地。",
    "url": "https://finance.eastmoney.com/news/11383,202612113952965626.html"
+  },
+  {
+   "uid": "948db9c1ec6b6324",
+   "t": "12-11 07:54",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "中央经济工作会议部署优化扩内需政策",
+   "zh_sum": "中央经济工作会议12月9日至10日在北京举行，提出整体优化扩大内需政策，推动消费扩容提质、投资止跌回稳，制定居民增收政策措施，优化财政金融协同促内需；机构称育儿补贴仍有较大增长空间。",
+   "url": "https://finance.eastmoney.com/news/11219,202612113952985218.html"
   },
   {
    "uid": "e94ea4725678f36d",
@@ -175,9 +164,9 @@
    "src": "人民财讯",
    "zone": "domestic",
    "cat": "cn_policy",
-   "important": 1,
-   "zh_title": "汪峰预计明年专项债与特别国债规模小增",
-   "zh_sum": "上海财经大学汪峰称中央经济工作会议突出扩大内需与就业优先，预计明年新增地方专项债与特别国债规模有望小幅增加，关注两会前后增速目标、赤字率、社保改革等落地。",
+   "important": 0,
+   "zh_title": "学者预计明年专项债与特别国债规模小增",
+   "zh_sum": "上海财经大学副教授汪峰称，2027年是「十五五」关键推进之年，中央经济工作会议突出扩大内需与就业优先，预计明年新增地方专项债与特别国债规模有望小幅增加。",
    "url": "https://bond.eastmoney.com/news/1326,202612113952969550.html"
   },
   {
@@ -188,8 +177,8 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "王兴兴：具身智能GPT时刻接近临界点",
-   "zh_sum": "宇树科技王兴兴在杭州国际人工智能开放创新会议上表示，具身智能机器人「GPT时刻」基本接近临界点，海外头部大模型公司大规模投入机器人并采集海量数据，国内公司跟进，明年大概率带来惊喜。",
-   "url": "https://finance.eastmoney.com/news/11134,202612113952941310.html"
+   "zh_sum": "12月10日杭州国际人工智能开放创新会议上，宇树科技创始人王兴兴表示，具身智能机器人的「GPT时刻」已接近临界点，海外头部大模型公司正大规模投入机器人领域并自采数据，国内公司跟进，明年大概率带来惊喜。",
+   "url": "https://stock.eastmoney.com/news/11134,202612113952941310.html"
   },
   {
    "uid": "00369c8fcd3af4d3",
@@ -197,9 +186,9 @@
    "src": "中新经纬",
    "zone": "domestic",
    "cat": "listed",
-   "important": 1,
-   "zh_title": "宁德时代股价跌破200元 起诉二手车商索赔",
-   "zh_sum": "宁德时代12月9日开盘股价一度跌破200元创年内新低，市场份额下滑、车企加速去宁化带来焦虑；公司11月在福州中院起诉一家销售搭载侵权电池二手理想车型的二手车经销商，索赔超亿元。",
+   "important": 0,
+   "zh_title": "宁德时代股价年内新低 起诉二手车商索赔",
+   "zh_sum": "12月9日开盘宁德时代股价一度跌破200元，创年内新低。市场份额下滑、车企加速「去宁化」背景下，公司11月在福州中院起诉一家销售搭载侵权电池二手理想车型的二手车经销商，合计索赔超亿元。",
    "url": "https://finance.eastmoney.com/news/11215,202612113952941211.html"
   },
   {
@@ -209,8 +198,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "六张网建设新图景渐次铺开",
-   "zh_sum": "中央政治局会议提出加强水网、新型电网、算力网、新一代通信网、城市地下管网、物流网规划建设，吉林供热管网升级等成果显现，六张网建设逐步推进。",
+   "zh_title": "「六张网」建设新图景渐次铺开",
+   "zh_sum": "中央政治局会议提出加强水网、新型电网、算力网、新一代通信网、城市地下管网、物流网规划建设，7月会议进一步要求扎实推进。吉林供热室温标准由18℃提至22℃，即为地下管网升级成果之一。",
    "url": "https://finance.eastmoney.com/news/11219,202612113952927177.html"
   },
   {
@@ -218,10 +207,10 @@
    "t": "12-11 07:47",
    "src": "华尔街见闻",
    "zone": "domestic",
-   "cat": "cn_market",
+   "cat": "cn_policy",
    "important": 1,
-   "zh_title": "银河证券：会议巩固A股政策托底与信心",
-   "zh_sum": "银河证券称中央经济工作会议明确2027年宏观政策取向，积极政策延续叠加政策协同与稳市机制完善，有助改善风险偏好；关注内需服务消费与六张网、AI+与核心技术、地产控增量去库存、出海及农林牧渔等五大方向。",
+   "zh_title": "银河证券：中央经济工作会议巩固A股托底",
+   "zh_sum": "银河证券研报称，中央经济工作会议明确2027年宏观政策取向与经济工作重点，巩固A股政策托底与信心支撑；积极宏观政策延续、政策协同与稳市机制完善有助改善风险偏好。建议关注内需服务消费与「六张网」、AI+与核心技术、地产去库存、出海及农林牧渔等方向。",
    "url": "https://wallstreetcn.com/livenews/3213700"
   },
   {
@@ -231,8 +220,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "多地推票根经济促消费",
-   "zh_sum": "元旦、寒假、春节、元宵超长消费窗口临近，多地以票根经济为载体推出促消费举措，推动节日消费由短期脉冲转向长周期释放，引导错峰出游、分次消费。",
+   "zh_title": "多地推票根经济 促消费转向长周期释放",
+   "zh_sum": "元旦、寒假、春节、元宵超长消费窗口临近，多地推出以「票根经济」为载体的促消费举措，推动节日消费由短期脉冲转向长周期释放。研究员付一夫称，今年多地串联多个时段联动促消费，引导错峰出游、分次消费，拉长消费活跃周期。",
    "url": "https://wallstreetcn.com/livenews/3213699"
   },
   {
@@ -240,11 +229,22 @@
    "t": "12-11 07:47",
    "src": "人民财讯",
    "zone": "domestic",
-   "cat": "cn_market",
-   "important": 0,
-   "zh_title": "银河证券：会议巩固A股政策托底",
-   "zh_sum": "银河证券研报指出，中央经济工作会议明确2027年宏观政策取向与经济工作重点，巩固A股政策托底与信心支撑，有助于改善风险偏好、增强市场韧性。",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "银河证券解读中央经济工作会议政策取向",
+   "zh_sum": "银河证券研报指出，中央经济工作会议进一步明确2027年宏观政策取向与经济工作重点，巩固A股政策托底与信心支撑。短期积极有为的宏观政策延续，叠加政策协同、预期管理强化及资本市场稳市机制完善，有助于改善风险偏好、增强市场韧性，夯实市场长期健康运行基础。",
    "url": "https://finance.eastmoney.com/news/11383,202612113952910752.html"
+  },
+  {
+   "uid": "740c05a2241be83f",
+   "t": "12-11 07:46",
+   "src": "界面新闻",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "中央提出制定促进居民增收政策措施",
+   "zh_sum": "中央经济工作会议12月9日至10日在北京举行，分析当前经济形势并部署2027年经济工作，特别提到制定实施以高质量发展促进居民增收的政策措施。会议将扩大内需摆在明年经济工作关键位置，而提振消费需求的前提是增加居民收入。",
+   "url": "https://finance.eastmoney.com/news/11219,202612113952933454.html"
   },
   {
    "uid": "e0530f5e4b8c0779",
@@ -253,9 +253,20 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "涉企收费违法行为处理办法出台",
-   "zh_sum": "市场监管总局、财政部联合印发《涉企收费违法行为处理办法》，为首部系统规制涉企收费违法行为的部门规章，自明年1月1日起施行。",
+   "zh_title": "明年1月1日起涉企收费违法行为处理办法施行",
+   "zh_sum": "市场监管总局、财政部联合印发《涉企收费违法行为处理办法》，为首部系统规制涉企收费违法行为的部门规章，自明年1月1日起施行，明确相关收费行为的违法认定与处理。",
    "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctemz6406741.shtml"
+  },
+  {
+   "uid": "a9ef8cade092e558",
+   "t": "12-11 07:44",
+   "src": "时代财经",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "年末AI办公竞争白热化 阿里字节集体调架构",
+   "zh_sum": "12月9日阿里巴巴成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊纳入同一组织，由陈宇森统筹；12月8日字节跳动宣布架构调整，CEO梁汝波兼任大模型部门负责人并加强AI to B协调。金山办公同日举办WPS Comate年终峰会，行业围绕Token经济账竞争加剧。",
+   "url": "https://finance.eastmoney.com/news/11134,202612113952982982.html"
   },
   {
    "uid": "65af13f43f539e05",
@@ -264,9 +275,20 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 0,
-   "zh_title": "纵横股份低空经济覆盖十余县域",
-   "zh_sum": "中国航展期间，纵横股份携多款无人机及低空经济解决方案亮相，云龙-3C人工影响天气无人机首次公开亮相，公司称低空数字经济已覆盖十余县域，瞄准数千亿元市场。",
+   "zh_title": "纵横股份低空数字经济覆盖十余县域",
+   "zh_sum": "中国航展期间，纵横股份携多款无人机及低空经济解决方案亮相，云龙-3C人工影响天气无人机首次公开亮相。公司称低空数字经济已覆盖十余县域，瞄准数千亿元市场。",
    "url": "https://finance.eastmoney.com/news/11134,202612113952927098.html"
+  },
+  {
+   "uid": "8819ad04637b3c6b",
+   "t": "12-11 07:39",
+   "src": "期货日报",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "前三季度上市公司套保公告分析",
+   "zh_sum": "期货日报梳理2026年前三季度沪深京三市及新三板上市公司套期保值公告，分析大宗商品价格宽幅震荡、人民币汇率波动加大背景下企业运用衍生品避险的特点与趋势。",
+   "url": "https://finance.eastmoney.com/news/11215,202612113952985965.html"
   },
   {
    "uid": "a6fa82128250423b",
@@ -275,8 +297,8 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 1,
-   "zh_title": "中国汽车出口首破千万辆",
-   "zh_sum": "中汽协数据显示，今年1—11月我国汽车出口1030.3万辆，同比增长62.4%，年度累计出口量首次突破1000万辆，技术与产业链优势打开全球化新局面。",
+   "zh_title": "中国汽车年度出口首破千万辆",
+   "zh_sum": "中汽协12月10日数据显示，今年1—11月我国汽车出口达1030.3万辆，同比增长62.4%，年度累计出口量首次突破1000万辆，技术与产业链优势打开全球化新局面。",
    "url": "https://finance.eastmoney.com/news/11262,202612113952841119.html"
   },
   {
@@ -285,9 +307,9 @@
    "src": "华尔街见闻",
    "zone": "domestic",
    "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "证监会督促上市公司审计轮换",
-   "zh_sum": "证监会表示将督促引导长期未更换会计师事务所的上市公司主动开展审计轮换，多家公司已宣布变更审计机构，目前仍有694家上市公司与审计机构合作超10年。",
+   "important": 1,
+   "zh_title": "证监会督促长期未换所公司审计轮换",
+   "zh_sum": "证监会表示将督促引导长期未更换会计师事务所的上市公司主动开展审计轮换，多家公司密集变更审计机构。目前仍有694家上市公司与审计机构合作超10年，如何平衡审计效率与独立性成为压实「看门人」责任的重要课题。",
    "url": "https://wallstreetcn.com/livenews/3213698"
   },
   {
@@ -298,7 +320,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "京沪高铁首开一站直达 最快4小时08分",
-   "zh_sum": "12月28日起全国铁路实行2027年一季度运行图，京沪高铁首次开行北京南至上海虹桥一站直达列车4列，最快旅行时间压缩至4小时08分，较现G25次再快10分钟。",
+   "zh_sum": "12月28日零时起全国铁路实行2027年一季度运行图，京沪高铁首次开行北京南至上海虹桥一站直达列车4列，最快旅行时间4小时08分，较现最快车次压缩10分钟。",
    "url": "https://finance.eastmoney.com/news/11219,202612113952880719.html"
   },
   {
@@ -308,8 +330,8 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 0,
-   "zh_title": "全球反无人机市场有望增长 企业加速布局",
-   "zh_sum": "第十六届中国航展在珠海举行，面对无人机「低慢小密智群」及集群突防威胁，反无人机装备成为焦点，相关产业链企业加速布局，全球市场规模有望增长。",
+   "zh_title": "全球反无人机市场有望增长 产业链加速布局",
+   "zh_sum": "第十六届中国国际航空航天博览会在珠海举行，面对无人机「低慢小密智群」及集群突防威胁，反无人机装备成为焦点，全球反无人机市场规模有望增长，相关产业链企业加速布局。",
    "url": "https://finance.eastmoney.com/news/1355,202612113952806719.html"
   },
   {
@@ -318,9 +340,9 @@
    "src": "人民财讯",
    "zone": "domestic",
    "cat": "cn_policy",
-   "important": 1,
-   "zh_title": "工信部推进新一代通信网建设",
-   "zh_sum": "工信部等三部门11月26日发布《新一代通信网建设实施方案》，12月8日工信部召开推进会，要求加快建设，推动信息通信技术赋能经济社会数智化发展，通信网从流量管道向数智底座演进。",
+   "important": 0,
+   "zh_title": "新一代通信网建设提速 向数智底座演进",
+   "zh_sum": "工信部等三部门11月26日发布《新一代通信网建设实施方案》，12月8日工信部召开推进会，指出加快建设新一代通信网是把握战略机遇、推动信息通信技术赋能经济社会数智化发展的重要抓手，通信网从「流量管道」向「数智底座」演进。",
    "url": "https://finance.eastmoney.com/news/1355,202612113952806652.html"
   },
   {
@@ -331,7 +353,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "山东前三季度用电量增1.6%",
-   "zh_sum": "2026年前三季度山东全省用电量6626.6亿千瓦时，同比增长1.6%；接纳省外来电1375.7亿千瓦时，同比增长10.2%，用电曲线反映产业向新向实。",
+   "zh_sum": "2026年前三季度山东全省用电量6626.6亿千瓦时，同比增长1.6%；接纳省外来电1375.7亿千瓦时，同比增长10.2%，用电曲线折射产业向新向实。",
    "url": "https://finance.eastmoney.com/news/11219,202612113952926145.html"
   },
   {
@@ -342,7 +364,7 @@
    "cat": "cn_policy",
    "important": 1,
    "zh_title": "我国首个饮用水水源地水质国标发布",
-   "zh_sum": "生态环境部与市场监管总局联合发布《饮用水水源地水环境质量标准》，系我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次系统性修订水源地水质项目。",
+   "zh_sum": "生态环境部与市场监管总局联合发布《饮用水水源地水环境质量标准》，系我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次系统性修订相关水质项目。",
    "url": "https://finance.eastmoney.com/news/1352,202612113952802332.html"
   },
   {
@@ -352,8 +374,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 1,
-   "zh_title": "中央经济工作会议强调政策统筹协调",
-   "zh_sum": "中央经济工作会议提出加强各类政策统筹协调，强化宏观政策取向一致性评估约束力；涉企重大政策调整须充分听取地方和企业意见并留合理过渡期；坚持向改革要动力，破除制约高质量发展的体制机制障碍，加强预期引导。",
+   "zh_title": "中央经济工作会议强调政策统筹与改革",
+   "zh_sum": "中央经济工作会议提出加强各类政策统筹协调，强化宏观政策取向一致性评估约束力；涉企重大政策调整须听取地方和企业意见并留过渡期；坚持向改革要动力，破除制约高质量发展的体制机制障碍，加强预期引导。",
    "url": "https://finance.eastmoney.com/news/11383,202612113952804375.html"
   },
   {
@@ -363,8 +385,8 @@
    "zone": "domestic",
    "cat": "cn_market",
    "important": 0,
-   "zh_title": "公募FOF数量达700只 规模3344亿",
-   "zh_sum": "公募FOF自2017年9月首批获批以来已走过9年多，截至2026年12月10日产品数量达700只，资产净值合计3344.73亿元，连续3个月净值增长；2026年新发224只、份额1621.73亿份，均创历史同期新高。",
+   "zh_title": "公募FOF数量达700只规模3345亿",
+   "zh_sum": "公募FOF自2017年首批获批以来发展9年多，截至2026年12月10日产品数量达700只，资产净值合计3344.73亿元，连续3个月净值增长。2026年新发224只，发行份额1621.73亿份，均创历史同期新高。",
    "url": "https://wallstreetcn.com/livenews/3213683"
   },
   {
@@ -374,8 +396,8 @@
    "zone": "domestic",
    "cat": "industry",
    "important": 1,
-   "zh_title": "国家能源局谋划新能源一揽子政策",
-   "zh_sum": "国家能源局新能源司处长高楠在2026光伏行业年度大会上表示，正谋划促进新能源高质量发展的一揽子政策，包括拓展绿色氢氨醇等非电利用，推动新能源开发与电网、调节资源及市场机制协同，压实绿电消费责任、稳定投资预期。同日天奈科技终止锂电材料眉山基地项目，新天绿能11月发电量增12.4%。",
+   "zh_title": "能源局谋划新能源一揽子政策",
+   "zh_sum": "国家能源局新能源司处长高楠表示，正谋划促进新能源高质量发展一揽子政策，包括拓展绿色氢氨醇等非电利用，推动新能源开发与电网、调节资源及市场机制协同，压实绿电消费责任、稳定投资预期。天奈科技终止眉山基地项目，新天绿能11月发电量增12.4%。",
    "url": "https://finance.eastmoney.com/news/11134,202612113952799675.html"
   },
   {
@@ -384,21 +406,10 @@
    "src": "每日经济新闻",
    "zone": "domestic",
    "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "王兴兴称具身智能GPT时刻临近",
+   "important": 1,
+   "zh_title": "王兴兴：具身智能GPT时刻临近",
    "zh_sum": "宇树科技王兴兴表示具身智能「GPT时刻」接近临界点；博通CEO称XPU正快速抢占商用GPU市场份额。",
    "url": "https://finance.eastmoney.com/news/11134,202612113952800485.html"
-  },
-  {
-   "uid": "402f9cb19a7057ae",
-   "t": "12-11 07:00",
-   "src": "界面新闻",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "入世25年中国从规则适应者转向建设者",
-   "zh_sum": "2001年12月11日中国成为WTO第143个成员，25年来中国主动降关税、开放市场、调整法规，如今在全球贸易中分量已不可同日而语，角色从规则适应者走向多边体制建设者。",
-   "url": "https://finance.eastmoney.com/news/1352,202612113952799253.html"
   },
   {
    "uid": "a1234cf516dce7f2",
@@ -406,10 +417,21 @@
    "src": "21世纪经济报道",
    "zone": "domestic",
    "cat": "cn_policy",
-   "important": 0,
+   "important": 1,
    "zh_title": "六张网成多地基建主赛道",
-   "zh_sum": "中央经济工作会议明确2027年推动投资止跌回稳，适当增加中央预算内投资，优化「两重」项目与专项债用途，继续发挥新型政策性金融工具作用，各地已围绕「六张网」启动投资备战。",
+   "zh_sum": "中央经济工作会议明确2027年推动投资止跌回稳，适当增加中央预算内投资规模，优化「两重」项目与地方专项债用途管理，发挥新型政策性金融工具作用，激发民间投资活力。多地已启动「六张网」基建投资备战。",
    "url": "https://finance.eastmoney.com/news/11383,202612113952804665.html"
+  },
+  {
+   "uid": "c25c2565e3386d9b",
+   "t": "12-11 07:00",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "中央经济工作会议释放九大信号",
+   "zh_sum": "12月9日至10日中央经济工作会议在北京举行，总结2026年经济工作、部署2027年工作。会议指出经济处于转型关键期，稳增长调结构防风险惠民生仍存困难，但市场潜力大、产业体系完整、新动能强劲，基础稳韧性强后劲足。",
+   "url": "https://finance.eastmoney.com/news/11261,202612113952804416.html"
   },
   {
    "uid": "1627e0e97bd316d3",
@@ -419,7 +441,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "量子安全破圈一周咨询激增订单未至",
-   "zh_sum": "后量子密码企业朗空量子创始人称单日咨询量超过去八年总和，量子安全话题首次破圈；但受国内新国标未出台、大规模替换周期未至影响，产业化仍处早期，订单尚未落地。",
+   "zh_sum": "后量子密码企业朗空量子创始人称一天咨询量超过去八年总和，量子安全话题首次破圈。但受国内新国标未出台、大规模替换周期未至影响，产业化仍缓慢，订单尚未落地。",
    "url": "https://finance.eastmoney.com/news/11134,202612113952803420.html"
   },
   {
@@ -429,20 +451,20 @@
    "zone": "domestic",
    "cat": "listed",
    "important": 1,
-   "zh_title": "东吴证券并购东海证券获证监会批复",
-   "zh_sum": "东吴证券公告收到证监会批复，同意其向常州投资集团等60名交易对方购买资产，核准常投集团成为主要股东、东吴证券成为东海证券主要股东、苏州国际发展集团成为东海证券实控人，东海期货实控人同步变更，并购进入实施阶段。",
+   "zh_title": "东吴证券收购东海证券获证监会批复",
+   "zh_sum": "东吴证券公告收到证监会批复，同意向常州投资集团等60名交易对方购买资产，核准常投集团成为其主要股东、东吴证券成为东海证券主要股东，苏州国际发展集团成为东海证券实控人，东海期货实控人同步变更，并购进入实施阶段。",
    "url": "https://finance.eastmoney.com/news/11215,202612113952803112.html"
   },
   {
-   "uid": "3709c2524fa96f88",
+   "uid": "402f9cb19a7057ae",
    "t": "12-11 07:00",
-   "src": "21世纪经济报道",
+   "src": "界面新闻",
    "zone": "domestic",
-   "cat": "listed",
+   "cat": "cn_policy",
    "important": 0,
-   "zh_title": "年内三起券商并购悉数获批",
-   "zh_sum": "东吴证券12月9日公告获证监会批复，同意购买相关资产并核准多项股东资格，成为年内第三起获批的券商并购，行业整合持续推进。",
-   "url": "https://finance.eastmoney.com/news/11215,202612113952802779.html"
+   "zh_title": "入世25年中国从规则适应者走向建设者",
+   "zh_sum": "2001年12月11日中国正式成为WTO第143个成员，25年来通过降关税、开放市场、调整法规深度融入全球经贸体系，如今在全球贸易中的分量已不可同日而语，角色从规则适应者转向多边体制建设者。",
+   "url": "https://finance.eastmoney.com/news/1352,202612113952799253.html"
   },
   {
    "uid": "796dc163618f4bc1",
@@ -452,30 +474,8 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "建行词元贷解锁AI企业融资新路径",
-   "zh_sum": "建设银行推出「词元贷」产品，以算力使用等数据为信用依据，为轻资产AI初创企业提供融资，沿算力产业链向上游延伸，探索算力有价、信用有形的金融服务模式。",
+   "zh_sum": "智能经济浪潮下算力成为核心生产要素，轻资产AI初创企业融资需求上升。建行推出「词元贷」产品，以算力相关信用为依托，沿算力产业链向上游延伸，探索AI企业融资新路径。",
    "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemx5055033.shtml"
-  },
-  {
-   "uid": "265a60be114227cb",
-   "t": "12-11 06:54",
-   "src": "上海证券报",
-   "zone": "domestic",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "葛卫东旗下混沌投资加码可控核聚变",
-   "zh_sum": "合肥聚合聚变技术有限公司完成数亿元Pre-A轮融资，由市场化头部机构领投，国资平台和产业资本参与，资金用于装置研制、团队扩充和实验条件建设。葛卫东旗下混沌投资继6月参与首轮融资后再次押注。",
-   "url": "https://finance.eastmoney.com/news/1355,202612113952797952.html"
-  },
-  {
-   "uid": "3763ab88416175d1",
-   "t": "12-11 06:54",
-   "src": "上海证券报",
-   "zone": "domestic",
-   "cat": "cn_market",
-   "important": 1,
-   "zh_title": "沪深300等指数样本今日收市后调整生效",
-   "zh_sum": "中证指数公司调整沪深300、中证500、中证1000、中证A50、中证A100、中证A500等指数样本，12月11日收市后生效；上证50、上证180、上证380及科创50等样本调整于2026年12月11日收市后生效。另中远海控拟超113亿元买船，宝利国际拟收购光模块设备商。",
-   "url": "https://finance.eastmoney.com/news/11134,202612113952797577.html"
   },
   {
    "uid": "a0e320e906177f37",
@@ -484,8 +484,8 @@
    "zone": "domestic",
    "cat": "listed",
    "important": 0,
-   "zh_title": "明略科技折价16%配售募资1.8亿港元",
-   "zh_sum": "明略科技拟以每股18.66港元配售最多962万股新A类股份，较前收盘价折让约16%，募资总额约1.795亿港元。净额60%用于扩大FDE模式企业级解决方案交付及主权AI基础设施配置，30%用于开发Octo智能体协作平台。",
+   "zh_title": "明略科技拟折价16%配售 募资1.8亿港元",
+   "zh_sum": "明略科技拟以每股18.66港元配售最多962万股新A类股份，较前收盘价折让约16%，募资净额约1.773亿港元。60%用于扩大FDE模式企业级解决方案交付及主权AI基础设施配置，30%用于开发Octo智能体协作平台。",
    "url": "https://finance.eastmoney.com/news/1351,202612113952794715.html"
   },
   {
@@ -496,8 +496,41 @@
    "cat": "cn_market",
    "important": 0,
    "zh_title": "中东资本等外资加码国内量化私募",
-   "zh_sum": "中东资本与加拿大养老金计划投资委员会投向国内量化私募引发关注。今年多家百亿级私募获外资申购，部分外资对量化多头策略兴趣上升；QFII现身A股前十大股东，持股市值同比增近八成，国际资本对中国资产转向战略性增配。",
+   "zh_sum": "中东资本与加拿大养老金计划投资委员会投向国内量化私募引发关注。今年多家百亿级私募获外资申购，部分外资对量化多头策略兴趣上升；三季度末不少QFII现身A股前十大股东，持股市值同比增长近八成。",
    "url": "https://wallstreetcn.com/livenews/3213679"
+  },
+  {
+   "uid": "85671a9613b8d5a1",
+   "t": "12-11 06:36",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 1,
+   "zh_title": "工行村镇银行法人机构清零 年内243家退出",
+   "zh_sum": "浙江平湖工银村镇银行获批解散，工行旗下村镇银行法人机构清零，工行、农行、交行均于今年完成退出。金融监管总局数据显示，今年以来已有243家村镇银行被纳入退出列表，农村金融供给正以质量为导向重构。",
+   "url": "https://wallstreetcn.com/livenews/3213677"
+  },
+  {
+   "uid": "81d437cc4ed10d1f",
+   "t": "12-11 06:32",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "险资股权投资案例增金额降 联合出资成范式",
+   "zh_sum": "今年险资股权投资呈现投资案例增加、金额下降的特点，更趋谨慎并追求风险分散。多家险企联合出资、单一GP操盘成为标准范式，险资作为稀缺长钱出资人议价地位上升。",
+   "url": "https://wallstreetcn.com/livenews/3213675"
+  },
+  {
+   "uid": "35cea931c778368f",
+   "t": "12-11 06:17",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "国联证券资管获批QDII 年内已有5家",
+   "zh_sum": "青岛证监局核准国联证券资管作为合格境内机构投资者从事境外证券投资管理业务，今年取得QDII资格的机构合计达5家。QDII产品规模已站上1万亿元，跨境投资竞争深化。",
+   "url": "https://wallstreetcn.com/livenews/3213673"
   },
   {
    "uid": "9dbf03bfd81ae403",
@@ -506,8 +539,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "经济日报：支持民间投资要开门更要铺路",
-   "zh_sum": "经济日报评论指出，近年支持民间投资政策力度不小，但经济数据尚未体现效果，强调在放宽准入的同时更需为民间投资铺路，完善配套与落实机制。",
+   "zh_title": "经济日报评民间投资支持政策",
+   "zh_sum": "经济日报发文讨论民间投资，指出近年支持政策力度不小，但经济数据未充分体现，强调支持民间投资既要「开门」更要「铺路」。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemx5025951.shtml"
   },
   {
@@ -516,9 +549,9 @@
    "src": "国内AI动态",
    "zone": "domestic",
    "cat": "ai_leader",
-   "important": 1,
+   "important": 0,
    "zh_title": "火山引擎否认视频大模型二选一",
-   "zh_sum": "火山引擎否认视频大模型「二选一」传闻；阿里HappyWan推出45秒长视频能力，搅动视频生成API价格战，国内视频大模型竞争与定价博弈升温。",
+   "zh_sum": "火山引擎否认视频大模型「二选一」传闻；阿里HappyWan推出45秒长视频能力，搅动视频生成API价格战。",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56aldpUE9QWU5xWlM3RXNLNk96SkhCWjFmOU9HcHE0aUtIZ0dXLUZuMEdwQnVfSnJSSEVPVUFwVHZsZkxRN3ZWUg?oc=5"
   },
   {
@@ -528,8 +561,8 @@
    "zone": "domestic",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "联合国机构与政企学界聚香港议AI治理",
-   "zh_sum": "联合国机构与政企学界代表齐聚香港，共话人工智能治理议题，涉及监管框架与国际合作。",
+   "zh_title": "联合国机构与政企学界聚港谈AI治理",
+   "zh_sum": "联合国机构与政企学界代表齐聚香港，共话人工智能治理议题。",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5vbFZ6eUpkek9oMUl1TVNNaUpfUVVvVWRtc0dNMGdoc1pLMld2VXA3S3hwWVBVODhoT0QtZkM2bzFuZmxDeDBqeGt0Q2NyRk5zSkdIUTk5c19xZDQ5NV85Z1FwQ2xpYzhGTE5CdEdOYWtxcnZ3TmlwdXlWTzVfc3N3eWwwcnpadHFPOVBjTnFIcXlfcnUzamxn?oc=5"
   },
   {
@@ -540,7 +573,7 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "江苏发布首批47家词元工厂",
-   "zh_sum": "在南京举行的2026—2027紫金奖·AIGC创意大赛启动暨AIGC产业发展若干措施发布现场，江苏发布首批47家词元工厂，覆盖多种类型。",
+   "zh_sum": "在南京举行的2026—2027紫金奖·AIGC创意大赛启动暨AIGC产业发展措施发布现场，江苏发布首批47家词元工厂，覆盖多种类型。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemx5020904.shtml"
   },
   {
@@ -550,16 +583,27 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "天津两年减免退役军人创业税费超4000万",
+   "zh_title": "天津两年减免退役军人税费超4000万",
    "zh_sum": "天津市税务局称，2024年至今年11月，天津落实支持退役军人就业创业税费优惠政策，累计减免税费4000余万元。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcsycz5139222.shtml"
+  },
+  {
+   "uid": "380a6e6d4caef677",
+   "t": "12-11 05:15",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "富时A50期指夜盘收跌0.81%",
+   "zh_sum": "富时A50期指连续夜盘收跌0.81%，报12565点。",
+   "url": "https://wallstreetcn.com/livenews/3213656"
   },
   {
    "uid": "b6bf3ab01673ba64",
    "t": "12-11 05:14",
    "src": "齐鲁晚报",
    "zone": "domestic",
-   "cat": "industry",
+   "cat": "cn_policy",
    "important": 0,
    "zh_title": "济阳组织专利质押融资银企对接",
    "zh_sum": "济阳区市场监管局牵头组织交通银行山东省分行与山东硕超数控制备等10家科技型企业开展专利质押融资银企对接，面对面交流融资需求。",
@@ -573,7 +617,7 @@
    "cat": "cn_policy",
    "important": 0,
    "zh_title": "亦庄50余项营商改革举措落地",
-   "zh_sum": "北京经开区落地50余项营商改革举措，其中32项为全国首创或全市率先，涵盖信用授信、数字人与具身智能机器人「沙盒审批」等创新机制。",
+   "zh_sum": "北京亦庄推出营商「创新包」，50余项改革举措落地，其中32项为全国首创或全市率先，涵盖信用授信、数字人与具身智能机器人沙盒审批等机制。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcsycw6107536.shtml"
   },
   {
@@ -583,8 +627,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "北京经开区全年推50余项营商改革",
-   "zh_sum": "北京经开区管委会表示，「十五五」开局之年以「亦企创未来」品牌为引领，全年推出50余项营商改革举措，其中32项为全国首创、全市率先。",
+   "zh_title": "北京经开区全年推出50余项营商改革举措",
+   "zh_sum": "北京经开区管委会披露，以「亦企创未来」营商环境品牌为引领，全年推出50余项营商改革举措，其中32项为全国首创或全市率先，涉及「十五五」开局之年制度创新。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcsycz5112218.shtml"
   },
   {
@@ -594,8 +638,8 @@
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
-   "zh_title": "坚持民生为大锻造新经济增长点",
-   "zh_sum": "文章指出民生稳则预期稳、发展有根基，坚持民生为既是价值选择也是实践路径，在保障和改善民生中培育新的经济增长点。",
+   "zh_title": "在保障改善民生中锻造新经济增长点",
+   "zh_sum": "评论文章指出坚持民生为大既是价值选择也是实践路径，民生稳则预期稳、发展有根基，强调在保障和改善民生过程中培育新的经济增长点。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkcsycz5105643.shtml"
   },
   {
@@ -610,25 +654,14 @@
    "url": "https://stock.eastmoney.com/news/11215,202612103952717055.html"
   },
   {
-   "uid": "67fa1b52b65c2442",
-   "t": "12-11 02:55",
-   "src": "证券时报",
-   "zone": "domestic",
-   "cat": "industry",
-   "important": 1,
-   "zh_title": "光伏供需矛盾突出 数据中心用电受关注",
-   "zh_sum": "12月10日2026光伏行业年度大会上，工信部电子信息司副司长王世江表示国内光伏供需错配仍突出、全行业承压，装机规模最大后消纳压力加大，将综合运用市场化法治化手段深化行业治理、加强产能调控与标准质量监管；数据中心用电需求值得关注。",
-   "url": "https://stock.eastmoney.com/news/11218,202612113952761184.html"
-  },
-  {
    "uid": "3df2b3a29d98158c",
    "t": "12-11 07:03",
    "src": "AI 芯片股",
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋承诺重塑英伟达芯片业务防走私",
-   "zh_sum": "英伟达CEO黄仁勋承诺改造公司芯片业务以防止走私，回应外界对其对华芯片流向的质疑。此举涉及出口管制合规与AI算力供应链，可能影响英伟达在华业务与股价表现。",
+   "zh_title": "黄仁勋承诺重构英伟达芯片业务防走私",
+   "zh_sum": "英伟达CEO黄仁勋承诺重塑公司芯片业务，以防止产品走私。此举正值美国对华芯片出口管制持续收紧、英伟达芯片流向问题受到监管与国会关注之际，或影响其中国业务与合规安排。",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5"
   },
   {
@@ -637,9 +670,9 @@
    "src": "AI 芯片股",
    "zone": "international",
    "cat": "ai_stock",
-   "important": 0,
+   "important": 1,
    "zh_title": "英伟达股价回吐黄仁勋回归以来涨幅",
-   "zh_sum": "英伟达股价已抹去黄仁勋回归以来的全部涨幅，反映市场对AI芯片龙头估值与出口管制风险的担忧。",
+   "zh_sum": "英伟达股价已抹去黄仁勋回归以来的全部涨幅，反映市场对AI芯片需求前景、出口管制及公司治理风险的担忧升温，AI算力板块情绪承压。",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSHBSdEZOc3o0UHJHaF9BZDN5S0tyN3YxSXBLT1h1SFVfQ3hzdkRaWDl4NHI1R21KaHg5cEhwTHUtWjNaZG1Ib1VWUTg3UkRPM0FnQ1NubklrMU1kRE9FRTZxdUpWUDN4Rlk1VjFwZ0NucjhJeDhiLUs5UDdweDg?oc=5"
   },
   {
@@ -649,8 +682,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 0,
-   "zh_title": "Cramer闪电问答：买入Nextpower",
-   "zh_sum": "CNBC《Mad Money》主持人Jim Cramer在闪电问答环节快速回答来电者个股提问，建议买入Nextpower。",
+   "zh_title": "Cramer闪电问答：建议买入Nextpower",
+   "zh_sum": "CNBC「Mad Money」主持人Jim Cramer在闪电问答环节快速回答来电者个股提问，建议买入Nextpower。",
    "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html"
   },
   {
@@ -661,7 +694,7 @@
    "cat": "us_market",
    "important": 0,
    "zh_title": "Cramer解读周四美股抛售并称现买点",
-   "zh_sum": "CNBC的Jim Cramer分析推动周四美股下跌的因素，并认为当前存在买入机会。",
+   "zh_sum": "CNBC主持人Jim Cramer分析推动周四美股下跌的因素，并认为当前出现买入机会，建议投资者据此调整仓位。",
    "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
   },
   {
@@ -672,7 +705,7 @@
    "cat": "listed",
    "important": 0,
    "zh_title": "纽约律所Cahill与Hogan Lovells合并",
-   "zh_sum": "纽约律师事务所Cahill将与被合并的Hogan Lovells Cadwalader合并，涉及律所行业整合。",
+   "zh_sum": "纽约律师事务所Cahill宣布与Hogan Lovells Cadwalader合并，法律服务业整合再添一例，合并后规模与业务覆盖将扩大。",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0I1ak9sT2IydXg5ejRPeFNlSTNQVjFxN2RqQ2VhVEJlNlh1SEhmbllOR0hUanc5QVBzaEdMdjZHbDFyVEgxNTVKTWdRS2tZZjdCd2ZVMGR3enNKcXVnYUhvckVNanJobFZodzRPTXc4Q2RMWUJLN3RYOTFQOHhHUVFTOTJtVkt0WVhFS01RNEVlLW9oOFlhZy1ZRWk4ZlJmcGNiTQ?oc=5"
   },
   {
@@ -683,7 +716,7 @@
    "cat": "gold",
    "important": 1,
    "zh_title": "美国通胀顽固强化加息预期 金价持稳",
-   "zh_sum": "金价在创9月以来最大单日跌幅后企稳，美国通胀数据顽固强化了市场对美联储进一步加息的预期，压制黄金走势。",
+   "zh_sum": "金价在创9月以来最大单日跌幅后企稳，美国通胀数据顽固，巩固了市场对美联储进一步加息的预期，压制无息资产黄金表现。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets"
   },
   {
@@ -694,7 +727,7 @@
    "cat": "us_foreign",
    "important": 1,
    "zh_title": "美空军因发现中国代码限制软件平台",
-   "zh_sum": "路透独家报道，美国空军在发现中国代码后限制某软件交付平台使用，反映美方在软件供应链领域对华安全审查趋严。",
+   "zh_sum": "路透独家称，美国空军在软件交付平台中发现中国代码后对该平台实施限制，凸显美方在国防供应链中对华技术审查持续加码。",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj?oc=5"
   },
   {
@@ -702,10 +735,10 @@
    "t": "12-11 07:29",
    "src": "路透",
    "zone": "international",
-   "cat": "industry",
+   "cat": "us_foreign",
    "important": 0,
-   "zh_title": "Megaspeed称与被诉中国高管无关 记录显示有往来",
-   "zh_sum": "路透独家：Megaspeed否认与被起诉的中国高管有关联，但记录显示双方存在业务往来，涉及AI算力相关交易。",
+   "zh_title": "Megaspeed称与被诉中国高管无关联 记录显示有往来",
+   "zh_sum": "路透独家称，Megaspeed曾否认与被起诉的中国高管有关联，但记录显示双方存在业务往来，或涉及芯片流通与出口管制合规问题。",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5"
   },
   {
@@ -715,8 +748,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "马克龙称导弹防御联盟周三巴黎开会",
-   "zh_sum": "法国总统马克龙表示，导弹防御联盟将于周三在巴黎举行会议，涉及欧洲防务合作。",
+   "zh_title": "马克龙称导弹防御联盟周三在巴黎开会",
+   "zh_sum": "法国总统马克龙表示，导弹防御联盟将于周三在巴黎举行会议，讨论相关防务合作安排。",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWtvQThfelVKMFVnTnlMTzg5cVRrTm1xLUU4ek1SMjhNaHltTFBrZ1Z6NEtBZ1VoQXFrMVNiVGprdHE3bVIyMlVKYXkxcHA1dEZWSGlQU3E5NldqaUpWNzJhN3A3ZHhIeXM4dXBUcGVwTWk5N1hxQXB6T19VMmZOQzBWQV9JMHU5dV9NN3l3T09SY3kyWWkwaUJsMVVVZnlFQlFNZkI0bkl2aUE?oc=5"
   },
   {
@@ -726,8 +759,8 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 1,
-   "zh_title": "白宫与美联储理事库克就证据共享起争执",
-   "zh_sum": "新获信件显示，在美联储理事库克周一听证会前，白宫拒绝向其提供相关证据，双方就证据共享发生冲突，事关美联储独立性争议。",
+   "zh_title": "白宫与美联储理事库克就证据交换起争执",
+   "zh_sum": "新获信件显示，在美联储理事库克周一听证会前，白宫拒绝向其提供相关证据，双方就证据共享发生冲突，涉及美联储独立性争议。",
    "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
   },
   {
@@ -738,7 +771,7 @@
    "cat": "us_foreign",
    "important": 0,
    "zh_title": "美网络主管提名人称威胁达历史最高",
-   "zh_sum": "美国网络安全最高官员提名人戴维斯在确认听证会上称当前威胁水平为「历史最高」，强调需加强网络防御。",
+   "zh_sum": "美国网络安全最高官员提名人戴维斯在确认听证会上称当前威胁水平为历史最高，强调需加强网络防御。",
    "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
   },
   {
@@ -748,8 +781,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "供应前景强劲 油价料周线下跌",
-   "zh_sum": "强劲供应前景盖过中东油轮遇袭升级的影响，油价本周料录得下跌，市场关注供需平衡。",
+   "zh_title": "供应前景强劲盖过中东袭击 油价周线下跌",
+   "zh_sum": "供应充足预期盖过中东油轮遇袭升级影响，油价本周料录得下跌。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11"
   },
   {
@@ -760,7 +793,7 @@
    "cat": "listed",
    "important": 0,
    "zh_title": "Live Nation对手AEG聘投行探索IPO",
-   "zh_sum": "与Live Nation竞争的演出公司AEG已聘请银行家探索首次公开募股，属娱乐行业资本市场动态。",
+   "zh_sum": "Live Nation竞争对手AEG已聘请银行家，探索首次公开募股可能性。",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjNuVHp2RENSNGJZYkVFVEljaEhMMDQ3dVBHSURLSlo1VDY3TUlzNkJsWlJDODFQWU0xYmdCYk42eDFpdWM5SjdiTTVRUGtmSjZvYmlVN2RpYmNOSG1NQnJLcEFlWjlCRXo1MHBZV2NUeVRrczU2Rk84UFJ4Q0lOdFRQMHpaYWhPYUhDdlllTUxMUQ?oc=5"
   },
   {
@@ -770,8 +803,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "议员批黄仁勋闭门听证表现",
-   "zh_sum": "美国众议院情报委员会议员称，英伟达CEO黄仁勋闭门作证内容令人不满，涉及对华芯片等敏感议题，或影响AI芯片出口政策预期。",
+   "zh_title": "美议员抨击英伟达CEO黄仁勋闭门听证表态",
+   "zh_sum": "美国众议院情报委员会成员称，对英伟达CEO黄仁勋闭门作证内容不满，涉及对华芯片等议题。",
    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
   },
   {
@@ -781,7 +814,7 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "通胀、英伟达与AI融资担忧拖累美股",
+   "zh_title": "通胀、英伟达与AI融资担忧拖累美股下跌",
    "zh_sum": "《华尔街日报》报道，受通胀担忧、英伟达相关消息及AI融资前景不明影响，美国股市下滑，科技股承压。",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5"
   },
@@ -792,8 +825,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋赴国会作证后离开国会山",
-   "zh_sum": "英伟达CEO黄仁勋周四在美国众议院情报委员会作证后离开国会山，他就自身行为向议员致歉，并承诺收紧安全程序。",
+   "zh_title": "黄仁勋在众议院情报委员会作证后离开国会山",
+   "zh_sum": "英伟达CEO黄仁勋周四在美国众议院情报委员会作证后离开国会山，他就自身行为向议员道歉，并承诺收紧安全程序。",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/huang-departs-capitol-hill-after-house-panel-interview-video"
   },
   {
@@ -814,7 +847,7 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "AI忧虑拖累美股期货，美元大涨",
+   "zh_title": "AI担忧拖累美股期货，美元大涨",
    "zh_sum": "美国股指期货与亚洲合约一同下跌，AI建设融资成本上升及美联储进一步收紧预期引发科技股抛售；避险需求推动美元创2025年5月以来最大涨幅。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
   },
@@ -825,8 +858,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 1,
-   "zh_title": "黄仁勋将与众议院情报委员会谈出口管制",
-   "zh_sum": "据《华盛顿观察家报》，英伟达CEO黄仁勋将与美国众议院情报委员会讨论该公司面临的新出口管制问题。",
+   "zh_title": "黄仁勋将与众院情报委员会讨论英伟达新出口管制",
+   "zh_sum": "据《华盛顿观察家报》，黄仁勋将与美国众议院情报委员会讨论英伟达面临的新出口管制问题。",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTW1jVlVrX05WbjR2NGpTcUFRMVBialZWYnRIeVFObkk5WXl3SlVjd2UzYnBvVnhLQmMxSHhoelFWdzlCODFaX2JfRExTbDBLUnliVmdFMVJ0dHlnNjRzdzY4MlJGUnNfVHFiSTVZRDhCR2FHR0NIN0owLXE0cFdzNWxjVGowb2dvVFJhNlBJR2hCa0llbmR2N0Uzd0tkNUM0VlBMQTRxU2JHQTZZRG9lX2FZdmFDOHVPU0g4?oc=5"
   },
   {
@@ -835,9 +868,9 @@
    "src": "美联储追踪",
    "zone": "international",
    "cat": "us_rate",
-   "important": 0,
-   "zh_title": "美国核心通胀仍顽固，加息能否奏效存疑",
-   "zh_sum": "美国核心通胀黏性不减，市场质疑最新一次加息对压低核心通胀的效果，关注后续货币政策路径。",
+   "important": 1,
+   "zh_title": "美国核心通胀仍具粘性，最新加息能否奏效受关注",
+   "zh_sum": "Marketplace报道，美国核心通胀依然顽固，市场关注最新一次加息能否起到抑制通胀的作用。",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkVRSnp3ZzVKMVZnOFctSDBWbHdQeG9NWXNDVGhtVGdMM25zeVRrenVfeUNUU1JGdTl4U1NFN01DN0MyeTdnSllnVVkxaHBCOEkwWkhselZmM1RZNFlaZ1VkQjVybUhFY1gzeE1CSU9XejRZUmotd1IzVFYyYmdiZWpVaXZkMXF1Qzd2cndSQWFlLXNQWEthcG1QQzE?oc=5"
   },
   {
@@ -846,9 +879,9 @@
    "src": "美联储追踪",
    "zone": "international",
    "cat": "us_rate",
-   "important": 0,
-   "zh_title": "美联储加息忧虑盖过华尔街投行业绩",
-   "zh_sum": "加息预期升温压制市场情绪，华尔街银行家交易业务佳绩被宏观忧虑掩盖，投资者关注利率路径对企业融资的影响。",
+   "important": 1,
+   "zh_title": "美联储加息忧虑笼罩华尔街银行家",
+   "zh_sum": "美联储加息预期升温，华尔街银行家业绩虽佳但市场情绪受抑，投资者担忧进一步紧缩。",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkZQVjAyUm1aSHJ1OWktRjQ3QnRwZ0VleTR5aC1wbVlfVnZxZGNMVFdaN0sxU3Ntam5Jd2FtSEZEdXhzbGZKTEJCTkhleW80dUoyclhackVpY2c1cWdPTEZqcjJmWjdKM3JDdEQxckFBaE1KZkhhMFozYXdNQ2hBYi1xbC1KRjFpV0d3R3NBcFlCa2FQakRrTXR0XzEzRVZOX01mUTNPdlhCWno3SVZjbA?oc=5"
   },
   {
@@ -858,8 +891,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 0,
-   "zh_title": "英伟达披露风险因素后股价再度下挫",
-   "zh_sum": "英伟达在文件中披露相关风险后股价再度走低，市场对AI芯片需求与监管不确定性的担忧升温。",
+   "zh_title": "英伟达披露风险后股价再度下跌",
+   "zh_sum": "英伟达在披露相关风险后股价再度走低，市场对AI芯片龙头的前景保持谨慎。",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3JmTWxuUHM0VkxqY0k3NUpSeHdYYXh5UjBoYkFzY0hvY0ZyWUxEY1FlSXpTMENHcDVYbU94Z3dVSlpyVjRORzFkSy1kMXNkVkhVTmdJLXE3NjEtN3F6ZXVabl8wX0NKQmc1SjFweDdFZkhxT3dBVzFBM2hDZW9QQ2Z5UlZHdkF1YXd2R2pldURPakF3LVJF?oc=5"
   },
   {
@@ -869,8 +902,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "英伟达领跌科技七巨头，AI基建融资担忧加剧",
-   "zh_sum": "市场对AI基础设施融资可持续性的担忧升温，英伟达领跌科技七巨头，AI算力产业链估值承压。",
+   "zh_title": "英伟达领跌科技七巨头",
+   "zh_sum": "市场对AI基础设施融资担忧加剧，英伟达领跌科技七巨头，AI相关股票普遍承压。",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeV85YVNOVWplcVo1VzlsZERMaGxYM0sxelFIelFKc2Q3YkxpTlJNLUQtbFM0bDFoZjlvUVFiYm1OdGkxdHUwS1RvRndHNnJzWEhHVG1yX2FzVUNvbXZfd0p3UW5KZWVEN1RNNHctbkxHeVlEMnctU293aDBjUXVuZzR4ZGZyX2dyMHlVUDZBQnhGNVAxNmtxX0V0NWdoQUhuUWx4UlY5WVVRVS1sLV9heW9fZFdxMFAwbjRLQw?oc=5"
   },
   {
@@ -880,8 +913,8 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 1,
-   "zh_title": "美联储加息并暗示继续收紧，美股大跌",
-   "zh_sum": "美联储宣布加息并释放后续仍有加息空间的信号，美股应声下挫，市场重新定价利率路径与估值。",
+   "zh_title": "美联储加息并暗示继续紧缩 美股大跌",
+   "zh_sum": "美联储宣布加息并释放继续紧缩信号，美股大幅下挫，市场对后续政策路径感到不安。",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
   },
   {
@@ -891,8 +924,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "英伟达跌5%，芯片与新型云厂商承压",
-   "zh_sum": "受美联储鹰派立场与AI基建融资担忧影响，英伟达股价下跌5%，芯片股与新型云服务商同步走弱。",
+   "zh_title": "英伟达股价跌5% 芯片与云厂商承压",
+   "zh_sum": "受美联储鹰派立场及融资担忧影响，英伟达股价下跌5%，芯片股与新兴云厂商同步走弱。",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5"
   },
   {
@@ -902,8 +935,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 0,
-   "zh_title": "福布斯：英伟达股价或需投资者放弃才见底",
-   "zh_sum": "福布斯评论认为英伟达股价尚未见底，需待投资者情绪出清，反映市场对AI芯片股高估值的分歧。",
+   "zh_title": "福布斯：英伟达股价或未见底",
+   "zh_sum": "福布斯分析认为，在投资者彻底放弃之前，英伟达股价可能仍未触底。",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcFRjTDQ0ZDVVbmpoeGdUOHQ2N0x5d3c2dEsxNVFKY0xMdnA3eWVKNHdsdnlxa0ZsLURheUtxZ1FEQUNaSF91bEpwYjFWQkhVYnlhQkhyT1FSOXVXRHJmejRyTXJEaEluR25aWTM0Qk5USUdMRTBoS0w1U2JacWhtUVdXbnBtdm9jci1xSml5WkhzWmQ0TFdLVjBWcUVIUWZ2Tzdv?oc=5"
   },
   {
@@ -914,7 +947,7 @@
    "cat": "ai_stock",
    "important": 1,
    "zh_title": "英伟达称将管控芯片用途并保留所有权",
-   "zh_sum": "英伟达表示将控制芯片最终用途并保留所有权，强化对算力流向的追踪，回应监管对芯片外流的关切。",
+   "zh_sum": "英伟达表示将控制芯片的使用地点并保留所有权，以加强对芯片流向的管控。",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5"
   },
   {
@@ -923,21 +956,10 @@
    "src": "美联储追踪",
    "zone": "international",
    "cat": "us_president",
-   "important": 0,
-   "zh_title": "特朗普加息后抨击美联储主席",
-   "zh_sum": "特朗普在美联储加息后公开批评美联储主席，称其不愿承担责任，再度引发对央行独立性的讨论。",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGZJVjdUeURUaUdGOFZNU25rbVNXVXNfVk85WGZhYzNtN2ZHcVJTZkU0b1dmMkd6ang5YUlPNG5UbS0xbmx4Vl9uOG9EMEtiS3U2dHprQ0tCaFpDQzcybmcwcVJUMTdpU3ZlZF9IaGtDbEZWSHRiWnVxTTVMVThJUFlfcGhIVXdXb0ZaYUFtT2YwTXFEZ0wzYkRBSFRCUUlfQjAyZTRFaHUtRmVfQUZ5Y05R0gG3AUFVX3lxTE5uelZlM21WODJEN1dCVkNEa19OcGQzOFJvMHdvVkZuSkYweUt0ckhvRS1iOUFTbEZpeE1pTGQtblNHMGZ6VWtBZWtFcExaOFNiVUlmNDltLUF3SHowMTVPa3BUYXZwTU5tcU1vUXZNZDlFX3l3M2Y1NUYtVlE2cXJVTU1xdEhUMDdsTE8tX0dnaWpMWElOMHBWUnhVV2tMZU1fMWd1SHJwYml1N0dheWtBd2FGNWdYMA?oc=5"
-  },
-  {
-   "uid": "741eaa45eb16fe2f",
-   "t": "12-11 04:36",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
    "important": 1,
-   "zh_title": "通胀数据推升加息押注，美股跌美元涨",
-   "zh_sum": "通胀数据强化市场对美联储进一步加息的押注，美股走弱、美元走强，全球风险资产承压。",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzhzb2JzX0RSdlhWVFEzLXFOTHNleWdreWFrT3htTHhCajlzS3I2TVZLcnZxQV82UFdCb0NkUXJ1djVaNG9FRVZCOERVcHZoLWFLTXFLdlE3cmNuYl9vWnpfMV9HQ0NJYV96ZjB6ei1sOU5leFV5QktmaThkWmVFeGQtMHRubUJNbnJqQjZNOFNZcjJVU20xTw?oc=5"
+   "zh_title": "特朗普加息后批评美联储主席",
+   "zh_sum": "美联储加息后，特朗普公开批评美联储主席，称其不愿承担责任。",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGZJVjdUeURUaUdGOFZNU25rbVNXVXNfVk85WGZhYzNtN2ZHcVJTZkU0b1dmMkd6ang5YUlPNG5UbS0xbmx4Vl9uOG9EMEtiS3U2dHprQ0tCaFpDQzcybmcwcVJUMTdpU3ZlZF9IaGtDbEZWSHRiWnVxTTVMVThJUFlfcGhIVXdXb0ZaYUFtT2YwTXFEZ0wzYkRBSFRCUUlfQjAyZTRFaHUtRmVfQUZ5Y05R0gG3AUFVX3lxTE5uelZlM21WODJEN1dCVkNEa19OcGQzOFJvMHdvVkZuSkYweUt0ckhvRS1iOUFTbEZpeE1pTGQtblNHMGZ6VWtBZWtFcExaOFNiVUlmNDltLUF3SHowMTVPa3BUYXZwTU5tcU1vUXZNZDlFX3l3M2Y1NUYtVlE2cXJVTU1xdEhUMDdsTE8tX0dnaWpMWElOMHBWUnhVV2tMZU1fMWd1SHJwYml1N0dheWtBd2FGNWdYMA?oc=5"
   },
   {
    "uid": "b061b9f0fcc43932",
@@ -946,9 +968,31 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋称英伟达将重整海外芯片销售",
-   "zh_sum": "黄仁勋向议员表示英伟达将重整美国以外地区的芯片销售安排，加强合规与流向管理，应对出口管制审查。",
+   "zh_title": "黄仁勋向议员称将改革海外芯片销售",
+   "zh_sum": "英伟达CEO黄仁勋向议员表示，将全面改革美国以外的芯片销售方式，防止芯片流入受限地区。",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWU1WYVZOaENsbTJEN1FkMy1fbjNXVk9JY2hnUmkyaGc4UTB4OWF3MnVMeXI0RnBEU0JET0w5dExOM2QzNHo0UWoyRlV2UXFxdUlrSFhkVFpFRU9iS3JTTmcwSDFOOGkxNVMzbHZNREtaRTA1NnNvZE1hcWVpYVlVQWJQc2hoQXliX1ZRSjRPbUN0RHFUTnc?oc=5"
+  },
+  {
+   "uid": "b63811d32a534227",
+   "t": "12-11 04:13",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "黄仁勋将向众议院情报委员会说明防走私",
+   "zh_sum": "黄仁勋将向美国众议院情报委员会说明英伟达为防止芯片走私所采取的措施。",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFGdHJoT19Tb0xNajlVN1lOcFVGMUlpdzN2bTNTZ3kyMUp0akpoZER1czJQaldONWFRQ2lNdXZpVGxKR1NRT0NkWjZSOGxpWVJMZktWZkswbENFYm1hdGdTbWJXMDdtSWJjN3dyT0ZVcmNBamk5c1A3dkdMUkRScmV4RF9VQ3F1THFDaXlpR05RUGJsT09PTWZBbnd0WEFGbTlfQTUyVXVMd9IBrwFBVV95cUxNeml2WlZjMUdrcXV6ZjUtZUVxNzY3WkV3VUtRZXdLRVlFbDA2UEFRWnd1N19OOFl2cWp0RWlWZnZGX2pvUU51cFh5QnFZWU16RWt0RU5sRDJab21oMjdLRkVXaTc5Z0I0LUh2Smx3RzBsdlZpT01UbmNHVEZvSHV3Y3IycUJaZFl5dWd4b3dqNnQzVE9Na1FMc3JobEZmQ0Jjenc5SmFjaFNLV1BsMGJN?oc=5"
+  },
+  {
+   "uid": "6f1eae93a6c0dd28",
+   "t": "12-11 03:45",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美联储加息后房贷利率基本持稳",
+   "zh_sum": "尽管美联储宣布加息，美国房贷利率整体保持稳定，未出现明显波动。",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlEzbXdNMzh4YUJlMzl5VGE0X2lwVzA1VUNGMTltWEZrbUh3LWQ0dHpwWWFQMWpudUFZZDdieVBvU2NWWVhQd3JYVVBpZ0dfLTFtMFNMaXo2N1JBcEh5WmxSZmtad1BIdTBtTmx6QV9uWU9laktBLWliN01zdHJnb2d0UE1ZTzNFYTJ2cEhsZDgwVk51a2JnWlY2LXRSRWVfd080?oc=5"
   },
   {
    "uid": "6bbfd717382c79ad",
@@ -957,8 +1001,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋公布全面计划打击英伟达芯片流向",
-   "zh_sum": "英伟达CEO黄仁勋公布全面方案，旨在遏制公司AI芯片被转运至受限地区，涉及客户审查与流向追踪机制。",
+   "zh_title": "黄仁勋公布防止芯片转移计划",
+   "zh_sum": "黄仁勋公布全面计划，以打击英伟达芯片被转移至受限地区的行为。",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
   },
   {
@@ -968,8 +1012,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股大跌蒸发1.5万亿美元 英伟达跌至11月低点",
-   "zh_sum": "华尔街遭遇大规模抛售，市值蒸发约1.5万亿美元，英伟达股价跌至11月以来最低，AI芯片股承压明显。",
+   "zh_title": "美股大跌蒸发1.5万亿美元 英伟达创11月新低",
+   "zh_sum": "美股遭遇抛售，市值蒸发约1.5万亿美元，英伟达股价跌至11月以来低点，科技股承压明显。",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
   },
   {
@@ -979,8 +1023,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "美议员闭门听证后抨击英伟达CEO黄仁勋",
-   "zh_sum": "美国议员在闭门听证会后公开批评黄仁勋，涉及芯片出口与对华销售等议题，监管压力持续升温。",
+   "zh_title": "美议员在闭门听证后批评英伟达CEO黄仁勋",
+   "zh_sum": "美国议员在闭门听证会后公开批评英伟达CEO黄仁勋，涉及芯片出口与对华业务等议题。",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5"
   },
   {
@@ -990,9 +1034,20 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "英伟达将黄仁勋薪酬降至1美元并提示新风险",
-   "zh_sum": "英伟达在申报文件中将CEO黄仁勋基本薪酬降至1美元，并披露新的经营与监管风险因素。",
+   "zh_title": "英伟达将黄仁勋年薪降至1美元并提示新风险",
+   "zh_sum": "英伟达在申报文件中将CEO黄仁勋年薪降至1美元，并披露新的经营风险因素。",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ01GOW9xYUgxeGlYdnNPamt1ODZFMjR0cUE0c0lyeFNhby14aGE3YkZ6X2NoTzBueThNM2JjWVgyQUZDRzNqNWNiTmoxbzBSVUpEOGVMM1N4bUlDcUZjQk8wOXFvR2FqeXZSRTNERXZsVHFrZXFVY1pKZGItZUdnTExIT2VVUQ?oc=5"
+  },
+  {
+   "uid": "d25fdc5d2ffd9d49",
+   "t": "12-11 08:00",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 1,
+   "zh_title": "韩国KOSPI开盘跌近4% 日经跌1.7%",
+   "zh_sum": "受隔夜美股三大股指均跌约3%拖累，韩国KOSPI开盘跌3.95%，三星电子跌4.4%、海力士跌6%，日经225跌1.7%。",
+   "url": ""
   },
   {
    "uid": "f2f49b4f2ad874f9",
@@ -1001,8 +1056,8 @@
    "zone": "international",
    "cat": "gold",
    "important": 0,
-   "zh_title": "SPDR黄金ETF持仓维持1034.433吨不变",
-   "zh_sum": "全球最大黄金ETF——SPDR Gold Trust持仓较上一交易日保持不变，当前持仓量为1034.433吨。",
+   "zh_title": "SPDR黄金ETF持仓维持1034.433吨",
+   "zh_sum": "全球最大黄金ETF SPDR Gold Trust持仓较上一交易日持平，当前持仓量1034.433吨。",
    "url": ""
   },
   {
@@ -1012,8 +1067,8 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 0,
-   "zh_title": "股市交易加息债市交易政策逆转 定价或过头",
-   "zh_sum": "分析指出股市在交易加息预期，债市却在交易政策逆转，两边定价至少有一边过头，市场分歧明显。",
+   "zh_title": "股市交易加息债市交易政策逆转",
+   "zh_sum": "市场观点指出股市在交易加息、债市在交易政策逆转，两边至少有一边定价过头。",
    "url": "https://xnews.jin10.com/details/237370"
   },
   {
@@ -1023,8 +1078,8 @@
    "zone": "international",
    "cat": "gold",
    "important": 0,
-   "zh_title": "现货黄金延续跌势跌破3670美元",
-   "zh_sum": "现货黄金延续隔夜跌势，跌破3670美元/盎司，日内跌幅0.36%。",
+   "zh_title": "现货黄金跌破3670美元日内跌0.36%",
+   "zh_sum": "现货黄金延续隔夜跌势，下破3670美元/盎司，日内跌幅0.36%。",
    "url": ""
   },
   {
@@ -1034,8 +1089,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "OpenAI聘请优步资深营销高管任CMO",
-   "zh_sum": "内部备忘录显示，OpenAI已聘请优步资深营销高管乔治·杰弗里斯担任首席营销官，向首席企业事务官哈泽尔贝克汇报，负责对外沟通与声誉管理。",
+   "zh_title": "OpenAI聘优步资深高管任CMO",
+   "zh_sum": "内部备忘录显示，OpenAI已聘请优步资深营销高管乔治·杰弗里斯担任首席营销官，将向首席企业事务官哈泽尔贝克汇报，负责对外沟通与声誉管理。",
    "url": ""
   },
   {
@@ -1045,8 +1100,8 @@
    "zone": "international",
    "cat": "gold",
    "important": 1,
-   "zh_title": "美联储加息并暗示明年继续 金价跌破3700美元",
-   "zh_sum": "美联储宣布加息并释放明年进一步加息信号，现货黄金应声跌破3700美元关口，市场对紧缩路径重新定价。",
+   "zh_title": "美联储加息金价跌破3700美元",
+   "zh_sum": "美联储宣布加息并释放明年继续加息信号，现货黄金应声跌破3700美元关口，市场对后续紧缩路径重新定价。",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSGdaVmRBRFh6cVZJXzlTbzRuX3QtY3VKZWQ0c1NTRTRwbDU3WER5dnMtb3l4WEN2ZTBJblFzNEhUM213Z2FYcWFnSXM5VVlPcXZQRVhYUkRYVFd4RjFLaHBjbWMwOTNsTk9XQ2FqLWpSRjFxZ0VaYnd2VmpvcEt4ODJ2MWtMUWNJSWNRS0Q4eWJtaDRyRkh1SXA0VGh5RTFOakZfdW5jaHZvUlVwUVRLaDk0aW4tUUNrWjFVa0o4aEptdlVfbm56VWI3U21ZNmNNMS1RbWtyWWh5QmJxMmUzcHlDck1MWk0?oc=5"
   },
   {
@@ -1056,8 +1111,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋第三场听证会结束 共和党议员质疑其执掌英伟达",
-   "zh_sum": "黄仁勋结束近三小时美国众议院情报委员会闭门听证会后，得州共和党众议员法伦表示其不应继续执掌英伟达，对事件涉及的国家安全问题深感担忧，并怀疑存在犯罪或严重失职。",
+   "zh_title": "黄仁勋第三场听证会结束",
+   "zh_sum": "黄仁勋结束近三小时美国众议院情报委员会闭门听证，共和党议员法伦称其不应继续执掌英伟达，对国家安全问题深感担忧，并质疑存在犯罪或严重失职。",
    "url": ""
   },
   {
@@ -1067,8 +1122,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "AWS在SES推出AI代理自动回复功能",
-   "zh_sum": "AWS宣布在Amazon Simple Email Service中推出自动回复功能，使企业能够将AI代理直接引入电子邮件对话。",
+   "zh_title": "AWS邮件服务推出AI代理自动回复",
+   "zh_sum": "AWS在Amazon Simple Email Service中推出自动回复功能，使企业能够将AI代理直接引入电子邮件对话。",
    "url": ""
   },
   {
@@ -1078,8 +1133,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "每日科技要闻速递：AI与网络安全动态",
-   "zh_sum": "AI方面：Nscale考虑出售旗舰数据中心项目；阿莫代伊称黄仁勋和扎克伯格低估AI系统复杂性；美国会拟要求平台登记下载中国AI工具人员；ERCOT推迟18个AI项目。网络安全方面：微软发布IIS漏洞安全更新，多国系统遭入侵。百度批准约1.5亿美元首次现金分红。",
+   "zh_title": "12月11日每日科技要闻速递",
+   "zh_sum": "AI方面：Nscale考虑出售旗舰数据中心；阿莫代伊称黄仁勋与扎克伯格低估AI复杂性；美国会拟要求登记下载中国AI工具人员；ERCOT推迟18个AI项目。网络安全方面：微软发布IIS漏洞更新，多国系统遭入侵。百度批准1.5亿美元首次分红。",
    "url": ""
   },
   {
@@ -1088,9 +1143,9 @@
    "src": "金十数据",
    "zone": "international",
    "cat": "ai_leader",
-   "important": 0,
+   "important": 1,
    "zh_title": "得州ERCOT推迟18个AI开发项目",
-   "zh_sum": "在得州州长阿博特下令审查数十亿美元规模项目后，得克萨斯州电力可靠性委员会推迟18个与人工智能相关的开发项目，涉及约11吉瓦预计电力需求，相当于11座传统核反应堆发电容量。",
+   "zh_sum": "在得州州长阿博特下令审查数十亿美元规模项目后，得州电力可靠性委员会推迟18个与人工智能相关的开发项目，涉及约11吉瓦预计电力需求，相当于11座传统核反应堆容量。",
    "url": ""
   },
   {
@@ -1100,40 +1155,40 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "新西兰联储建议客户在两家银行开户防网络风险",
-   "zh_sum": "新西兰联储建议银行客户考虑在第二家银行开设账户，以防范网络攻击等突发事件造成服务中断。监管部门主管麦金农称，与另一家金融机构保持业务关系是合理预防措施，有助于在主要往来银行中断时维持日常金融需求。",
+   "zh_title": "新西兰联储建议民众在两家银行开户防网络风险",
+   "zh_sum": "新西兰联储建议银行客户考虑在第二家银行开设账户，以防范网络攻击等突发事件造成的服务中断。监管部门主管麦金农表示，与另一家金融机构保持业务关系是合理预防措施，有助于在主要往来银行服务中断时继续满足日常金融需求。",
    "url": ""
   },
   {
-   "uid": "74a34744460ff453",
+   "uid": "de50d0df580ce349",
    "t": "12-11 07:20",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "gold",
-   "important": 0,
-   "zh_title": "现货钯金失守900美元/盎司",
-   "zh_sum": "现货钯金失守900美元/盎司，日内跌幅0.54%。",
-   "url": ""
-  },
-  {
-   "uid": "f467042889209e20",
-   "t": "12-11 06:00",
    "src": "华尔街见闻",
    "zone": "international",
-   "cat": "gold",
+   "cat": "us_market",
    "important": 1,
-   "zh_title": "现货黄金跌3.91% 白银跌8.10%",
-   "zh_sum": "12月10日纽约尾盘，现货黄金跌3.91%至3681.65美元/盎司，美国CPI数据发布时一度几乎收复失地后持续扩大跌幅；现货白银跌8.10%至43.15美元/盎司，COMEX铜跌2.66%。费城金银指数收跌6.31%，金矿开采商指数跌5.22%。",
-   "url": "https://wallstreetcn.com/livenews/3213670"
+   "zh_title": "AI担忧叠加加息前景 美股重挫3%",
+   "zh_sum": "AI担忧叠加美联储加息前景，美股重挫3%，英伟达跌超5%，美元大涨创21个月新高，金银、比特币大跳水。美国11月CPI环比降0.1%符合预期，核心CPI同比升至2.9%创14个月新高，1月加息概率升至八成。特朗普批评沃什不愿与理事会交锋以降低利率，将美股下跌归咎于美联储。",
+   "url": "https://wallstreetcn.com/livenews/3213697"
+  },
+  {
+   "uid": "f88a37523c1da7fb",
+   "t": "12-11 07:09",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美国CPI出炉之际 10年期美债收益率冲高回落",
+   "zh_sum": "周四纽约尾盘，美国10年期基准国债收益率跌4.01个基点报4.9112%，日内交投于4.9915%-4.9052%区间，CPI数据出炉之际冲高回落。两年期美债收益率跌3.77个基点报4.7523%。02/10年期利差跌0.235个基点报+15.466个基点。",
+   "url": "https://wallstreetcn.com/livenews/3213688"
   },
   {
    "uid": "faefdb9aa876a55e",
    "t": "12-11 05:39",
    "src": "白宫",
    "zone": "international",
-   "cat": "us_president",
+   "cat": "us_foreign",
    "important": 0,
-   "zh_title": "白宫发布特朗普限制外国极端主义入境事实清单",
+   "zh_title": "白宫发布特朗普保护美国人免受外国极端主义入境事实清单",
    "zh_sum": "白宫发布事实清单，称总统特朗普采取措施保护美国人免受外国极端主义进入美国。",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUJaZmt4MkUwOEZoU0hnbXhBdG95QlFSSngwUEVibFRlRzNDSnk0RFcxYTBLbG4zdmdPVG9lQ1hvbkMwWWVyc1pCOFc1b2RUUTc2dXdxOC1Ub3pXZGtKYXFiN0VUbkRfOTQ5dEh3TjV0OUpSUXU0LWxmSHUxc0NteHNHbm1IT1ZZOTduRzVRVnZMNEY5U3N2VUlPSVc3Y2laSzBCMzNVWDVXLXRES3BJZU9kdy05TVlMdDM3cEdjdUZhM1FnUUtFLTJPSVFFS1NrbnNYeUFnamJWRFNNZ0Jn?oc=5"
   },
@@ -1144,8 +1199,8 @@
    "zone": "international",
    "cat": "listed",
    "important": 0,
-   "zh_title": "Costco季度利润增长受美国销售驱动",
-   "zh_sum": "Costco公布季度利润增长，主要受美国销售增长驱动。",
+   "zh_title": "Costco利润增长受美国销售推动",
+   "zh_sum": "好市多（Costco）公布财报，利润增长主要受美国销售增长推动。",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOG1oQ3BIaXA3ZHFxcUNuR0FObnlqSDA3cVhCanlnN2stLUowUE52ZWhscmdCR3dGQVlpV2R5VEVvaXNSMVJLYm92NjJYTUVFOWRPV0hNV1NFODRNWG1IbThjamRMOEVNNFJtdk9OU1BmaGttYUZjUVJHTzBscF9ZX0tjeV9LQmJfM1dNRUlnUHF6UXlkX0VIUjdR?oc=5"
   },
   {
@@ -1155,8 +1210,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 1,
-   "zh_title": "美芯片出口管制法案因国防授权法案受阻",
-   "zh_sum": "美国众议院未能推进国防授权法案，旨在阻止英伟达和AMD向中国出售AI芯片的出口管制法案随之陷入停滞，国会通过国防法案的僵局令相关立法前景不明。",
+   "zh_title": "美芯片出口管制法案受阻 众院防务授权法案未推进",
+   "zh_sum": "美国国会围绕阻止英伟达和AMD向中国出售AI芯片的法案陷入停滞，因众议院未能推进国防授权法案。相关芯片出口管制立法前景不明。",
    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
   },
   {
@@ -1166,8 +1221,8 @@
    "zone": "international",
    "cat": "listed",
    "important": 0,
-   "zh_title": "Drahi旗下Optimum或下周申请破产",
-   "zh_sum": "据知情人士透露，Drahi旗下Optimum Communications Inc.正走向最快下周申请第11章破产保护，以重组超过260亿美元的债务负担。",
+   "zh_title": "Drahi旗下Optimum或最快下周申请破产",
+   "zh_sum": "据知情人士透露，Drahi旗下的Optimum Communications Inc.正走向最快下周申请第11章破产保护，以重组超过260亿美元的债务负担。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week"
   },
   {
@@ -1200,7 +1255,7 @@
    "cat": "us_foreign",
    "important": 1,
    "zh_title": "美议员就AI与出口管制提出关切",
-   "zh_sum": "美国国会议员在进入2027年前就人工智能与出口管制表达担忧，The Hill总结出四点要点，涉及政策走向与执行力度。",
+   "zh_sum": "美国国会议员在进入2027年前就人工智能与出口管制表达担忧，涉及政策走向与执行力度，报道总结为四点要点。",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUpXekJuSDU4RlVwYVhhUER3TGVCY011VDNjTHlIOTJmUTZHOFdQWHZzR2R4dEFmdFhyUUlzN0p2ZV9sQTg2cXZHVTZrV3paZVZtT1plRTJOUDVpU3I1a2VoM3g3NU14S005STV1SG5KeUxsclZwWnZFX2pfaFFSeUtXMHBXNkZySUl2VTZn0gGTAUFVX3lxTFAxa3k2bkplOVY3bG5fLU1UYTE5OFZ3cF9PNWY1TFBWQlBZb29zWF81NGFfa3NaLXpkNlhsdGt3NG5CcnlUbkkyTFdZLTNfdWJrZl9jY2lzaWVwdlB6VFY1VWtURHZkcGY1NXpRTkxIWERObDh4OXQ3aWhSX0hERTFSYTFYcENwR1FMNkJuSHE1YUVrUQ?oc=5"
   },
   {
@@ -1210,8 +1265,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋为安全判断失误致歉美议员",
-   "zh_sum": "英伟达CEO黄仁勋就婚外情对象、前Megaspeed高管Alice Huang涉为中国从事间谍活动的嫌疑，向美国议员承认「判断失误」并致歉，称公司将强化标准防止再犯；声明发布于众议院情报委员会闭门听证前。",
+   "zh_title": "黄仁勋为安全「判断失误」致歉美议员",
+   "zh_sum": "英伟达CEO黄仁勋在众议院情报委员会闭门听证前发表声明，为婚外情对象、前Megaspeed高管涉为中国从事间谍活动的安全「判断失误」向议员致歉，并称将强化公司标准防止再犯。",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video"
   },
   {
@@ -1222,7 +1277,7 @@
    "cat": "ai_stock",
    "important": 1,
    "zh_title": "Nscale暂停数据中心项目引发AI股抛售",
-   "zh_sum": "据WSJ报道，Nscale暂停数据中心建设，引发AI相关股票抛售，市场对AI基础设施投资节奏的担忧升温。",
+   "zh_sum": "Nscale暂停数据中心建设，引发AI相关股票抛售，市场对AI基础设施投资节奏与算力需求的担忧升温。",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3pQZjExRk9ZRXV4RkNMMkp0ME1zYU1DWU9ZM1kzTFpZOFQxSXpiNFI0X3RyZGdEUnVubHdqM2JiTGFXMEJ4S3VnS0FrdzV2YW9kLWFBRFBYdnVaQllFSnNUTGtKUGs5emZYVVZiQWZlQmFSdEl0RU8wdnpOMWZwY0tXR0RCUkVEdE1jUFFaODM?oc=5"
   },
   {
@@ -1232,8 +1287,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 1,
-   "zh_title": "黄仁勋向众院情报委员会阐述出口管制",
-   "zh_sum": "英伟达CEO黄仁勋在提交众议院情报委员会的声明中系统阐述出口管制立场，涉及对华芯片与算力限制，与其就安全问题的致歉同日披露。",
+   "zh_title": "黄仁勋向美众院情报委员会阐述出口管制",
+   "zh_sum": "英伟达CEO黄仁勋在提交众议院情报委员会的声明中系统阐述出口管制立场，涉及对华芯片与算力限制，正值国会加强审查之际。",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEJoS0hrODZ3WVg2YW15bVBJZmpCTmEyeUdLMFJFdDBXQTc3RUtqcExHQTRSb2lyNkZJajZwdmROdnUxYVNwSmpOazE0QU8zenVXMDV1dGJjNmo0X0lrOU1MX3lpWFU3TXlsaDNXR193RHNuTGVCZEFJZS1PdVE0OF9WRHNYOFJJYkVTOFRUazVsNloxdk1pTGJnNVc4LVFIMGVocnB1RmZDUF9lQzlzUWxtM1hudXdYM2F2QUJOTG41WWp2ZklTTWh0VmJnRUdQcDFIRFo0dERuU3R1Q21uXzNyVU8ycU5qbVE4?oc=5"
   },
   {
@@ -1241,22 +1296,11 @@
    "t": "12-11 05:15",
    "src": "Bloomberg",
    "zone": "international",
-   "cat": "us_market",
+   "cat": "ai_stock",
    "important": 1,
-   "zh_title": "AI融资担忧扰动科技股 英伟达面临审视",
-   "zh_sum": "AI融资担忧令科技股承压，黄仁勋在国会面临新的审视；美国通胀持稳但美联储下一步仍受关注，白宫国家经济委员会主任哈塞特称政策正压低通胀，高盛Mericle给出利率展望。",
+   "zh_title": "AI融资担忧扰动市场英伟达面临审视",
+   "zh_sum": "AI融资担忧拖累科技股，英伟达CEO黄仁勋在国会面临新的审视；美国通胀持稳，美联储下一步仍受关注，白宫国家经济委员会主任哈塞特称政策有助降通胀，高盛Mericle分享利率展望。",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-open-interest-12-10-2026-video"
-  },
-  {
-   "uid": "60f9609c783a07a8",
-   "t": "12-11 05:12",
-   "src": "CNBC",
-   "zone": "international",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "预测市场失准：Anthropic CEO获时代年度人物",
-   "zh_sum": "《时代》周刊年度人物揭晓为Anthropic CEO达里奥·阿莫代伊，而预测市场此前仅给出1%概率，纽约市长曼达尼赔率超90%，预测市场准确性再受质疑。",
-   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
   },
   {
    "uid": "ae1435b09b94459f",
@@ -1265,8 +1309,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "报告：密歇根汽车业面临中南部竞争压力",
-   "zh_sum": "新报告显示，作为「汽车之城」所在地的密歇根州需加快应对来自中国及美国南部各州日益上升的竞争压力。",
+   "zh_title": "密歇根汽车业面临中南部竞争",
+   "zh_sum": "报告显示，作为「汽车之城」所在地的密歇根州需加快应对来自中国及美国南部各州日益上升的汽车产业竞争压力。",
    "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html"
   },
   {
@@ -1276,8 +1320,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "纳斯达克与Cboe加速推进证券代币化",
-   "zh_sum": "纳斯达克与芝加哥期权交易所推进由发行人主导的股票和ETF代币化方案，纳斯达克计划于2027年二季度上线相关交易场所，华尔街代币化进程提速。",
+   "zh_title": "纳斯达克与Cboe推进证券代币化",
+   "zh_sum": "纳斯达克与芝加哥期权交易所推进由发行人主导的股票和ETF代币化方案，纳斯达克计划于2027年二季度上线相关交易平台，华尔街代币化进程加速。",
    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
   },
   {
@@ -1287,8 +1331,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 0,
-   "zh_title": "CNBC投资组合调整AI敞口",
-   "zh_sum": "CNBC对其投资组合中全部32只股票给出快速更新，并列出8只当前可买入标的；因数据中心建设部分环节渐显周期性，正重塑AI相关敞口。",
+   "zh_title": "CNBC调整组合AI敞口",
+   "zh_sum": "CNBC对其32只持仓股票进行快速点评并调整AI相关敞口，因数据中心建设部分环节从长期增长转向周期性，组合策略随之变化。",
    "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html"
   },
   {
@@ -1298,8 +1342,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 1,
-   "zh_title": "微软紧急修复正被利用的高危漏洞",
-   "zh_sum": "微软针对一个正遭活跃攻击的关键漏洞发布紧急修复补丁，提醒用户尽快更新以防风险。",
+   "zh_title": "微软紧急修复在野利用高危漏洞",
+   "zh_sum": "微软发布紧急补丁修复一个正被活跃攻击利用的关键漏洞，提醒用户尽快更新以防风险。",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
   },
   {
@@ -1309,8 +1353,8 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 1,
-   "zh_title": "美国2027财年前两月赤字5870亿美元",
-   "zh_sum": "美国2027财年前两个月累计财政赤字达5870亿美元，反映收支缺口持续扩大。",
+   "zh_title": "美国2027财年前两月赤字5870亿",
+   "zh_sum": "美国2027财年前两个月累计财政赤字达5870亿美元，收支缺口规模引发市场对财政可持续性的关注。",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5"
   },
   {
@@ -1320,8 +1364,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美国公布知识产权年度执法与保护行动",
-   "zh_sum": "美国在年度审议框架下公布知识产权执法与保护相关行动安排。",
+   "zh_title": "美国公布知识产权年度执法行动",
+   "zh_sum": "美国在年度审查框架下公布知识产权保护与执法相关行动，涉及对侵权行为的处理措施。",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR3pxelhNMkYtU1NsNGpMcEY2VTFMSUt2SGlwZjNjeFNCME45YlRRbm94allobFhWdVJxWGt3TUdXVTRwOVZHR051b3o5RkJXLTJyV2ozRFVjMWNTbm5DWWtzazBFWWd1UFllWV9uQkI0TkZWbzJwNGRBcmxNbkZ0X2tFaEk4RVJyU05JMUtVazBvbGZJSkwwRUdpdDNKMWpmbFVnM09wME01MktJd2lxT05TSmlTLVo0MFRKSG0tdWtZb2xfRC1yaV9TSFZ6Rk0?oc=5"
   },
   {
@@ -1331,8 +1375,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美海关咨询委员会公开招募新成员",
-   "zh_sum": "美国海关咨询委员会启动新成员招募，面向相关方征集人选。",
+   "zh_title": "美海关咨询委员会招募新成员",
+   "zh_sum": "美国海关咨询委员会启动新成员招募，面向相关业界征集人选以参与海关政策咨询。",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEhCOVQ1ZXVBdHZSNW5ibWJ4R0FueXYySElFamxUbW1HUUhIUHcyR1E4bEdRbVJadVEtYXFsVDc1dU04YVNyS1pvSU41enl4OGhCZmxVcE9sSmptSFpPb3ZhLWdFY1VkdDZmSE5NWEsyXzZzRDhOT3o1RjhFSGYzYjdyeTQ2Um5FdHNyTVhjb1pKZXBlRC1sOHNZTEh3eGlyQmNkVG4zTUJJOGh3RDNYb2hpX21MdTg?oc=5"
   },
   {
@@ -1342,20 +1386,9 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 1,
-   "zh_title": "美国贸易逆差因进出口双增而扩大",
-   "zh_sum": "美国进出口同步跳增，贸易逆差随之大幅扩大，显示外贸活动回暖但失衡加剧。",
+   "zh_title": "美国贸易逆差因进出口双增扩大",
+   "zh_sum": "美国进出口双双跳增，贸易逆差随之显著扩大，反映外贸活动回暖但失衡加剧。",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUZ4RmcydHN5eEhZUlhXWmJramtpTHdIYUxMSWZvcXpBRW5OWG41NF80cXphSWVWRE9qclVPbm9Wb0RmeUs0NHcySkhGLTRyX2lqTmZrcHBRT0lSWXdYZm56R0Q2a2tmUktHamxLV0RvRGd4SDVBYzJ3enJoeHB4SG1qY3M1NnhBMnZiZjkxRk4zRHpGQmZ6YkV0aUJ4UFBuZWlQY1pRVWJxaEVoTlpXX2k1VWJIeVliVS04?oc=5"
-  },
-  {
-   "uid": "7123a8f182b9bea0",
-   "t": "12-11 04:48",
-   "src": "CNBC",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "Skydance与卡梅隆Lightstorm独家合作",
-   "zh_sum": "Skydance与詹姆斯·卡梅隆旗下Lightstorm达成独家合作，卡梅隆将编剧并制作影视作品，并执导两部「事件级院线大片」。",
-   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
   },
   {
    "uid": "d29354bb015c7d10",
@@ -1364,8 +1397,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美国将加快防务出口许可审批",
-   "zh_sum": "美国计划加速防务出口许可证审批流程，以提升军贸出口效率。",
+   "zh_title": "美国将加速防务出口许可审批",
+   "zh_sum": "美国计划加快防务出口许可证审批流程，以提升对外军售与防务产品出口效率。",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNvX1lkbGtFRldPWnFIcmNoMlg1VTRuNWZFRHRCaEFUbmx5aVN6NjR5Y2dvOHcyTHZoNXB0WG90V1dJLUxqYUJ2amlmbXFVRmpCQUJIQ1NJblgxN3l3Wjc2SENMSmtKeEFTSk82ZUpKeWVwYzJQcDB0c21ZZkhxTTJwRmJKcGhWR1JrMmFfbzcwaDVPb1V0U3JQckNVc0c0QlZFYmp2SFVibkJjcW9iMGJnTQ?oc=5"
   },
   {
@@ -1375,8 +1408,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美国公布多类产品反倾销反补贴裁定",
-   "zh_sum": "美国公布腐蚀抑制剂、管线管、移动接入设备、蘑菇、OCTG等产品的反倾销与反补贴税裁定，涉及多国出口商。",
+   "zh_title": "美国公布多类商品反倾销反补贴裁定",
+   "zh_sum": "美国公布腐蚀抑制剂、管线管、移动接入设备、蘑菇、OCTG等商品的反倾销与反补贴税裁定，涉及多国出口商。",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmtRUnlNWURncUtYWldCU2xIM2FGeG0zZkUzWXl5cmctUXhmWTJEak1WaVhfcElmdExoeU9OTzI3SERTUmZQSjkxTjVMQTRrdXJ0X3Z0VlEwaHpuS1pIb0NYV3M3RFk4M1VJd29kVTJhLTN5RHVqWEpRME9RSmxfZnN2V3JqY3B4Y0xoeS0walZqNkt0NU10bmh4a1lqMUVhTlByYkhSYVpuakVockY4dkxYempSVlhpeGlMS3kzeVpFVzlHZGpYR2RQeW53TVpLNU9UbUdlVFJ2Wk9ITmVwNjdTMWczM2Fi?oc=5"
   },
   {
@@ -1386,8 +1419,8 @@
    "zone": "international",
    "cat": "us_president",
    "important": 0,
-   "zh_title": "白宫称特朗普能源议程压低汽油价格",
-   "zh_sum": "白宫发文称，在特朗普「能源主导」议程推动下，美国汽油价格大幅下跌，为民众带来实际减负。",
+   "zh_title": "白宫称特朗普能源议程推动油价下跌",
+   "zh_sum": "白宫发文称，在特朗普「能源主导」议程下汽油价格大幅下跌，为民众带来实际减负。",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhSYmxwWk5GeVY3d3Z3LWZyWjR3QTJEcW5vT25KQWFVbml0Sld3UG1TMlVPY1pXMUkxWWRyaHpERTdMaVlhTlV3WVlIV0VYdFNTRVFZSE5lZGZ1N1VqejlnZ2poOVluczJ3TlNmcEJSbFZlTWcxY1NBcE5MTDBjQzhmWUFCdDBqV2pDVVNtaW9zSVBRSzQ5bDlfUThKX2tFbElxM2gzMUdjYVl4azVwMWE2S05JR19FdmhSeVphYw?oc=5"
   },
   {
@@ -1398,7 +1431,7 @@
    "cat": "us_rate",
    "important": 1,
    "zh_title": "特朗普称沃什不愿与美联储董事会对抗",
-   "zh_sum": "特朗普表示，美联储理事沃什不愿与美联储董事会正面交锋。此番表态涉及美联储内部关系与货币政策走向，市场关注其对利率路径的影响。",
+   "zh_sum": "特朗普表示，美联储理事沃什不愿与美联储董事会正面冲突。此番表态涉及美联储内部关系与货币政策走向。",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5"
   },
   {
@@ -1409,7 +1442,7 @@
    "cat": "us_foreign",
    "important": 0,
    "zh_title": "美国国会H.R.4624法案签署成法",
-   "zh_sum": "白宫宣布国会法案H.R.4624已签署成为法律，具体条款与适用范围未在标题中披露。",
+   "zh_sum": "白宫宣布国会法案H.R.4624已签署成为法律，具体条款未在标题中披露。",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVJfZVRoLTJLaEV6QnJuU2lDNUVPV1JyS194cWFCbFJvUnJhR1VrRERhbllMNEtJM3YxcWd2S05tTWVWZGE2Ykt5UG9nU25lelpZNnd3YjQxWnhCYTM2YTdVU3NhTlZpdUsxLURwcXpHSmVYYXRRMTB5WVEtZTVrTnlvNFpEc0d4THU2b3hYbDloUlVOeFZMYmxYVjh1eEhkVUE?oc=5"
   },
   {
@@ -1419,8 +1452,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 1,
-   "zh_title": "OpenAI因未报告风险遭法院调查",
-   "zh_sum": "一名用户与ChatGPT对话逾2.9万次，涉嫌借此策划校园枪击；OpenAI因未上报相关风险面临法院调查，AI安全治理与平台报告义务再受关注。",
+   "zh_title": "OpenAI因未报告ChatGPT涉枪案遭调查",
+   "zh_sum": "一名用户与ChatGPT对话逾2.9万次，涉嫌借其策划校园枪击；OpenAI因未上报面临法院调查，涉及AI安全与治理责任。",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTjJodUt3bllMOFVzNEZITUJTbHRhVGdhNy1XS2J1TlBtYy0tZGxrcVdNcjJHTkpVYmJFclBUcWJQU0lQRW1wUERYNjJqNkg4NlVSQkdjbkNBd0MxSVRkMmpPQ1FFWVRCemhjUU5wYk42VzBFT3d2UzZ6SFFqWXZLUTNMQmFqSWlJS0NXeHJqVEZIZHVCc242UDZ4RE9Za2ZycTl6aEhHa2l2WXpYNDVqNHhkLU9kTVZvdFZTVTZSMUxPUG00SFRBU2xUcmVvVVQ2cFg4SWc2ZXBDUllxRGZHdXRsU0hnc1hrLVIydV9Wa05SSGR4Z3o3d0J5WDc1YjZQZXM2T2c2RFBMZUNHYVNibEhsU0xGcjQ?oc=5"
   },
   {
@@ -1431,7 +1464,7 @@
    "cat": "us_rate",
    "important": 1,
    "zh_title": "美国11月预算赤字同比扩大28%",
-   "zh_sum": "美国11月预算赤字上升，本财年仅两个月赤字已超5000亿美元，同比扩大28%，主因债务融资负担加重。",
+   "zh_sum": "美国11月预算赤字上升，本财年才过两个月赤字已超5000亿美元，同比扩大28%，主因债务融资负担加重。",
    "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
   },
   {
@@ -1442,7 +1475,7 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "Anthropic研究：76%称AI改善财务",
-   "zh_sum": "Anthropic研究显示，76%受访者认为AI改善了自身财务状况，但也有部分群体因AI面临经济受损，AI影响呈分化态势。",
+   "zh_sum": "Anthropic研究显示，76%受访者称AI改善了自身财务状况，但也有部分群体因AI面临经济损害，反映AI影响分化。",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1JnYXhTT3lRTXBPU3pDbkoxX3RmOS1fVkJHWFp0S0hwOWRBQUg1QmZpMXVNcVZ2MERoNld1WW9ieVdoTHNEbmUtSklPdjdrc2pQYmlwQVcyOC1RT0FvSERQQkQ0ZlJxWU5zVnVBT0VSVEtrak5iRDV4RVE1ODAtOF9hRFEyV3VZQ21Nbk11MDlESUY0X25FVzdPTzdDa2N4WHR0SnVqeXZndkF2Y2VwX0VXTzBTUUh1aFhkVVBlU2FZMzNYcEZn?oc=5"
   },
   {
@@ -1452,8 +1485,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股周四大跌，通胀顽固与AI融资担忧施压",
-   "zh_sum": "美股周四大幅下挫，顽固通胀强化美联储继续加息预期，同时对人工智能融资的担忧拖累科技高飞股，华尔街纷纷解读本轮抛售。",
+   "zh_title": "美股周四大跌，通胀顽固叠加AI融资担忧",
+   "zh_sum": "美股周四大幅下挫，顽固通胀强化美联储继续加息预期，同时市场对人工智能融资的担忧拖累科技高飞股，华尔街热议后市。",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts"
   },
   {
@@ -1463,8 +1496,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 0,
-   "zh_title": "AI概念股CoreWeave重挫 期权交易员大举押注",
-   "zh_sum": "CoreWeave及其他新型云服务商（neocloud）股价下跌，期权交易员大举入场，该股被视为AI行情崩塌的风向标。",
+   "zh_title": "AI云股CoreWeave重挫 期权交易员大举押注",
+   "zh_sum": "CoreWeave及其他新型云服务商股价下跌，期权交易员大举入场，该股被视为AI行情崩塌的风向标。",
    "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
   },
   {
@@ -1474,8 +1507,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美议员Budd促卢特尼克就出口管制给出明确答案",
-   "zh_sum": "美国议员Budd表示，希望商务部长卢特尼克就出口管制政策给出「明确答案」，相关表态涉及对华技术出口限制的执行口径。",
+   "zh_title": "美议员盼卢特尼克明确出口管制立场",
+   "zh_sum": "美国议员Budd表示，希望在出口管制问题上从商务部长卢特尼克处获得明确答案。",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3llV0pCZ1JoTUpYLUJJcFozUnRXUHR1SWRsVUh2YkRmYWc0WmVtQi1mei1BVDRZTmk2Z3ZjWnJhd0VHYlFtUHRTbFZ3aTlqWnFKRzVVY2lXSUtsYzVqOHliT1Q0VXhvZHF0MWFoYlZPVWg4SzBQVG5ZY0NLRzJ2QUFIUFg5QkJtYlNqVXRGSmxVcUVTR1Vhb2g0QkZMMy1yekFnU0psNjlQOTZY?oc=5"
   },
   {
@@ -1496,8 +1529,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 1,
-   "zh_title": "黄仁勋向美众院情报委员会阐述出口管制立场",
-   "zh_sum": "英伟达CEO黄仁勋向美国众议院情报委员会提交声明，系统阐述对出口管制的看法，涉及AI芯片对华销售与国家安全边界，或影响后续管制走向。",
+   "zh_title": "黄仁勋向美众院情报委员会阐述出口管制",
+   "zh_sum": "英伟达CEO黄仁勋向美国众议院情报委员会提交陈述，系统阐述对出口管制的立场，涉及对华AI芯片销售政策走向。",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZTlBSk5OZ2JhN0poODlYV3JDUS1iRGhEc3ItT2d0VDVFVTIydFBGY0hzMW00UmxRWnlRenlpMG1GQzB2QXhxbDlzYnVydUZGT3RnQnNNZUg2OEtQTUt5ZWJ2ZDZ1WE5lR3dqeEEwWU9ZeFZTTFp0RHgyU0JfYm5RcGpaNVl2QUlKMV8tbHFxX3BZeC1hSHgxWjdjQXI5U2wxQm9YUVdBRWxEdW43X2I0LWdrcDN6STBKMlE5RjlFNkI4YkY2S0dGaUVfa3ZaX2s3MFF5UGYxczA5c09r?oc=5"
   },
   {
@@ -1507,8 +1540,8 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 1,
-   "zh_title": "黄仁勋向美众院情报委员会发表出口管制新声明",
-   "zh_sum": "英伟达CEO黄仁勋在向美国众议院情报委员会的开场陈述中提出新的出口管制主张，涉及AI芯片出口规则，与第5条为同一事件的不同报道。",
+   "zh_title": "黄仁勋向美众院情报委员会阐述出口管制",
+   "zh_sum": "英伟达CEO黄仁勋在众议院情报委员会开场陈述中提出新的出口管制主张，事关AI芯片对华出口政策。",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhjS2RLZDUwcXoxTHdiR1JmdnZydVRYMDZYamxvbTB5ZXhqX01xSjE3MTlISXE3N0JjVEpoX1dBMTVhb1E5TE1lNDZRTzhtcVk4Q2VMT0hadDktVWRrSTdHSm9OeXZuOTV5dHJaQUJhd19zSk5OeWpvLTluelN2T05UZXR4N2hIWnA3a3RObnlrMHR6MnlGTHNVa2tfY2RXVmRUa0pRM0UtSFNuQTU5ajRmLUFiM1FzRG1lWnlpa2xHYVlkNjFOekkwVjZDQVlmbnh3UTFueDEtdHJNTWswWQ?oc=5"
   },
   {
@@ -1519,7 +1552,7 @@
    "cat": "us_president",
    "important": 0,
    "zh_title": "白宫发布行政政策声明",
-   "zh_sum": "白宫发布「STATEMENT OF ADMINISTRATION POLICY」行政政策声明，通常就国会立法表明政府立场，具体议题未在标题中披露。",
+   "zh_sum": "白宫发布行政政策声明，具体内容未在标题中披露，属美国政府政策表态。",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oQ0tGU3M5RksyOXlnZEU3eE9ERXUzdGRWdzNvdkpRUlp2ME9MMWVMRFFPOC1QVEVmaGRlczN0cU9iRWtpM3dCeXNJS1RCSG1FOWhScEszUjhsNjVzRDVxaG1lTFh0d0piWTVhYTdLcDBvNkdwNHQ1NmNHRnM1QQ?oc=5"
   },
   {
@@ -1534,15 +1567,48 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdkRzZtREEyRkF3ZkZzWDlRSno1MzBzMV9WRWM0UHJlMEFZT3V2MVJpanhVTWhjM2loZTU0NXZacURwNVhwRlBzbXFKSTgzLVZodGlqOF9XMi1ELU01QzZpUHdlZ3RsNXVCMUtKLWh3TXg0RUFRSm9tS2t1QUJjMmZjRWh5X2pCeHJaejNuak1PZXM5eEdwSUJRbEJDcUN6ZWc?oc=5"
   },
   {
+   "uid": "bd676674c272f15e",
+   "t": "12-11 08:01",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "日经225低开1.7% 韩综指低开3.9%",
+   "zh_sum": "12月11日亚太开盘，日经225指数低开1.7%，韩国首尔综指低开3.9%，跟随隔夜美股大幅下挫。",
+   "url": "https://wallstreetcn.com/livenews/3213706"
+  },
+  {
+   "uid": "911eeb3afb80e772",
+   "t": "12-11 07:57",
+   "src": "财联社",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 1,
+   "zh_title": "美元指数创去年3月来新高 美股三大指数跌近3%",
+   "zh_sum": "美联储前一日鹰派加息并暗示2027年或再加息两次，叠加AI基础设施投资融资风险担忧，美股三大指数集体下挫近3%，欧股普跌；美元指数冲至去年3月以来新高，LME出手平抑铝市逼仓。",
+   "url": "https://forex.eastmoney.com/news/11142,202612113952985532.html"
+  },
+  {
    "uid": "484e9b1291c2dd5c",
    "t": "12-11 07:52",
    "src": "证券时报",
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股全线跳水道指跌逾1500点科技股重挫",
-   "zh_sum": "北京时间12月11日清晨，美股三大指数集体跳水，道指跌逾1500点，纳指跌超3%；费城半导体指数跌4.69%，英伟达跌超5%，英特尔跌超7%，闪迪跌超8%；VIX飙升26.53%升破26，资金大规模撤离科技股。",
+   "zh_title": "美股全线跳水 道指跌逾1500点科技股重挫",
+   "zh_sum": "北京时间12月11日清晨，美股三大指数集体跳水，道指跌逾1500点，纳指跌超3%；费城半导体指数跌4.69%，英伟达跌超5%，英特尔跌超7%，闪迪跌超8%；VIX恐慌指数飙升26.53%升破26，资金大规模撤离科技股。",
    "url": "https://forex.eastmoney.com/news/11228,202612113952935564.html"
+  },
+  {
+   "uid": "562c8d66fc8e90bc",
+   "t": "12-11 07:50",
+   "src": "第一财经",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 1,
+   "zh_title": "美股12-10重挫 道指跌近1600点纳指跌3%",
+   "zh_sum": "12月10日美股三大股指全线大跌，道指跌3.13%近1600点，纳指跌3%，标普同步下挫；AI概念股再遭抛售，英伟达跌5.46%，芯片股普跌，VIX升至26上方。市场担忧AI基建难以为继及通胀高企，中概股涨跌互现，布油涨0.54%。",
+   "url": "https://finance.eastmoney.com/news/11228,202612113952973194.html"
   },
   {
    "uid": "6bdb25cf46b45e9b",
@@ -1551,20 +1617,20 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "美众院通过法案阻止对伊动武",
-   "zh_sum": "美国国会众议院以微弱优势通过法案，要求除非经国会授权，否则政府无权对伊朗采取敌对行动，4名共和党议员倒戈，为今年第四次通过此类决议。",
+   "zh_title": "美众议院通过法案阻止对伊朗战事",
+   "zh_sum": "12月10日美国国会众议院以微弱优势通过法案，要求除非经国会授权，否则政府无权对伊朗采取敌对行动。4名共和党议员倒戈与民主党共同支持，为今年第四次通过此类决议。共和党议员马西称选民已厌倦这场愚蠢战争，遭众院外委会主席马斯特反驳。",
    "url": "https://finance.eastmoney.com/news/1344,202612113952866069.html"
   },
   {
-   "uid": "a0508d09b335dd8b",
-   "t": "12-11 07:31",
-   "src": "中国证券报",
+   "uid": "a99867e76cab5328",
+   "t": "12-11 07:35",
+   "src": "期货日报",
    "zone": "international",
-   "cat": "us_rate",
+   "cat": "us_market",
    "important": 1,
-   "zh_title": "美11月核心CPI回升至2.9%",
-   "zh_sum": "美国11月核心CPI同比回升至2.9%，抑制美联储降息预期，美股三大指数齐跌，道指、纳指均跌超3%，英伟达跌超5%，费城半导体指数跌超4%，美元指数升至105.70上方创2025年3月以来新高。",
-   "url": "https://forex.eastmoney.com/news/11142,202612113952875173.html"
+   "zh_title": "美股三大指数重挫约3% 芯片股普跌",
+   "zh_sum": "隔夜美股低开低走，道指跌3.13%，纳指跌3.03%，标普500跌2.91%，费城半导体指数跌4.69%。英伟达跌超5%逼近年内低点，英特尔跌超7%。另报以色列内塔尼亚胡政府下台，埃森科特出任总理。",
+   "url": "https://forex.eastmoney.com/news/11228,202612113952985326.html"
   },
   {
    "uid": "d11ff81d56adf4ab",
@@ -1573,8 +1639,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "探访秘鲁特罗莫克铜矿运营现场",
-   "zh_sum": "记者自利马沿中央公路进入安第斯山区，探访特罗莫克铜矿，露天采场沿山体逐级展开，运输道路盘绕连接各作业面，沿途货车与配套商业活跃。",
+   "zh_title": "探访秘鲁安第斯高原特罗莫克铜矿",
+   "zh_sum": "21世纪经济报道记者探访秘鲁特罗莫克铜矿，露天采场沿山体逐级展开，运输道路盘绕连接各作业面，呈现中资企业在安第斯高原经营铜矿的现场图景。",
    "url": "https://finance.eastmoney.com/news/11219,202612113952879254.html"
   },
   {
@@ -1584,20 +1650,9 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股全线跳水 道指大跌逾1500点",
-   "zh_sum": "北京时间12月11日清晨，美股三大指数集体跳水，道指跌逾1500点，纳指跌超3%，费城半导体指数跌4.69%，英伟达跌超5%、英特尔跌超7%，VIX恐慌指数飙升26.53%升破26。",
+   "zh_title": "美股三大指数集体跳水 道指跌逾1500点",
+   "zh_sum": "北京时间12月11日清晨，美股三大指数集体重挫，道指大跌逾1500点，纳指跌超3%。科技股遭抛售，费城半导体指数跌4.69%，英伟达跌超5%，英特尔跌超7%。VIX恐慌指数飙升26.53%并升破26，资金大规模出逃。",
    "url": "https://stock.eastmoney.com/news/11228,202612113952809670.html"
-  },
-  {
-   "uid": "de50d0df580ce349",
-   "t": "12-11 07:20",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_market",
-   "important": 1,
-   "zh_title": "AI担忧叠加加息预期 美股重挫3%",
-   "zh_sum": "AI担忧叠加美联储加息前景，美股重挫3%，英伟达跌超5%，美元大涨创21个月新高，金银与比特币跳水。美11月核心CPI同比2.9%创14个月新高，1月加息概率升至八成；特朗普批评沃什；美众院通过禁止中国汽车进口法案。",
-   "url": "https://wallstreetcn.com/livenews/3213697"
   },
   {
    "uid": "5b8ca93948e7e26a",
@@ -1607,8 +1662,19 @@
    "cat": "ai_leader",
    "important": 0,
    "zh_title": "得州ERCOT推迟18个AI相关电力项目",
-   "zh_sum": "美国得州电力可靠性委员会在州长阿博特下令审计数十亿美元项目后，推迟18个AI相关开发项目，涉及约11吉瓦预计电力需求，PUCT定于12月17日审查调查结果。",
+   "zh_sum": "美国得州电力可靠性委员会在州长阿博特下令审计数十亿美元项目后，推迟18个AI相关开发项目，涉及约11吉瓦预计电力需求。PUCT将于12月17日审查调查结果，分析师称延期或迫使开发商自建电源。",
    "url": "https://wallstreetcn.com/livenews/3213696"
+  },
+  {
+   "uid": "4fab43656a4acb98",
+   "t": "12-11 07:17",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "科学家首次实现自由电子与光子量子纠缠",
+   "zh_sum": "德国马克斯·普朗克学会多学科科学研究所领衔团队，首次在电子显微镜中实现自由电子与光子的量子纠缠并重建共享量子态，填补实验证据空白，为量子光学与新型电子显微成像开辟新方向，成果发表于《自然·物理学》。",
+   "url": "https://wallstreetcn.com/livenews/3213695"
   },
   {
    "uid": "841e9428d7d8328d",
@@ -1617,20 +1683,9 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "贝森特：AI领先是经济安全一部分",
-   "zh_sum": "美国财长贝森特在金融稳定监督委员会年度报告主席信函中表示，保持人工智能领域领先地位是经济安全的一部分，委员会专注融资市场韧性与网络安全，超级智能应用与竞争力至关重要，稳定币市场有助于巩固美国领导地位。",
+   "zh_title": "贝森特：AI领先地位是经济安全一部分",
+   "zh_sum": "美国财长贝森特在金融稳定监督委员会年度报告主席信函中表示，保持在人工智能领域的领先地位是经济安全的一部分，委员会专注融资市场韧性与网络安全，超级智能应用与竞争力至关重要，稳定币市场有助于巩固美国领导地位。",
    "url": "https://wallstreetcn.com/livenews/3213694"
-  },
-  {
-   "uid": "055af43d764619bd",
-   "t": "12-11 07:16",
-   "src": "新华社",
-   "zone": "international",
-   "cat": "us_market",
-   "important": 0,
-   "zh_title": "伦敦股市10日下跌 富时100跌0.92%",
-   "zh_sum": "伦敦股市《金融时报》100种股票平均价格指数10日报收10877.32点，较前一交易日下跌100.85点，跌幅0.92%，欧洲三大股指当天全线下跌。",
-   "url": "https://finance.eastmoney.com/news/1438,202612113952808681.html"
   },
   {
    "uid": "1565cc9539214bfd",
@@ -1639,8 +1694,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "加拿大阿尔伯塔省收归数据中心审批权",
-   "zh_sum": "阿尔伯塔省通过第42号法案，将10兆瓦及以上数据中心审批权收归省级，由公用事业委员会监管并设与住宅及优质农田的最小距离限制，但实施细则未明，部分项目停滞。",
+   "zh_title": "阿尔伯塔省收归数据中心审批权",
+   "zh_sum": "加拿大阿尔伯塔省通过《第42号法案》，将数据中心审批权收归省级，为开发商提供更一致监管环境并建立争议解决机制。细则尚待明确，部分项目陷入停滞，10兆瓦及以上数据中心需接受AUC监管并设与住宅及优质农田最小距离限制。",
    "url": "https://wallstreetcn.com/livenews/3213692"
   },
   {
@@ -1650,20 +1705,9 @@
    "zone": "international",
    "cat": "us_foreign",
    "important": 0,
-   "zh_title": "以色列总理埃森科特与特朗普通话",
-   "zh_sum": "以色列总理办公室称，总理埃森科特已与美国总统特朗普通话，双方同意保持密切联系。",
+   "zh_title": "以色列总理与特朗普通话同意保持联系",
+   "zh_sum": "以色列总理办公室在X平台表示，总理埃森科特已与特朗普通话，双方同意保持密切联系。",
    "url": "https://wallstreetcn.com/livenews/3213691"
-  },
-  {
-   "uid": "f71d5b719ed5c000",
-   "t": "12-11 07:12",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "沙特王储将缺席佛州G20峰会",
-   "zh_sum": "据美联社报道，沙特王储将缺席在美国佛罗里达州举行的G20峰会。",
-   "url": "https://wallstreetcn.com/livenews/3213690"
   },
   {
    "uid": "f054d93175094b05",
@@ -1672,20 +1716,9 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "利空打压美股三大股指重挫",
-   "zh_sum": "受货币政策和人工智能行业等利空打压，纽约股市三大股指12月10日低开，早盘小幅反弹后持续走低，收盘均大幅下跌。",
+   "zh_title": "美股三大股指10日大幅收跌",
+   "zh_sum": "受货币政策与人工智能行业利空打压，纽约股市三大股指10日低开，早盘小幅反弹后持续走低，收盘均大幅下跌。",
    "url": "https://forex.eastmoney.com/news/11228,202612113952804971.html"
-  },
-  {
-   "uid": "f88a37523c1da7fb",
-   "t": "12-11 07:09",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "美债收益率CPI数据后冲高回落",
-   "zh_sum": "12月10日纽约尾盘，美国10年期国债收益率跌4.01个基点报4.9112%，两年期跌3.77个基点报4.7523%，CPI数据出炉之际冲高回落；10年期TIPS收益率跌至2.7723%。",
-   "url": "https://wallstreetcn.com/livenews/3213688"
   },
   {
    "uid": "e4a052a87b498f4a",
@@ -1694,8 +1727,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "比特币社区与CloudFlare网络争端",
-   "zh_sum": "TechCrunch评论称，比特币支持者与CloudFlare在X平台的争执已产生现实影响，制造此类恐慌本不应如此容易，凸显网络抹黑活动门槛过低。",
+   "zh_title": "网络抹黑活动发起门槛过低引忧",
+   "zh_sum": "TechCrunch评论指出，比特币支持者与CloudFlare在X平台上的争端已产生现实后果，制造恐慌性抹黑活动过于容易，值得警惕。",
    "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
   },
   {
@@ -1703,7 +1736,7 @@
    "t": "12-11 07:02",
    "src": "华尔街见闻",
    "zone": "international",
-   "cat": "industry",
+   "cat": "ai_stock",
    "important": 0,
    "zh_title": "三星电子SK海力士盘前大跌",
    "zh_sum": "韩国股市开盘前，三星电子在Nextrade跌4%，SK海力士跌5.5%。",
@@ -1716,8 +1749,8 @@
    "zone": "international",
    "cat": "listed",
    "important": 0,
-   "zh_title": "AEG为200亿美元IPO聘请银行家",
-   "zh_sum": "Live Nation竞争对手AEG为潜在的200亿美元IPO聘请多位银行家。",
+   "zh_title": "AEG聘请银行筹备200亿美元IPO",
+   "zh_sum": "Live Nation竞争对手AEG为潜在的200亿美元IPO聘请多家银行家。",
    "url": "https://wallstreetcn.com/livenews/3213684"
   },
   {
@@ -1727,8 +1760,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股三大指数大幅收跌 英伟达跌超5%",
-   "zh_sum": "美股三大指数大幅收跌，道指跌3.13%，纳指跌3.03%，标普500跌2.91%。英伟达跌超5%，英特尔跌超7%，AMD跌约7%，高通、SK海力士、希捷跌超5%至6%，美光跌约4%；中概股阿里巴巴跌逾2%，蔚来涨逾7%。",
+   "zh_title": "美股三大指数大幅收跌英伟达跌超5%",
+   "zh_sum": "美股三大指数大幅收跌，道指跌3.13%，纳指跌3.03%，标普500跌2.91%。英伟达跌超5%，英特尔跌超7%，AMD跌约7%，高通跌超5%，闪迪跌超8%，SK海力士、希捷跌超6%。中概股阿里巴巴跌逾2%，蔚来涨逾7%。",
    "url": "https://finance.eastmoney.com/news/11228,202612113952804565.html"
   },
   {
@@ -1738,8 +1771,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股重挫 道指跌近1600点",
-   "zh_sum": "当地时间12月10日美股大幅下挫，道指跌1586.58点跌幅3.13%，标普500跌2.91%，纳指跌3.03%。标普500十一大板块全线下跌，材料与科技板块分别以3.93%和3.82%领跌，必需消费品跌幅最小为1.57%。",
+   "zh_title": "美股重挫道指跌近1600点",
+   "zh_sum": "当地时间12月10日美股大幅下挫，道指跌1586.58点跌幅3.13%，标普500跌2.91%，纳指跌3.03%。标普500十一大板块全线下跌，材料与科技板块领跌，必需消费品跌幅最小。",
    "url": "https://forex.eastmoney.com/news/11228,202612113952803076.html"
   },
   {
@@ -1748,9 +1781,9 @@
    "src": "央视新闻客户端",
    "zone": "international",
    "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "美众议院通过限制对伊动武法案",
-   "zh_sum": "当地时间12月10日，美国国会众议院以微弱优势通过法案，要求除非经国会授权，否则美国政府无权对伊朗采取敌对行动，旨在阻止对伊战事。",
+   "important": 1,
+   "zh_title": "美众议院通过限制对伊战事法案",
+   "zh_sum": "当地时间12月10日，美国国会众议院以微弱优势通过法案，要求除非经国会授权，否则美国政府无权对伊朗采取敌对行动，旨在阻止美国对伊战事，反映国会对总统动武权的制约。",
    "url": "https://finance.eastmoney.com/news/1351,202612113952799324.html"
   },
   {
@@ -1759,9 +1792,9 @@
    "src": "华尔街见闻",
    "zone": "international",
    "cat": "industry",
-   "important": 0,
+   "important": 1,
    "zh_title": "纽交所选定Clear Street运营代币化股票平台",
-   "zh_sum": "纽交所拟建NYSE Digital ATS平台，由Clear Street运营，基于Avalanche区块链交易代币化股票和稳定币，实现即时「原子」结算并支持隔夜及周末交易，目前待监管批准。",
+   "zh_sum": "纽交所选定经纪公司Clear Street运营NYSE Digital ATS平台，利用区块链交易代币化股票和稳定币，在Avalanche网络运行，支持隔夜和周末交易并采用即时「原子」结算，正待监管批准。",
    "url": "https://wallstreetcn.com/livenews/3213682"
   },
   {
@@ -1771,8 +1804,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "英团队研制新型生物降解材料",
-   "zh_sum": "伦敦大学学院科学家利用纳米技术将天然植物基物质与金属有机框架生物聚合物结合，研制出可生物降解混合材料，有望取代一次性纸杯塑料涂层等部分塑料。",
+   "zh_title": "英团队研制新型生物降解材料替代塑料",
+   "zh_sum": "英国伦敦大学学院科学家在《先进科学》发表研究，利用纳米技术将天然植物基物质与金属有机框架生物聚合物结合，研制出可生物降解混合材料，有望取代一次性纸杯塑料涂层等部分塑料。",
    "url": "https://finance.eastmoney.com/news/1351,202612113952797024.html"
   },
   {
@@ -1783,7 +1816,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "自由电子与光子首次实现量子纠缠",
-   "zh_sum": "德国马克斯·普朗克研究所团队首次在电子显微镜中实现自由电子与光子的量子纠缠并重建共享量子态，填补实验证据空白，为量子光学和新型电子显微成像开辟新方向。",
+   "zh_sum": "德国马克斯·普朗克多学科科学研究所团队首次在电子显微镜中实现自由电子与光子的量子纠缠并重建共享量子态，填补实验证据空白，为量子光学和新型电子显微成像开辟新方向，成果发表于《自然·物理学》。",
    "url": "https://finance.eastmoney.com/news/1351,202612113952796942.html"
   },
   {
@@ -1793,8 +1826,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股三大股指全线重挫 英伟达跌超5%",
-   "zh_sum": "截至收盘，道指跌1586.58点跌幅3.13%报49148.59点，纳指跌729.04点跌幅3.03%报23334.34点，标普500跌211.50点跌幅2.91%报7046.57点。英伟达跌超5%逼近年内低点，几乎回吐黄仁勋重返CEO职位以来全部涨幅。",
+   "zh_title": "美股三大指数全线重挫 英伟达跌超5%",
+   "zh_sum": "12月10日美股收盘，道指跌1586.58点、跌幅3.13%，纳指跌3.03%，标普500跌2.91%。英伟达跌超5%，逼近年内低点，几乎回吐黄仁勋重返CEO职位以来全部涨幅。",
    "url": "https://finance.eastmoney.com/news/11228,202612113952797890.html"
   },
   {
@@ -1804,31 +1837,9 @@
    "zone": "international",
    "cat": "us_president",
    "important": 1,
-   "zh_title": "特朗普称美联储利率政策导致美股大跌",
-   "zh_sum": "当地时间12月10日，特朗普发文称美联储导致美股下跌1500点、市值蒸发2.3万亿美元，称其利率政策「疯狂」；并表示每降息一个百分点可节省6600亿美元，提振房地产市场并用于偿债。",
+   "zh_title": "特朗普：美联储利率政策疯狂致美股大跌",
+   "zh_sum": "特朗普在社交媒体发文称，美联储利率政策导致美股下跌1500点、市值蒸发2.3万亿美元，称其政策「疯狂」。他表示每降息一个百分点可节省6600亿美元，提振楼市并用于偿债。",
    "url": "https://finance.eastmoney.com/news/1351,202612113952794443.html"
-  },
-  {
-   "uid": "d930729b6b0bad2f",
-   "t": "12-11 06:42",
-   "src": "财联社",
-   "zone": "international",
-   "cat": "us_market",
-   "important": 1,
-   "zh_title": "美股三大指数齐跌超3% 纳指跌3.03%",
-   "zh_sum": "美国CPI显示通胀压力未消退，叠加新兴云计算平台Nscale曝出资金困境，美股12月10日暴跌：标普500跌2.91%报7046.57点，94%成分股收跌；纳指跌3.03%报23334.34点；道指跌3.13%报49148.59点。",
-   "url": "https://forex.eastmoney.com/news/11228,202612113952794345.html"
-  },
-  {
-   "uid": "13b912ea3c5070c2",
-   "t": "12-11 06:38",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "美商务部与英特尔请求驳回入股诉讼",
-   "zh_sum": "美国商务部长卢特尼克与英特尔CEO陈立武代理律师12月10日在联邦法院出庭，要求驳回针对特朗普政府入股英特尔10%股权的诉讼。原告股东指控该交易系总统施压、以极低价进行的「腐败征收」，质疑《芯片法案》未授权政府获取企业股权，判决或影响政府对英伟达等企业投资。",
-   "url": "https://wallstreetcn.com/livenews/3213678"
   },
   {
    "uid": "8dfeb6f609a78c61",
@@ -1837,8 +1848,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "Runlayer获9000万美元融资",
-   "zh_sum": "据TechCrunch报道，Runlayer从Iconiq、萨提亚·纳德拉和穆斯塔法·苏莱曼处获得9000万美元融资，为一周内完成的预防性融资，系该公司一年内第三轮融资，累计融资达1.32亿美元。",
+   "zh_title": "Runlayer获9000万美元融资 微软高管参投",
+   "zh_sum": "AI初创公司Runlayer获Iconiq、萨提亚·纳德拉和穆斯塔法·苏莱曼投资的9000万美元融资，为不到一周内完成的抢先轮，系一年内第三轮，累计融资达1.32亿美元。",
    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
   },
   {
@@ -1849,7 +1860,7 @@
    "cat": "gold",
    "important": 0,
    "zh_title": "世界黄金协会：明年金价上行潜力大于下行",
-   "zh_sum": "当地时间12月10日，世界黄金协会发布2027年全球黄金市场展望报告，显示2027年国际金价上行潜力大于下行风险。",
+   "zh_sum": "世界黄金协会发布2027年全球黄金市场展望报告，认为2027年国际金价上行潜力大于下行风险。",
    "url": "https://finance.eastmoney.com/news/11253,202612103952716089.html"
   },
   {
@@ -1859,9 +1870,42 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美股重挫 费半跌逾4%金银价格跳水",
-   "zh_sum": "纳指跌3.03%、道指跌3.13%、标普500跌2.91%；科技股抛售加剧，费城半导体指数跌超4%，英伟达跌超5%；国际金银价格重挫，现货黄金跌超3%，现货白银跌超7%。",
+   "zh_title": "美股重挫 费城半导体指数跌逾4%金银跳水",
+   "zh_sum": "纳指跌3.03%、道指跌3.13%、标普500跌2.91%，科技股抛售加剧，费城半导体指数跌超4%，英伟达跌超5%。国际金银价格重挫，现货黄金跌超3%，现货白银跌超7%。",
    "url": "https://stock.eastmoney.com/news/11784,202612113952771810.html"
+  },
+  {
+   "uid": "a02ad3d3293291dd",
+   "t": "12-11 06:10",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 1,
+   "zh_title": "美股期货周四尾盘全线大跌",
+   "zh_sum": "12月10日纽约尾盘，标普500期货跌3.09%，道指期货跌3.27%，纳指100期货跌3.52%，罗素2000期货跌3.18%，四大股指期货同步重挫。",
+   "url": "https://wallstreetcn.com/livenews/3213672"
+  },
+  {
+   "uid": "a6a6227b593d454c",
+   "t": "12-11 06:03",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "离岸人民币跌87点至6.6831",
+   "zh_sum": "12月10日纽约尾盘，离岸人民币兑美元报6.6831元，较前一日跌87点，日内区间6.6702-6.6846元；美国CPI数据发布后持续走低。",
+   "url": "https://wallstreetcn.com/livenews/3213671"
+  },
+  {
+   "uid": "f467042889209e20",
+   "t": "12-11 06:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "gold",
+   "important": 1,
+   "zh_title": "现货黄金跌3.91%至3681美元",
+   "zh_sum": "12月10日纽约尾盘现货黄金跌3.91%，刷新日低至3681.65美元/盎司；CPI数据发布时一度逼近3840美元后扩大跌幅。现货白银跌8.10%，COMEX铜跌2.66%，金银矿业指数普跌。",
+   "url": "https://wallstreetcn.com/livenews/3213670"
   },
   {
    "uid": "a19fb57b76616c71",
@@ -1870,8 +1914,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 0,
-   "zh_title": "黄金ETF跌4.13% 恐慌指数做多涨13.9%",
-   "zh_sum": "12月10日美股ETF普跌：黄金ETF跌4.13%，新兴市场ETF跌3.39%，纳指100 ETF跌3.23%，道指ETF跌3.16%，标普500 ETF跌2.93%；做多美元指数涨1.17%，恐慌指数做多涨13.9%。",
+   "zh_title": "黄金ETF领跌 恐慌指数做多涨13.9%",
+   "zh_sum": "12月10日黄金ETF收跌4.13%，新兴市场ETF跌3.39%，纳指100 ETF跌3.23%，标普500 ETF跌2.93%；做多美元指数涨1.17%，恐慌指数做多涨13.9%。",
    "url": "https://wallstreetcn.com/livenews/3213665"
   },
   {
@@ -1880,9 +1924,9 @@
    "src": "华尔街见闻",
    "zone": "international",
    "cat": "us_rate",
-   "important": 0,
+   "important": 1,
    "zh_title": "美元指数涨1.01%报105.71",
-   "zh_sum": "12月10日纽约尾盘，ICE美元指数涨1.01%报105.710点，美国CPI发布时一度跳水至104.444点刷新日低，随后恢复上行，逼近2025年3月高位105.773点；彭博美元指数涨0.92%报1264.07点。",
+   "zh_sum": "12月10日纽约尾盘ICE美元指数涨1.01%报105.710点，CPI数据发布时跳水至104.444点后恢复上扬，逼近2025年3月高位105.773点；彭博美元指数涨0.92%。",
    "url": "https://wallstreetcn.com/livenews/3213624"
   },
   {
@@ -1892,8 +1936,8 @@
    "zone": "international",
    "cat": "us_market",
    "important": 1,
-   "zh_title": "美国CPI发布日美股三大指数齐跌约3%",
-   "zh_sum": "美国CPI通胀数据发布当天，标普500收跌2.91%报7046.57点，道指跌3.13%报49148.59点，纳指跌3.03%报23334.34点，纳指100跌3.25%；标普500相等权重指数逆势涨0.18%，KBW银行指数跌3%。",
+   "zh_title": "标普500跌2.91% 道指跌逾1500点",
+   "zh_sum": "12月10日美股CPI发布当天，标普500收跌2.91%报7046.57点，道指跌1586.58点跌幅3.13%报49148.59点，纳指跌3.03%，纳指100跌3.25%，费城KBW银行指数跌3%。",
    "url": "https://wallstreetcn.com/livenews/3213646"
   },
   {
@@ -1903,8 +1947,8 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 0,
-   "zh_title": "CPI发布后美元全线走强 欧元跌1.21%",
-   "zh_sum": "周四纽约尾盘，美国CPI报告发布后美元加速上涨，欧元兑美元跌1.21%报107.61，英镑跌1.09%，美元兑瑞郎涨1.47%；澳元、纽元、巴西雷亚尔等商品货币普跌逾1.4%。",
+   "zh_title": "欧元兑美元跌1.21%至1.0761",
+   "zh_sum": "12月10日纽约尾盘欧元兑美元跌1.21%报1.0761，英镑跌1.09%报1.2910，美元兑瑞郎涨1.47%；澳元、纽元跌约1.5%，新兴市场货币普跌。",
    "url": "https://wallstreetcn.com/livenews/3213642"
   },
   {
@@ -1914,8 +1958,8 @@
    "zone": "international",
    "cat": "us_rate",
    "important": 0,
-   "zh_title": "美国货币市场资产达8.09万亿美元创新高",
-   "zh_sum": "美国投资公司协会（ICI）数据显示，美国货币市场资产规模升至8.09万亿美元，创历史新高，反映资金持续停泊于货币基金。",
+   "zh_title": "美国货币市场资产达8.09万亿美元",
+   "zh_sum": "美国投资公司协会（ICI）数据显示，美国货币市场资产规模达8.09万亿美元，创历史新高。",
    "url": "https://wallstreetcn.com/livenews/3213636"
   },
   {
@@ -1926,7 +1970,7 @@
    "cat": "industry",
    "important": 0,
    "zh_title": "USDA月报后CBOT玉米跌2.14%",
-   "zh_sum": "周四纽约尾盘彭博谷物分类指数跌0.42%报29.3924点，美国农业部农产品库存月报发布后走低；CBOT玉米跌2.14%报4.4575美元/蒲式耳，小麦微跌，大豆先涨后转跌，豆粕跌1.47%。",
+   "zh_sum": "12月10日纽约尾盘彭博谷物指数跌0.42%，USDA农产品库存月报发布后走低；CBOT玉米跌2.14%报4.4575美元/蒲式耳，小麦微跌，大豆涨0.24%后转跌，豆粕跌1.47%。",
    "url": "https://wallstreetcn.com/livenews/3213635"
   },
   {
@@ -1936,8 +1980,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "ANEC预计巴西12月豆粕出口196万吨",
-   "zh_sum": "巴西豆粕出口协会ANEC预计，12月巴西豆粕出口量达196万吨，去年同期170万吨；玉米出口量达830万吨，去年同期604万吨，均同比明显增长。",
+   "zh_title": "巴西12月豆粕出口预计196万吨",
+   "zh_sum": "巴西豆粕出口协会ANEC预计12月豆粕出口196万吨，去年同期170万吨；预计12月玉米出口830万吨，去年同期604万吨。",
    "url": "https://wallstreetcn.com/livenews/3213622"
   },
   {
@@ -1948,7 +1992,7 @@
    "cat": "us_president",
    "important": 1,
    "zh_title": "特朗普称美联储令股市跌1500点",
-   "zh_sum": "特朗普在社交平台发文称，美联储理事会刚令股市下跌1500点、市值蒸发2.3万亿美元，批评其利率政策离谱；称每降息一个基点可节省6600亿美元，可激活房地产并偿还债务，主张美国应享全球最低利率。",
+   "zh_sum": "特朗普在社交平台发文称，美联储理事会刚刚令股市下跌1500点、市值蒸发2.3万亿美元，批评其利率政策离谱；称每降息一个基点可节省6600亿美元，可激活房地产并偿还债务，美国应享受全球最低利率。",
    "url": "https://wallstreetcn.com/livenews/3213621"
   },
   {
@@ -1958,8 +2002,8 @@
    "zone": "international",
    "cat": "gold",
    "important": 0,
-   "zh_title": "鹰派美联储推升美元 黄金大幅下挫",
-   "zh_sum": "鹰派美联储立场推动美元走高，黄金价格大幅下挫，市场对降息预期降温压制贵金属表现。",
+   "zh_title": "美联储鹰派推升美元 金价大跌",
+   "zh_sum": "美联储偏鹰派立场推动美元走强，黄金价格大幅下挫。",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzFxZlBzb1R5Z1dzSFB2cFBQdnZiN0htOE0ybHpqTkt0MzBZb2xidDRfOUdQbFRlOGhwMXFaT3JhT3Q5MmtWYUFVa3Q4OGZ0VGZheU1VdGFxeFhSZlJydFRYMDRSdkhRQkh5WnRxOXRZajhCZThiUFRIQmJVRkZLblV5LWFqSm42eE9YUmNDVG1tRWkxdUFQdFZSTzlFSHZKRTZVY3ZpRmR0SlJhNVZXUU1sSE5YbVdoWlVYbUE5MHk?oc=5"
   },
   {
@@ -1969,8 +2013,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "OpenAI发布澳洲用户隐私信息说明",
-   "zh_sum": "OpenAI说明其计算机程序可能使用哪些个人信息来管理账户并为澳大利亚用户个性化服务。",
+   "zh_title": "OpenAI发布澳洲用户隐私说明",
+   "zh_sum": "OpenAI说明其程序可能用于管理账户和个性化服务的澳大利亚用户个人信息。",
    "url": "https://openai.com/policies/au-privacy-information"
   },
   {
@@ -1980,8 +2024,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 1,
-   "zh_title": "OpenAI与Ligo用AI重建分子结构",
-   "zh_sum": "OpenAI与Ligo Biosciences构建CryoAnalysisBench，在100项冷冻电镜任务上测试AI；GPT-6.2 Astra在部分较简单分子结构任务上达到专家水平。",
+   "zh_title": "OpenAI用AI重建分子结构",
+   "zh_sum": "OpenAI与Ligo Biosciences构建CryoAnalysisBench，用100项冷冻电镜任务测试AI；GPT-6.2 Astra在部分较简单分子结构任务上达到专家水平。",
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
   },
   {
@@ -1991,8 +2035,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "HomeView更新可对话ChatGPT与Claude",
-   "zh_sum": "苹果HomeView智能显示屏推送Software Version 27.3首个大版本更新，用户可连接ChatGPT、Gemini、Claude等第三方AI聊天机器人，支持的语音对话应用连接后自动出现在HomeView。",
+   "zh_title": "HomeView更新可对话ChatGPT等",
+   "zh_sum": "苹果HomeView智能显示屏推送Software Version 27.3首次大更新，用户可连接并语音对话ChatGPT、Gemini、Claude等第三方AI聊天应用。",
    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
   },
   {
@@ -2002,9 +2046,20 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋称英伟达将保留AI云系统所有权",
-   "zh_sum": "英伟达CEO黄仁勋向美国众议院情报委员会闭门听证会提交的发言称，公司将采取新合规政策应对芯片走私担忧，对供应给区域云服务商的计算机系统「保留所有权」。这是他本月第三次在国会作证。",
+   "zh_title": "黄仁勋称英伟达保留AI云系统所有权",
+   "zh_sum": "英伟达CEO黄仁勋在向美国众议院情报委员会闭门听证准备的发言中称，公司将采取新合规政策应对芯片走私担忧，对供应给区域云厂商的计算机系统「保留所有权」。",
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  },
+  {
+   "uid": "7368a565040d928a",
+   "t": "12-11 05:23",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美国发布H-1B薪资规定并增发H-2B签证",
+   "zh_sum": "美国在《联邦公报》发布H-1B签证薪资强制规定公告，并将在2027财年额外发放最多64,716个H-2B签证，劳工部同步全面改革H-1B制度、上调最低工资标准。",
+   "url": "https://wallstreetcn.com/livenews/3213659"
   },
   {
    "uid": "7cb2ca345de4020a",
@@ -2013,8 +2068,8 @@
    "zone": "international",
    "cat": "ai_stock",
    "important": 1,
-   "zh_title": "黄仁勋再赴国会作证谈芯片流向",
-   "zh_sum": "英伟达CEO黄仁勋本月第三次在国会作证，说明防止芯片转运外流的方案，包括对供应给区域云服务商的系统保留所有权等合规措施。",
+   "zh_title": "黄仁勋赴国会作证谈防止英伟达芯片外流",
+   "zh_sum": "英伟达CEO黄仁勋本月第三次在国会作证，阐述防止英伟达芯片被转用他处的计划，芯片流向问题持续受美方关注。",
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
   },
   {
@@ -2024,8 +2079,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "谷歌工程师因AI发展过快辞职",
-   "zh_sum": "在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司改变不开发AI武器的立场，并批评其「鲁莽的AI发展节奏」。",
+   "zh_title": "谷歌工程师因AI开发节奏辞职",
+   "zh_sum": "在谷歌工作14年的工程师Jeff Klingner公开辞职，理由包括公司改变不开发AI武器的立场，以及「AI开发节奏鲁莽」。",
    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
   },
   {
@@ -2036,8 +2091,30 @@
    "cat": "us_president",
    "important": 1,
    "zh_title": "特朗普称美联储利率政策致美股大跌",
-   "zh_sum": "特朗普在社交媒体发文称，美联储利率政策导致美股下跌1500点、市值蒸发2.3万亿美元，并称该政策「疯狂」。这是总统对美联储货币政策的直接公开批评。",
+   "zh_sum": "当地时间12月10日，美国总统特朗普在社交媒体发文称，美联储刚刚导致美国股市下跌1500点、市值蒸发2.3万亿美元，并称其利率政策是疯狂的。",
    "url": "https://stock.eastmoney.com/news/11722,202612113952772764.html"
+  },
+  {
+   "uid": "b13fae4316e8c4a8",
+   "t": "12-11 05:12",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美国劳工部全面改革H-1B签证制度",
+   "zh_sum": "美国劳工部全面改革H-1B签证制度并上调最低工资标准，与《联邦公报》发布的H-1B薪资强制规定公告为同一轮签证政策调整。",
+   "url": "https://wallstreetcn.com/livenews/3213655"
+  },
+  {
+   "uid": "baf0db9e1e1910a6",
+   "t": "12-11 05:12",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "标普500十一板块全线收跌",
+   "zh_sum": "12月10日美股标普500指数11个板块全线下跌，原材料跌3.93%、信息技术跌3.82%、工业跌3.63%、金融跌2.71%。应用材料、卡特彼勒、维谛技术领跌，博通、天空之舞逆势领涨。",
+   "url": "https://wallstreetcn.com/livenews/3213653"
   },
   {
    "uid": "32492b8c848e369a",
@@ -2051,14 +2128,58 @@
    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
   },
   {
+   "uid": "6f6c043494075a7d",
+   "t": "12-11 05:07",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股行业ETF全线下跌半导体领跌",
+   "zh_sum": "12月10日美股行业ETF全线溃败，半导体ETF跌5.11%，全球科技股指数ETF跌4.2%，科技行业ETF跌4.15%，网络股指数ETF跌3.04%。",
+   "url": "https://wallstreetcn.com/livenews/3213652"
+  },
+  {
+   "uid": "df5b8fb7b5f61c98",
+   "t": "12-11 05:06",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "彭博电动汽车指数微跌0.14%",
+   "zh_sum": "12月10日彭博电动汽车价格回报指数跌0.14%报2607.58点，亚太早盘冲高至2646.14点，美股开盘前持稳，早盘显著回吐涨幅。",
+   "url": "https://wallstreetcn.com/livenews/3213651"
+  },
+  {
+   "uid": "7aaec002e8266593",
+   "t": "12-11 05:03",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达收跌5.46%报125.57美元",
+   "zh_sum": "12月10日英伟达股价收跌5.46%，报125.57美元，随美股科技与半导体板块整体走弱。",
+   "url": "https://wallstreetcn.com/livenews/3213650"
+  },
+  {
+   "uid": "c13ecda43149449e",
+   "t": "12-11 05:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "卡特彼勒收跌7.8%创近月最差",
+   "zh_sum": "12月10日卡特彼勒股价收跌7.8%，为10月29日以来最差单日表现，领跌工业板块。",
+   "url": "https://wallstreetcn.com/livenews/3213649"
+  },
+  {
    "uid": "d9eb254ff99a22f0",
    "t": "12-11 04:55",
    "src": "The Decoder",
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "谷歌发布两款Gemini语音转写模型",
-   "zh_sum": "谷歌推出Gemini Transcribe 1与Gemini Transcribe Live 1两款语音识别模型，速度更快、更准确，价格较前代低至36%；实时版在Artificial Analysis流式评测中位列第三，词错率降至2.58%。",
+   "zh_title": "谷歌发布Gemini Transcribe系列",
+   "zh_sum": "谷歌推出Gemini Transcribe 1与Gemini Transcribe Live 1两款语音识别模型，速度更快、错误率更低，价格较前代最多便宜36%；实时版在Artificial Analysis流式基准排名第三，词错率降至2.58%。",
    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
   },
   {
@@ -2067,9 +2188,9 @@
    "src": "The Decoder",
    "zone": "international",
    "cat": "ai_leader",
-   "important": 1,
-   "zh_title": "Anthropic在150多国上线Claude Duet",
-   "zh_sum": "Anthropic取消等待名单，在150多个国家推出主动式AI工作代理Claude Duet，基于Claude Opus 5.5，内置云浏览器并接入逾1.5万个集成；欧洲经济区、英国、瑞士暂未开放。",
+   "important": 0,
+   "zh_title": "Anthropic 在150多国上线 Claude Duet",
+   "zh_sum": "Anthropic 取消等待名单，在150多个国家推出主动式 AI 工作代理 Claude Duet，基于 Claude Opus 5.5，内置云浏览器，接入超1.5万项集成；欧洲经济区、英国、瑞士暂未开放。",
    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
   },
   {
@@ -2079,8 +2200,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "黑森林实验室发布首个语言模型Flung 8B",
-   "zh_sum": "德国弗赖堡Black Forest Labs发布首个语言模型Flung 8B，借鉴Flux图像生成技术，以去噪方式生成文本，单次可输出最多6.5个token且质量损失低于同类扩散模型，长期目标是文本图像统一模型。",
+   "zh_title": "Black Forest Labs 发布首个语言模型 Flung 8B",
+   "zh_sum": "德国弗赖堡公司 Black Forest Labs 发布首个语言模型 Flung 8B，借鉴 Flux 图像生成技术，以去噪方式生成文本，单次可输出最多6.5个 token，质量损失低于同类扩散模型，长期目标为文本图像统一模型。",
    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
   },
   {
@@ -2090,8 +2211,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "谷歌推出Gemini音频转录模型",
-   "zh_sum": "谷歌发布Gemini Transcribe Live 1与Gemini Transcribe 1两款音频转录AI模型，直接集成于Gemini应用，称准确率更高，并支持用户添加最多1000个自定义术语。",
+   "zh_title": "谷歌推出 Gemini 音频转录模型并内置应用",
+   "zh_sum": "谷歌发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款音频转录 AI 模型，称准确率更高，支持最多1000个自定义术语，可直接在 Gemini 应用内使用。",
    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
   },
   {
@@ -2101,8 +2222,8 @@
    "zone": "international",
    "cat": "industry",
    "important": 0,
-   "zh_title": "Allstate网站再度宕机 代理称系统仍受影响",
-   "zh_sum": "美国保险公司Allstate技术故障持续，官网再次无法访问，代理反映内部软件仍受影响，故障原因与恢复时间尚未明确。",
+   "zh_title": "Allstate 网站再次宕机 代理称系统持续中断",
+   "zh_sum": "美国保险公司 Allstate 技术故障持续，官网再次无法访问，代理反映内部软件仍受影响，中断问题尚未解决。",
    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
   },
   {
@@ -2112,8 +2233,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 0,
-   "zh_title": "Nemotron模型背后的开放数据集",
-   "zh_sum": "Hugging Face发布内容，介绍支撑Nemotron系列模型训练的开放数据，涉及数据构成与开放共享情况。",
+   "zh_title": "Nemotron 模型背后的开放数据集公开",
+   "zh_sum": "Hugging Face 发布介绍 Nemotron 系列模型所用开放数据的内容，披露其训练数据构成与开放策略，供开发者复现与研究使用。",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
   },
   {
@@ -2123,8 +2244,8 @@
    "zone": "international",
    "cat": "ai_leader",
    "important": 1,
-   "zh_title": "英国法院裁定AI训练不构成版权侵权",
-   "zh_sum": "英国上诉法院一致裁定Getty Images败诉，认为Stability AI模型权重不含训练素材副本，无副本即无侵权复制，但该判决并非AI版权问题的最终定论。",
+   "zh_title": "英国法院裁定 AI 训练模型不构成版权侵权",
+   "zh_sum": "英国上诉法院一致裁定 Getty Images 败诉，认为 Stability AI 模型权重不含训练素材副本，无副本即无侵权复制；该判决对 AI 与版权争议具参考意义，但并非终局结论。",
    "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
   }
  ]
