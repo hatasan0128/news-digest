@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13 04:22",
+ "generated_at": "2026-12-13 04:35",
  "slot": "2026-12-13 04:00",
- "window_hours": 2.9,
- "count": 28,
+ "window_hours": 2.5,
+ "count": 33,
  "items": [
   {
    "uid": "1ee9ee20a82d7fe4",
@@ -311,6 +311,61 @@
    "zh_title": "欧盟评估OpenAI与Anthropic的AI代理答复",
    "zh_sum": "欧盟就AI代理相关合规问题对OpenAI与Anthropic提交的答复进行评估，涉及AI代理的监管与治理，反映欧盟对前沿AI产品合规审查的推进。",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8welJEVS1HbkFDbVlLbmZ0Smh4VW9EYUJ2US1vVU1YNkNWUklkejBXUmw1YVZsNjVPblZqWGNKR2NEV0RKQmJDWG5HemhOMzM1RjhoQ1dGN25HamZpQ0JGRjBiTEQ0elhLRzhHMXdTRnpYaVFpQ3c?oc=5"
+  },
+  {
+   "uid": "f3eeb2e852a0c67b",
+   "t": "12-13 04:28",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "特朗普拟G20峰会与越南签贸易协议",
+   "zh_sum": "白宫称，特朗普将于周一在佛罗里达G20峰会期间与越南签署贸易协议，并预计与中国国家主席习近平会面。此举涉及美国对外经贸布局，或影响区域贸易格局。",
+   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+  },
+  {
+   "uid": "364347cdf07d12c6",
+   "t": "12-13 03:55",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "百事董事会考虑更换CEO拉瓜尔塔",
+   "zh_sum": "据《华尔街日报》独家报道，百事公司董事会正考虑为现任CEO拉蒙·拉瓜尔塔寻找继任人选，反映公司治理与战略调整压力。",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemJDNEJrd3VMa0VrWnF6LUJIakxkLVB3Y2ZWa2FZX3ktY3BteGx1RGtVenVUS2ZqMUJXWS1qNVE0Q1J3bjZUZXk5WVNKTVQwRl9Ob1ZvNFhHU2RBaGd6RExaOVdJRUdtVEtWSUhDRFBveFF3S2VVU3NCRGJIRVlsSG9saVJndGt5M3RxSHQ4R3ZOZzM4TVZSbHEwbFRlY2ZoTVU0RE9yS3Q?oc=5"
+  },
+  {
+   "uid": "dea5061f60d8fea1",
+   "t": "12-13 01:56",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "分析师称博通是英伟达困境净受益者",
+   "zh_sum": "有分析师指出，博通是英伟达任何麻烦的「净受益者」，英伟达的困境为博通打开机会窗口，涉及AI芯片订单与市场份额竞争。",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMllqRmUydWFDeGpCT05hUnVISXE0WS1CZlhOUElEc1NXeldaNG9TanhpNG4wOFNsWkJpMlZSMWNYUTFFSUVnRDNUSTI4dFVTWmxzNGdfdy1QcnpZQWh0VlEwQ2FzVkMwU0hGSGtfODhtTGJ2NS1LNEJ2LW5OUkloTWpMOHpWSkdlZFFadWk5eklVTXdUV3V3LVpLc0lEUHhxcENyWm1aeFI4cFRnU1dZUTlQOA?oc=5"
+  },
+  {
+   "uid": "68f74eb75f3e27c7",
+   "t": "12-13 02:08",
+   "src": "路透",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "白宫称特朗普G20期间与越南签贸易协议",
+   "zh_sum": "白宫表示，特朗普将在佛罗里达G20峰会期间与越南签署贸易协议。该协议涉及美国对外经贸关系，是特朗普政府贸易议程的一部分。",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
+  },
+  {
+   "uid": "dbaf486d3d94d7b0",
+   "t": "12-12 07:08",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "140名密码学家呼吁OpenAI等开放模型",
+   "zh_sum": "140名密码学家联名呼吁Anthropic与OpenAI重新开放模型供研究使用，涉及AI模型开放权重与安全治理议题。",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUE9JYlRCTDJsMkl0TEtNaFBhcG04TzVMRnZZa3BWZ1E2eDRmVDVLaXVmSjFEa2JRSGpqU2JyUDBrWnVaMEQ5dzEzczlwUTNYekNiLWxSRnZnU19JNXU3TW1LTk5nQzdmTW41d1FSbWEzSFJsVHlhcVVzYWtaUTJyVGxtNnI2MjFzbUlXWnk3T3ZzOHFtQzd2RFotZw?oc=5"
   }
  ]
 }
