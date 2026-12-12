@@ -1,12 +1,12 @@
 {
  "day": "2026-12-13",
- "generated_at": "2026-12-13 02:47",
+ "generated_at": "2026-12-13 02:51",
  "cumulative": true,
- "window_hours": 12.0,
- "count": 187,
+ "window_hours": 2.5,
+ "count": 190,
  "by_zone": {
   "domestic": 81,
-  "international": 106
+  "international": 109
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -2066,6 +2066,39 @@
    "zh_title": "OpenAI据报几乎未达11月目标仍谋2027年IPO",
    "zh_sum": "据华尔街日报，OpenAI 11月几乎未达所有季度目标，企业业务缺口达42%，主因GPT-6.2 Astra发布表现疲弱。公司仍坚持2027年上半年IPO计划，以免被Anthropic甩开。",
    "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+  },
+  {
+   "uid": "7f03258f36e343ad",
+   "t": "12-13 01:53",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "美光一年涨187%后遭伯恩斯坦下调评级",
+   "zh_sum": "美光科技股价一年内累计上涨187%，伯恩斯坦认为涨幅已充分反映预期，对其评级进行下调，暗示AI存储芯片行情或面临估值压力。",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFNvb0ZUR3JHbEZzbk91SlVmSDNFV3lIVHFGY3VoeTZUaFdmVm1vX0xqQlhIcmtHOHVqaDhJYWlKaFRacjREZXJfU2ZVTGVjbzl0a1NEMFRNa25EZmNLbzNFTDI5UWZkYVBRUHh3Yy1hNWlZc2VRRmFNWTU4YWFyMjl2Y0hvXzdKcFRNLWwxSnFLRUFiektRQzZ0OXJlUQ?oc=5"
+  },
+  {
+   "uid": "8237c3bff87a4a05",
+   "t": "12-12 16:04",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 1,
+   "zh_title": "三人被控将英伟达芯片转运至中国",
+   "zh_sum": "美国检方起诉三人，指控其通过复杂手法将英伟达芯片经Megaspeed转运至中国，涉及规避出口管制，凸显AI算力芯片流向的监管执法升级。",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5"
+  },
+  {
+   "uid": "10434306ab2e270d",
+   "t": "12-13 02:44",
+   "src": "新华社",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "智利启用薇拉·鲁宾天文台",
+   "zh_sum": "智利总统府称，配备目前世界最大数码相机的薇拉·鲁宾天文台11日在智利正式启用，总统卡斯特出席仪式，称其持续观测数据将形成一部「宇宙电影」。",
+   "url": "https://finance.eastmoney.com/news/1351,202612133954259368.html"
   }
  ]
 }
