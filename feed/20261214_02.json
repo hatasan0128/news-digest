@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14 02:15",
+ "generated_at": "2026-12-14 02:20",
  "slot": "2026-12-14 02:00",
- "window_hours": 4.8,
- "count": 134,
+ "window_hours": 2.5,
+ "count": 139,
  "items": [
   {
    "uid": "9b8d672c6fa4cf92",
@@ -1477,6 +1477,61 @@
    "zh_title": "GPT-6.3 Astra发布 打通原生音视频",
    "zh_sum": "OpenAI发布GPT-6.3 Astra，打通原生音视频、支持24小时持续思考，成本大幅低于Fable 5.2，奥特曼称「OpenAI彻底回来了」。",
    "url": "https://www.qbitai.com/2026/12/516739.html"
+  },
+  {
+   "uid": "50e7c60ec6165870",
+   "t": "12-14 01:03",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "闽江人工智能创新发展对接会举行",
+   "zh_sum": "闽江人工智能创新发展对接会在福州举行，多款自研大模型亮相，全省首个词元领域产业研究院揭牌，聚焦AI产业落地与创新。",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WU0dpamFrQW1rZHR3dlFIZXV2a0EyanNrUW5XOGRPT3NGS2hsVEd2eEV1YUdfV2MyZ0JqOEYxWjNyR0xYdm1ZaFBQTjB5UkJGUFNWNE16dw?oc=5"
+  },
+  {
+   "uid": "94ff19832f81118f",
+   "t": "12-14 02:13",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 1,
+   "zh_title": "美贸易代表为收紧芯片出口管制辩护",
+   "zh_sum": "美国贸易代表格里尔为收紧对华芯片出口管制辩护，称尽管中国威胁报复仍将推进。此举涉及英伟达等企业，可能加剧中美科技摩擦并影响AI芯片供应链。",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkFsMUhHbk12NXNvS1JpUExUYl9SY2FNc0diRDVydmVKNTFrd1MwVTlvZ3dUT05WNjg4OW45OWtWMldQdjdyZkpjOTJKcndYNURiYlVLSWFlVEZvTllZdFJRYXVTLWhEd1dmTkJLVG53WEo3a1VLZW5fWU9ta0FmTFlaMmlXMl95bmVkZHFhM0lQb1ZkeVFnbHUzdHJ3eGlLTzJnOFppQjA3eGVBcnlSWUFwbC1DbWUtbmFFcA?oc=5"
+  },
+  {
+   "uid": "152a89eaa574d849",
+   "t": "12-14 00:46",
+   "src": "路透",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美联储卡什卡利称未见AI行业泡沫迹象",
+   "zh_sum": "美联储官员卡什卡利表示，目前未看到AI行业存在泡沫的迹象，其表态涉及对AI投资热潮与货币政策前景的判断。",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5"
+  },
+  {
+   "uid": "1cb27204e4ec8375",
+   "t": "12-13 22:00",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "英伟达投资模式松动 科技巨头或购新云",
+   "zh_sum": "随着英伟达「银行」式投资模式逐步退出，Meta与亚马逊可能在2027年收购新型云服务商，反映AI算力产业链资本格局变化。",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZDhDR0R1RndJbERyeUZIVTJ3amNoM2RpTHlCcWVqX2ZyUk4zR0V4LUlxc1lEMDlDWjdnbDh6UXpTUlhRc2ZQZTMtNFpMWVMtUkR6aU4tSHQ4UDJ3ZmpkX0NBcERzUGtZb0VrZFpWaF9DM1dRc3M4cVJLRTZFdnJsX3BpYkhtTzdZTU5ibi1FSHQ0c0tmTEtaZ01YVGIxaEowWkZlT1pkamJfY0p4TWVZa2V6Zk9yUmxLYUNrczNENFBPSFZOcmcyaHNaWXIwdVBoRHZ4ekh2YXB1TWNSTk1ETzh0XzVuWTA?oc=5"
+  },
+  {
+   "uid": "d14a0ccce42d3394",
+   "t": "12-13 14:04",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "科技巨头发起开源AI安全联盟",
+   "zh_sum": "多家科技巨头在遭遇攻击后联合发起开源AI安全联盟，聚焦AI安全治理与开源生态防护，属AI监管与治理进展。",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzYza0k5YmJtdk1haEpFdEFDNW9BQ0I5Qlk4el9UV1BzdHZuYy1GTk43d3ZNU2tNVWNGMVZQbVZ5TVFRRTFHVlRjdVcyek4wcXl6N1RrYUJRamNycDVIb0pZZmkxcHFBMEg4RFVMbkNuU2VEY1lmRHJhckwxNW5fbXlUMXFJWFVZSk1teG93a0JIc21IaHZIM0RR?oc=5"
   }
  ]
 }
