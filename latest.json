@@ -1,12 +1,12 @@
 {
  "day": "2026-12-13",
- "generated_at": "2026-12-13 17:34",
+ "generated_at": "2026-12-13 17:52",
  "cumulative": true,
- "window_hours": 10.1,
- "count": 484,
+ "window_hours": 2.5,
+ "count": 500,
  "by_zone": {
-  "domestic": 241,
-  "international": 243
+  "domestic": 254,
+  "international": 246
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果与译稿，未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -5333,6 +5333,182 @@
    "zh_title": "普京将以视频方式出席G20会议",
    "zh_sum": "当地时间12月12日，美国总统特朗普表示，俄罗斯总统普京将以视频方式出席即将在美国举行的二十国集团（G20）会议。",
    "url": "https://finance.eastmoney.com/news/1959,202612133954280758.html"
+  },
+  {
+   "uid": "8ca5a25cc5842fff",
+   "t": "12-13 16:07",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "us_rate",
+   "important": 1,
+   "zh_title": "非农爆冷后超级央行周关注要点",
+   "zh_sum": "财联社梳理新一周看点：美国非农数据爆冷、美股通宵交易落地，叠加超级央行周，市场聚焦主要央行利率决议与政策信号。",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Ec2tMc0xfZlB2OTVlYUQtM3lpNktsUXZ6a1Y2bW9ocGxlQ3BNbFdDMGg5UVlhbG1aQ3E3OENveW9Jc3RMTkZWTA?oc=5"
+  },
+  {
+   "uid": "afa1dcfad88c1973",
+   "t": "12-13 17:51",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "方正证券：积极参与跨年行情关注三方向",
+   "zh_sum": "方正证券研报认为跨年行情仍有上涨空间，流动性与风险偏好改善下中小成长修复更明确，建议关注国产算力等成长科技、内需顺周期及有色医药等利率敏感板块。",
+   "url": ""
+  },
+  {
+   "uid": "96df4106a6847127",
+   "t": "12-13 17:39",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "开源证券：提高配置积极性重视成长与消费",
+   "zh_sum": "开源证券研报称海外AI资本开支增速下调风险逐步释放、2027年加息路径渐明，短期可提高A股配置积极性，重视内需顺周期、科技自主、小微盘与红利四方向。",
+   "url": ""
+  },
+  {
+   "uid": "2ad307bf8b31c8d6",
+   "t": "12-13 17:33",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "银河证券：杠铃策略关注算力与红利",
+   "zh_sum": "银河证券研报建议延续杠铃策略：一端布局国产算力、半导体设备材料、AI应用等自主可控链条，另一端配置银行、煤炭、食品饮料等红利资产；内需以「六张网」为投资底盘，关注服务消费、医疗健康及成本改善带来的结构性修复。",
+   "url": ""
+  },
+  {
+   "uid": "c54d36305eea3903",
+   "t": "12-13 14:26",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI智能体范式跃迁：从单点模型到自主执行",
+   "zh_sum": "CSDN技术文章解析AI智能体从单点模型向自主执行演进的范式跃迁，梳理智能体架构与工程落地路径。",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82bFVKQnVRNkNmdV9aQlJpd3NhYXBMa2p3MXAtMnBwbEpSbnR3MHRPMnZzNzJlcE54bnN1OUlObkZRQ2lpLUZDMzdVWVRoMVhJcFQySFpVOHk4YURGUzlR?oc=5"
+  },
+  {
+   "uid": "66fa31f12d4666c2",
+   "t": "12-13 13:09",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "开源模型登顶Agent Arena：能力跃升解析",
+   "zh_sum": "CSDN文章解析开源模型登顶Agent Arena背后的智能体能力跃升，并讨论其技术路径与落地实践。",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xRXk4VGRMLTc0bnlHNUg4Nkx1MHRmaEZIdU1ITHAwN1k1QVNYYmNpcjFSMC12M3pIeWI1cFpYOUZPRUV0QWEwR2ZjYlE0b0ZZYlFYTlRCODA5QW5VbGFV?oc=5"
+  },
+  {
+   "uid": "44305bd6a60c1521",
+   "t": "12-13 12:55",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI智能体开发全攻略：架构与框架选型",
+   "zh_sum": "CSDN文章系统梳理AI智能体开发的架构设计、框架选型与工程实践要点。",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lYVV3b2VCdnlHTjZ4RTF1VFhvVEhHWllXZGpVb1ZOSVRaR3J5Z29aT3FDZVFVbEM0UjJQLW1Ua3hydUc2TEdRZVZjNm5BaGhnaEs0bEFHVWN4TUpoOVlV?oc=5"
+  },
+  {
+   "uid": "6bbbbe26f030c549",
+   "t": "12-13 12:40",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI应用转向智能体与多模态落地",
+   "zh_sum": "CSDN报道称AI应用呈现从对话交互向任务执行演进的新趋势，智能体与多模态技术进入落地实践阶段。",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rRllhSDBaWXRSOXJVN2lHWVV5WHI0djlEV0c0TDBoazJpcVJIN2RNaE1aLW5iT0lkZVo4al9TMG1OOGNvcmE0NEJrc2szUXVJNElwUU0wVXpLd1FaTmxV?oc=5"
+  },
+  {
+   "uid": "5249654c55785ff5",
+   "t": "12-13 12:00",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI智能体开发四支柱工程实践",
+   "zh_sum": "CSDN介绍面向业务落地的AI智能体开发方法论，提出四支柱工程实践框架。",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pZ0xjUUg2ZWFhNjU5NU16RmpuX3hFSGNXeEVZT0hoa1NCdXhnR2ZRbXJvY2d1TzF1ZjlxaVB1dzQ0aWlGdGxtR3FYalJicFpSdndvbUFLNnl1THo5Nk9n?oc=5"
+  },
+  {
+   "uid": "c55dc91be605c371",
+   "t": "12-13 17:43",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "香港新年度财政预算案展开咨询",
+   "zh_sum": "香港财政司司长陈茂波表示2027/2028财政年度预算案将于明年2月24日发表，公众咨询12月13日展开，重点注重创新发展。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcyuaz2127042.shtml"
+  },
+  {
+   "uid": "9aff1040cee15bea",
+   "t": "12-13 17:42",
+   "src": "环球网",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "二连浩特口岸中欧班列超4500列",
+   "zh_sum": "截至12月12日，二连浩特铁路口岸年内中欧班列通行量超4500列。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcyucm5085074.shtml"
+  },
+  {
+   "uid": "fd42d42d66dde283",
+   "t": "12-13 17:32",
+   "src": "环球网",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 1,
+   "zh_title": "五部门部署家庭友好型工作场所建设",
+   "zh_sum": "全国总工会、人力资源社会保障部等五部门印发《家庭友好型工作场所建设工作指引（试行）》，从职业发展、生育保护、照护支持等方面提出要求，减轻职场父母负担。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcyucm5083362.shtml"
+  },
+  {
+   "uid": "99cf05f5796e1da5",
+   "t": "12-13 17:21",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "AI+网安加速布局行业景气有望改善",
+   "zh_sum": "第三届网络安全创新论坛人工智能安全论坛在武汉举办，AI+网安进入加速布局阶段，行业有望迎来景气改善；同期国内首个80吨级液氧甲烷发动机真空版完成热车考核，固态锂电池安全技术规范国标启动会召开，DeepSeek计划明年2月初前提交IPO文件。",
+   "url": "https://finance.eastmoney.com/news/11215,202612133954333198.html"
+  },
+  {
+   "uid": "7ef765832ffa1498",
+   "t": "12-13 17:11",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "CNBC嘉宾称AI资本开支遇阻英伟达承压",
+   "zh_sum": "CNBC嘉宾指出AI资本开支正遭遇自身摩擦，英伟达在相关抛售中走弱，市场关注AI算力投资增速可持续性。",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzNlWHF4aWhjbkZGX09SclUzRVV1QnV0RGtHV3pwNEtsRTBUT3F4TzVRRzNkbGNrS3VfeERRWnRwNUM3VlVCVnduWGs2eV9ueWdpSTRUU1AxZE1wTEpQZkpRbHFTQ1FvbVNQNEZ4b2tOOWpPMFZxX2JGTHVxSmcwd0N0YWZJMW9XWG1lazRFaFBKeEloR0dQR2kydjNjWERvN3Q4Zm5WU2llQ3dKSmY5dFpsQmk3Zk0?oc=5"
+  },
+  {
+   "uid": "27eb90a8fb77d742",
+   "t": "12-13 17:24",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 1,
+   "zh_title": "OpenAI新模型未获市场认可面临四重困境",
+   "zh_sum": "据报道，OpenAI新AI模型未能获得市场 traction，公司同时面临四重困境，反映头部AI厂商产品迭代与商业化压力。",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NSRHVBakJIaXNwek5RLTItM3EwdnVwbFEtUExHamdzS3hWRHlkSEtnUi1rbUxuRkRhejJYemlDOU1DMnlBTXdST21oZ3pCZV9pYVFOYnRRT1FMalNDMHc4NkI2ZXV2ZVlkZ2ppdVVCRVFVS3hWbmRaMC1IbnZZaDRNOEZSa0Fw?oc=5"
+  },
+  {
+   "uid": "8335bfc7ccc7b447",
+   "t": "12-13 17:21",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Tom Brown向Anthropic捐赠引戴尔马斯克回应",
+   "zh_sum": "Tom Brown对Anthropic的捐赠引发两则回应，涉及戴尔与马斯克，凸显AI实验室资金来源与行业关注度。",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUdWbWhxUzBUY2oycmtnUzBsbnpBRGtWWnZSa05tVmpLYTNtY2x4ZGI3Vzh5THlLc2NFWEtybDdZeExtQ19WVmlmRnV2dlE2WXJYX0RkZDJsOXd3T0FtZzJvLURsVWZZcVBRamtUVFlpNDd0WWtFOW5ZZmFPalRPaWJsU2kxb2licVZSS0JfTFhXS3JBMmNma2xGQTVFR2RvamlVcHNMQ2dndmhl?oc=5"
   }
  ]
 }
