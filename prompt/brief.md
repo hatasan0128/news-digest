@@ -4,6 +4,9 @@
         ⇒ 本任务开写前必须**先补译稿、再判相关性**（第 3A 步 T0，每场必做）。
         原规范只在「补采」时提过「无译稿顺带译」，现在这是**每场都走的主路径**；
         同时第 5 步数字校验、体检的贵金属识别都必须带上 `body`，否则英文原文里的数字被判「无出处」。
+        另配套：**第 1 步合并加本场窗口过滤**（`t` 落在 `[WS,WE]` 之外的不进 `merged.json`）——
+        采集端不再丢 other、catchup 又能拉 12h，单个小时文件可达数百条（12-14 实测 22 点文件 335 条、
+        当日累积 997 条），不过滤会把近千条塞进上下文，与「省钱」相反。AI 素材仍按 24h 取。
 【v11 变更】取数从「只认固定小时后缀」改成「**固定后缀优先 + 本场窗口补齐**」。
         原因（2026-12-10 实测）：GitHub Actions 的 schedule **时点不可控** —— 白天轮次间隔
         P75 3.7h / P90 6.8h，12-10 当天 08:47 之后整段丢了 13h（零 run 记录，不是跑失败）。
@@ -131,9 +134,13 @@ fi
 合并 + 按 `uid` 去重 + **同时切出 AI 段素材** + 打印体检（**必看这块输出**）：
 
 ```bash
-python3 - <<'PY'
-import json, glob, os
+# v12：把本场窗口 [WS,WE] 传给合并脚本 —— 采集端不再丢 other、catchup 又会拉长窗口，
+#   单个小时文件可能含当天数百条；不过滤就会把近千条塞进上下文（token 白烧）。
+python3 - "$DAY" "$PREV" "$WS" "$WE" <<'PY'
+import json, glob, os, sys
 from datetime import datetime, timedelta, timezone
+
+DAY, PREV, WS, WE = (sys.argv[1:5] + [''] * 4)[:4]
 
 items, files = {}, []
 paths = sorted(glob.glob('/workspace/feed_*.json')) + sorted(glob.glob('/workspace/latest.json'))
@@ -146,22 +153,75 @@ for p in paths:
     for x in d.get('items') or []:
         k = x.get('uid') or (x.get('t', '') + (x.get('zh_title') or ''))
         items.setdefault(k, x)          # 同一 uid 只留首次（更早那轮的时间更准）
-merged = list(items.values())
+allitems = list(items.values())          # 全部（AI 段要用 24h，不受本场窗口限制）
+
+# ★ 本场窗口过滤（v12）：`t` 形如 "12-14 22:26"（CST，无年份）⇒ 年份按「离今天最近」推断
+cst = timezone(timedelta(hours=8))
+def _base(daystr):
+    try:
+        return datetime(int(daystr[:4]), int(daystr[4:6]), int(daystr[6:8]), tzinfo=cst)
+    except Exception:
+        return datetime.now(cst)
+
+today = _base(DAY) if DAY else datetime.now(cst).replace(hour=0, minute=0, second=0, microsecond=0)
+
+def to_dt(t):
+    try:
+        md, hm = t.strip().split(' ')
+        mm, dd = md.split('-'); hh, mi = hm.split(':')
+        cand = []
+        for y in (today.year, today.year - 1, today.year + 1):
+            try:
+                cand.append(datetime(y, int(mm), int(dd), int(hh), int(mi), tzinfo=cst))
+            except ValueError:
+                pass
+        return min(cand, key=lambda x: abs((x - today).total_seconds())) if cand else None
+    except Exception:
+        return None
+
+def _win_dt(key):
+    # 小时按「偏移量」处理：WE 用的是 `${DAY}24`（当日 24 点 = 次日 00:00），
+    #   datetime(hour=24) 会抛 ValueError ⇒ 整个过滤被静默跳过（12-14 实测踩到）。
+    try:
+        d0 = datetime(int(key[:4]), int(key[4:6]), int(key[6:8]), tzinfo=cst)
+        return d0 + timedelta(hours=int(key[8:10]))
+    except Exception:
+        return None
+
+ws_dt, we_dt = _win_dt(WS), _win_dt(WE)
+merged = allitems
+dropped = 0
+if ws_dt and we_dt:
+    keep = []
+    for x in allitems:
+        d = to_dt(x.get('t') or '')
+        if d is None or ws_dt <= d <= we_dt:
+            keep.append(x)                      # 时间解析不出来的保守保留
+    if len(keep) >= 20:
+        merged, dropped = keep, len(allitems) - len(keep)
+    else:
+        print('⚠ 窗口过滤后只剩 %d 条（<20）⇒ 回退为不过滤，避免空场' % len(keep))
+        merged = allitems
+
 json.dump({'count': len(merged), 'items': merged},
           open('/workspace/merged.json', 'w', encoding='utf-8'), ensure_ascii=False)
 
 # ★ AI 段素材：cat 以 ai 开头的条目，时间在最近 24 小时内（AI 内容稀疏，窗口必须放宽）
-cst = timezone(timedelta(hours=8))
-now24 = (datetime.now(cst) - timedelta(hours=24)).strftime('%Y-%m-%d %H:%M')
+#   ⚠ 必须转 datetime 比较：`t` 是 "12-14 22:58"，与 "%Y-%m-%d %H:%M" 直接比字符串恒 False
+#   （v11 起 `merged_ai.json` 一直是 0 条，靠模型自己从 merged.json 里捞 —— 12-14 修）。
+now24_dt = datetime.now(cst) - timedelta(hours=24)
 def is_ai(x):
-    return str(x.get('cat') or '').startswith('ai')
-ai = [x for x in merged if is_ai(x) and (x.get('t') or '') >= now24]
+    d = to_dt(x.get('t') or '')
+    return str(x.get('cat') or '').startswith('ai') and d is not None and d >= now24_dt
+ai = [x for x in allitems if is_ai(x)]
 ai.sort(key=lambda x: x.get('t') or '', reverse=True)
 json.dump({'count': len(ai), 'items': ai},
           open('/workspace/merged_ai.json', 'w', encoding='utf-8'), ensure_ascii=False)
 
 print('读到文件：%s' % (', '.join(files) or '无'))
-print('去重后 %d 条 · 其中 AI 类 %d 条（24h 内）' % (len(merged), len(ai)))
+print('去重后 %d 条 → 本场窗口[%s,%s] 内 %d 条（滤掉窗口外 %d 条）' %
+      (len(allitems), WS or '-', WE or '-', len(merged), dropped))
+print('AI 类 %d 条（24h 内）' % len(ai))
 if merged:
     ts = sorted(x['t'] for x in merged if x.get('t'))
     print('时间跨度：%s → %s' % (ts[0], ts[-1]))
