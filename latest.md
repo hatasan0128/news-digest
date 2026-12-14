@@ -1,4 +1,4 @@
-# 资讯采集 12-15 03:56（当日累积 330 条 · 本轮新增 6 条）
+# 资讯采集 12-15 05:55（当日累积 479 条 · 本轮新增 149 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -332,3 +332,152 @@
 - [12-15 01:49][美联储追踪] Rates Rise, Stocks Fall: Why Diversification Matters Now - N
 - [12-14 22:49][AI 芯片股] Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday
 - [12-15 03:55][华尔街见闻] 据知情人士透露，英伟达CEO黄仁勋将出席周一的G20领导人晚宴。（彭博）
+- [12-15 05:41][国内AI动态] DeepSeek连续八周登顶全球AI大模型调用量榜首 - 新浪网
+- [12-15 04:05][国内AI动态] 谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单 - 东方财富网
+- [12-15 04:21][华尔街见闻] 周一（12月14日）纽约尾盘，ICE美元指数涨0.38%，报105.912点，日内交投区间为105.450-105.96
+- [12-15 03:36][国内政策] 欧洲央行认可包括行长在内的三名新任领导层候选人 - ThePaper.cn
+- [12-15 05:48][华尔街见闻] 明晟公司MSCI新兴市场股票指数涨0.6%，发展中国家外汇指数涨0.1%。
+- [12-15 05:46][东方财富(国际)] 美股ETF追踪 | 金银跳水稀土股重挫 做空杠杆ETF霸榜
+- [12-15 05:45][新浪财经] 线上线下开展老年人普法教育活动
+- [12-15 05:41][财联社] 人工智能融资成本飙升 Anthropic罕见出手为数据中心出租方分担利息
+- [12-15 05:19][东方财富Choice数据] 富时A50期指连续夜盘收跌0.54% 报12598点
+- [12-15 05:16][东方财富Choice数据] 全球市场：美股三大指数均跌超1% 费城半导体指数跌超3% 国际金银价格走低
+- [12-15 05:14][财联社] 据报道 黄仁勋取消出席特朗普主办的G20活动
+- [12-15 05:13][财联社] 甲骨文美股盘后涨超4%
+- [12-15 05:09][新浪财经] 本报今起推出“劳模先进展示”公益宣传专版
+- [12-15 05:06][财联社] 甲骨文第二财季营收220.9亿美元 同比增长38%
+- [12-15 05:06][华尔街见闻] 甲骨文第二财季云基建营收100.4亿美元，分析师预期90.6亿美元。 第二财季营收220.9亿美元，分析师预期213.1
+- [12-15 05:01][东方财富Choice数据] 纳斯达克中国金龙指数收跌0.08%
+- [12-15 05:01][东方财富Choice数据] 美股收盘：三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低
+- [12-15 05:00][华尔街见闻] 纳斯达克金龙中国指数收跌0.08%，报5475.76点。 热门中概股里，阿特斯太阳能初步收涨13.8%，大全新能源涨8.
+- [12-15 05:00][上观新闻] 上海中心城区留人新探索，长宁发布“十五五”新质人才战略
+- [12-15 04:58][新华社] 国际油价14日微涨
+- [12-15 04:57][新华社] 美元指数14日上涨
+- [12-15 04:51][新浪财经] 既不归大堆 也不摊大饼
+- [12-15 04:46][财联社] 特朗普表示 “可以说已与土耳其就F-35战斗机达成协议”
+- [12-15 04:45][财联社] 特朗普认为俄乌双方正接近达成协议
+- [12-15 04:43][财联社] 特朗普与越南领导人苏林签署贸易协议
+- [12-15 04:42][新浪财经] 守护津门烟火 品味运河文脉
+- [12-15 04:37][新浪财经] 甘肃省总工会紧急拨付200万元支援抗震救灾
+- [12-15 04:34][央视] 安徽安庆：曲入烟火 融于一城日常
+- [12-15 04:27][央视新闻] 联合国大会通过决议向秘书长古特雷斯致敬
+- [12-15 04:21][兵团日报] 新疆推动治沙用沙富民协同发展
+- [12-15 04:09][西海都市报] 青海高原臻品 进驻盒马鲜生门店
+- [12-14 18:35][国内AI动态] 《报告》调研81项保险销售AI功能：人工智能尚未进化到风险顾问 - 中国经营网
+- [12-14 15:54][国内AI动态] “豆包手机”下线系统级智能体服务 “智能体手机”难跑通 - 财新
+- [12-15 03:51][青海日报] 吃饭有人做 难事有人管
+- [12-15 03:30][华尔街见闻] WTI 1月原油期货收涨0.32美元，涨幅0.41%，报77.52美元/桶。 布伦特2月原油期货收涨0.01美元，涨幅0
+- [12-15 02:59][证券时报] 中央财办：充分发挥中央汇金公司类“平准基金”功能
+- [12-15 05:00][美联储追踪] Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike P
+- [12-15 04:51][AI 芯片股] Elon Musk Calls Nvidia's Chips "the Best." So Why Is He Buil
+- [12-15 04:37][美联储追踪] Dollar edges higher as traders await spate of key central ba
+- [12-15 04:31][AI 芯片股] Nvidia's Jensen Huang was invited to G20 dinner but is unabl
+- [12-15 03:58][AI 芯片股] Nvidia Stock Just Took a 36% Price Target Cut, but Bank of A
+- [12-15 05:50][CNBC] Oracle stock pops on earnings beat and 80% jump in cloud rev
+- [12-15 05:49][Bloomberg] Vietnam Cuts Most Tariffs in New Trade Deal With US
+- [12-15 05:45][CNBC] Judge dismisses criminal leak case against James Comey
+- [12-15 05:41][Bloomberg] Test Your ETF Knowledge In Our IQ Test
+- [12-15 05:34][Bloomberg] US Signs $500 Billion Trade Deal With India at G20
+- [12-15 05:27][Bloomberg] Canadian, Mexican Trade Officials Meet at G20 as US Talks St
+- [12-15 05:24][WSJ（追踪）] Oracle Reports Surging Cloud Growth, Completes Texas Data Ce
+- [12-15 05:15][美国贸易政策] Export controls: “Don’t plan around a signature from Beijing
+- [12-15 05:15][Bloomberg] Luxury Car Market Trends for 2027
+- [12-15 05:13][CNBC] Should you skip your employer's 401(k)? Here's what financia
+- [12-15 05:02][白宫] Winning on Every Front: President Trump Secures the Border, 
+- [12-15 04:57][白宫] Memorandum of Understanding Between The Government of the Un
+- [12-15 04:57][白宫] Fact Sheet: President Donald J. Trump Bolsters United States
+- [12-15 04:56][白宫] Joint Statement on an Agreement Between the United States of
+- [12-15 04:49][路透] US judge dismisses Trump DOJ's latest prosecution of ex-FBI 
+- [12-15 04:44][WSJ（追踪）] Oil Futures End Little Changed as Gulf Risks Temper Oversupp
+- [12-15 04:38][WSJ（追踪）] Apple Delays Two AI Features for Watches Designed to Listen 
+- [12-15 04:37][Bloomberg] Challenge Is Getting Assets, Not Launching: Nandakumar
+- [12-15 04:30][Bloomberg] Tax Loophole at Center of US ETF Industry to Cost $240B
+- [12-15 04:30][美国贸易政策] China to assess impact of new US quantum, semiconductor expo
+- [12-15 04:22][美国贸易政策] Lighting the MATCH: US Export Controls Squeeze Allies - Cent
+- [12-15 04:18][Bloomberg] Senegal’s Faye Enacts 2027 Budget by Decree, Clearing IMF Hu
+- [12-15 04:13][Bloomberg] Pink Floyd, Police, Jay-Z: ‘ETF Albums’ Of The Year
+- [12-15 04:12][CNBC] Google dives deeper into AI agents, while Disney welcomes Ti
+- [12-15 04:04][WSJ（追踪）] Exclusive | Berkshire Hathaway’s Business Wire Is Replacing 
+- [12-15 04:02][Bloomberg] Goldman ETF Assets Boom Under Bryon Lake
+- [12-15 03:52][AI 芯片股] Harry Dent: 50% Stock Crash Coming; Nvidia Was 'Disaster Wai
+- [12-15 03:52][AI 芯片股] Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia 
+- [12-15 03:51][AI 芯片股] Nvidia’s Huang Invited to G20 Dinner But Won’t Attend - Bloo
+- [12-15 03:46][AI 芯片股] Here's What $10,000 Invested in Nvidia Today Could Be Worth 
+- [12-15 03:38][AI 芯片股] Nvidia Stock Just Took a 36% Price Target Cut, but Bank of A
+- [12-15 03:23][美联储追踪] Federal Reserve Interest Rates Now at 4%–4.25% After the Dec
+- [12-15 03:00][美联储追踪] Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate H
+- [12-15 01:12][AI 芯片股] Micron Stock Has Become a Solid Buy After This Latest Develo
+- [12-15 01:03][AI 芯片股] Discover Reusable MIP Algorithms with Coding Agents and NVID
+- [12-15 05:54][金十数据] 【加拿大和墨西哥贸易官员将借G20峰会举行会晤】金十数据12月15日讯，据外媒报道，加拿大贸易谈判代表定于周一晚间在G2
+- [12-15 05:48][金十数据] 【习近平将会见英国首相伯纳姆】金十数据12月15日讯，当地时间12月14日，国家主席习近平将在美国迈阿密出席二十国集团峰
+- [12-15 05:43][金十数据] 【乌称北方作战司令部副司令等多名乌军官员在基辅恐袭事件中死亡】金十数据12月15日讯，当地时间12月14日，乌克兰武装部
+- [12-15 05:41][金十数据] 【金十数据整理：俄乌冲突最新24小时局势跟踪（12月15日）】 冲突情况： 1. 俄国防部宣布岁末年初俄乌交火线停火3次
+- [12-15 05:41][金十数据] 以色列军方：此次打击是在发现黎巴嫩真主党在这些地点有“活动”后实施的。
+- [12-15 05:38][金十数据] 以色列军方：打击了黎巴嫩真主党在黎巴嫩东部贝卡地区使用的“地下基础设施”。
+- [12-15 05:32][金十数据] 印度政府：与美国的协议只有在最终文本签署并完成国内法律程序后才会生效。
+- [12-15 05:32][金十数据] 印度政府：印度打算采购美国产品，包括能源、飞机和飞机发动机、GPU及其他数据中心相关产品。
+- [12-15 05:31][金十数据] 印度政府：印度计划在未来五年内向美国采购价值5000亿美元的产品。
+- [12-15 05:30][金十数据] 印度政府：美印贸易协议为印度玩具和皮革进入美国市场提供优惠关税路径。
+- [12-15 05:30][金十数据] 印度政府：与美贸易协议的关键成果包括印度钻石、实验室培育钻石、贵金属宝石及珠宝获得进入美国市场的优惠准入。
+- [12-15 05:25][金十数据] 【Cloudflare签下超86亿美元大单，首次为单一客户专门配置硬件算力】金十数据12月15日讯，Cloudflare
+- [12-15 05:22][金十数据] 【特朗普邀科技巨头出席G20晚宴，黄仁勋据悉最后一刻决定缺席】金十数据12月15日讯，据Politico援引四名知情人士
+- [12-15 05:20][金十数据] 金十图示：2026年12月14日（周一）华尔街恐惧与贪婪指数（美盘后）
+- [12-15 05:19][金十数据] Cloudflare(NET.N)宣布推出Cloudflare Everywhere，将其平台引入客户自有数据中心和私有
+- [12-15 05:19][金十数据] 美国总统特朗普：我想我在印度挺受欢迎的。实际上，我在考虑，当我结束美国总统任期后，我要去和莫迪竞选。
+- [12-15 05:18][金十数据] 美国总统特朗普：愿意再度访问印度，我们国家对印度有着深厚的热爱。
+- [12-15 05:17][金十数据] 据Politico：据四位知情人士透露，黄仁勋原定本周出席G20晚宴，但在最后一刻退出。
+- [12-15 05:16][金十数据] 市场消息：Cloudflare(NET.N)与一家大型人工智能实验室签署价值86亿美元的计算协议。
+- [12-15 05:14][金十数据] 【特朗普：土耳其已同意处置俄罗斯S-400防空系统】金十数据12月15日讯，特朗普表示，土耳其已同意处置其俄罗斯S-40
+- [12-15 05:00][华尔街见闻] 标普500指数收跌81.59点，跌幅1.15%，报6984.58点，逼近11月20日收盘位6910.39点。标普500相
+- [12-15 04:49][华尔街见闻] 周一（12月14日）纽约尾盘，欧元兑美元跌0.38%，报1.0745，逼近2025年3月5日底部1.0602、当年2月3
+- [12-15 04:34][华尔街见闻] 在美上市越南ETF涨幅收窄至将近0.2%，刷新日低至15.91美元。 美国总统特朗普：（美越）双方已就民用核技术合作达成
+- [12-15 04:02][华尔街见闻] 周一（12月14日）纽约尾盘，彭博谷物分类指数跌0.45%，报29.0113点。 CBOT玉米期货涨0.39%，CBOT
+- [12-15 03:52][Bloomberg] ETF 'Albums of the Year,' 3x Funds Arrive, Goldman's Rise
+- [12-15 03:44][路透] Trump says he will sign trade deal with India at G20 - Reute
+- [12-15 03:43][路透] Birds, rivers to feature on new euro banknotes after makeove
+- [12-15 03:40][Bloomberg] HRTG Acquires $29 Billion Energy Infrastructure Investor EIG
+- [12-15 03:35][路透] Mexican influencer shot on livestream in latest attack on co
+- [12-15 03:33][路透] Trump says US working on deal to send oil to China - Reuters
+- [12-15 03:27][WSJ（追踪）] U.S. Stocks Slip to Start the Week - WSJ
+- [12-15 03:26][路透] Putin says Russia is ready to work with Ukraine, US and Euro
+- [12-15 03:19][路透] Xi, Trump split on tariffs ahead of trade talks at G20 summi
+- [12-15 02:57][美国贸易政策] China vows to protect interests over new US quantum, chip ex
+- [12-15 02:48][路透] Trump Media shareholders approve fusion energy merger, sourc
+- [12-15 02:00][OpenAI] Is insurance the answer?
+- [12-14 23:10][海外AI前沿] OpenAI’s Fourth-Quarter Revenue Is a Disaster - Futurism
+- [12-15 05:51][华尔街见闻] 12月14日，乌克兰武装部队总参谋部通报，12月11日基辅发生一起乌方认定为俄方实施的恐怖袭击，事件造成四人身亡，其中包
+- [12-15 05:49][Hugging Face] Programmatic Inference: Compiling Requests into Self-Verifyi
+- [12-15 05:47][华尔街见闻] 当地时间12月14日，国家主席习近平将在美国迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。（央视）
+- [12-15 05:36][华尔街见闻] 由八个民主党主政州组成的联盟周一就一项11亿美元的交易起诉了美国总统特朗普的政府。该交易涉及联邦政府与一家海上风电开发商
+- [12-15 05:33][华尔街见闻] Anthropic已同意承担TeraWulf Inc.一笔52.5亿美元融资的部分利息支出，这笔资金将用于建设一座由An
+- [12-15 05:33][财联社] 印度政府称 印度计划在未来五年内向美国采购价值5000亿美元的产品
+- [12-15 05:31][华尔街见闻] 印度政府：印度计划在未来五年内从美国采购价值5000亿美元的产品。 印度与美国贸易协议的主要成果包括印度钻石、培育钻石、
+- [12-15 05:27][华尔街见闻] 标普500指数的11个板块中，信息技术/科技板块收跌1.97%，原材料、电信板块跌1.77%，金融板块跌1.16%，公用
+- [12-15 05:25][每日经济新闻] 美国与越南签署贸易协议
+- [12-15 05:23][华尔街见闻] 周一（12月14日），美股行业ETF普遍下跌，全球航空业ETF收跌3.32%，半导体ETF跌2.85%，全球科技股指数E
+- [12-15 05:20][东西问] 特朗普：已于13日同普京通话，希望看到俄乌永久停火，结束冲突需要双方共同努力；泽连斯基：各方已就岁末年初的三个时段停火安
+- [12-15 05:14][华尔街见闻] 拉美多数货币和股市下跌，拉开了本周的序幕——本周将迎来智利和墨西哥的利率决议，以及备受关注的阿根廷通胀数据。这些数据和利
+- [12-15 05:13][财联社] 美国和印度代表签署印度贸易协议
+- [12-15 05:12][华尔街见闻] 美国与印度代表签署两国间贸易协议。
+- [12-15 05:06][财联社] 特朗普：已于13日同普京通话 愿看到俄乌永久停火
+- [12-15 05:05][华尔街见闻] 甲骨文第二财季云基础设施营收（按IAAS）为100.4亿美元，分析师预期90.6亿美元。 第二财季云营收（IAAS+SA
+- [12-15 05:02][华尔街见闻] 英伟达收跌3.1%，完全回吐英伟达CEO黄仁勋复出以来的的全部涨幅（31%）。
+- [12-15 05:00][华尔街见闻] 美国白宫发布与阿根廷就技术问题达成的谅解备忘录。
+- [12-15 05:00][中国新闻网] 法国勒科尔尼政府一天内挺过议会四项不信任动议
+- [12-15 04:57][新华社] 伊朗称数艘油轮在霍尔木兹海峡触雷
+- [12-15 04:54][华尔街见闻] 【美国与越南签署贸易协议】美东时间12月14日，美国总统特朗普与越南国家主席苏林签署贸易协议。（央视）
+- [12-15 04:53][华尔街见闻] 美国总统特朗普谈及芯片出口管制，称：立法很困难。
+- [12-15 04:51][华尔街见闻] 周一（12月14日）纽约尾盘，彭博电动汽车价格回报指数涨1.97%，报2673.51点，日内绝大部分时间高位企稳，亚太早
+- [12-15 04:46][华尔街见闻] 美国总统特朗普：已就F-35战机与土耳其达成协议，可以这么说。 土耳其希望拥有大量F-35战斗机。 不想透露（土耳其掌握
+- [12-15 04:44][华尔街见闻] 美国总统特朗普：马斯克今晚将出席G20晚宴。 需要确认英伟达CEO黄仁勋是否会出席。
+- [12-15 04:44][华尔街见闻] 摩根大通警告称，欧盟对能源进口的持续依赖已成为该地区最大的战略脆弱性，并对从AI基础设施到国防等各个领域的投资产生严重影
+- [12-15 04:43][华尔街见闻] 墨西哥总统辛鲍姆(Claudia Sheinbaum)表示，墨西哥和美国不会在本周于迈阿密举行的二十国集团（G20）峰会
+- [12-15 04:41][TechCrunch] Perplexity raises at $35 billion valuation with participatio
+- [12-15 04:36][财联社] 特朗普：越南将取消对美国商品征收的几乎所有关税
+- [12-15 04:36][财联社] 特朗普表示，越南将取消对美国商品征收的几乎所有关税
+- [12-15 04:28][财联社] 泽连斯基：各方已就岁末年初的三个时段停火安排达成一致
+- [12-15 04:27][央视新闻] 法国警方就巴黎大规模商铺遭抢事件展开集中抓捕行动
+- [12-15 04:11][财联社] 据报道 SK海力士计划建设其首家日本芯片工厂
+- [12-15 04:11][华尔街见闻] SK海力士打算建设旗下第一家日本芯片工厂。 SK海力士将日本圆晶工厂选址范围缩小至日本东北部宫城县，投资预计将在数千亿日
+- [12-15 04:08][The Decoder] OpenAI launches Skydive to let ChatGPT control computers via
+- [12-15 03:58][东西问] 早知天下事 | G20迈阿密峰会开幕；特朗普连发两帖；俄罗斯宣布停火时间；伊朗摧毁美军设施；八国谴责以色列
