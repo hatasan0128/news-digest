@@ -1,4 +1,4 @@
-# 资讯采集 12-15 03:55（当日累积 324 条 · 本轮新增 324 条）
+# 资讯采集 12-15 03:56（当日累积 330 条 · 本轮新增 6 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -326,3 +326,9 @@
 - [12-14 23:27][The Verge] Publishers say Meta planned book-scanning operation to train
 - [12-14 23:19][The Decoder] Blocking AI from cryptography research could backfire on cyb
 - [12-14 23:00][The Verge] Stack Overflow’s boss insists it isn’t dying
+- [12-15 02:56][AI 芯片股] Howard Lutnick Hearing ‘Could Be the Straw that Broke the Ca
+- [12-15 02:05][AI 芯片股] If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at
+- [12-15 02:47][美国贸易政策] Netherlands plans to press Trump at G20 to block chip export
+- [12-15 01:49][美联储追踪] Rates Rise, Stocks Fall: Why Diversification Matters Now - N
+- [12-14 22:49][AI 芯片股] Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday
+- [12-15 03:55][华尔街见闻] 据知情人士透露，英伟达CEO黄仁勋将出席周一的G20领导人晚宴。（彭博）

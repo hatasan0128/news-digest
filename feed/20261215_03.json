@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15 03:55",
+ "generated_at": "2026-12-15 03:56",
  "slot": "2026-12-15 03:00",
- "window_hours": 6.4,
- "count": 324,
+ "window_hours": 2.5,
+ "count": 330,
  "items": [
   {
    "uid": "f876b623203e1600",
@@ -3891,6 +3891,78 @@
    "zh_sum": "",
    "body": "Today, I'm talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+  },
+  {
+   "uid": "8c71f49c94f7dedc",
+   "t": "12-15 02:56",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Ca",
+   "zh_sum": "",
+   "body": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOF92TS03eFRPLVhNRXd5S1ZWT25RNHJ1RUNTZHhyeVpEWTZpWHZuYVRPZ3ZNbFR5dEtpblBlWkJKU3oxd2IyUEZCMTNCMEdqNlJaMXNTTDl4czFkQ2FNTU81Y1hDMGxpTTRzdXYwZXRNRDR1anJNUEFjTDVsOHVPeVA1UGNGeFk3ZWFHeTBEaEx4UjA4VG5QTXJYWEFnYkJnb2lFeUpQMFRDNTE3VDlNR3RRWXZjYnZyTUJzaG05eXd5cFJxTEszOWQxRjh0OXFTZl9iX2pTLTc1VXlXQkkxcVNvVHFtTjlWSkMyN3JjZ3pXcXllWldHUGh5UG1NZUM2T0hJeA?oc=5"
+  },
+  {
+   "uid": "46d383938c400ede",
+   "t": "12-15 02:05",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at",
+   "zh_sum": "",
+   "body": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmdNX1p1NkowV1N4MGYwMW5KbzdTTUJtVkxJekRlaEJBZTlrX3lWRmk1RDY1RVV2ZDlaTGlUblZ1bVRBU3RkdF9uYUg2TnZReWFfSmRsRVJ3VWZhQVYxR2ZxajNPTkFCbU9FaktETDRHZjRKX1otSTh0QnJacFRhTFdxMVJIbHdUdDFRNHQwQnNid00xT3BoRzdQNGRSaUx3Qk9PYnp4TkM0M3I5X3ZWMDM5SkhhMUVX?oc=5"
+  },
+  {
+   "uid": "0617b889c873acbd",
+   "t": "12-15 02:47",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Netherlands plans to press Trump at G20 to block chip export",
+   "zh_sum": "",
+   "body": "Netherlands plans to press Trump at G20 to block chip export bill targeting ASML Quartz",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UUkyTlpqWWxOOU9GZ19oUV9sSzllSmFOdUtaUFRMNW5JRy1qQTFsR1NOVUd0TWNzaWFJQzczbFpMY19IQzdwbzdtQzdVU2FmRkF2RVpkRmluUUJpVGo5ZXlTdmtuS1BkUUIyb2g4WE5rZkNqVDdr?oc=5"
+  },
+  {
+   "uid": "530422db9be643c6",
+   "t": "12-15 01:49",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Rates Rise, Stocks Fall: Why Diversification Matters Now - N",
+   "zh_sum": "",
+   "body": "Rates Rise, Stocks Fall: Why Diversification Matters Now Northwestern Mutual",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUN4VU93ZzMwNmFJT3JrblgtZ0tpNkVnQjYxTGIzUE9mTFQ0WnFCTEZIZ0E4UnFJRFhBMUhHRlAtbzdKOFNwbkgzcWZxaW9ZNnFfdkhoX0pnTG4xWEVkUHFqU2JxTzBuQktZOGVfS3Nfd3cxblZTVnhQdm5YeXFQQXZoZWNDaXJmZkJ6Q0Z4bV9uR01TNjg1VEZWREtCSXVualBEd0dodEpKZFU5ZkdYS29PMURHRWd0?oc=5"
+  },
+  {
+   "uid": "c47944507f4416cf",
+   "t": "12-14 22:49",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday",
+   "zh_sum": "",
+   "body": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2g4YXV3Z05qblpSU1JLTFJkcjl2aGdCZzFkQjBXeHpjS19mMm9xU201R1FqeUowZXpFb0VQU2dHcVZyNUN6aWZTbS04ZmQxVnZqSG96NUR5elBlbWZVaGhfWDdRS1dQaHFKbFpyRzA5dWY0ZEc1VW1ZcE1uaDU1VGhuUkZ5MGZIOTBYaFd2OHVIU1UwS2FkOW9xNHdzQWQwempqSEF4YzEtb0xZQW4xNG1jRlIzX3dNYWRLNl81SndsM3JReExhQTZPWDJZUQ?oc=5"
+  },
+  {
+   "uid": "9f9cfe73831ec2c9",
+   "t": "12-15 03:55",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "据知情人士透露，英伟达CEO黄仁勋将出席周一的G20领导人晚宴。（彭博）",
+   "zh_sum": "",
+   "body": "据知情人士透露，英伟达CEO黄仁勋将出席周一的G20领导人晚宴。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3215121"
   }
  ]
 }
