@@ -1,4 +1,9 @@
-【规范】brief-spec v11 · 2026-12-10 · 唯一维护点 = `资讯雷达/prompt/brief.md`（部署到公开仓 `news-digest/prompt/brief.md`）
+【规范】brief-spec v12 · 2026-12-14 · 唯一维护点 = `资讯雷达/prompt/brief.md`（部署到公开仓 `news-digest/prompt/brief.md`）
+【v12 变更】**译稿改由本任务生成**（2026-12-14 黄先生定，方案 A —— 采集端不再调模型、不花 API 费）：
+        采集清单只剩「原文标题 + 原文正文 `body`」，`zh_sum` 恒空、`cat` 只有关键词粗判。
+        ⇒ 本任务开写前必须**先补译稿、再判相关性**（第 3A 步 T0，每场必做）。
+        原规范只在「补采」时提过「无译稿顺带译」，现在这是**每场都走的主路径**；
+        同时第 5 步数字校验、体检的贵金属识别都必须带上 `body`，否则英文原文里的数字被判「无出处」。
 【v11 变更】取数从「只认固定小时后缀」改成「**固定后缀优先 + 本场窗口补齐**」。
         原因（2026-12-10 实测）：GitHub Actions 的 schedule **时点不可控** —— 白天轮次间隔
         P75 3.7h / P90 6.8h，12-10 当天 08:47 之后整段丢了 13h（零 run 记录，不是跑失败）。
@@ -165,8 +170,13 @@ if merged:
         bz[x.get('zone') or '?'] = bz.get(x.get('zone') or '?', 0) + 1
     print('区域：%s' % bz)
     print('★ 标记条数：%d' % sum(1 for x in merged if x.get('important')))
-    gold = [x for x in merged if any(g in (x.get('zh_title') or '') + (x.get('zh_sum') or '')
-                                    for g in ('黄金', '金价', '白银', '贵金属', '美元指数', '实际利率'))]
+    # 2026-12-14：无译稿时标题是英文 ⇒ 关键词判定必须带上 body 与英文词，否则子夜档贵金属硬指标会漏
+    gold_kw = ('黄金', '金价', '白银', '贵金属', '美元指数', '实际利率',
+               'gold', 'silver', 'bullion', 'treasury yield', 'dollar index')
+    def is_gold(x):
+        s = ((x.get('zh_title') or '') + ' ' + (x.get('zh_sum') or '') + ' ' + (x.get('body') or '')).lower()
+        return any(g in s for g in gold_kw)
+    gold = [x for x in merged if is_gold(x)]
     print('贵金属相关：%d 条' % len(gold))
     if os.path.exists('/workspace/latest.json'):
         try:
@@ -219,7 +229,7 @@ done
 echo FALLBACK > /workspace/.fallback
 ```
 
-补采时没有译稿，第 3、4 步要顺带把外文译成中文；自抓条目要**并入 `merged.json`**
+补采条目同样没有译稿 —— **补译统一按第 3A 步 T0 做**（不要在别处另写一套译法）；自抓条目要**并入 `merged.json`**
 （`python3` 读 `news/*.json` → 逐条 `<uid, t, title, body>` 归一 → 与已有条目按 uid 合并）。
 
 补采成功的判据：`merged.json` 里出现了晚于「原批次最新时间」的条目。**补不到就如实说**，
@@ -229,6 +239,19 @@ echo FALLBACK > /workspace/.fallback
 （写全文件名；用窗口补齐的要标出来，或写当日累积 / 降级自抓）、窗口补齐命中几轮、去重后条数、AI 段条数。后面要写进末尾说明。
 
 【第 3A 步 财经段：统一去重整合】
+
+**T0 先补译稿 + 判相关性（2026-12-14 起每场必做，不许跳）**
+
+采集端已不产译稿：`zh_sum` 为空、`zh_title` 是原文标题（外文源即英文）、`cat` 只是关键词粗判。
+
+1. `zh_sum` 为空 ⇒ 读该条 `body`（英文原文，≤600 字）**先译成中文**：标题 ≤30 字，
+   摘要按信息量取 **50 / 100 / 150 / 200** 字（信息量够就写长，**不许为压字数丢关键要素**）；
+   数字、单位、人名职务、时态一律照原文，**不许补全原文没有的数字、因果或预测**。
+2. `cat` 为 `other` / 空 / 明显不对 ⇒ **你自己判相关性**：判无关的直接丢弃（判据同下面第 5 条「剔除」），
+   判为 AI 类的记下来供 3B 用（`cat` 缺失不影响入选）。
+3. 翻译只做「入选的 12~18 条 + AI 段候选」就够，**不必全量翻译**（几百条，翻全是浪费）；
+   但判相关性要扫**全量** `merged.json`，不能只看前 30 条。
+4. 译完把 `zh_title` / `zh_sum` 写回 `merged.json` —— 第 5 步的数字校验靠它对照原文。
 
 对 `merged.json` 的全部条目（通常 150~300 条）做一次跨源事件归组：
 
@@ -258,6 +281,10 @@ echo FALLBACK > /workspace/.fallback
 6. 最终保留 **12~16 条**（子夜档 12~18 条，美股+贵金属要留够）。宁可少而准，不要多而杂。
 
 【第 3B 步 AI 段：独立归组（素材 = `merged_ai.json`，最近 24 小时）】
+
+⚠ 2026-12-14 起 `cat` 无模型判定 ⇒ `merged_ai.json` 会漏「关键词没命中、实际是 AI」的条目
+（尤其中文源的新模型、融资、算力消息）。开写前先在 `merged.json` 里按正文扫一遍 AI 线索
+（模型名 / 发布·开源 / 融资并购 / 算力芯片 / 监管），把漏的补进 AI 候选。
 
 1. 同一事件合并（判据同 3A）。跨源同稿、改写标题的同一件事必须合成一条，标「XX 等 N 家」。
 2. 选条优先级（高到低）：
@@ -386,7 +413,7 @@ for p in ('brief.txt','brief_ai.txt'):
 import json, re
 text = open('/workspace/brief.txt', encoding='utf-8').read()
 d = json.load(open('/workspace/merged.json'))
-src = "\n".join((x.get('zh_title') or '') + ' ' + (x.get('zh_sum') or '') for x in d['items'])
+src = "\n".join((x.get('zh_title') or '') + ' ' + (x.get('zh_sum') or '') + ' ' + (x.get('body') or '') for x in d['items'])
 nums = set(re.findall(r'\d+(?:\.\d+)?', text))
 def keep(n):
     try:
