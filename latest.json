@@ -1,12 +1,12 @@
 {
  "day": "2026-12-15",
- "generated_at": "2026-12-15 11:31",
+ "generated_at": "2026-12-15 11:32",
  "cumulative": true,
  "window_hours": 6.0,
- "count": 873,
+ "count": 881,
  "by_zone": {
-  "domestic": 370,
-  "international": 503
+  "domestic": 375,
+  "international": 506
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -7031,6 +7031,18 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wNllSOUJUeUJVVWR6QktnSEFoNnprVVkwTzlTZHRSNjItTzRUR1hfVWVQTGdNSFFMUnZJaUFVLXZ3SjBNRHF2ZkRIOFoxcVUwRlhEa053?oc=5"
   },
   {
+   "uid": "caca562c74629473",
+   "t": "12-15 11:31",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "【股指期货早盘收盘】金十期货12月15日讯，沪深300股指期货（IF）主力合约跌0.33%，上证50股指期货（IH）主力",
+   "zh_sum": "",
+   "body": "【股指期货早盘收盘】金十期货12月15日讯，沪深300股指期货（IF）主力合约跌0.33%，上证50股指期货（IH）主力合约跌0.49%，中证500股指期货（IC）主力合约涨0.28%，中证1000股指期货（IM）主力合约跌0.16%。",
+   "url": ""
+  },
+  {
    "uid": "94344c1d10e977e2",
    "t": "12-15 11:30",
    "src": "金十数据",
@@ -7149,6 +7161,18 @@
    "zh_sum": "",
    "body": "国家服务业扩大开放综合试点示范建设第四批最佳实践案例发布 北京市人民政府门户网站",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPTTl1Smt6bTVKQXRNNVF6UXdJX25xUDc0Ti1sdDM3NGk2ZURwN2lUdWUyNHNzMURLbmxpWmFqaDB0OVpsZ0c5SUF4dDRKUFVoelRvZ1pzX216aXBfS3F2bDl0X29JMTBtMnRFbXhNZlRyZ1loeVdr?oc=5"
+  },
+  {
+   "uid": "abc1229bfdcec493",
+   "t": "12-15 09:18",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "行政长官岑浩辉致函甘肃省领导慰问地震灾民 - 国务院港澳事务办公室",
+   "zh_sum": "",
+   "body": "行政长官岑浩辉致函甘肃省领导慰问地震灾民 国务院港澳事务办公室",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkRWRQSEV6SEVxdC1UczFDdDcyYThyTndtcUtyVWpJemp6YnZDMmlMOVRfM3AyN3RoNmJkRFpXTHVwTGF5aklhZ0s3VC00N3NJaTdjQjQtcjNCNGNyMjNZTGI2MjhucFJsblhrNmxyMHJoOTBkckc2TTF3?oc=5"
   },
   {
    "uid": "ce11d0463872a36a",
@@ -7271,16 +7295,16 @@
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tZkRYdURtaXVpOHBES0dUNUI2dTN2XzBGTG1zMl9hMi0zNi1VZjluTmxHa1dIeHpTcVVGWW43YTBuQXNPU2c?oc=5"
   },
   {
-   "uid": "f39ea55cd534115f",
-   "t": "12-15 08:41",
-   "src": "国内政策",
+   "uid": "ad7181218aeb6cef",
+   "t": "12-15 08:42",
+   "src": "国内AI动态",
    "zone": "domestic",
-   "cat": "other",
+   "cat": "ai_leader",
    "important": 0,
-   "zh_title": "武汉超3万地下车位免费开放 - 武汉市人民政府",
+   "zh_title": "离线AI大模型本地化部署：构建私有知识库的完整指南 - Baidu AI Cloud",
    "zh_sum": "",
-   "body": "武汉超3万地下车位免费开放 武汉市人民政府",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83a194dk5WSzNWUE11bnNleEF2V3ZBRGEydWNnMU5fUnhXTVotcmpsQU9LbElsNDJNay1mVlg5a0hoSDAzTU1yY1ZNUUlIMHRIbHhtdlNWMFRNUEE3SXBCbWpoWTRveHRuSWFWZnlBZG0?oc=5"
+   "body": "离线AI大模型本地化部署：构建私有知识库的完整指南 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuTDZ1S0RjVEU2bG1VczZMT0N2MmpfOVRpQ1UxRkhiUS1BbVNtaHVNOXBTTUgwRHVfeFBsaVpWYndETUtBZmRYd1p4TmExazdYZktJUjJjcXRJV28?oc=5"
   },
   {
    "uid": "51e1b7402c880111",
@@ -7331,18 +7355,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVmJRUlNpc3N5NnFvYjdoMXd5c2RRcFVpZDBwNWc2Mzd2enk1SlEyYnYzeEVSQWtDUmhrdm1XSElxMm9MVFAtWkVYSlRCSkxTZ08wSmppNUh2bmFHWWZhN3ZNbFlqY0ZUWHZOWEFwNmdWVTlsZFE?oc=5"
   },
   {
-   "uid": "80980b86c97c79c0",
-   "t": "12-15 08:02",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "主流多模态大模型技术能力对比与选型指南 - Baidu AI Cloud",
-   "zh_sum": "",
-   "body": "主流多模态大模型技术能力对比与选型指南 Baidu AI Cloud",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kdms0NnJ2WVZ4X0p6cTdpa0J5dmlDcm5vUmZBd0RpLXJJQmhzbU10SzktVVIzem5VR2pBYTlObFh2R1UxU1ZxcUFVRmN1amdPS1E2Uy1LaXpfRnM?oc=5"
-  },
-  {
    "uid": "5f0566b8a50e4040",
    "t": "12-15 07:50",
    "src": "国内AI动态",
@@ -7379,18 +7391,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZVI3VUxhc2RlazZJZWRFbFg5UC1FdkYwSGx1WjcxU2lJU1ZhcFlWZHBYQkQ3NW1Cem5DX1JMdzFYclhUUWkxTkJkUEl2UzRXVXRWOEJPUXAzSkJoazJxODhR?oc=5"
   },
   {
-   "uid": "9522064c7d483d87",
-   "t": "12-15 05:52",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "新一代智能体模型发布：如何重新定义AI生产力工具？ - Baidu AI Cloud",
-   "zh_sum": "",
-   "body": "新一代智能体模型发布：如何重新定义AI生产力工具？ Baidu AI Cloud",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zVHZlS1E5Rm93a3YxcnpnVWNSZnpWM0ZabGZka2ZwNkVSdGMxcWlrVE5PM2NFTG9OTVBzSDZVZ0F6TnBfQjFzSUk4MjA1OVhQNlhicHlIaUN4aFU?oc=5"
-  },
-  {
    "uid": "59a017f033903187",
    "t": "12-15 04:51",
    "src": "国内AI动态",
@@ -7415,6 +7415,18 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UU2haOTBDdkR5amZEYzltWVUzdVhfRDBFSktIRm9XYlBNci1iZnIyR05TNmpIVlFOWXZKTGY0Uk9PRXkyc0w2Zw?oc=5"
   },
   {
+   "uid": "0d0d4442d1e48b33",
+   "t": "12-15 11:31",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "根据CFM闪存市场最新报告，预计2027年服务器DDR5 RDIMM价格走势为“高位持稳、第四季度小幅回落”，据介绍，当",
+   "zh_sum": "",
+   "body": "根据CFM闪存市场最新报告，预计2027年服务器DDR5 RDIMM价格走势为“高位持稳、第四季度小幅回落”，据介绍，当前DDR5 RDIMM价格已逐步逼近下游客户的成本承受上限，持续上行空间有限，市场定价逻辑正由前期供需紧张驱动的持续涨价转向高位供需平衡。另外，服务器eSSD价格预计将逐季缓慢下行；Mobile LPDDR5X上半年价格小幅上涨，下半年转为持平；Mobile NAND预计将于2027第二季度迎来价格拐点。",
+   "url": "https://wallstreetcn.com/livenews/3215321"
+  },
+  {
    "uid": "1eeb3c270486df01",
    "t": "12-15 11:31",
    "src": "华尔街见闻",
@@ -7436,7 +7448,7 @@
    "zh_title": "市场早间探底回升，三大指数小幅下挫。机器人概念股集体走强，万向钱潮、浙江荣泰、巨轮智能、兆威机电等多股涨停。半导体芯片股",
    "zh_sum": "",
    "body": "市场早间探底回升，三大指数小幅下挫。机器人概念股集体走强，万向钱潮、浙江荣泰、巨轮智能、兆威机电等多股涨停。半导体芯片股拉升，大港股份、电科芯片、上海贝岭涨停。电池产业链表现活跃，尚水智能、紫竹高科、上海洗霸涨停。下跌方面，华为算力概念下挫，常山北明、证通电子、真视通等跌停。个股跌多涨少，沪深京三市约3900股飘绿，上午半天成交8449亿。午间收盘沪指跌0.17%，深成指跌0.41%，创业板跌0.57%。",
-   "url": "https://wallstreetcn.com/livenews/3215319"
+   "url": "https://wallstreetcn.com/livenews/3215318"
   },
   {
    "uid": "7e144e1239b2fdf2",
@@ -7931,6 +7943,18 @@
    "url": "https://finance.eastmoney.com/news/1352,202612153955603834.html"
   },
   {
+   "uid": "a6ea0e4a94467f47",
+   "t": "12-15 11:01",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "隔夜SHIBOR报1.2520%，下降0.10个基点。 7天SHIBOR报1.2880%，下降0.07个基点。 3个月S",
+   "zh_sum": "",
+   "body": "隔夜SHIBOR报1.2520%，下降0.10个基点。 7天SHIBOR报1.2880%，下降0.07个基点。 3个月SHIBOR报1.3799%，上涨0.09个基点。",
+   "url": "https://wallstreetcn.com/livenews/3215310"
+  },
+  {
    "uid": "96a22bc519c9c365",
    "t": "12-15 11:01",
    "src": "证券时报网",
@@ -8267,6 +8291,30 @@
    "url": "https://finance.eastmoney.com/news/1352,202612153955581713.html"
   },
   {
+   "uid": "0d6843e90d50e712",
+   "t": "12-15 10:31",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "部分宽基ETF早盘成交放量，中证1000ETF广发（560010）目前成交超17亿，已超昨日全天，科创50ETF易方达（",
+   "zh_sum": "",
+   "body": "部分宽基ETF早盘成交放量，中证1000ETF广发（560010）目前成交超17亿，已超昨日全天，科创50ETF易方达（588080）等均明显放量。",
+   "url": "https://wallstreetcn.com/livenews/3215302"
+  },
+  {
+   "uid": "a6c60312a1534baf",
+   "t": "12-15 10:31",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86900元/吨，较上日16:30价格下跌100元/吨。",
+   "zh_sum": "",
+   "body": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86900元/吨，较上日16:30价格下跌100元/吨。",
+   "url": "https://wallstreetcn.com/livenews/3215300"
+  },
+  {
    "uid": "89ec5920a245dda6",
    "t": "12-15 10:31",
    "src": "人民财讯",
@@ -8289,6 +8337,18 @@
    "zh_sum": "",
    "body": "中新网12月15日电据国家统计局网站消息，1—11月份，全国固定资产投资(不含农户)395107亿元，同比下降8.9%(按可比口径计算)。其中，知识产权产品投资同比增长9.4%。分产业看，第一产业投资7575亿元，同比下降7.8%；第二产业投资155203亿元，下降4.4%；第三产业投资232329亿元，下降11.7%。工业投资同比下降4.3%。",
    "url": "https://finance.eastmoney.com/news/1352,202612153955578474.html"
+  },
+  {
+   "uid": "0a8cf553a1a992cc",
+   "t": "12-15 10:27",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机",
+   "zh_sum": "",
+   "body": "国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机器人产量同比增长17.2%，3D打印设备、锂离子电池产量同比分别增长75.3%、27.7%。（央视新闻）",
+   "url": "https://wallstreetcn.com/livenews/3215297"
   },
   {
    "uid": "3d395be7ec475115",
@@ -8375,18 +8435,6 @@
    "url": "https://wallstreetcn.com/livenews/3215295"
   },
   {
-   "uid": "40220e2b1fc90c09",
-   "t": "12-15 10:16",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "cn_market",
-   "important": 0,
-   "zh_title": "A股创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。",
-   "zh_sum": "",
-   "body": "A股创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。",
-   "url": "https://wallstreetcn.com/livenews/3215292"
-  },
-  {
    "uid": "67642c6e17d23fff",
    "t": "12-15 10:16",
    "src": "华尔街见闻",
@@ -8397,6 +8445,18 @@
    "zh_sum": "",
    "body": "创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。",
    "url": "https://wallstreetcn.com/livenews/3215291"
+  },
+  {
+   "uid": "40220e2b1fc90c09",
+   "t": "12-15 10:16",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "A股创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。",
+   "zh_sum": "",
+   "body": "A股创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。",
+   "url": "https://wallstreetcn.com/livenews/3215292"
   },
   {
    "uid": "efdadbf30f0355c2",
@@ -8699,6 +8759,18 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5"
   },
   {
+   "uid": "d5b4ee8ebd308375",
+   "t": "12-15 09:34",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Perplexity AI reveals Nvidia backed it with fresh funding at",
+   "zh_sum": "",
+   "body": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbFJzZ0xsUldRcHQtZXpxOF9tbUpjQkFSbXhVV1BsMTFyeXNqbVNjR3FxeG9KQ1R4UThPOEdmLTI5Nmw0c2N4Vjg2YmppRFlOVHZDcjR3dkk2LVdBWWdsUXY3SVN5S1RqemUwZHZLcEltcWkzYmJXQnBRY0NRRlpDaUpWREpfVmNCNllOakVxalhGNTFfQlBNalQyRW1IRzIyTlFNcnZjNEZRWVpXUVhEVlZ1bjlkRW9sSEE?oc=5"
+  },
+  {
    "uid": "0343c88191d3a496",
    "t": "12-15 11:30",
    "src": "CNBC",
@@ -8709,6 +8781,18 @@
    "zh_sum": "",
    "body": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
    "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+  },
+  {
+   "uid": "c7d610690cd09c36",
+   "t": "12-15 11:19",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Hugging Face lists over 3 million open-weight models as labs",
+   "zh_sum": "",
+   "body": "Hugging Face lists over 3 million open-weight models as labs publish copy files TechGig",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaGtYUkxERXBBMlBZa1FkVmtKOEFzYl9qYTlVOFpGaFZfaHd6b1JfRDFfQ3Uxc2JQNXFjOGRvQkc1TWEyTU5ZbkZoZXlmVF9RYkpPUC1pQTV0eFBpNGJHenpqV0NwMF9RM25zMmRnWnJHdVNuUFIzNWx3M3JKR1BXVGVMbm1DMFZCLVN1RkRMc0p2UVlyajFnamRhMDAteEsxb2diYVJzS1dRR1VzR1NlWGVxelctN2VxUXdTMFdyeTlJWmk3N0dUeTBwd05yTDRJUWV0MjNqbDgyeWg2YmQzSFpVaE9na3g3OEt1dnl30gG-AUFVX3lxTE9taXdhRDdPVHhZNXlZVnRhOHN4bW9MUXVwdWtSSTc4eDZ3b2RsQllkb3FBS1VkTVM2Y1dQb25ZYmozQm9Pb1lsOVUxWm80c0VGWHlEXzR2UWFEaVkzdlJFamEzT2tUOWdrX2dFbHBrU0tUV3cxWVlQM0d0TldsNHVtWl9XcjdEa2FBVXNkTVkwZ3JYV2FZOUNHdHNUOXJOTkx2TlJOSW5Xamk5S1BQdVQ3cVlWeFJxU0wtZzM2T3c?oc=5"
   },
   {
    "uid": "7e6266d06588d5a9",
@@ -8771,6 +8855,18 @@
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/xi-arrives-for-g20-banquet-dinner-at-mar-a-lago-video"
   },
   {
+   "uid": "d5078fc59d52294f",
+   "t": "12-15 10:39",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner ",
+   "zh_sum": "",
+   "body": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOejJLell5b1AwajZuTzJPd3BMR2pac2VpdG5vUHNwSU0tV1htZ2c3ZHJmRkJfZWpoVFN5cUpQVVB3R1RaME1VQWVXLVc2YWp3dnREbzJWcWdkYjA4dWpFWndDSmtQS0JuMXlvSjdmN25JZmd2dnlRX1JLWXJEWk1YRUtsN3dja0h4dnh2Qlh0T3NVWS1jcTlNUmxIYmFLN0Jub2Vka2Qxc0VJcjQyZ1p5LU9BT1hISTdyQ3FYTzRYOXdldDVlcm5oRG5lMmVFUG8?oc=5"
+  },
+  {
    "uid": "17a44e791410b725",
    "t": "12-15 10:34",
    "src": "Bloomberg",
@@ -8793,18 +8889,6 @@
    "zh_sum": "",
    "body": "Consumer prices rose 6.17% in November, breaching the 6% upper limit of the central bank’s tolerance band for a second straight month.",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/us-india-trade-pact-signed-as-inflation-keeps-rbi-under-pressure"
-  },
-  {
-   "uid": "92242d009f923c73",
-   "t": "12-15 10:31",
-   "src": "路透",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "China's economy limps towards year-end as trade risks mount ",
-   "zh_sum": "",
-   "body": "China's economy limps towards year-end as trade risks mount Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5"
   },
   {
    "uid": "c0c8c922f3e22b56",
@@ -8939,18 +9023,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5"
   },
   {
-   "uid": "096192b76f9b60ca",
-   "t": "12-15 09:32",
-   "src": "WSJ（追踪）",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Exclusive | General Atomics to Reopen Reaper Drone Productio",
-   "zh_sum": "",
-   "body": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War WSJ",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzBhQ0w4b0NxNFdvQXU0V3JpZzlKbkdsWGZDem9vOHg0eWx2cEN5ZzVYb2xsUFJwWDFram1zR0xYbkJwTTF1bWJXWGFJQnBfQW9jVE1zbHRWM3RzaDB3a3ltQVYwa3BPMGJfeGZheF9Dcl9iemRJTlA2WUdTZHNhUzFtendHN0dFazJQcXBOWnlkQ2lTZjIxaDRBSkFvUUlSM2xsMjRxTDBjTFdQaENFTkJwdUtqaXRUbGZTSzJ6S0FsOXExQ09kTU1FVDR1Wk0?oc=5"
-  },
-  {
    "uid": "3f528f4307986666",
    "t": "12-15 09:02",
    "src": "美联储追踪",
@@ -9033,6 +9105,18 @@
    "zh_sum": "",
    "body": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. Nasdaq",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEpwZzFNMzY1TXphTTNQVGlCY0taLUhjbmZ5dnFvU0JOUkV3U21qaEg0T2RGaFBZa0lxcVJHSElPUTAydmppZko5UDhkUThuU2phRzhlcDM1enlFbUYtSzgwMTB1OGxaWk9tU1o4N3ZxTjZkRDE4enFzVG10MV9OOVJnUldZZFRlYXQ2ZGJwZ0t3bmtCN3JNTk1tSjZhMENraEZiLXdNM0dLQQ?oc=5"
+  },
+  {
+   "uid": "5e2285d2b50e64ff",
+   "t": "12-15 08:17",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "‘Bank of Nvidia’ is closed and top analysts are finally noti",
+   "zh_sum": "",
+   "body": "‘Bank of Nvidia’ is closed and top analysts are finally noticing TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUdrY1djTWVwczZHc00xcW9kejB2SjQ5LWk0cUxrWGtJaG5XSDUyX2hWd1diUzVlaUxDUWQyUVlVS251ckQzcGVoX2xZTXdoRThDSEVSWThjcnh3bkN3SGdPTmlYYXg1bmxpWE1TTzZTNXdCdnB1TmdRcG1Dakw5b0NLamx6OGRhQ0k5TG9QblpmUy1qakVmTVlkV2N1Tm43QW9hZ3NVWnA?oc=5"
   },
   {
    "uid": "c65c76dd58b486da",
@@ -9131,6 +9215,18 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkRhSVY4a0hhZFlQQzA4UzJ5c19jWFd1ZlBOQ3V5M1JGX1AzeERsQ0xQcXFxU2doWDAwNV9kbTVSWXYxa080Z0IxbHVrcjM0NWxyMVl0V2lReVNkUS1tUDdwaTJmbDBrSGZqaHVFcndIUEp5NlRPaC1oLVB6TnhTYy1mSGhCaDRKcjlOMGg2R0doWmVBRXQ0THhuTERMNjA0bkhDUHNNbVFkOXM?oc=5"
   },
   {
+   "uid": "ddde82dde44a1322",
+   "t": "12-15 11:31",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "【国债期货早盘收盘】金十期货12月15日讯，2年期国债期货（TS）主力合约涨0.01%，5年期国债期货（TF）主力合约涨",
+   "zh_sum": "",
+   "body": "【国债期货早盘收盘】金十期货12月15日讯，2年期国债期货（TS）主力合约涨0.01%，5年期国债期货（TF）主力合约涨0.01%，10年期国债期货（T）主力合约涨0.01%，30年期国债期货（TL）主力合约跌0.07%。",
+   "url": ""
+  },
+  {
    "uid": "4788e55467601ce9",
    "t": "12-15 11:31",
    "src": "金十数据",
@@ -9153,18 +9249,6 @@
    "zh_sum": "",
    "body": "澳洲联储减持、韩国央行增持，央行内部意见不一；美元走强，ETF持仓却连续两周增加。两股力量方向相反，正面对撞。天平会往哪边倾？",
    "url": "https://xnews.jin10.com/details/237631"
-  },
-  {
-   "uid": "0d0d4442d1e48b33",
-   "t": "12-15 11:30",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "根据CFM闪存市场最新报告，预计2027年服务器DDR5 RDIMM价格走势为“高位持稳、第四季度小幅回落”，据介绍，当",
-   "zh_sum": "",
-   "body": "根据CFM闪存市场最新报告，预计2027年服务器DDR5 RDIMM价格走势为“高位持稳、第四季度小幅回落”，据介绍，当前DDR5 RDIMM价格已逐步逼近下游客户的成本承受上限，持续上行空间有限，市场定价逻辑正由前期供需紧张驱动的持续涨价转向高位供需平衡。另外，服务器eSSD价格预计将逐季缓慢下行；Mobile LPDDR5X上半年价格小幅上涨，下半年转为持平；Mobile NAND预计将于2027第二季度迎来价格拐点。",
-   "url": "https://wallstreetcn.com/livenews/3215317"
   },
   {
    "uid": "69a5adc52339fb81",
@@ -9311,30 +9395,6 @@
    "url": ""
   },
   {
-   "uid": "fbba14de670304a1",
-   "t": "12-15 11:06",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "listed",
-   "important": 0,
-   "zh_title": "【“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破】金十数据12月15日讯，从湖南科技大学获悉，在国家重点研发",
-   "zh_sum": "",
-   "body": "【“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破】金十数据12月15日讯，从湖南科技大学获悉，在国家重点研发计划“深海和极地关键技术与装备”重点专项支持下，由湖南科技大学牵头，联合中天科技海缆股份有限公司和中国船舶集团有限公司第七〇四研究所研发的世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”圆满完成海上试验任务。此次海上试验历时23天，“海牛Ⅲ号”在水深7681米至7742.5米的太平洋底完成了4个试验孔的地质钻探作业，实现了超深水钻探重大突破，将世界深海地质钻探最大作业水深推进至7742.5米，超越了日本“地球号”钻探船创造的7608米最大作业水深世界纪录，并且世界首次在水深7733米大洋底钻获洋壳硬岩样品，“海牛Ⅲ号”也成为了世界首台可在超7000米水深开展重载工程施工的海底遥控作业工程机械装备，可为全海深海底深渊地质钻探与相关深渊科学研究提供必要的技术手段和关键装备支撑。",
-   "url": ""
-  },
-  {
-   "uid": "275f30e425ffc2f7",
-   "t": "12-15 11:06",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "隔夜shibor报1.2520%，下跌0.1个基点；7天shibor报1.2880%，下跌0.07个基点；3个月shib",
-   "zh_sum": "",
-   "body": "隔夜shibor报1.2520%，下跌0.1个基点；7天shibor报1.2880%，下跌0.07个基点；3个月shibor报1.3799%，上涨0.09个基点。点击查看>>",
-   "url": ""
-  },
-  {
    "uid": "929b9c596c4ddca9",
    "t": "12-15 10:48",
    "src": "黄金市场",
@@ -9357,18 +9417,6 @@
    "zh_sum": "",
    "body": "国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖在国新办新闻发布会上表示，11月份当月，规模以上工业增加值同比增长4.6%，其中装备制造业对整个工业增长的贡献比较突出。11月份当月，装备制造业增加值增长10.2%，成为规模以上工业增长的主要贡献者。",
    "url": "https://wallstreetcn.com/livenews/3215304"
-  },
-  {
-   "uid": "a6c60312a1534baf",
-   "t": "12-15 10:31",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86900元/吨，较上日16:30价格下跌100元/吨。",
-   "zh_sum": "",
-   "body": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86900元/吨，较上日16:30价格下跌100元/吨。",
-   "url": "https://wallstreetcn.com/livenews/3215299"
   },
   {
    "uid": "1ff3d642eb5e4e54",
@@ -9443,6 +9491,18 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nUjVWWU5MNklHdEpQSl9KRVp0Zzlzb1lxSFo0WHJfUnBEM3lFd1ZuTVU1T19kclBlY2hjRHhhdVd1TEFqWU8wblJlamlKYjhGcTA0X0g5ZGZiSjFVXy12ZkpB?oc=5"
   },
   {
+   "uid": "096192b76f9b60ca",
+   "t": "12-15 09:32",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Exclusive | General Atomics to Reopen Reaper Drone Productio",
+   "zh_sum": "",
+   "body": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War WSJ",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzBhQ0w4b0NxNFdvQXU0V3JpZzlKbkdsWGZDem9vOHg0eWx2cEN5ZzVYb2xsUFJwWDFram1zR0xYbkJwTTF1bWJXWGFJQnBfQW9jVE1zbHRWM3RzaDB3a3ltQVYwa3BPMGJfeGZheF9Dcl9iemRJTlA2WUdTZHNhUzFtendHN0dFazJQcXBOWnlkQ2lTZjIxaDRBSkFvUUlSM2xsMjRxTDBjTFdQaENFTkJwdUtqaXRUbGZTSzJ6S0FsOXExQ09kTU1FVDR1Wk0?oc=5"
+  },
+  {
    "uid": "85005ea064e4b4d5",
    "t": "12-15 09:30",
    "src": "路透",
@@ -9465,6 +9525,18 @@
    "zh_sum": "",
    "body": "Colombian President Abelardo de la Espriella severed diplomatic ties with Cuba and Nicaragua, deepening a break with his predecessor’s foreign policy as his government moves closer to Washington.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-to-expel-all-cuban-nicaraguan-diplomats-and-sever-ties"
+  },
+  {
+   "uid": "1dbccb8d52d91601",
+   "t": "12-15 09:25",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "SpaceX and Anthropic face huge AI spending plan... - Pluang",
+   "zh_sum": "",
+   "body": "SpaceX and Anthropic face huge AI spending plan... Pluang",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlRCZDQ0YjdjZWFNRFpybHRJRXRta195WmFUaVg4MEJLbGdJTGN0NVNKN3ZCcmpMUlplWDNlRFdJUHFvRkpFWllSRmFENEFwNTQ1V1ZtSkUweVhYdHFveDNwcU0xY1FrRVVUNEtMU3EtdFBuWnNpaDFnTHNyNDdWT3g4bjgwTVVPUm9DWlFR?oc=5"
   },
   {
    "uid": "e2701e4ddd3e2b27",
@@ -9551,6 +9623,18 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYnQ2VnpIeHg1cENfeF9HN1JqdTFZWHJQeXBHdnZuakthYUEyV09NaV9EcUlTVGZfem5qcm5ablF3clhINEo1dGJlTGw1NzZGVUZwWmpqS2NEWUZqb2p0NHJkY25nR1N2Y2xUeTNDc3BpdW53OFE?oc=5"
   },
   {
+   "uid": "b0c540d25ca88db1",
+   "t": "12-15 08:16",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "China vows to safeguard rights, interests amid US tech expor",
+   "zh_sum": "",
+   "body": "China vows to safeguard rights, interests amid US tech export controls CGTN",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdERxbkRCZ21DU0NIMjNTMjJmS2tpazFjM0RtT1BPdnAwY2d2blctSGtETktoUTBObmJLbUJ3c1p4U1EyNDdRenZKS3FDbWFWRy1UWU5rbGtuVGF1Q0gwSWMxSVJwVTJZNFdlRklURTVQVm9nTGFaUmNBYXlFODdUUlFWRjI2TlNjTDJVbUxaQ1liejJ6Zm5xWU9CWDlxUTNHQ09ZeUplZHEwMktHZXpuUGY2c0x5UFNsbGtDSlotUkxSRkJw?oc=5"
+  },
+  {
    "uid": "81018d6c01d77201",
    "t": "12-15 08:13",
    "src": "Bloomberg",
@@ -9561,6 +9645,18 @@
    "zh_sum": "",
    "body": "Indonesia’s local-currency sovereign bond yields have soared to a six-year high, attracting more foreign investors into the nation’s debt and potentially offering support to Asia’s worst-performing currency.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors"
+  },
+  {
+   "uid": "f9509f4946e7e11c",
+   "t": "12-15 08:08",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "BIS significantly eases Syria export controls, moves Syria t",
+   "zh_sum": "",
+   "body": "BIS significantly eases Syria export controls, moves Syria to Country Group B Nixon Peabody",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlBzOG5qcnRhQlJnc1BHdllqRFFHemJEMnpCeG15Z3FHQThyOVlWZzZycXJISFdEdThVQ2w5czNyVnltNkRGc2lmS2dTdThSbV9RanJvSFN1THZiWEdJVG5ES0lDOVNaUFpLNzEzZEpQbmZHVjhPZE9UZEZGTEVZNUpub0R1bkwtQjFBNlliWmk1bXdfR2duM0NOYzNQdlE0S01OWU5jYTdVVVpjbTBteHVXMHpEYVk5a0tKbDVTdkExVlVEV1ZFLS1jZno?oc=5"
   },
   {
    "uid": "1c599ac73251dc81",
@@ -9755,6 +9851,18 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFItZW9OV1p6cUhiX1VtWjBFcTlPUHZpWVNEYzg4aENZR2JTSVREODE0cFFGOEVINndidEprZmZicGRCM3lEZXZ1RU45dTl1MGhYdXoyeFhWbnVEQktmV0ZHLS1IRUlfQ0ZTMEZjY09OR01rOWVkWlE5Z2pRZFlkcjJyenFlMF9KZW5VZTZpb1ZWWmUzOHN0NE11eXoya3dU?oc=5"
   },
   {
+   "uid": "07d5508ff182a070",
+   "t": "12-15 07:10",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Florida joins states investigating Meta's Muse AI agent over",
+   "zh_sum": "",
+   "body": "Florida joins states investigating Meta's Muse AI agent over privacy concerns Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHZBRkhLQWdFYUdyZTB3OVBGSExfUWFnVU9ReWtKYkVuOEM3bDVjWHFLMV9RSjFiVnJFaDlaRl90Z0dyUEFiWV9BLWdnZS1qWjAtcUNQWmZXcWZFcHNURVF0Z04yb3QyaDR0aHhuclBtZzVNWVZscGF1OU5vUkk4WjdOdkFCVlh5bEtwZXFJLVBEQ2FldWh3VllVMFV3T1NZamlIMmQwcVpPOGhGMTV0Qm9XUFNUQXgxR094NE9kMFBrb1diNXpObA?oc=5"
+  },
+  {
    "uid": "3670fed7888ebcb3",
    "t": "12-15 07:07",
    "src": "路透",
@@ -9839,6 +9947,18 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjhMNjh2THYtRzFKNERVRDRPVjZ3Q2Njek9pLW5WMFl1OGhRQ1dHUndIOGtRTVBUTkVmQUhyRUJjakJ6ekZOX1dNUU94OVAtRlFEcmdwWllmM3lRZlFjV0hVdllid1ZQTEhjYVFDNE04ekdEaEpJUUo3M3hjNWhwWDRfWlhUYXNEZXpTLXRLV1otd2NjdFdqXzNkcHhyN3ZseDZUVmVHNjZTZjg?oc=5"
   },
   {
+   "uid": "cd61a2fa589f0ba5",
+   "t": "12-15 06:30",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "DeepSeek's Huawei Chips Challenge US AI Export Controls - Ya",
+   "zh_sum": "",
+   "body": "DeepSeek's Huawei Chips Challenge US AI Export Controls Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHFTQ3cxd3JOY05pcUZEZWpRa182T1NaNEVXVXhmZzJkSEp1S0NqWjlhNGxxX29nSmlDMHlwVWJFSnp0NTRmNC1xTzAtcE9tcVhGM2VlWGVWZWNLSUM2eDhlb1V3b0dPQ1JidVNRSWtOdktvNWtlV0d1VTlaXzBjUENqUTNFY25NOU9TbGpTRGJRY3BET2xrTzhEZHQwV0hMUHlr?oc=5"
+  },
+  {
    "uid": "7fb27f04c8fae383",
    "t": "12-15 06:26",
    "src": "路透",
@@ -9897,6 +10017,18 @@
    "zh_sum": "",
    "body": "Ancient Egypt Made Real at the Penn Museum WSJ",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0M5SloyVzZ0cXVhRElBWWtVY1dIN0E0QUJrNVVWdXlaZUN2SjU3TGVPVkxxbDdGY2RuSU9XQlgxRjhfR18xeVM1N3dHd2tOdkxDQV9DNmZPcVdMWjlFSzhaSFNMSGhuenlHOUFGNWdZa1dPOGtxRTBJalVWempfdUhtZXVLcW40djBsaUJhVjJ6cE9YcnA4bQ?oc=5"
+  },
+  {
+   "uid": "55ceba3a979dd00b",
+   "t": "12-15 06:01",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI's Astra models broke into a hardened UK test network ",
+   "zh_sum": "",
+   "body": "OpenAI's Astra models broke into a hardened UK test network for $50 PPC Land",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGYtZDdleHVMYVhDVkI3d0tUc0lxeG11NkVFeVNtX3RPaU0yVXFleXZuUDl2YXRWYi1GZ0YtcXJhaGJaUWI2ZWhLX0pHc2dhQ1JTNVp4ZHh5VXpRR2hJVy1mcTF3NmtMcWhkQ1BTZ2tXUDdBaXc1aHB4WFMzWUhUcVRyM29hZW40bW9Z?oc=5"
   },
   {
    "uid": "d5f7350de6543452",
@@ -10067,18 +10199,6 @@
    "url": "https://finance.eastmoney.com/news/1351,202612153955599645.html"
   },
   {
-   "uid": "a6ea0e4a94467f47",
-   "t": "12-15 11:01",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "隔夜SHIBOR报1.2520%，下降0.10个基点。 7天SHIBOR报1.2880%，下降0.07个基点。 3个月S",
-   "zh_sum": "",
-   "body": "隔夜SHIBOR报1.2520%，下降0.10个基点。 7天SHIBOR报1.2880%，下降0.07个基点。 3个月SHIBOR报1.3799%，上涨0.09个基点。",
-   "url": "https://wallstreetcn.com/livenews/3215310"
-  },
-  {
    "uid": "fbce714fea8e78a4",
    "t": "12-15 10:59",
    "src": "华尔街见闻",
@@ -10089,18 +10209,6 @@
    "zh_sum": "",
    "body": "特朗普在G20晚宴上发表讲话：今天在战争与和平问题上展开了合作。 就商业与贸易进行了谈判。 今天会场内展现出极大的团结。 明天的会议将带来许多积极成果。",
    "url": "https://wallstreetcn.com/livenews/3215308"
-  },
-  {
-   "uid": "0a8cf553a1a992cc",
-   "t": "12-15 10:50",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机",
-   "zh_sum": "",
-   "body": "国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机器人产量同比增长17.2%，3D打印设备、锂离子电池产量同比分别增长75.3%、27.7%。",
-   "url": "https://wallstreetcn.com/livenews/3215306"
   },
   {
    "uid": "3acd3f664a05ad12",
@@ -10125,18 +10233,6 @@
    "zh_sum": "",
    "body": "【韩国政府支持的AI智能体周二正式上线 全民免费使用】12月15日，韩国政府周二正式推出三款人工智能智能体，旨在通过政府主导的计划，让所有人都能免费使用人工智能。这三项服务基于韩国本土AI模型开发，属于由韩国科学技术信息通信部牵头的公私合作项目“AI for all”。参与该项目的三家企业联合体分别由SK电讯、KT公司和Kakao公司牵头。",
    "url": "https://finance.eastmoney.com/news/1351,202612153955583478.html"
-  },
-  {
-   "uid": "0d6843e90d50e712",
-   "t": "12-15 10:31",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "部分宽基ETF早盘成交放量，中证1000ETF广发（560010）目前成交超17亿，已超昨日全天，科创50ETF易方达（",
-   "zh_sum": "",
-   "body": "部分宽基ETF早盘成交放量，中证1000ETF广发（560010）目前成交超17亿，已超昨日全天，科创50ETF易方达（588080）等均明显放量。",
-   "url": "https://wallstreetcn.com/livenews/3215303"
   },
   {
    "uid": "da8f506aef80ed5d",

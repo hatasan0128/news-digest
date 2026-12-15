@@ -1,4 +1,4 @@
-# 资讯采集 12-15 11:31（当日累积 873 条 · 本轮新增 311 条）
+# 资讯采集 12-15 11:32（当日累积 881 条 · 本轮新增 319 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -587,6 +587,7 @@
 - [12-15 09:50][国内政策] 近5年文旅成绩单居生态涵养区首位 2027年延庆—— 全域皆景 全时留客 - 北京市人民政府门户网站
 - [12-15 09:40][国内政策] 北京超市开办审批压缩至10个工作日 - 北京市人民政府门户网站
 - [12-15 09:33][国内AI动态] 媒体关注丨AI幻觉，可以避免吗 - 华东师范大学
+- [12-15 11:31][金十数据] 【股指期货早盘收盘】金十期货12月15日讯，沪深300股指期货（IF）主力合约跌0.33%，上证50股指期货（IH）主力
 - [12-15 11:30][金十数据] 【离岸人民币同业拆息利率多数下跌，一周期拆息创逾三周新低】金十数据12月15日讯，离岸人民币香港银行同业拆息(CNH H
 - [12-15 11:30][金十数据] 早盘收盘，国内期货主力合约跌多涨少，液化石油气（LPG）跌近4%，燃料油、沥青跌超3%，国际铜跌近3%，红枣、沪铜、甲醇
 - [12-15 10:00][华尔街见闻] 中国1至11月规模以上工业增加值同比 5.2%，前值 5.3%。
@@ -597,6 +598,7 @@
 - [12-15 10:00][华尔街见闻] 中国11月规模以上工业增加值同比 4.6%，前值 4.8%。
 - [12-15 10:00][华尔街见闻] 中国1至11月全国房地产开发投资 -22.1%，前值 -21.6%。
 - [12-15 09:25][国内政策] 国家服务业扩大开放综合试点示范建设第四批最佳实践案例发布 - 北京市人民政府门户网站
+- [12-15 09:18][国内政策] 行政长官岑浩辉致函甘肃省领导慰问地震灾民 - 国务院港澳事务办公室
 - [12-15 09:00][国内政策] “首都开局起步‘十五五’系列主题新闻发布会”——高水平建设数智北京 系统推进全域数智化转型 - 北京市人民政府门户网站
 - [12-15 08:58][国内政策] 排队两三个小时是常态 众人争睹“悲鸿生命”《八十七神仙卷》 - 北京市人民政府门户网站
 - [12-15 08:56][国内政策] 国新办举行新闻发布会 介绍2026年11月份国民经济运行情况 - 中华人民共和国国务院新闻办公室
@@ -607,18 +609,17 @@
 - [12-15 08:46][国内政策] 国内首个完成商业化在轨运营的货运飞船 迪迩五号在轨一年绕地球5500圈 - 北京市人民政府门户网站
 - [12-15 08:46][国内AI动态] 电报解读 - 财联社
 - [12-15 08:46][国内AI动态] 电报解读 - 财联社电报
-- [12-15 08:41][国内政策] 武汉超3万地下车位免费开放 - 武汉市人民政府
+- [12-15 08:42][国内AI动态] 离线AI大模型本地化部署：构建私有知识库的完整指南 - Baidu AI Cloud
 - [12-15 08:38][国内AI动态] “执今之道——钱学森思维科学视野下的人工智能”学术交流会在北航举行 - 北航新闻网
 - [12-15 08:24][国内AI动态] 【专题报道】深度伪造：眼见不再为实，谁来守护真相？ - UN News
 - [12-15 08:14][国内政策] 习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 北京市人民政府门户网站
 - [12-15 08:06][国内政策] 习近平出席二十国集团领导人第二十一次峰会并发表重要讲话 - 北京市人民政府门户网站
-- [12-15 08:02][国内AI动态] 主流多模态大模型技术能力对比与选型指南 - Baidu AI Cloud
 - [12-15 07:50][国内AI动态] 中央经济工作会议三提“人工智能” AI要真正从“技术变量”转为“经济增量” - 中国新闻网
 - [12-15 07:25][国内AI动态] 金融科技创新应用声明书：基于大模型与Agent智能体的智能信贷风控服务 - 移动支付网
 - [12-15 07:03][国内AI动态] 海看股份12月14日回应AIGC话题：推动AIGC产品落地推广，促进微短剧、AI漫剧规模化生产_公司新闻 - 证券之星
-- [12-15 05:52][国内AI动态] 新一代智能体模型发布：如何重新定义AI生产力工具？ - Baidu AI Cloud
 - [12-15 04:51][国内AI动态] 制造业中的人工智能：工作场所中人工智能带来的劳动法风险 - Foley & Lardner LLP
 - [12-15 03:49][国内AI动态] 谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单 - 财联社
+- [12-15 11:31][华尔街见闻] 根据CFM闪存市场最新报告，预计2027年服务器DDR5 RDIMM价格走势为“高位持稳、第四季度小幅回落”，据介绍，当
 - [12-15 11:31][华尔街见闻] 上证指数早盘收报3626.56点，跌0.17%。 深证成指早盘收报10704.92点，跌0.41%。 创业板指早盘收报2
 - [12-15 11:30][华尔街见闻] 市场早间探底回升，三大指数小幅下挫。机器人概念股集体走强，万向钱潮、浙江荣泰、巨轮智能、兆威机电等多股涨停。半导体芯片股
 - [12-15 11:28][华尔街见闻] 量子科技概念持续调整，三未信安跌超13%，吉大正元、格尔软件、信雅达此前跌停，楚天龙、恒宝股份、盛邦安全跌超8%。
@@ -662,6 +663,7 @@
 - [12-15 11:01][新浪财经] 京杭运河试行全线通航建筑物联合调度
 - [12-15 11:01][中国证券报] 国家统计局发布最新数据
 - [12-15 11:01][第一财经] 国家统计局：1—11月限额以上单位可穿戴智能设备零售额同比增长超过60%
+- [12-15 11:01][华尔街见闻] 隔夜SHIBOR报1.2520%，下降0.10个基点。 7天SHIBOR报1.2880%，下降0.07个基点。 3个月S
 - [12-15 11:01][证券时报网] 锚定农业强省建设目标 牧原股份找准农业赛道新机遇
 - [12-15 11:00][恩施发布] 海拔1500米、-4℃、16点34分！恩施35千伏城墙口配电站赶在暴雪封山前投运
 - [12-15 11:00][华尔街见闻] 整点回顾：市场早间探底回升，沪指盘中率先翻红，深成指、创业板指跌幅收窄， 科创50ETF易方达、中证1000ETF广发等
@@ -690,8 +692,11 @@
 - [12-15 10:37][人民财讯] 国家统计局：前11个月新动能对规模以上工业增长贡献保持在五成以上
 - [12-15 10:34][21世纪经济报道] 通用大模型向具身大脑延伸加速，持续看好物理AI机会丨券商晨会精选
 - [12-15 10:32][新华财经] 国家统计局：1—11月份全国固定资产投资（不含农户）同比下降8.9%
+- [12-15 10:31][华尔街见闻] 部分宽基ETF早盘成交放量，中证1000ETF广发（560010）目前成交超17亿，已超昨日全天，科创50ETF易方达（
+- [12-15 10:31][华尔街见闻] 上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86900元/吨，较上日16:30价格下跌100元/吨。
 - [12-15 10:31][人民财讯] 国家统计局：装备制造业成为11月规模以上工业增长的主要贡献者
 - [12-15 10:27][中国新闻网] 国家统计局：1—11月份全国固定资产投资395107亿元
+- [12-15 10:27][华尔街见闻] 国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机
 - [12-15 10:26][界面新闻] 前11个月投资数据出炉，高技术制造业持续领跑
 - [12-15 10:25][北京商报] 国家统计局：前11个月社会消费商品和服务零售总额同比增长2.5％
 - [12-15 10:25][北京商报] 国家统计局：11月全国服务业生产指数同比增长4.3％
@@ -699,8 +704,8 @@
 - [12-15 10:24][华尔街见闻] 半导体板块探底回升，上海贝岭直线涨停，电科芯片此前封板，恒运昌、强一股份、盛合晶微、博通集成、大港股份涨幅居前。
 - [12-15 10:22][第一财经] 国家统计局：1—11月份，全国城镇调查失业率平均值为5.2%
 - [12-15 10:22][华尔街见闻] 旅游板块震荡调整，桂林旅游跌停，祥源文旅逼近跌停，西域旅游、大连圣亚、长白山、西藏旅游、华天酒店跌超6%。
-- [12-15 10:16][华尔街见闻] A股创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。
 - [12-15 10:16][华尔街见闻] 创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。
+- [12-15 10:16][华尔街见闻] A股创新药、CRO概念震荡调整，博腾股份跌超17%，华兰股份、荣昌生物、众生药业、哈药股份、亚虹医药跌幅居前。
 - [12-15 10:08][华尔街见闻] 固态电池概念探底回升，尚水智能20cm涨停，上海洗霸、宝明科技、紫竹高科封板，宏工科技、厦钨新能涨超10%。
 - [12-15 10:02][华尔街见闻] 整点回顾：市场早间低开调整，深成指、创业板指盘中均跌超1%，煤炭、燃气、汽车整车等方向逆势走强，影视、华为算力、游戏等板
 - [12-15 10:01][华尔街见闻] 国家统计局：1—11月份，全国城镇调查失业率平均值为5.2%，与上年同期持平。11月份，全国城镇调查失业率为5.1%，与
@@ -726,15 +731,17 @@
 - [12-15 10:31][美联储追踪] Bank of Japan set to hike rates to 31-year high, signal more
 - [12-15 10:29][AI 芯片股] 2 White House Aides Played Role in Helping Trump Reassure Nv
 - [12-15 10:03][美联储追踪] Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weig
+- [12-15 09:34][AI 芯片股] Perplexity AI reveals Nvidia backed it with fresh funding at
 - [12-15 11:30][CNBC] China's economy shows continued weakness in November as key 
+- [12-15 11:19][海外AI前沿] Hugging Face lists over 3 million open-weight models as labs
 - [12-15 11:17][CNBC] Read the email threatening to end the Lakers' TV deal
 - [12-15 11:08][路透] In rare move, Australia's central bank pares gold reserves a
 - [12-15 11:06][路透] US judge blocks Trump administration's election, immigration
 - [12-15 10:54][路透] North Korea to revise nuclear buildup plans, names Japan as 
 - [12-15 10:42][Bloomberg] Xi Arrives for G20 Banquet Dinner at Mar-a-Lago
+- [12-15 10:39][美国贸易政策] Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner 
 - [12-15 10:34][Bloomberg] Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 
 - [12-15 10:33][Bloomberg] US-India Trade Pact Signed as Inflation Keeps RBI Under Pres
-- [12-15 10:31][路透] China's economy limps towards year-end as trade risks mount 
 - [12-15 10:28][Bloomberg] Chinese Drugmaker Haisco Is Said to Study Hong Kong Listing
 - [12-15 10:28][Bloomberg] Copper Falls to One-Year Low on AI Spending Doubts, Fed Hike
 - [12-15 10:05][国内政策] 习近平会见英国首相伯纳姆 - 国家宗教事务局
@@ -746,7 +753,6 @@
 - [12-15 09:50][路透] EXCLUSIVE: Japan to delay replacing Aegis destroyers as budg
 - [12-15 09:42][路透] Oil slips on surplus concerns, even as Saudi Arabia cuts out
 - [12-15 09:35][路透] Boom heard in Riyadh as Saudi coalition says it intercepted 
-- [12-15 09:32][WSJ（追踪）] Exclusive | General Atomics to Reopen Reaper Drone Productio
 - [12-15 09:02][美联储追踪] Fed Chair Kevin Warsh Just Defied President Donald Trump -- 
 - [12-15 09:02][美联储追踪] Fed Chair Kevin Warsh Just Defied President Donald Trump -- 
 - [12-15 09:01][美联储追踪] Global Central Banks Set for Rate Hikes as Tightening Domino
@@ -754,6 +760,7 @@
 - [12-15 09:00][AI 芯片股] Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or 
 - [12-15 08:34][美联储追踪] What advisors should tell clients about the Fed’s latest int
 - [12-15 08:24][AI 芯片股] Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's
+- [12-15 08:17][AI 芯片股] ‘Bank of Nvidia’ is closed and top analysts are finally noti
 - [12-15 08:03][AI 芯片股] Rival firms look to take bites from Nvidia's market share - 
 - [12-15 07:30][美联储追踪] BOJ Set to Cap Historic Year of Rate Hikes With More to Come
 - [12-15 07:24][美联储追踪] Ron Johnson traces inflation to government spending after Fe
@@ -762,9 +769,9 @@
 - [12-15 06:18][AI 芯片股] Why Nvidia Stock Will Be Nursing Its Scandal Hangover for a 
 - [12-15 06:04][美联储追踪] Home Equity Borrowing Just Boomed, and the Fed's December Hi
 - [12-15 04:41][AI 芯片股] Perplexity raises at $35B valuation with participation from 
+- [12-15 11:31][金十数据] 【国债期货早盘收盘】金十期货12月15日讯，2年期国债期货（TS）主力合约涨0.01%，5年期国债期货（TF）主力合约涨
 - [12-15 11:31][金十数据] 金十图示：2026年12月15日（周二）全球富豪榜
 - [12-15 11:30][金十数据] 澳洲联储减持、韩国央行增持，央行内部意见不一；美元走强，ETF持仓却连续两周增加。两股力量方向相反，正面对撞。天平会往哪
-- [12-15 11:30][华尔街见闻] 根据CFM闪存市场最新报告，预计2027年服务器DDR5 RDIMM价格走势为“高位持稳、第四季度小幅回落”，据介绍，当
 - [12-15 11:29][金十数据] 【机构：预计2027年第二季度Mobile NAND将迎来价格拐点】金十数据12月15日讯，根据CFM闪存市场最新报告，
 - [12-15 11:23][金十数据] 现货钯金突破900美元/盎司，日内涨1.96%。
 - [12-15 11:22][金十数据] 霍尔木兹通航放缓，阿曼湾转运体系面临新的安全与成本压力，但市场对2027年供应过剩的担忧仍占据主导。中东出口恢复能否达到
@@ -777,19 +784,18 @@
 - [12-15 11:09][金十数据] 印度贸易部长：在谷物、大米、玉米、小米、大豆、肉类、禽肉、乳制品及油籽方面，未向美国做出任何让步。
 - [12-15 11:09][金十数据] 印度贸易部长：根据协议，不会放开美国乙醇进口。
 - [12-15 11:08][金十数据] 印度贸易部长：所有转基因食品均已被排除在协议之外。
-- [12-15 11:06][金十数据] 【“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破】金十数据12月15日讯，从湖南科技大学获悉，在国家重点研发
-- [12-15 11:06][金十数据] 隔夜shibor报1.2520%，下跌0.1个基点；7天shibor报1.2880%，下跌0.07个基点；3个月shib
 - [12-15 10:48][黄金市场] 亚市早评｜黄金连跌之后出现企稳信号，今天能否重返3700？_名家点金 - 黄金网
 - [12-15 10:31][华尔街见闻] 国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖在国新办新闻发布会上表示，11月份当月，规模以上工业增加值同
-- [12-15 10:31][华尔街见闻] 上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86900元/吨，较上日16:30价格下跌100元/吨。
 - [12-15 10:10][华尔街见闻] 国家统计局：11月份，规上工业原煤产量4.0亿吨，同比下降7.7%；日均产量1321万吨。 1—11月份，规上工业原煤产
 - [12-15 10:05][华尔街见闻] 11月份，规上工业发电量8079亿千瓦时，同比增长2.5%，10月份为下降2.1%；日均发电269.3亿千瓦时。1—11
 - [12-15 10:04][华尔街见闻] 国家统计局称，总的来看，11月份国民经济运行总体平稳，向新向优态势明显。但也要看到，国际环境依然复杂严峻，我国经济转型发
 - [12-15 10:04][华尔街见闻] 1—11月份，全国城镇调查失业率平均值为5.2%，与上年同期持平。11月份，全国城镇调查失业率为5.1%，与上月持平。本
 - [12-15 10:01][华尔街见闻] 国家统计局：1-11月份，全国房地产开发投资60761亿元，同比下降22.1%（按可比口径计算）；其中，住宅投资4681
 - [12-15 09:56][黄金市场] 光大期货：加息预期升温叠加美元八连涨，黄金失守3700美元_股市直击 - 证券之星
+- [12-15 09:32][WSJ（追踪）] Exclusive | General Atomics to Reopen Reaper Drone Productio
 - [12-15 09:30][路透] Trump, Vietnamese President Lam sign trade document at G20 s
 - [12-15 09:27][Bloomberg] Colombia to Expel All Cuban, Nicaraguan Diplomats and Sever 
+- [12-15 09:25][海外AI前沿] SpaceX and Anthropic face huge AI spending plan... - Pluang
 - [12-15 09:24][路透] Dollar at one-year high; pressure ahead from central bank ra
 - [12-15 08:40][路透] Oracle's contracted backlog falls despite $42 billion in new
 - [12-15 08:30][CNBC] Cloudflare CEO: AI will make the internet safer, but expect 
@@ -797,7 +803,9 @@
 - [12-15 08:23][国内政策] 习近平会见德国总理默茨 - 北京市人民政府门户网站
 - [12-15 08:21][国内政策] 快讯：习近平会见英国首相伯纳姆 - 北京市人民政府门户网站
 - [12-15 08:20][国内政策] 快讯：习近平会见法国总统马克龙 - 北京市人民政府门户网站
+- [12-15 08:16][美国贸易政策] China vows to safeguard rights, interests amid US tech expor
 - [12-15 08:13][Bloomberg] Indonesian Bond Yields at 8% Are Luring More Global Investor
+- [12-15 08:08][美国贸易政策] BIS significantly eases Syria export controls, moves Syria t
 - [12-15 08:01][Bloomberg] Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hik
 - [12-15 08:00][Bloomberg] China Needs to Give Up Its K-Pop Ban
 - [12-15 08:00][Bloomberg] Hong Kong Conglomerate Stocks May Lose Steam After Stellar R
@@ -814,6 +822,7 @@
 - [12-15 07:16][WSJ（追踪）] In Buffett’s Will, Friends, Family—and a CNBC Anchor - WSJ
 - [12-15 07:15][Bloomberg] Why Big Tech’s AI Funding Spree Is Putting Markets Under Pre
 - [12-15 07:13][WSJ（追踪）] State Attorneys General Sue CFTC Over Sports Betting Rule - 
+- [12-15 07:10][路透] Florida joins states investigating Meta's Muse AI agent over
 - [12-15 07:07][路透] Congress approves legislation to lift US ban on supersonic a
 - [12-15 07:02][Bloomberg] Latest Oil Market News and Analysis for Dec. 15
 - [12-15 07:00][Bloomberg] Malaysia’s Political Fate May Rest With Borneo Kingmaker Par
@@ -821,11 +830,13 @@
 - [12-15 06:53][Bloomberg] Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales
 - [12-15 06:44][路透] US and India sign trade deal - Reuters
 - [12-15 06:31][路透] Cloudflare signs $8.6 billion AI deal, raises revenue foreca
+- [12-15 06:30][美国贸易政策] DeepSeek's Huawei Chips Challenge US AI Export Controls - Ya
 - [12-15 06:26][路透] Trump approval holds near career low, Americans see a divide
 - [12-15 06:21][WSJ（追踪）] Opinion | Let Jensen Huang Win the AI Race - WSJ
 - [12-15 06:19][Bloomberg] Asian Stocks Slide as AI Worries Persist, Oil Dips: Markets 
 - [12-15 06:09][路透] Apple delays some AI smartwatch features over privacy concer
 - [12-15 06:06][WSJ（追踪）] Ancient Egypt Made Real at the Penn Museum - WSJ
+- [12-15 06:01][海外AI前沿] OpenAI's Astra models broke into a hardened UK test network 
 - [12-15 05:55][WSJ（追踪）] Opinion | China’s WTO Accession Was a Grave Mistake - WSJ
 - [12-15 05:46][WSJ（追踪）] Stellantis to Idle Nine Plants to Realign North American Inv
 - [12-15 05:39][WSJ（追踪）] U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow
@@ -840,12 +851,9 @@
 - [12-15 11:12][财联社] AI时代攻防赛跑加速：网络威胁被放大 美国多家金融机构又中招了！
 - [12-15 11:10][财联社] AI繁荣正重演次贷危机剧本？美银警示“财富驱动型繁荣”反转风险
 - [12-15 11:10][第一财经] 欧盟机构：2026年全球森林火灾碳排放量创24年来新低
-- [12-15 11:01][华尔街见闻] 隔夜SHIBOR报1.2520%，下降0.10个基点。 7天SHIBOR报1.2880%，下降0.07个基点。 3个月S
 - [12-15 10:59][华尔街见闻] 特朗普在G20晚宴上发表讲话：今天在战争与和平问题上展开了合作。 就商业与贸易进行了谈判。 今天会场内展现出极大的团结。
-- [12-15 10:50][华尔街见闻] 国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，我国装备制造业和高技术制造业支撑明显，工业机
 - [12-15 10:41][华尔街见闻] 近日，曹操出行在阿联酋阿布扎比启动自动驾驶出租车（Robotaxi）封闭道路测试。据公司介绍，后续将与当地合作伙伴推进车
 - [12-15 10:33][财闻] 韩国政府支持的AI智能体周二正式上线 全民免费使用
-- [12-15 10:31][华尔街见闻] 部分宽基ETF早盘成交放量，中证1000ETF广发（560010）目前成交超17亿，已超昨日全天，科创50ETF易方达（
 - [12-15 10:31][华尔街见闻] 截至早盘收盘，日经225指数跌0.7%，东证指数跌0.6%。
 - [12-15 10:28][华尔街见闻] Anthropic股价在夜盘交易中上涨2.1%。
 - [12-15 10:19][华尔街见闻] 中国商务部14日与联合国贸发会议在美国迈阿密举办专场发布活动，发布《2016年〈G20全球投资指导原则〉：十年投资政策制
