@@ -1,4 +1,4 @@
-# 资讯采集 12-16 07:40（当日累积 890 条 · 本轮新增 218 条）
+# 资讯采集 12-16 07:43（当日累积 910 条 · 本轮新增 20 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -892,3 +892,23 @@
 - [12-16 04:51][财联社] 美联储“三号人物”暗示明年或再加息 点名AI热潮成通胀推手
 - [12-16 04:49][TechCrunch] A new kind of cyberattack is targeting coding agents
 - [12-16 04:28][TechCrunch] Will a cuter robot get physical AI into homes faster?
+- [12-16 05:20][国内AI动态] 奇瑞在世界人工智能大会香港站交出“落地答卷” - 新浪网
+- [12-16 04:42][国内AI动态] 新一代多模态大模型技术突破：从参数规模到智能涌现的范式革新 - Baidu AI Cloud
+- [12-16 03:47][国内AI动态] 本地大模型推理为何未充分利用GPU？深度解析与优化实践 - Baidu AI Cloud
+- [12-16 03:13][国内AI动态] 天津：AI进校园 赋能基础教育提质 - 央视网
+- [12-16 03:02][国内AI动态] OpenAI：2027年将成为智能体企业元年 - 新浪网
+- [12-16 00:02][国内AI动态] 大模型商业落地新模式：按调用量分成的生态构建与技术实践 - Baidu AI Cloud
+- [12-16 07:39][人民财讯] 广发证券机械板块2027年投资策略：稳健为盾，成长为矛
+- [12-16 07:38][人民财讯] 广发证券家电板块2027年投资策略：向确定性要溢价
+- [12-16 07:32][数据宝] 早新闻 | 重要信号！外资净买入境内债券和股票有所回升
+- [12-16 07:29][深圳商报·读创] 读创财经晨汇｜①深圳新增3名大国工匠人才②国家统计局：前11个月社会消费品零售总额增长1.0%
+- [12-16 07:24][大河财立方] 隔夜欧美·12月16日
+- [12-16 06:31][AI 芯片股] Congressman Sells Nvidia Stock in November, Loads Up on Dan 
+- [12-16 07:00][海外AI前沿] David Sacks argues closed AI labs, not open models, drove th
+- [12-16 06:41][路透] US soldier testifies Polymarket wagers on Maduro's ouster we
+- [12-16 06:08][美国贸易政策] Nvidia halts China shipments of AI chips allowed under US ex
+- [12-16 07:38][华尔街见闻] 美股三大指数全线收跌，道指五连跌抹平年内涨幅，英伟达股价较10月巅峰砍半，甲骨文绩后涨近10%；黄金、美债齐涨，原油回落
+- [12-16 05:36][美国贸易政策] Export controls: DIHK expects a challenging year on the regu
+- [12-16 01:40][海外AI前沿] Hugging Face CEO says closed AI is not necessarily safer - w
+- [12-15 20:12][海外AI前沿] Anthropic Finds AI Productivity Gains Have Yet to Reach U.S.
+- [12-15 08:40][海外AI前沿] Hugging Face CEO says closed AI is not necessarily safer, ca
