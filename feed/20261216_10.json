@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16 10:54",
+ "generated_at": "2026-12-16 10:55",
  "slot": "2026-12-16 10:00",
  "window_hours": 4.4,
- "count": 256,
+ "count": 254,
  "items": [
   {
    "uid": "126f913a05ac6e98",
@@ -27,18 +27,6 @@
    "zh_sum": "",
    "body": "光合组织2026人工智能创新大会在京举办 中国经济网",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KbGZPTF8yamJXTEJMTVFCYUtYT3lfeWk1SnRxX3RFWk94SXNIdkoxb2lTb1VoZnJybnc1LUdyc0JDZ2JCZzJhWjhOWlRzVWYzakhmX1FVOWpzeDN5dEhlX3Myal96Qlg5MWVsd2M1ajluUVVtUHBR?oc=5"
-  },
-  {
-   "uid": "1669805d70107d72",
-   "t": "12-16 10:23",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "工业智能体走向规模化：2026“人工智能+”生态大会在深圳开幕 - 飞象网",
-   "zh_sum": "",
-   "body": "工业智能体走向规模化：2026“人工智能+”生态大会在深圳开幕 飞象网",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nTGxUTzZjQjJDT2dvcmtiVW5oekRGMGF2STZyY2RxeEZEcU9wYXFQWHlaVGNmOUhnX2VJZGtORlhHcFlndURpdTkwNzY4ZUdZaXl4NklOU3pybjZuTk9n?oc=5"
   },
   {
    "uid": "6901c092b3ad2288",
@@ -75,6 +63,18 @@
    "zh_sum": "",
    "body": "七个维度协同发力让企业发展有支撑、诉求有回应、成长有陪伴 经济技术开发区发布“十五五”营商环境建设规划 北京市人民政府门户网站",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44Z19URW1CSG1PcVJoRVlqWkhWSlFPdXhMcnRxcUpKVGxnMVBoZzdSdXY3b3BtdFNWYkN0bEtPemlaU05lYkRWa0FMOXF6ZGxrSHlNd1dzTUZCVnRCQU1aQlRiSXRBNEhOSXJXM015aUZJOGFy?oc=5"
+  },
+  {
+   "uid": "10ca14dd9e25896b",
+   "t": "12-16 10:05",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "量化，会成为金融大模型的“Coding”吗？ - 36Kr",
+   "zh_sum": "",
+   "body": "量化，会成为金融大模型的“Coding”吗？ 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VRDNkOUpJVzlHYVFyTnZRa0hvUS1oWXJVU01EVURMdTNNWE56dElEZWszV2xhaEJOS2Z2MVZJNWNUOUpFalExOXUyOA?oc=5"
   },
   {
    "uid": "0a295279e1828ee7",
@@ -147,18 +147,6 @@
    "zh_sum": "",
    "body": "光合组织2026人工智能创新大会举行 勾勒国产算力新图景 中国网",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pNXlpOFJNWkVab3ZZeUs1MnBZZnlmU2M2REhwTW1Ec3J3WVVWaThjUUlqZnVybEU2bnF3ZTNPaWhVQzhzZ0c0Q1FvTzY3N25tVzZmMWtxbm1vNTdRZW9MakhOY2RHSE1JaXdR?oc=5"
-  },
-  {
-   "uid": "7e9c2315821c6639",
-   "t": "12-16 09:53",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "北京：已推出多个专病专科大模型，“十五五”期间重点加强AI应用_医健资讯 - 大健康派",
-   "zh_sum": "",
-   "body": "北京：已推出多个专病专科大模型，“十五五”期间重点加强AI应用_医健资讯 大健康派",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDM3duMTd5dlR0d0J3U2o1UF9WckUxTTBqMnFQRFFROTZCWkhEVVhBcF9jSkRpLV85WGNTVFRnblhQdm5rdnhjY3lLdlVYUUZpRE9KcGFqSkMyQVRTMTU2VA?oc=5"
   },
   {
    "uid": "99eb105c83cf4805",
@@ -243,18 +231,6 @@
    "zh_sum": "",
    "body": "Anthropic：公司内部公共频道97%的消息由AI智能体发出_股市直击 证券之星",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBValhYY085OXBxc1JsS2VVRlEycGtQNUZHZHhWbkZaZDhoLVJuX1ByVHV1OG1qaDBHMktfbjRfTnFqbjlUenZIdlFqbVFpQVpjSDFUSEVtNHc0ejk1VFNwX29B?oc=5"
-  },
-  {
-   "uid": "6785b418f5444ac9",
-   "t": "12-16 09:23",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "从云原生到AI原生： 定义下一代核心网 - 美通社",
-   "zh_sum": "",
-   "body": "从云原生到AI原生： 定义下一代核心网 美通社",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SZzFuRFNnTFRydDVtOEY0bEtiY0xoOVdrdXVMcy1LTFpDUFBGd3RieGlLbTRfSHVuLUVhZGZobjhERFVkUXR6Q0EzTF9KX3k3Q1BrSVRCRQ?oc=5"
   },
   {
    "uid": "275d4714da92cf6d",
@@ -374,18 +350,6 @@
    "zh_title": "富时中国A50指数期货盘中翻红。",
    "zh_sum": "",
    "body": "富时中国A50指数期货盘中翻红。",
-   "url": ""
-  },
-  {
-   "uid": "b902467ddaa098f0",
-   "t": "12-16 10:33",
-   "src": "金十数据",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "港股医药股持续走强，金斯瑞生物科技(01548.HK)、药明合联(02268.HK)涨超4%，药明康德(02359.HK",
-   "zh_sum": "",
-   "body": "港股医药股持续走强，金斯瑞生物科技(01548.HK)、药明合联(02268.HK)涨超4%，药明康德(02359.HK)涨超2%，再鼎医药(09688.HK)、泰格医药(03347.HK)等跟涨。",
    "url": ""
   },
   {
@@ -581,6 +545,18 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzMXpESnA4Z1YyNlBCUFVPNXpmWGZQaDdISXpsUWR0TmxMaFBTallBQndUSHl6WWhSQjY1QTFJajNTTUZFZlF2MHFDazd1ZDMzdTE2d0h6U0pXbUlONmlnSUlIZEVEYTQ0ZVNreXBRWkI?oc=5"
   },
   {
+   "uid": "5a39cbf8ccf31c18",
+   "t": "12-16 08:03",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "第三届湖北省人工智能前沿论坛在我校举行 - 武汉科技大学",
+   "zh_sum": "",
+   "body": "第三届湖北省人工智能前沿论坛在我校举行 武汉科技大学",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wZXdYRlRQY3k4X0Z2S2xVTEtpRVRkRkl4ZWQ2SFNjZDBBUmR5djBsa25FMnZFTERyZHUzR0NydG5aNmV0UTNnajRSWkV3TThmMDBXT0pBbGo?oc=5"
+  },
+  {
    "uid": "509d974d9c3f4ad1",
    "t": "12-16 07:46",
    "src": "国内AI动态",
@@ -651,6 +627,18 @@
    "zh_sum": "",
    "body": "花费几百元，就能进入多个不对外开放的国家级文物保护单位？平遥清凉寺（未开放）门口贴有数字化工程字样，花费200元可进门。近日，据潇湘晨报报道，在山西晋中市平遥...",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehuky1323919.shtml"
+  },
+  {
+   "uid": "0fe4401d14d78add",
+   "t": "12-16 10:51",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "在2026火山引擎原动力大会，字节跳动CEO梁汝波回应此前备受关注的“视频生成消耗高”的问题。他表示，字节跳动所有生成的",
+   "zh_sum": "",
+   "body": "在2026火山引擎原动力大会，字节跳动CEO梁汝波回应此前备受关注的“视频生成消耗高”的问题。他表示，字节跳动所有生成的Token中，视频生成Token占比是1.4%。“我不知道是不是对于很多人来说都很意外，它的比例其实是很低的。”",
+   "url": "https://wallstreetcn.com/livenews/3215941"
   },
   {
    "uid": "3ab9652c2af75d74",
@@ -1349,18 +1337,6 @@
    "url": "https://finance.eastmoney.com/news/11134,202612163956703096.html"
   },
   {
-   "uid": "678c9d8bfdb1756e",
-   "t": "12-16 10:21",
-   "src": "中国经营报",
-   "zone": "domestic",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "核心PPI超预期，三大指数全线下跌！英伟达再挫3.56%，SK海力士跌5.38%",
-   "zh_sum": "",
-   "body": "中经记者张漫游北京报道北京时间12月16日美股最新收盘数据显示，三大指数全线下跌。道琼斯工业平均指数报47713.51点，跌1.62%；纳斯达克指数报23106.43点，跌0.87%；标普500指数报6893.46点，跌1.30%。",
-   "url": "https://finance.eastmoney.com/news/11228,202612163956698294.html"
-  },
-  {
    "uid": "838c38c09bdefbe5",
    "t": "12-16 10:21",
    "src": "证券时报e公司",
@@ -1371,6 +1347,18 @@
    "zh_sum": "",
    "body": "人民财讯12月16日电，据山东发布，今天上午，山东省人民政府新闻办公室举行新闻发布会，邀请省农业农村厅负责同志等介绍山东强化技术支撑，赋能农业产业发展情况。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehuky1287653.shtml"
+  },
+  {
+   "uid": "678c9d8bfdb1756e",
+   "t": "12-16 10:21",
+   "src": "中国经营报",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "核心PPI超预期，三大指数全线下跌！英伟达再挫3.56%，SK海力士跌5.38%",
+   "zh_sum": "",
+   "body": "中经记者张漫游北京报道北京时间12月16日美股最新收盘数据显示，三大指数全线下跌。道琼斯工业平均指数报47713.51点，跌1.62%；纳斯达克指数报23106.43点，跌0.87%；标普500指数报6893.46点，跌1.30%。",
+   "url": "https://finance.eastmoney.com/news/11228,202612163956698294.html"
   },
   {
    "uid": "dc4661ab164064e9",
@@ -1394,7 +1382,7 @@
    "zh_title": "创业板指拉升翻红，此前一度跌超1%。",
    "zh_sum": "",
    "body": "创业板指拉升翻红，此前一度跌超1%。",
-   "url": "https://wallstreetcn.com/livenews/3215932"
+   "url": "https://wallstreetcn.com/livenews/3215931"
   },
   {
    "uid": "8f1638915c9d8c73",
@@ -1529,6 +1517,18 @@
    "url": "https://wallstreetcn.com/livenews/3215924"
   },
   {
+   "uid": "8c91dc177acf4ce9",
+   "t": "12-16 09:59",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "半导体芯片股快速反弹，电科芯片2连板，汇顶科技、恒玄科技、龙迅股份、晶丰明源、中科蓝讯涨超5%。",
+   "zh_sum": "",
+   "body": "半导体芯片股快速反弹，电科芯片2连板，汇顶科技、恒玄科技、龙迅股份、晶丰明源、中科蓝讯涨超5%。",
+   "url": "https://wallstreetcn.com/livenews/3215922"
+  },
+  {
    "uid": "d9ffd94e8c8bfbcf",
    "t": "12-16 09:59",
    "src": "财联社",
@@ -1542,7 +1542,7 @@
   },
   {
    "uid": "3cd74af21ce512e1",
-   "t": "12-16 09:57",
+   "t": "12-16 09:58",
    "src": "华尔街见闻",
    "zone": "domestic",
    "cat": "industry",
@@ -1550,7 +1550,7 @@
    "zh_title": "小鹏汽车公众号消息，小鹏集团正式在香港成立研发中心，目标打造小鹏最大国际研发枢纽。依托香港国际科研与商业中心优势，锚定全",
    "zh_sum": "",
    "body": "小鹏汽车公众号消息，小鹏集团正式在香港成立研发中心，目标打造小鹏最大国际研发枢纽。依托香港国际科研与商业中心优势，锚定全球物理AI布局。香港研发中心聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发，并与全球顶尖高校合作，在香港培养和汇聚国际化研发人才。小鹏将持续加大基础技术研发投入，加速构建面向全球的物理AI业务生态。",
-   "url": "https://wallstreetcn.com/livenews/3215920"
+   "url": "https://wallstreetcn.com/livenews/3215921"
   },
   {
    "uid": "0910f8d366ba9ce5",
@@ -1622,7 +1622,7 @@
    "zh_title": "创业板指跌超1%。",
    "zh_sum": "",
    "body": "创业板指跌超1%。",
-   "url": "https://wallstreetcn.com/livenews/3215917"
+   "url": "https://wallstreetcn.com/livenews/3215916"
   },
   {
    "uid": "0a2a7eeeb6b0b741",
@@ -1638,7 +1638,7 @@
   },
   {
    "uid": "ea16bc5e5b5bf46f",
-   "t": "12-16 09:35",
+   "t": "12-16 09:36",
    "src": "华尔街见闻",
    "zone": "domestic",
    "cat": "other",
@@ -1646,7 +1646,7 @@
    "zh_title": "恒生科技指数日内跌幅扩大至2%，蔚来跌7%，百度、比亚迪股份跌4%。",
    "zh_sum": "",
    "body": "恒生科技指数日内跌幅扩大至2%，蔚来跌7%，百度、比亚迪股份跌4%。",
-   "url": "https://wallstreetcn.com/livenews/3215914"
+   "url": "https://wallstreetcn.com/livenews/3215915"
   },
   {
    "uid": "afcdfb4a6ea830e8",
@@ -1661,18 +1661,6 @@
    "url": "https://finance.eastmoney.com/news/1352,202612163956675275.html"
   },
   {
-   "uid": "50ed654b505a66d5",
-   "t": "12-16 09:30",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "A股华为算力概念继续调整，常山北明、浙大网新、荣联科技2连跌停，云鼎科技、直真科技、天源迪科、创意信息跟跌。",
-   "zh_sum": "",
-   "body": "A股华为算力概念继续调整，常山北明、浙大网新、荣联科技2连跌停，云鼎科技、直真科技、天源迪科、创意信息跟跌。",
-   "url": "https://wallstreetcn.com/livenews/3215913"
-  },
-  {
    "uid": "729259a65343160d",
    "t": "12-16 09:30",
    "src": "华尔街见闻",
@@ -1683,6 +1671,18 @@
    "zh_sum": "",
    "body": "华为算力概念继续调整，常山北明、浙大网新、荣联科技2连跌停，云鼎科技、直真科技、天源迪科、创意信息跟跌。",
    "url": "https://wallstreetcn.com/livenews/3215912"
+  },
+  {
+   "uid": "50ed654b505a66d5",
+   "t": "12-16 09:30",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "A股华为算力概念继续调整，常山北明、浙大网新、荣联科技2连跌停，云鼎科技、直真科技、天源迪科、创意信息跟跌。",
+   "zh_sum": "",
+   "body": "A股华为算力概念继续调整，常山北明、浙大网新、荣联科技2连跌停，云鼎科技、直真科技、天源迪科、创意信息跟跌。",
+   "url": "https://wallstreetcn.com/livenews/3215913"
   },
   {
    "uid": "5e31f4f3a262d28c",
@@ -1853,6 +1853,18 @@
    "url": "https://wallstreetcn.com/livenews/3215902"
   },
   {
+   "uid": "80641493a371888d",
+   "t": "12-16 09:00",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%。沪锡涨近2%，沪银、铂、",
+   "zh_sum": "",
+   "body": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%。沪锡涨近2%，沪银、铂、聚乙烯、焦煤、铁矿石、热卷涨超1%。",
+   "url": "https://wallstreetcn.com/livenews/3215900"
+  },
+  {
    "uid": "2cea107b135c77a7",
    "t": "12-16 09:00",
    "src": "华尔街见闻",
@@ -1961,6 +1973,18 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmctVVFOcHNYcFJuT2F2a2M1ZjVHU192WlF3eFBoZlZhUmdGZklNMlBwYU5OcUJDNERoODFkNVhucS1Va1ZkcW8xY3VqcFh6VlNzd015enA1VmpVZTBYdVZtWnI5eUl0WjZkdGl3bm5lbFdYa3JDWUVDTXZ2TjdHSFNuOHRBZnk3NDAxRDB1Z0h6QnNqbTRIU0RHRWVkbnFVODJXdA?oc=5"
   },
   {
+   "uid": "3bbc59a8c0a692ee",
+   "t": "12-16 10:10",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia CEO Huang acknowledged more affairs with foreigners, ",
+   "zh_sum": "",
+   "body": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5"
+  },
+  {
    "uid": "b8d3c65713a6805a",
    "t": "12-16 10:00",
    "src": "AI 芯片股",
@@ -1995,6 +2019,18 @@
    "zh_sum": "",
    "body": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang CNBC",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTVRHeTIyaWFfamZUUGJQcF9jWE81bmdMbVJ6VnN4enlTbmJ2M2szNEVTZUw5aU9ldDR0V2dHQjd4VVEwYkotbTFJRlhaYnF0TUJQcVNPRk5iam5oUWFuVHBRcElZM0VRMlHSAW9BVV95cUxNT3NqYkFYN0ZFV0ZJVHprTHpRVzJJZHkwd1IwUTlvWDg1M2xEel84bVFaZnItSy0teE1LTXFqbzJaZUxjUU1YWXpleWYyeEhTNWwtRmpsZkZSN3lHTnlBdWg5UW44TW5abzlqSlpsX2c?oc=5"
+  },
+  {
+   "uid": "9e73416df0ddd21d",
+   "t": "12-16 10:54",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Trump says he spoke to Xi about allegations against Nvidia C",
+   "zh_sum": "",
+   "body": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
   },
   {
    "uid": "d6cdc131cfe3e2e2",
@@ -2055,18 +2091,6 @@
    "zh_sum": "",
    "body": "China’s benchmark 10-year bond yield fell below the key 1.5% level for the first time on record this week, as fresh signs of economic weakness prompted investors to raise bets on monetary easing.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets"
-  },
-  {
-   "uid": "3bbc59a8c0a692ee",
-   "t": "12-16 10:10",
-   "src": "路透",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Nvidia CEO Huang acknowledged more affairs with foreigners, ",
-   "zh_sum": "",
-   "body": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5"
   },
   {
    "uid": "b2ec0c5d986fcb7b",
@@ -2153,18 +2177,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMjdxZVNTX0ZhQmh0a1MzMmtoLTBWYWVSZVZXMm5KdGdnUVpwTF9NdG82UzNsQVpObDBWVzAwbVBhZFpfLTVGSktra0hwWWh4aFFhYUZyR202dThoRUtuYkVuLTFzZjZaMVNwbW53?oc=5"
   },
   {
-   "uid": "9e73416df0ddd21d",
-   "t": "12-16 09:14",
-   "src": "CNBC",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Trump says he spoke to Xi about allegations against Nvidia C",
-   "zh_sum": "",
-   "body": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-  },
-  {
    "uid": "c1e3d5364f3ef88c",
    "t": "12-16 08:59",
    "src": "Bloomberg",
@@ -2213,16 +2225,16 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5"
   },
   {
-   "uid": "3e7bcba73cb16449",
-   "t": "12-16 07:48",
-   "src": "AI 芯片股",
+   "uid": "73e029902ba7cf0f",
+   "t": "12-16 10:54",
+   "src": "金十数据",
    "zone": "international",
-   "cat": "ai_stock",
+   "cat": "cn_market",
    "important": 0,
-   "zh_title": "$200 million in reported stolen Nvidia chips recovered in In",
+   "zh_title": "焦炭主力合约日内涨幅达2.00%，现报2233.00元/吨。焦煤2705盘中明显走强，涨幅扩大至3.88%，价格上探13",
    "zh_sum": "",
-   "body": "$200 million in reported stolen Nvidia chips recovered in Inland Empire San Bernardino Sun",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRyVjFEeFNSUEtlMGpuTmZiRVFBWUFGMjRjeWZxY1lwX3VPQVRtQnhzclJiaFdHcFZ5TjNXXzlldDFhRXNvc3dxTUhaUGtlNWNNQXl1S181dFVzc25wZWgzWmFBSHFuV3phcUxhNllXSFRkS1I4UGpQVXI4XzZSclZVZWJ1VDdmMFF1SVN6aW44QXVBZUlPZjlnRm9OX2p6NkttUFR2dw?oc=5"
+   "body": "焦炭主力合约日内涨幅达2.00%，现报2233.00元/吨。焦煤2705盘中明显走强，涨幅扩大至3.88%，价格上探1393.5元/吨，成交额已超280亿元；日内增仓3.99万手，持仓变化明显。",
+   "url": ""
   },
   {
    "uid": "d29437e1dfed1c0f",
@@ -2753,15 +2765,15 @@
    "url": "https://finance.eastmoney.com/news/1351,202612163956712363.html"
   },
   {
-   "uid": "0fe4401d14d78add",
+   "uid": "056e7adc71121105",
    "t": "12-16 10:48",
    "src": "华尔街见闻",
    "zone": "international",
-   "cat": "other",
+   "cat": "listed",
    "important": 0,
-   "zh_title": "在2026火山引擎原动力大会，字节跳动CEO梁汝波回应此前备受关注的“视频生成消耗高”的问题。他表示，字节跳动所有生成的",
+   "zh_title": "字节跳动CEO梁汝波在火山引擎FORCE大会上披露，在字节跳动所有推理Tokens里，视频生成的Tokens消耗仅占 1",
    "zh_sum": "",
-   "body": "在2026火山引擎原动力大会，字节跳动CEO梁汝波回应此前备受关注的“视频生成消耗高”的问题。他表示，字节跳动所有生成的Token中，视频生成Token占比是1.4%。“我不知道是不是对于很多人来说都很意外，它的比例其实是很低的。”",
+   "body": "字节跳动CEO梁汝波在火山引擎FORCE大会上披露，在字节跳动所有推理Tokens里，视频生成的Tokens消耗仅占 1.4%。",
    "url": "https://wallstreetcn.com/livenews/3215940"
   },
   {
@@ -2835,18 +2847,6 @@
    "zh_sum": "",
    "body": "【日本连续7个月出现贸易逆差】日本财务省16日公布的初步统计结果显示，受原油等商品进口成本上涨影响，日本11月贸易逆差达约1.22万亿日元（1美元约合158.21日元），为连续第7个月出现贸易逆差，逆差规模超出市场预期。",
    "url": "https://finance.eastmoney.com/news/1352,202612163956690350.html"
-  },
-  {
-   "uid": "8c91dc177acf4ce9",
-   "t": "12-16 09:59",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "半导体芯片股快速反弹，电科芯片2连板，汇顶科技、恒玄科技、龙迅股份、晶丰明源、中科蓝讯涨超5%。",
-   "zh_sum": "",
-   "body": "半导体芯片股快速反弹，电科芯片2连板，汇顶科技、恒玄科技、龙迅股份、晶丰明源、中科蓝讯涨超5%。",
-   "url": "https://wallstreetcn.com/livenews/3215923"
   },
   {
    "uid": "4365235878bab704",
@@ -2969,18 +2969,6 @@
    "url": "https://wallstreetcn.com/livenews/3215904"
   },
   {
-   "uid": "80641493a371888d",
-   "t": "12-16 09:00",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%。沪锡涨近2%，沪银、铂、",
-   "zh_sum": "",
-   "body": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%。沪锡涨近2%，沪银、铂、聚乙烯、焦煤、铁矿石、热卷涨超1%。",
-   "url": "https://wallstreetcn.com/livenews/3215901"
-  },
-  {
    "uid": "e965a25f7670f875",
    "t": "12-16 02:12",
    "src": "海外AI前沿",
@@ -2991,18 +2979,6 @@
    "zh_sum": "",
    "body": "Hugging Face downloads drop 40-50% after library caching fix AI Weekly",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlBLTFY5OGdpWl9hUlBrRkFQcUFKNlN4Qk1uZUstalRYb0twR3RlYkZ5SjBtbnNqUWNZNzg0YWxCUno2N1EzVFlYc3phSXJTVWM0bHVsR0g5bUl0NWU5ZDJ4M0U3TC01LWV1N3RJX1RrOV9JWllQWFNxbWJHRk5nMDlHaFNFQi1zMDJNVWpKcw?oc=5"
-  },
-  {
-   "uid": "400e5f0e8d1a6e59",
-   "t": "12-16 02:08",
-   "src": "海外AI前沿",
-   "zone": "international",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "Anthropic’s $1.7 Trillion Halos Face Open-Weight Price War a",
-   "zh_sum": "",
-   "body": "Anthropic’s $1.7 Trillion Halos Face Open-Weight Price War as AI Debt Tops $200 Billion BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLeHJQUGtfTUlWT2YzRFVReWNkY3VVOVMwc08xemNlZnNia05OT2lnVlBMeF95NTNWbGxkVVhjd2pZNk11X2dqTWNJQzgwbE1FRElScmQzQXhXX0k?oc=5"
   },
   {
    "uid": "7f203f68ac0c280a",
