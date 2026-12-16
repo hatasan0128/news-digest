@@ -1,4 +1,4 @@
-# 资讯采集 12-16 22:44（当日累积 1948 条 · 本轮新增 280 条）
+# 资讯采集 12-16 22:47（当日累积 1965 条 · 本轮新增 17 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -1950,3 +1950,20 @@
 - [12-16 20:37][华尔街见闻] 诺禾致源：美国国防部于美国时间2026年12月16日决定将公司从1260H条款CMC名单中移除。公司此前于2026年6月
 - [12-16 20:00][The Verge] AI shopping is glitchy, messy, and maybe great for business
 - [12-16 19:42][The Decoder] ChatGPT and Claude often keep using personal details after a
+- [12-16 17:03][国内AI动态] AI大模型技术演进：新一代模型架构与工程化实践 - Baidu AI Cloud
+- [12-16 15:18][国内AI动态] 新一代AI大模型技术解析：性能优化与成本效益的深度对比 - Baidu AI Cloud
+- [12-16 14:48][国内AI动态] AI大模型与云基础设施协同：技术演进与安全实践 - Baidu AI Cloud
+- [12-16 22:45][CNBC] House Democrats seek to pause SpaceX federal funds until Ukr
+- [12-16 22:45][CNBC] Supreme Court to hear Trump appeal in $83M E. Jean Carroll c
+- [12-16 22:11][海外AI前沿] OpenAI Foundation commits $200 million in grants to fight TB
+- [12-16 21:46][海外AI前沿] OpenAI, Google, Anthropic among AI giants sued by four US st
+- [12-16 20:59][路透] Poland plans bomb shelter construction drive amid fears of R
+- [12-16 22:46][金十数据] 【成都都市圈携783个合作项目走进大湾区】金十数据12月16日讯，据成都发布消息，12月14日至16日，成都都市圈走进粤
+- [12-16 22:46][金十数据] PMI数据公布后，美股股指、美元指数DXY变动不大。
+- [12-16 22:46][金十数据] 美国12月标普全球制造业PMI初值录得52.2，创10个月新低。服务业PMI初值录得51.7，创6个月新低。综合PMI初
+- [12-16 22:45][金十数据] 欧佩克秘书长：伊拉克不会退出欧佩克。
+- [12-16 22:45][金十数据] 美国12月标普全球服务业PMI初值 51.7，预期54.4，前值53.8。
+- [12-16 22:45][金十数据] 美国12月标普全球制造业PMI初值 52.2，预期54，前值53.8。
+- [12-16 22:45][金十数据] 美国12月标普全球综合PMI初值 51.3，前值53.7。
+- [12-16 22:44][金十数据] 美联储理事鲍曼：预计随着能源价格回落，通胀将有所缓解。
+- [12-16 22:45][华尔街见闻] 美国12月标普全球综合PMI初值 51.3，预期 54.2，前值 53.7。
