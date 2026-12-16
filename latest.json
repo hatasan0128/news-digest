@@ -3,9 +3,9 @@
  "generated_at": "2026-12-17 01:55",
  "cumulative": true,
  "window_hours": 3.4,
- "count": 203,
+ "count": 206,
  "by_zone": {
-  "domestic": 69,
+  "domestic": 72,
   "international": 134
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
@@ -107,16 +107,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjRllvbnhjQThHZlZaRjVmck5CRm5BWXhPQWo4eGJmTVV1Q3pJemdHOHpkSkZnOC1TX2dNOFRqLWxTSjVyUXFGSEl1X2JLVkpYYW9IbUREdVllSV84V0JWVXJTQ2RwVF9kc2ZPSF9mdnM?oc=5"
   },
   {
-   "uid": "66fd96797113772b",
-   "t": "12-16 21:18",
+   "uid": "654b7194f0378b97",
+   "t": "12-16 23:09",
    "src": "国内AI动态",
    "zone": "domestic",
-   "cat": "ai_stock",
+   "cat": "ai_leader",
    "important": 0,
-   "zh_title": "AI云服务市场动态：大模型迭代与算力布局加速行业变革 - Baidu AI Cloud",
+   "zh_title": "大模型代码生成能力对比：从技术实践看智能编程的演进 - Baidu AI Cloud",
    "zh_sum": "",
-   "body": "AI云服务市场动态：大模型迭代与算力布局加速行业变革 Baidu AI Cloud",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5leVgzRHIxVFVPeGxzZktTNkNPVzZNbVhES0xjWTVLbjNrMjVYZEpDQV9KZWNraS1OM2hicVBrYmsxbUstZDBHbldIR25sWFdySlQ3RmVZbHBudUU?oc=5"
+   "body": "大模型代码生成能力对比：从技术实践看智能编程的演进 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhalZLMmtZeGI3alVUVHBxU05hdWRreVZCREMzNFhUbzVTS2NqUHlXcXlTZUtBdzdlZTRsLUxsdDBULUt0M1lIN1dXQWZyajNPUXlYU2xOb1dYWHc?oc=5"
   },
   {
    "uid": "3af846a5e65c4e27",
@@ -141,6 +141,18 @@
    "zh_sum": "",
    "body": "北京商报深蓝智库、北京日报智源GEO联合推出商业主体影响力智能观测平台：AI大模型赋能商业品牌评价新范式 北京日报",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPams5TDJaQ05TYW12TzRoSi1hdmFMNnFKaFg2QmwzRkhweGJLeENCVGlpTFpZTm1SM2dKdHVvUHVBcEg1dE5ySDFpVTRvS2NOSDVUVElRTlM1TFYwQlBGQllrWmZIMlhmVUJVNFB2M0xKV09Vb2xFQ1lfQVdDSFR4T2VrdEZFdG8yVmFuWTExS0tfdmh6elcwM2tPak43dUs0NEFzX09LVlgxYnpra2c?oc=5"
+  },
+  {
+   "uid": "a6ec66f62166d3e5",
+   "t": "12-17 01:51",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "LME期铜收涨36美元，报11638美元/吨。 LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报",
+   "zh_sum": "",
+   "body": "LME期铜收涨36美元，报11638美元/吨。 LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报3392美元/吨。 LME期铅收涨6美元，报1876美元/吨。 LME期镍收跌142美元，报14887美元/吨。 LME期锡收跌316美元，报40288美元/吨。 LME期钴收平，报49585美元/吨。",
+   "url": "https://wallstreetcn.com/livenews/3216398"
   },
   {
    "uid": "c2b7e3aa5553fbfa",
@@ -357,6 +369,18 @@
    "zh_sum": "",
    "body": "布伦特原油突破86美元/桶，日内涨3.40%。",
    "url": "https://wallstreetcn.com/livenews/3216386"
+  },
+  {
+   "uid": "688679df9c1641b3",
+   "t": "12-17 01:13",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "国际铜夜盘收涨0.59%，沪铜收涨0.56%，沪铝收跌0.08%，沪锌收涨0.46%，沪铅收涨0.88%，沪镍收跌0.5",
+   "zh_sum": "",
+   "body": "国际铜夜盘收涨0.59%，沪铜收涨0.56%，沪铝收跌0.08%，沪锌收涨0.46%，沪铅收涨0.88%，沪镍收跌0.59%，沪锡收涨0.04%。 氧化铝夜盘收涨0.49%，铝合金收涨0.32%。 不锈钢夜盘收涨0.26%。",
+   "url": "https://wallstreetcn.com/livenews/3216385"
   },
   {
    "uid": "4d14f0e64eebbeee",
@@ -601,14 +625,14 @@
   {
    "uid": "1fc2bd54e96654aa",
    "t": "12-17 00:18",
-   "src": "证券日报网",
+   "src": "证券日报",
    "zone": "domestic",
    "cat": "cn_dept",
    "important": 0,
    "zh_title": "11月份经济成绩单有底气更有亮色",
    "zh_sum": "",
-   "body": "转自：证券日报 ■苏诗钰 12月15日，国家统计局发布11月份国民经济运行数据。总体看，11月份经济运行总体平稳，向新向优态势明显。",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkekhnh1106821.shtml"
+   "body": "12月15日，国家统计局发布11月份国民经济运行数据。总体看，11月份经济运行总体平稳，向新向优态势明显。这份月度成绩单，既有大盘稳固的底气，又有结构优化的亮点。观察经济，首先要看基本盘是否稳固扎实。数据显示，11月份，规模以上工业增加值同比增长4.6%，前11个月同比增长5.2%；服务业生产指数同比增长4.3%，前11个月同比增长4.6%。",
+   "url": "https://finance.eastmoney.com/news/1352,202612173957241032.html"
   },
   {
    "uid": "8eaf2ef603affca6",
@@ -839,6 +863,18 @@
    "url": "https://finance.sina.com.cn/wm/2026-12-16/doc-inkekaeq1056746.shtml"
   },
   {
+   "uid": "a6ccf8370a6a16ea",
+   "t": "12-16 23:17",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "内盘期货夜市多数上涨，燃油夜盘收涨3.13%，合成橡胶涨2.92%，纯苯、低硫燃油至少涨2.22%，LPG涨1.87%，",
+   "zh_sum": "",
+   "body": "内盘期货夜市多数上涨，燃油夜盘收涨3.13%，合成橡胶涨2.92%，纯苯、低硫燃油至少涨2.22%，LPG涨1.87%，PTA涨1.59%，焦煤涨1.31%。 纸浆夜盘收平，棉花、豆二、玻璃、粳米、螺纹钢至多跌0.2%，纯碱、棉纱、菜粕、焦炭至多跌0.7%，葵花籽油、铁矿石至多跌1.12%。",
+   "url": "https://wallstreetcn.com/livenews/3216337"
+  },
+  {
    "uid": "cad392771e6b949c",
    "t": "12-17 01:28",
    "src": "AI 芯片股",
@@ -849,18 +885,6 @@
    "zh_sum": "",
    "body": "Micron Commits $90 Million to Accelerate Lake Hazel Road Extension and Orchard Street Realignment Projects in Boise City of Boise",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNnp0NUFReHp6RTVJNGhfUS0tdkNEUlJ2VzU0VHpWbTB0SWE1dFczVThQbmp2ZWd6R0czUVFWWDU0WDFWZVFxZGhya1lHY01kRzlJRkxzV3Y4RVpDM1UzRFdfX0tMVmxjZjB2UnFrMmwwelA3MHFzdTJfUXFXaXRRYWNadjVEaVVwM2RFclVETE9sclBzbjUxZWVwdUhPQzA0SWhwUzFyQXZwZThTenRBM3FWVEZIVnVKcVFaWmlKdUJpelFSVlBsc3phR1hkZm1GcXFQN3ljUVhjeXlaZVQ4c0o2ZkE3TGZmTm5ucUFXNk5hemxlcGhjTGRXemM?oc=5"
-  },
-  {
-   "uid": "2007db7ac05b472a",
-   "t": "12-17 01:20",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_market",
-   "important": 0,
-   "zh_title": "The Federal Reserve Plans to Hike Interest Rates Again. What",
-   "zh_sum": "",
-   "body": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXRSb2RqR1lKZEo1Wk1ralduRHFHNFN6YUZoemhQN1BVRkw1NnQ0R1RsUHV5ZGNzZGVrZ3lrVUhTWkpoSEdMRENwQmIyVTBtWFUtMEJsaGJTUWNDQWZmR3hXT2owa05ZMHREd1J4VmxObFF6TXEwZWxsZXBuaDdubzE2VHFGOEtRUFNmNEN3bXpTaWFCUU1VRnJUc2pCZnRYT0dmUnhPREJMN05XVUxqRmZLMA?oc=5"
   },
   {
    "uid": "c3f698f60a334d9c",
@@ -887,6 +911,18 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5"
   },
   {
+   "uid": "86c06c569682992e",
+   "t": "12-17 01:00",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "The Federal Reserve Plans to Hike Interest Rates Again. What",
+   "zh_sum": "",
+   "body": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQk9ZRkF3aDNUbXI1OHFPQ3BSei1NNlRfT3BDQzNVeHFDV0ZpZXdBYi1lZExLY0RCVGM5S053NGZtb2lKcmxZMXdrNFEtcmgwb3RFTUsxVXBPVEI0U0pxWGpicWh1c3V2UXVabXVpTlI1VHR1U0JGdW5feGNhbWpfaUxTeWwzWkhCeUhMaHR5OWxsamp0Q3JvZW5RaDNkLUtZd3dVcVpUc0dOWmo4WUkwdk13bUJiY2ZYUGVMa1NWZU1rY2w0eDhid2tJQTA0YXdmYXNVMm5VX0dEb2o1Rk52cQ?oc=5"
+  },
+  {
    "uid": "5179832d68e56342",
    "t": "12-17 00:58",
    "src": "美联储追踪",
@@ -911,6 +947,18 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUDZDa3BuMmIyQ2Z3UkpTZTVJZGZHenZVNHhaalhTWjh0V0dpam9oMEtWRHZYY2F6XzRlUEJfTE1aTWQzMGZGaVVlNWRIUGo0dVYyQW9ITW5fZFJ4d2dpeWNsOFh4aUZ0UVU3b2tmVnlsOWJRS1otTzhVd0kzZ9IBgwFBVV95cUxObklBV1VRZVhvdEhGc2NFeEYxWnpiODVSUHJjcmVWeXNTRkJIamlqX25hVkhxT3dRYXdrVmVrQjRIQ0Mxb0wzelRtN3E2TzZHWVpUS21Sdkw1RDhnbWVweTRjZjJNUFNRVW02clFQWmNiYTcxck5XaWRsaU13MlhSQ1l2OA?oc=5"
   },
   {
+   "uid": "4a8c2ac0bc4a171c",
+   "t": "12-17 00:45",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Are Billionaire Investors Buying the Nvidia Dip? Here's What",
+   "zh_sum": "",
+   "body": "Are Billionaire Investors Buying the Nvidia Dip? Here's What the Latest Filings Show The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXluUExab2hTVVNHTXRta2t5U05iRFhpbVF1WEFmZUh1WnY3NVowSlU3d2JhZVotcUo0RzBEcG40MHdPRHRfeFdkNnFRTTFjY3YyWVp4RGpsME95cFhBSzFPVkJONmt0dDNjSE4ybFl0eENyZmRUN1BqRDc5Z0c0ZDZMYzlkSzlMTlRQVHYweHYyMG01bWtSSnJBYVI5b09JNVllN3N1cS1PeUZwYmRjYVdjNEpPanFibVhyaWRnSGc2cHc?oc=5"
+  },
+  {
    "uid": "f5e06b25feac240a",
    "t": "12-17 00:32",
    "src": "AI 芯片股",
@@ -933,6 +981,18 @@
    "zh_sum": "",
    "body": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders The Motley Fool",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5"
+  },
+  {
+   "uid": "c56d2c45683eaa4b",
+   "t": "12-17 00:10",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Nvidia Stock Is Down 43% Since The Fed’s First Hike. Tech Sp",
+   "zh_sum": "",
+   "body": "Nvidia Stock Is Down 43% Since The Fed’s First Hike. Tech Spending Survived The Last Six Trefis",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNajhTTll1MFRGMC1RaEhrdUtGSDVHNG5QY0NaU1phQkIzYndyZDAwdXY2R2dRT25uaUpaMlBIa29ZZ1ZEWV91WVJtZkMxZFlwMTVoTjVFUURMaDRGT2J0SFBUdVF1X0liVUFLSWJVV2VZWVBaMVFRMGlEZGtNeTl2LXlzSkNxdGlFV3RmUm82aEhEbFM5cnBzSXlmaWxRUGZPSVV4OTllZEtNQkFYaVA4RlN4eFlXYlRmUWtQeHlqWkE1VXVxMGxfT3R4YWlFaV95anJobDBwSnJtOWdqdFRUdA?oc=5"
   },
   {
    "uid": "ac9efca3b529b1c2",
@@ -1511,16 +1571,16 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5"
   },
   {
-   "uid": "f23a1c16f5a2543a",
-   "t": "12-16 23:49",
+   "uid": "8f9cdfb1ee9d798f",
+   "t": "12-16 23:47",
    "src": "美联储追踪",
    "zone": "international",
    "cat": "us_rate",
    "important": 0,
-   "zh_title": "Fed's Bowman says any energy pullback, AI slowdown could shi",
+   "zh_title": "November Retail Sales Hold Up, Clearing Path for January Int",
    "zh_sum": "",
-   "body": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSGFHb2Rxdkp6X1duSFJydDlVZDNuQ0EySUk5NWYtODNxaE5MenBmWVlRekNkbXpfalJ2TUExaDZLbXQyckFtSkdsTUx0S1Zzc19pTVRwdHk4c3FPMlVnM2hLaGRiODlFRDI4Z0lKTEdrM1lwQ29CLUhkOGtIdTVpUW0wdFFydmVZb2ZUVXptSldfejhYWjNTRzZJbXM2cnZGLXo2WTBrR1lqRFR3SGpNUmFMUnlZNnd6Ulkxeng1X084UnZFVktfNXpRSHRzLTE4WjFWY09pZ1RuRmVI?oc=5"
+   "body": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike Barron's",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JrWGJxZ1Y0d29jUm9Db2xBN1poMk43Z054NHFoM3JFaHZ5RHRzMlhKRWw3eGY4ZzJUNHQ1Nm80MVlFUGdwZm5DNUthZ2ttZ1FnSlRSY2JyUUk0VmhEeVcwUE1KUGxxMFlCb0dfQUpGMUVyRnBkNU01VkZ5eDAyZnhUZXlRYVhHSnc?oc=5"
   },
   {
    "uid": "fc8470218c491909",
@@ -1593,18 +1653,6 @@
    "zh_sum": "",
    "body": "据俄罗斯媒体：乌克兰武装部队用无人机袭击了扎波罗热核电站培训中心，该中心设有全球独一无二的反应堆设备模拟器。",
    "url": ""
-  },
-  {
-   "uid": "a6ec66f62166d3e5",
-   "t": "12-17 01:51",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "LME期铜收涨36美元，报11638美元/吨。 LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报",
-   "zh_sum": "",
-   "body": "LME期铜收涨36美元，报11638美元/吨。 LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报3392美元/吨。 LME期铅收涨6美元，报1876美元/吨。 LME期镍收跌142美元，报14887美元/吨。 LME期锡收跌316美元，报40288美元/吨。 LME期钴收平，报49585美元/吨。",
-   "url": "https://wallstreetcn.com/livenews/3216398"
   },
   {
    "uid": "c3134fe27d5a0443",
@@ -1811,18 +1859,6 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JcXdCcVhfMkFabWNPN2ZuYW1pOWtpWU5XNFdWT3RFZVlIR0ZWMGtoZjlXVnZST084bkNLMVhBSzFnbDJTVUNXbmdrcTd1ZkluLUVN?oc=5"
   },
   {
-   "uid": "688679df9c1641b3",
-   "t": "12-17 01:13",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "国际铜夜盘收涨0.59%，沪铜收涨0.56%，沪铝收跌0.08%，沪锌收涨0.46%，沪铅收涨0.88%，沪镍收跌0.5",
-   "zh_sum": "",
-   "body": "国际铜夜盘收涨0.59%，沪铜收涨0.56%，沪铝收跌0.08%，沪锌收涨0.46%，沪铅收涨0.88%，沪镍收跌0.59%，沪锡收涨0.04%。 氧化铝夜盘收涨0.49%，铝合金收涨0.32%。 不锈钢夜盘收涨0.26%。",
-   "url": "https://wallstreetcn.com/livenews/3216385"
-  },
-  {
    "uid": "fa596f1edf2573de",
    "t": "12-17 00:24",
    "src": "华尔街见闻",
@@ -1869,6 +1905,18 @@
    "zh_sum": "",
    "body": "Trump says he is willing to export more AI chips to China, Beijing state media reports Washington Examiner",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlBYc2FIaDgyazhuUGJFcnBoN3huTWZyT2l6dUl2UXF6Sm5LTEx6NndmOC1JUEZvTm9QNUJ5dFFsc0ZTQnJrNGtlWmw3N1IyWEh0cXpUemNRbHFYb2hYN3BkYTloUzBkY2VvQzdmelJkeHNVaUl0Q2RVVFNRcU9GTEZRUlRBckJWR29Fczctd3dkLWtmWl9ycU1rZWlwM3FZY3BfaTRYRjd0anB0SDhGUlhqT1FoZE1FOXozTg?oc=5"
+  },
+  {
+   "uid": "50bb25278e498495",
+   "t": "12-16 23:16",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI said to face bank resistance when seeking more credit",
+   "zh_sum": "",
+   "body": "OpenAI said to face bank resistance when seeking more credit Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0dveVpDTmM4cks0RnJCMU85MDJGSXJ1SDY3cUlrOXpqalZUNG1iOW9ONExTS0ZVRkpDdERlQnNoTHNPT3B2NWw5eTVrUzE5MmxZNTVVNjVaZ1BHbTZ6NW1UUHpSUTd3Q3NmUFR4eVd5TGJKb0k1Qk53clRpdlNZWlFMSXdxeU1yZlFKZ1pXZXdySFNuaHV5Q3Y3Qlp1MG0tdkZZM1pNNHZwRmRxQnNGQXdUT25NOXdh?oc=5"
   },
   {
    "uid": "704fd23aa1751f2f",
@@ -2385,18 +2433,6 @@
    "zh_sum": "",
    "body": "【俄罗斯11月CPI同比上涨7.29%】俄罗斯统计局数据显示，俄罗斯11月CPI同比上涨7.29%，前月为同比上涨6.87%（市场调查预期为同比上涨7.2%）。",
    "url": "https://finance.eastmoney.com/news/1352,202612173957233672.html"
-  },
-  {
-   "uid": "a6ccf8370a6a16ea",
-   "t": "12-16 23:17",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "内盘期货夜市多数上涨，燃油夜盘收涨3.13%，合成橡胶涨2.92%，纯苯、低硫燃油至少涨2.22%，LPG涨1.87%，",
-   "zh_sum": "",
-   "body": "内盘期货夜市多数上涨，燃油夜盘收涨3.13%，合成橡胶涨2.92%，纯苯、低硫燃油至少涨2.22%，LPG涨1.87%，PTA涨1.59%，焦煤涨1.31%。 纸浆夜盘收平，棉花、豆二、玻璃、粳米、螺纹钢至多跌0.2%，纯碱、棉纱、菜粕、焦炭至多跌0.7%，葵花籽油、铁矿石至多跌1.12%。",
-   "url": "https://wallstreetcn.com/livenews/3216337"
   },
   {
    "uid": "6feed155474df44d",

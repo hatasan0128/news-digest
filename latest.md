@@ -1,4 +1,4 @@
-# 资讯采集 12-17 01:55（当日累积 203 条 · 本轮新增 203 条）
+# 资讯采集 12-17 01:55（当日累积 206 条 · 本轮新增 206 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -10,9 +10,10 @@
 - [12-17 01:35][金十数据] 巴西央行：上周巴西资金净流出15.15亿美元。
 - [12-17 01:35][金十数据] 巴西央行：截至12月11日当月资金流动净额为2.08亿美元。
 - [12-16 23:48][国内政策] 一图读懂| 温室气体自愿减排项目方法学中深层地热能水热型供暖技术应用工程（CCER—01—005—V01） - 中华人民
-- [12-16 21:18][国内AI动态] AI云服务市场动态：大模型迭代与算力布局加速行业变革 - Baidu AI Cloud
+- [12-16 23:09][国内AI动态] 大模型代码生成能力对比：从技术实践看智能编程的演进 - Baidu AI Cloud
 - [12-16 21:12][国内AI动态] OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半 - 财联社
 - [12-16 20:44][国内AI动态] 北京商报深蓝智库、北京日报智源GEO联合推出商业主体影响力智能观测平台：AI大模型赋能商业品牌评价新范式 - 北京日报
+- [12-17 01:51][华尔街见闻] LME期铜收涨36美元，报11638美元/吨。 LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报
 - [12-17 01:42][华尔街见闻] WTI原油日内涨幅达3.0%，报77.98美元/桶。
 - [12-17 01:37][财联社] 巴西央行数据显示：截至12月11日当月资金流动净额为2.08亿美元 上周巴西资金净流出15.15亿美元
 - [12-17 01:36][华尔街见闻] 12月16日，联合国秘书长古特雷斯在任期内最后一场记者会上就中国与联合国的合作表示，中国始终是支持多边主义和联合国的重要
@@ -31,6 +32,7 @@
 - [12-17 01:15][证券日报] 融资结构之变呼唤银行服务之变
 - [12-17 01:15][证券日报] 保险业宜多维发力助内需潜力变势能
 - [12-17 01:13][华尔街见闻] 布伦特原油突破86美元/桶，日内涨3.40%。
+- [12-17 01:13][华尔街见闻] 国际铜夜盘收涨0.59%，沪铜收涨0.56%，沪铝收跌0.08%，沪锌收涨0.46%，沪铅收涨0.88%，沪镍收跌0.5
 - [12-17 01:08][央视新闻] 离任在即 古特雷斯呼吁维护国际法以促进和平
 - [12-17 01:00][新浪财经] 以数字通道激活边际势能
 - [12-17 00:56][新浪财经] 马池口基地明年迎29个北大课题组
@@ -51,7 +53,7 @@
 - [12-17 00:19][证券日报] 年末多地出让优质地块
 - [12-17 00:18][中安在线] 内蒙古赤峰市发生一起较大火灾事故，造成4人死亡，调查报告：电气故障引燃可燃物所致
 - [12-17 00:18][证券日报] 价值创造筑基 多元工具为桥 央企控股上市公司推动市值与内在价值双升
-- [12-17 00:18][证券日报网] 11月份经济成绩单有底气更有亮色
+- [12-17 00:18][证券日报] 11月份经济成绩单有底气更有亮色
 - [12-17 00:16][青岛早报] 央视曝光：江西30岁男子花13.8万元与偷渡入境的外籍女子结婚，9个月后女子执意归国，男子索要退款无果，警方披露详情
 - [12-17 00:10][新华社] 米兰冬奥会选手明年可申领国际奥委会奥运选手津贴
 - [12-17 00:10][经济参考网] 聚焦中医药改革与发展，中华中医药学会改革与发展研究分会2026年学术年会在南京召开
@@ -71,14 +73,17 @@
 - [12-16 23:44][新浪财经] 台当局扬言处置参加文代会台湾艺人，国台办：阻挠两岸正常文化交流，不得人心，此前吴克群表态：“罚再多我都愿意”
 - [12-16 23:41][慈利发布] 【战冰雪 保民生】侯毅调研低温雨雪冰冻天气民生保障工作
 - [12-16 23:41][慈利发布] 【战冰雪 保民生】慈利县防范应对低温雨雪冰冻灾害天气工作调度会召开
+- [12-16 23:17][华尔街见闻] 内盘期货夜市多数上涨，燃油夜盘收涨3.13%，合成橡胶涨2.92%，纯苯、低硫燃油至少涨2.22%，LPG涨1.87%，
 - [12-17 01:28][AI 芯片股] Micron Commits $90 Million to Accelerate Lake Hazel Road Ext
-- [12-17 01:20][美联储追踪] The Federal Reserve Plans to Hike Interest Rates Again. What
 - [12-17 01:16][AI 芯片股] Nvidia’s stock edges higher, but the company’s challenges ar
 - [12-17 01:02][AI 芯片股] Anthropic in talks for $17 billion financing to buy Nvidia c
+- [12-17 01:00][美联储追踪] The Federal Reserve Plans to Hike Interest Rates Again. What
 - [12-17 00:58][美联储追踪] US PCE nowcast – Broad inflation pressures strengthen case f
 - [12-17 00:55][AI 芯片股] $200 million worth of Nvidia chips found in stolen tractor-t
+- [12-17 00:45][AI 芯片股] Are Billionaire Investors Buying the Nvidia Dip? Here's What
 - [12-17 00:32][AI 芯片股] President Trump Just Delivered Fantastic News for Nvidia Sto
 - [12-17 00:22][AI 芯片股] Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AM
+- [12-17 00:10][AI 芯片股] Nvidia Stock Is Down 43% Since The Fed’s First Hike. Tech Sp
 - [12-16 23:56][AI 芯片股] Police pursuing a fleeing tractor-trailer discover an estima
 - [12-17 01:52][CNBC] $200 million worth of Nvidia chips found in stolen tractor-t
 - [12-17 01:48][美国贸易政策] Inside the Commerce Dept. as it fast-tracked Nvidia while de
@@ -127,14 +132,13 @@
 - [12-17 00:00][Google AI] Advancing frontier cyber defense with Gemini Titanium
 - [12-16 23:59][路透] EU and India sign free trade agreement - Reuters
 - [12-16 23:52][AI 芯片股] Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's 
-- [12-16 23:49][美联储追踪] Fed's Bowman says any energy pullback, AI slowdown could shi
+- [12-16 23:47][美联储追踪] November Retail Sales Hold Up, Clearing Path for January Int
 - [12-16 23:41][美联储追踪] Global central banks are poised for a rare wave of synchroni
 - [12-16 23:34][美联储追踪] Chile Central Bank Raises Rates, Then Forecasts GDP Contract
 - [12-16 23:19][AI 芯片股] New York’s Attorney General Opens Investigation Into Nvidia 
 - [12-16 22:29][AI 芯片股] New York AG probes Nvidia board's knowledge of Huang affairs
 - [12-17 01:52][金十数据] 【美国民主党公布AI权利法案框架 提出十项原则】金十数据12月17日讯，美国众议院民主党公布《AI权利法案》框架，提出1
 - [12-17 01:51][金十数据] 据俄罗斯媒体：乌克兰武装部队用无人机袭击了扎波罗热核电站培训中心，该中心设有全球独一无二的反应堆设备模拟器。
-- [12-17 01:51][华尔街见闻] LME期铜收涨36美元，报11638美元/吨。 LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报
 - [12-17 01:50][金十数据] 以色列总理埃森科特首次与法国总统马克龙通话。
 - [12-17 01:49][金十数据] 【伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火】金十数据12月17日讯，伊朗伊斯兰革命卫队海军当地时间16日表示，当天下
 - [12-17 01:43][金十数据] 路威酩轩：尚无证据表明诺悠翩雅的机密敏感信息遭到泄露。
@@ -152,11 +156,11 @@
 - [12-17 01:21][黄金市场] 主次节奏：12.16一句话看懂黄金Gold - FX168财经
 - [12-17 01:20][黄金市场] 主次节奏：12.14一句话看懂黄金Gold - FX168财经
 - [12-17 01:19][黄金市场] 主次节奏：12.15一句话看懂黄金Gold - FX168财经
-- [12-17 01:13][华尔街见闻] 国际铜夜盘收涨0.59%，沪铜收涨0.56%，沪铝收跌0.08%，沪锌收涨0.46%，沪铅收涨0.88%，沪镍收跌0.5
 - [12-17 00:24][华尔街见闻] KGHM Polska Miedź的2027年预算目标为电解铜产量达到59.2万吨。 KGHM预计2027年可支付铜（p
 - [12-16 23:54][路透] German far-right AfD secures vote to dismantle public broadc
 - [12-16 23:44][路透] S&P 500, Nasdaq climb as rebound in chips leads tech higher 
 - [12-16 23:25][美国贸易政策] Trump says he is willing to export more AI chips to China, B
+- [12-16 23:16][海外AI前沿] OpenAI said to face bank resistance when seeking more credit
 - [12-16 22:55][路透] Supreme Court takes up Justice Department appeal of Trump lo
 - [12-16 22:51][WSJ（追踪）] Exclusive | Akzo Nobel, Axalta Outline $25 Billion Merger De
 - [12-16 22:49][海外AI前沿] 4 states sue AI companies for more safety measures before 'h
@@ -200,7 +204,6 @@
 - [12-17 00:09][华尔街见闻] Xenon制药公司（XENE）表示，其试验性药物阿泽图卡尔纳在一项晚期临床试验中，与安慰剂相比显著减轻了抑郁症状，推动其
 - [12-17 00:03][TechCrunch] North Korean hackers stole a record $7.4B in cryptocurrency 
 - [12-17 00:02][财联社] 俄罗斯11月CPI同比上涨7.29%
-- [12-16 23:17][华尔街见闻] 内盘期货夜市多数上涨，燃油夜盘收涨3.13%，合成橡胶涨2.92%，纯苯、低硫燃油至少涨2.22%，LPG涨1.87%，
 - [12-16 08:00][OpenAI] How Brex is testing Daybreak to speed up security reviews
 - [12-16 23:54][华尔街见闻] 意法半导体扩大了与亚马逊云科技(AWS)的合作关系，与这家美国科技公司签署第二份价值数十亿美元的供应协议，为人工智能数据
 - [12-16 23:54][TechCrunch] Ramp’s valuation nearly doubles in 6 months with $3B raise
