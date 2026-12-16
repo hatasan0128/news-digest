@@ -1,4 +1,4 @@
-# 资讯采集 12-17 01:55（当日累积 206 条 · 本轮新增 206 条）
+# 资讯采集 12-17 03:52（当日累积 358 条 · 本轮新增 152 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -208,3 +208,155 @@
 - [12-16 23:54][华尔街见闻] 意法半导体扩大了与亚马逊云科技(AWS)的合作关系，与这家美国科技公司签署第二份价值数十亿美元的供应协议，为人工智能数据
 - [12-16 23:54][TechCrunch] Ramp’s valuation nearly doubles in 6 months with $3B raise
 - [12-16 23:54][央视新闻] 遭美方扣押的俄罗斯记者获释回国
+- [12-17 01:45][国内AI动态] 2027年，人工智能将走向何方 - 中国科技网
+- [12-17 00:39][国内政策] 李强在安徽、河南调研时强调 把“三农”工作放在中国式现代化全局中推进 持续筑牢农业农村发展基础更好促进农民增收 - 中华
+- [12-16 23:06][国内AI动态] OpenAI称11月ChatGPT智能体遭网站拦截率降逾50% - 观点网
+- [12-16 22:34][国内AI动态] Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局 - 财联社
+- [12-17 03:37][青海日报] 立足绿色发展，打造农畜产品输出高地
+- [12-17 03:29][新浪财经] 北京大兴新添两大农林科技机构
+- [12-17 03:25][新浪财经] 北京朝阳明年新开设15个科技园
+- [12-17 03:23][财联社] Anthropic再谋170亿美元融资 拟用于采购英伟达芯片
+- [12-17 03:08][界面] 育儿补贴两年来累计发放超6000万人次 前11月职工医保费收入同比增长6.9%
+- [12-17 03:01][华尔街见闻] 在岸人民币兑美元北京时间03:00收报6.7130，较上一交易日夜盘收盘跌110点。
+- [12-17 03:01][华尔街见闻] 在岸人民币兑美元（CNY）北京时间03:00收报6.7130元，较周二夜盘收盘跌110点。成交量628.82亿美元。
+- [12-17 03:00][华尔街见闻] 恒生指数主连夜盘收跌0.44%，报21846点。 恒生科技指数主连夜盘收跌0.65%，报3533点。
+- [12-17 02:53][新浪财经] 北京西城2027年新增千张家庭养老床位
+- [12-17 02:30][华尔街见闻] 上期所原油期货2702合约夜盘收涨4.56%，报559.10元人民币/桶。 沪金夜盘收跌1.73%，沪银收跌2.17%。
+- [12-17 02:15][四川在线-华西都市报] 盼了33年 乐山机场正式通航
+- [12-17 02:14][央视新闻] 两艘油轮在伊拉克领海遭无人机袭击
+- [12-17 02:06][新浪财经] 多部门向甘肃增加调拨1000套救灾板房
+- [12-17 02:04][上海证券报] 促消费政策向“系统发力”升级 释放内需潜力
+- [12-17 02:04][上海证券报] 四部门拟建立保险车型风险分级制度
+- [12-17 02:04][上海证券报] 中央财政补助办法明确 长护险将走向全国建制、全面推行
+- [12-17 02:03][上海证券报] 这些经济热词折射出哪些势与变
+- [12-17 02:03][上海证券报] 立足“上海价格”辐射区域市场 期现合力构筑广西铝产业定价体系
+- [12-17 02:03][上海证券报] 头部险企透露2027年布局主线：向“新”发力 向“安”聚焦 向“老”深耕
+- [12-17 02:03][上海证券报] 寒潮扰动 农牧业龙头多措并举保生产
+- [12-17 02:03][上海证券报] AI硬件运输成新增长极 航空货运竞争逻辑迭代
+- [12-17 02:03][上海证券报] 星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期
+- [12-17 02:03][上海证券报] 字节跳动大模型业务账单：ARR突破500亿元
+- [12-17 01:59][证券时报] 厦金大桥（厦门段）进入交工验收阶段
+- [12-17 01:59][证券时报] 时报观察 | 充电宝安全标准升级 别让消费者预期“掉电”
+- [12-17 01:59][证券时报] 更加积极的财政政策如何更加“有效”落地？
+- [12-17 01:59][证券时报] 国家卫健委：“十五五”时期拟新增配置大型医用设备4009台
+- [12-17 01:58][证券时报] 锂电企业密集调整投资计划 扩产从拼规模转向优结构算细账
+- [12-17 01:57][证券时报] 算细账挺好 “扎堆”有风险
+- [12-17 01:57][证券时报] 生猪产能综合调控遭遇挑战 未来“两端共存、中间最难”
+- [12-17 01:57][证券时报] 钛白粉企业年末集中涨价 生产商几乎家家排单发货
+- [12-17 01:15][证券日报] 打造更多“中国服务”品牌 资本市场大有可为
+- [12-17 00:37][林甸之声] 【直通两会】中国人民政治协商会议林甸县第十二届委员会第一次会议主席团常务主席名单
+- [12-17 00:37][林甸之声] 【聚焦党代会】中国共产党林甸县第十八届委员会委员当选名单
+- [12-16 18:43][量子位] 李连杰，已经在用Seedance 2.6了！
+- [12-16 18:42][量子位] 花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打
+- [12-16 17:43][量子位] 百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA
+- [12-16 15:33][量子位] AI迈向持续在线，模思智能发布MOSS-Live 1.1
+- [12-16 15:17][量子位] 华为云携手任意门、元汐发布多场景交互AI硬件解决方案
+- [12-16 09:45][量子位] OpenAI Skydive刚发就被逆向！GitHub光速6.3k星
+- [12-16 09:18][量子位] 刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发
+- [12-16 08:30][量子位] 别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027
+- [12-17 03:09][美联储追踪] Dollar tops 162 yen, hits 21-month high on Fed rate outlook 
+- [12-17 03:06][AI 芯片股] $200M in stolen Nvidia chips recovered in California, police
+- [12-17 02:43][美联储追踪] Poll shows low approval for Trump and Fed’s rate hike - Tick
+- [12-17 02:09][AI 芯片股] New York Attorney General Letitia James investigating Nvidia
+- [12-17 02:06][AI 芯片股] New York Attorney General Letitia James opened probe into Nv
+- [12-17 03:45][CNBC] Principal CEO: Signs ‘AI was involved’ in cyberattack
+- [12-17 03:42][Bloomberg] Altria, Japan Tobacco Sweeten Imperial Bid to £28.5B
+- [12-17 03:42][CNBC] Micron's big Apple memory deal is the latest in a string of 
+- [12-17 03:40][CNBC] Kathryn Minshew: Jensen Huang isn’t the problem with corpora
+- [12-17 03:31][CNBC] A massive trade just happened in Anthropic. Watch Options Ac
+- [12-17 03:28][Bloomberg] AstraZeneca Finds Obesity Niche With $11B Rhythm Deal
+- [12-17 03:22][Bloomberg] Default Rates Up As 2028 ‘Maturity Wall’ Nears: Yoseloff
+- [12-17 03:21][Bloomberg] Defense Spending Bill Faces 'Tough Road' to Passage, Says Re
+- [12-17 03:17][Bloomberg] There Could Be a Smaller Number of Targets In The ‘Deals Oil
+- [12-17 03:10][美国贸易政策] ICYMI: On Fox, Cotton Discusses G20 Summit, Export Controls,
+- [12-17 02:52][CNBC] Pirro slams JPMorgan Chase, Capital One for debanking Trump 
+- [12-17 02:36][美国贸易政策] In the News: Mexico, Canada, EU - Sandler, Travis & Rosenber
+- [12-17 02:36][美国贸易政策] Forced Labor Import Restrictions on Bicycles Lifted - Sandle
+- [12-17 02:35][美国贸易政策] AD/CVD News: Balloons, Flanges, Hot-Rolled Steel, Solar Cell
+- [12-17 02:34][美国贸易政策] Foreign-Trade Zone News - Sandler, Travis & Rosenberg, P.A.
+- [12-17 02:32][路透] Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion 
+- [12-17 02:21][路透] Law requiring release of Epstein files takes effect at midni
+- [12-17 02:19][CNBC] The 'Santa Claus' rally looks in doubt. Here's how to hedge
+- [12-17 02:15][路透] Nvidia shifts some of Healthcare VP Powell's duties to Rory 
+- [12-17 02:15][CNBC] Use 5 phrases to respond to family 'guilt traps' during the 
+- [12-17 02:00][美国贸易政策] How China Obtained Export-Controlled AI Chips—and How to Sto
+- [12-17 01:53][路透] UnitedHealth to restructure pharmacy benefit unit in transpa
+- [12-17 01:38][AI 芯片股] New York attorney general investigating Nvidia over affairs,
+- [12-17 01:26][AI 芯片股] 3 reasons Apple's $8.5 billion Micron deal is great news for
+- [12-17 01:13][AI 芯片股] Anthropic in talks to buy $17 billion in Nvidia chips - Yaho
+- [12-17 00:38][美联储追踪] Bitcoin hovers above $42,000 as Fed rate hikes and AI jitter
+- [12-17 00:29][AI 芯片股] $200 million in Nvidia chips found inside stolen tractor tra
+- [12-17 03:47][金十数据] 美国财长贝森特：我们必须把制药业迁回国内。
+- [12-17 03:46][金十数据] 沙特联军：针对平民和民用设施的胡塞恐怖组织的系统性攻击将会得到回应。
+- [12-17 03:45][金十数据] 美国财长贝森特：如果发生什么事，美国人工智能公司会告诉我们。
+- [12-17 03:44][金十数据] 美国财长贝森特：（关于系统故障）在进行系统修补时，可能会出现故障。
+- [12-17 03:43][金十数据] 布伦特原油期货结算价为每桶86.18美元，上涨3.01美元，涨幅3.62%。
+- [12-17 03:43][金十数据] 美国财长贝森特：人工智能实验室在安全问题上正充当“良好的企业公民”。
+- [12-17 03:43][金十数据] 美国财长贝森特：认为人工智能放缓甚至可能是件好事。上世纪90年代，那是科技领域的投机泡沫。
+- [12-17 03:42][金十数据] 美国财长贝森特：我对人工智能建设的了解并不比大型超大规模云服务公司的首席执行官们更多。
+- [12-17 03:41][金十数据] 美国财长贝森特：不担心债务问题，也不担心人工智能引发的金融稳定问题。
+- [12-17 03:41][金十数据] 沙特联军：也门胡塞武装发射的飞行物袭击了吉赞的一座发电厂。
+- [12-17 03:41][金十数据] 美国财长贝森特：人工智能建设可能出现放缓。
+- [12-17 03:40][金十数据] 美国财长贝森特：与美国民主党参议员沃伦共进早餐。我们都认为需要压低价格。
+- [12-17 03:40][金十数据] 【以军误击联合国哨所致人死伤 以方披露初步调查结果】金十数据12月17日讯，当地时间16日晚，以色列国防军发表声明说，以
+- [12-17 03:39][金十数据] 消息人士称，联合国安理会投票显示，各方未就下一任秘书长人选达成一致。
+- [12-17 03:38][金十数据] 美国财长贝森特：在美国前总统拜登任期内，美联储在通胀问题上表现“极其糟糕”。
+- [12-17 03:36][金十数据] 美国财长贝森特：削减美国赤字需要减少支出、促进增长。
+- [12-17 03:36][金十数据] 美国财长贝森特：市场正在对民主党议程投反对票。
+- [12-17 03:36][金十数据] 美国财长贝森特：不担心民主党近期加税，因为美国总统特朗普拥有否决权。
+- [12-17 03:35][金十数据] 美国财长贝森特：希望美联储不要过度收紧政策。
+- [12-17 03:35][金十数据] 美国财长贝森特：美联储可能过于沉溺于过去。
+- [12-17 03:32][金十数据] 美国财长贝森特：我们可以降低赤字与GDP之比。
+- [12-17 02:46][华尔街见闻] 经纪商兼分析机构StoneX预计2026年全球咖啡市场将出现1390万袋（每袋60公斤）的过剩（即产量超过消费量），该预
+- [12-17 01:51][WSJ（追踪）] AliExpress Gets EU Nod on Plan to Adapt to Online Content Ru
+- [12-17 01:49][路透] UN Security Council meets in last-ditch effort to break dead
+- [12-17 01:40][海外AI前沿] States say OpenAI employees created an ‘agent-swarms-are-saf
+- [12-17 01:34][WSJ（追踪）] Samsung Raises U.S. Semiconductor Investment Plans to $133 B
+- [12-17 01:31][路透] Lower gasoline prices curb US retail sales, but consumer spe
+- [12-17 01:30][路透] Erdogan says Turkey talking to Indonesia and Russia about of
+- [12-17 01:23][路透] Wall St inches up in choppy trade as AI rebound wobbles, Fed
+- [12-17 01:00][Bloomberg] Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled
+- [12-17 00:41][路透] US Supreme Court to hear Trump administration appeal of his 
+- [12-17 00:40][路透] US terminating deportation protections for Sudanese migrants
+- [12-17 00:35][路透] Cuba says no talks happening with US even as Trump administr
+- [12-17 00:35][WSJ（追踪）] U.S. Crude Oil Stockpiles Post Weekly Decline - WSJ
+- [12-16 23:56][海外AI前沿] Four states suing Anthropic, SpaceX, more tech giants over h
+- [12-17 03:35][财联社] 美国财长贝森特表示：美国股市大跌是两个因素共同作用的结果 希望美联储不要过度收紧政策
+- [12-17 03:31][财联社] 美国财长贝森特表示：美国2026年经济增长率将达到3%
+- [12-17 03:31][华尔街见闻] 美国财长贝森特：与参议院Warren共进早餐。 我们都认为需要压低价格。
+- [12-17 03:30][华尔街见闻] WTI 1月原油期货收涨2.26美元，涨幅2.97%，报78.34美元/桶。 NYMEX 1月天然气期货收报3.8970
+- [12-17 03:25][华尔街见闻] 美国财长贝森特：在美国领导之下，七国集团（G7）将继续侧重于通过增长摆脱债务问题。 二十国集团（G20）峰会将于明年在爱
+- [12-17 03:22][财联社] 美国中期选举余波未平 石油行业高管担忧能源政策转向
+- [12-17 03:16][华尔街见闻] 当地时间12月16日下午，安理会就下一任联合国秘书长遴选举行第11轮意向性投票。本轮投票由安理会12月轮值主席国利比里亚
+- [12-17 03:15][央视财经] 存储芯片，将迎暴跌？最新预测→
+- [12-17 03:14][华尔街见闻] 美国电网运营商PJM Interconnection：提议取消2027年5月份的电网运力拍卖。 建议2030-31年启用
+- [12-17 03:13][TechCrunch] Cyera, a cybersecurity startup focused on agent safety, rais
+- [12-17 03:12][华尔街见闻] 伊朗外交部发言人巴加埃：美国已至少14次承认五个波斯湾国家及约旦参与了对伊朗的侵略行为，这些国家必须承担法律责任并支付赔
+- [12-17 03:09][华尔街见闻] Principle的CEO：诸多迹象表明，AI参与了（本公司近期所遭遇的）网络袭击。
+- [12-17 03:08][华尔街见闻] 即将就任的美国众议院议长哈基姆·杰弗里斯，民主党人，周三支持对先进人工智能模型进行强制性独立安全测试 ，并支持禁止基于人
+- [12-17 03:06][华尔街见闻] 德意志银行表示，尽管该行维持对2027年美元的总体看涨观点，但预计美元会出现一定程度的回调。 外汇宏观策略师Tim Ba
+- [12-17 03:02][The Decoder] Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-
+- [12-17 03:02][华尔街见闻] 美国国会议员们呼吁调查商务部长卢特尼克。
+- [12-17 02:54][华尔街见闻] 美国司法部：网络安全事件影响了“旧系统”。
+- [12-17 02:48][华尔街见闻] 纳斯达克100指数涨超2%，成分股CoreWeave目前涨10.9%，闪迪涨10.4%，AMD涨9.7%，希捷科技涨9.
+- [12-17 02:40][华尔街见闻] 标普：下调伊坎企业（IEP）评级至B-，之前为B+评级。
+- [12-17 02:37][财联社] 惠誉评级称：2026年11月美国私人信贷违约率降至5.8%
+- [12-17 02:30][The Verge] You can talk to Muse on Meta’s AI smart glasses now
+- [12-17 02:26][华尔街见闻] 美国参议院民主党领导人Schumer宣布第120届国会委员会主席人选：Warren将担任参议院银行委员会主席。 Wyde
+- [12-17 02:20][The Verge] Google scraps plan to force schools to allow AI summaries to
+- [12-17 02:16][华尔街见闻] 周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元（交易对手23家），上个交易日报3.32亿
+- [12-17 02:15][华尔街见闻] 美国财长贝森特：在G20领导人会议上，我与英国财政大臣希利会面，继续讨论加强我们的经济伙伴关系。 我们讨论了英国的长期愿
+- [12-17 02:13][财联社] Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局
+- [12-17 02:12][华尔街见闻] 谷歌公司：沉浸式音频概览测试版已上线Gemini Notebook。
+- [12-17 02:03][上海证券报] 冷暖急转推升用电负荷 煤炭、燃气迎阶段性需求高峰
+- [12-17 02:01][华尔街见闻] 美国联邦贸易委员会（FTC）：要求谷歌公司支付10亿美元了结指控。 就谷歌违反儿童在线隐私保护法一事达成和解。
+- [12-17 02:00][华尔街见闻] 苹果公司正大幅缩减售价3,699美元的 Vision Pro 头显的销售与生产。 目前，美国99%的零售门店已不再提供该
+- [12-17 02:00][华尔街见闻] 苹果公司正在缩减其Vision Pro头显的销售规模，目前消费者已无法通过公司在线商店下单并在美国99%的零售门店提取该
+- [12-17 02:00][TechCrunch] Cognition acquires Zellic, its second cyber acquisition in a
+- [12-17 01:58][华尔街见闻] 彭博美元指数创2025年4月2日以来新高。
+- [12-17 01:57][华尔街见闻] 美国众议院民主党公布《AI权利法案》框架，提出10项AI政策原则，作为新一届国会制定相关立法的路线图。该文件计划以决议形
+- [12-17 01:57][财联社] 泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点
+- [12-17 01:56][华尔街见闻] 12月16日，乌克兰总统泽连斯基在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。泽连斯基表示，
+- [12-17 00:50][黄金市场] XAUUSD|黄金现货|价格:3625.720|涨跌幅:-77.110 - TradingKey
+- [12-17 00:30][华尔街见闻] 欧洲STOXX 600指数收跌0.89%，连续第五个交易日下跌（期内累计下跌4.11%），报629.03点。 欧元区ST
+- [12-16 08:00][海外AI前沿] Hugging Face Memo Series: Open vs Closed Models for Security
