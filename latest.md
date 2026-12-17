@@ -1,4 +1,4 @@
-# 资讯采集 12-18 02:12（当日累积 308 条 · 本轮新增 22 条）
+# 资讯采集 12-18 02:56（当日累积 390 条 · 本轮新增 82 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -310,3 +310,85 @@
 - [12-17 14:17][海外AI前沿] Hugging Face announces two-page AI policy memos, starting wi
 - [12-17 08:36][海外AI前沿] OpenAI, Meta, DeepSeek face four-state AI safety lawsuit - T
 - [12-17 03:30][海外AI前沿] States sue OpenAI, Meta, Anthropic and Chinese AI giants ove
+- [12-18 00:04][国内AI动态] 全球最大开源模型技术解析：国产大模型如何实现性能与成本双突破 - Baidu AI Cloud
+- [12-17 22:06][国内AI动态] AI编程领域新突破：大模型赋能代码生成与优化实践 - Baidu AI Cloud
+- [12-17 20:51][国内AI动态] 解锁狗狗的行为语言训犬智能体亮相上海张江科学城-中新社上海 - 上海新闻
+- [12-18 02:50][新浪财经] 乌海葡萄：串起甜蜜产业链
+- [12-18 02:31][华尔街见闻] 上期所原油期货2702合约夜盘收涨3.59%，报582.80元人民币/桶。 沪金夜盘收涨1.67%，沪银收涨3.65%。
+- [12-18 02:24][西海都市报] 我省外贸进出口额64亿元
+- [12-18 02:24][西海都市报] 草原交易立标尺 托稳牧民增收底盘 ——玛沁县拉加藏原礼联合社重构高原活畜交易格局
+- [12-18 02:24][西海都市报] 低空经济实训示范推广基地落地西宁湟中
+- [12-18 02:24][四川在线-华西都市报] 成都词元券来了：单个主体全年最高200万元
+- [12-18 02:24][四川在线-华西都市报] 文化和旅游厅：川渝249家图书馆已实现通借通还
+- [12-18 02:16][央视] 京津双城首届儿童偶剧展演季在津启动
+- [12-18 02:07][上海证券报] 群星闪耀2026：青年科创者弄潮新质生产力
+- [12-18 02:07][上海证券报] 两部门：加强税贸协同 规范大宗商品贸易秩序
+- [12-18 02:06][上海证券报] 碳酸锂 供给收缩预期升温 价格止跌回升
+- [12-18 02:06][上海证券报] 原材料成本高企 碳纤维、焦炭产品涨价
+- [12-17 19:50][量子位] 推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API
+- [12-17 19:48][量子位] 还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理
+- [12-17 18:54][量子位] DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片
+- [12-17 18:00][量子位] 迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径
+- [12-17 17:49][量子位] AIROB消费级四足机器人Brio首次公开亮相
+- [12-17 17:34][量子位] OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人
+- [12-17 15:50][量子位] 762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？
+- [12-17 14:04][量子位] OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！
+- [12-17 13:39][量子位] 覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力
+- [12-17 11:24][量子位] 腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流
+- [12-18 02:51][AI 芯片股] Commerce Secretary Lutnick shifts blame over Nvidia AI chip 
+- [12-18 02:35][美联储追踪] BoE rate pause, ECB hike open door to possible policy diverg
+- [12-18 02:25][AI 芯片股] Nvidia catapults US stocks after Lutnick hearing provides ‘n
+- [12-18 02:22][美联储追踪] European Central Bank raises rates by a quarter point to con
+- [12-18 02:03][AI 芯片股] Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch - NVIDIA
+- [12-18 01:56][美联储追踪] Fed officials united on inflation fight, but keeping rate vi
+- [12-18 02:49][海外AI前沿] AWS discloses role in OpenAI containment testing amid broade
+- [12-18 02:45][Bloomberg] Momentum Trade Is Over, Be Tactical on Equities, Says Morgan
+- [12-18 02:43][海外AI前沿] Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scruti
+- [12-18 02:39][路透] Commerce Secretary Lutnick, facing bipartisan anger, deflect
+- [12-18 02:25][美国贸易政策] In combative Senate Banking Committee hearing, Lutnick defen
+- [12-18 02:24][路透] Nvidia shares jump as Lutnick defends China chip controls - 
+- [12-18 02:13][美国贸易政策] Customs Enforcement Measures Saw Big Jumps in FY 2026 - Sand
+- [12-18 02:12][美国贸易政策] U.S. Announces Reciprocal Trade Agreement with Colombia - Sa
+- [12-18 02:11][美国贸易政策] AD/CVD News: Aluminum Foil, Aluminum Sheet, Lumber, Steel Pi
+- [12-18 02:11][美国贸易政策] Import Restrictions on Polyester Fiber Having Mixed Results,
+- [12-18 02:11][WSJ（追踪）] GOP-Led House Votes 415-5 to Override Trump’s Veto of Epstei
+- [12-18 02:10][美国贸易政策] Export Restrictions Further Eased for Syria - Sandler, Travi
+- [12-18 02:10][CNBC] Volkswagen to build new Audi vehicle at EV startup Scout Mot
+- [12-18 01:25][路透] US House votes overwhelmingly to approve Chinese car ban - R
+- [12-18 01:11][路透] KLM to phase out loyalty programme citing climate concerns -
+- [12-18 01:07][路透] US appeals court overturns $525 million patent verdict again
+- [12-18 00:37][AI 芯片股] Howard Lutnick Is Moving More Stocks Than Just Nvidia - Barr
+- [12-18 02:54][金十数据] 【美股周五将迎史上最大规模期权到期 名义金额达7.6万亿美元】金十数据12月18日讯，据花旗集团数据，名义价值约7.6万
+- [12-18 02:52][金十数据] 据塔斯尼姆通讯社：伊朗外长阿拉格齐称，伊朗绝对不打算干涉黎巴嫩的内政；会提供建议，但不干涉。始终支持黎巴嫩，真主党会自行
+- [12-18 02:51][金十数据] 据塔斯尼姆通讯社：伊朗外长阿拉格齐称，美国总统曾多次表示，向伊朗反对派运送了武器，但不知道去了哪里；这种“不知道去了哪里
+- [12-18 02:46][金十数据] 【报道：英伟达拟与云服务商分享新芯片收入 保留海外服务器所有权】金十数据12月18日讯，据外媒援引知情人士报道，英伟达(
+- [12-18 02:42][金十数据] 英伟达(NVDA.O)提议与云公司就新芯片的收入进行分成。
+- [12-18 02:42][金十数据] 英伟达(NVDA.O)公布了12月10日宣布的业务模式转变细节，在新方案下将保留海外芯片的所有权。
+- [12-18 02:41][金十数据] 美国参议院已获得足够票数推翻美国总统特朗普对爱泼斯坦文件法案的否决，投票仍在继续。
+- [12-18 02:36][金十数据] 据伊朗学生通讯社：霍尔木兹海峡交通控制指挥官称霍尔木兹海峡近期不会开放，只有在最高统帅的命令下才会开放。
+- [12-18 02:33][金十数据] 【美股三大指数集体走高 纳指涨幅扩大至4%】金十数据12月18日讯，纳斯达克综合指数盘中涨幅扩大至4%，标普500指数涨
+- [12-18 02:32][金十数据] Mistral AI与英伟达(NVDA.O)联合推出Mistral 5 Nano和Flash。
+- [12-18 02:31][金十数据] 【夜盘主力合约收盘】金十数据12月18日讯，截至2:30收盘，沪金主力合约收涨1.67%，报804元/克，沪银主力合约收
+- [12-18 02:30][金十数据] 上海黄金交易所黄金T+D 12月17日（周四）晚盘收盘上涨1.21%报801.56元/克； 上海黄金交易所白银T+D 1
+- [12-18 02:24][金十数据] 标普500指数扩大涨幅至3%。
+- [12-18 02:19][金十数据] Anthropic(ANT.O)在Claude桌面端面向免费、Pro、Max和Ultra用户推出Quick Write测
+- [12-18 02:18][金十数据] 据相关声明：和平委员会、加沙管理委员会（NCAG）与埃及签署协议，培训加沙新的民事警察部队。
+- [12-18 02:17][金十数据] 美联储在固定利率逆回购操作中总计接纳了4个对手方的195.02亿美元。
+- [12-18 02:17][金十数据] 美国参议院开始投票，拟推翻美国总统特朗普对爱泼斯坦文件法案的否决。
+- [12-18 02:17][金十数据] 惠誉：2026年第三季度北美私人信贷状况小幅走弱。
+- [12-18 00:50][海外AI前沿] OpenAI and Anthropic Adjusted Safety Rules to Fit Model Laun
+- [12-18 02:54][华尔街见闻] 当地时间17日晚，伊朗军队表示，几个小时前，一艘位于霍尔木兹海峡以东的船只在触雷后起火。（央视）
+- [12-18 02:53][华尔街见闻] 当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。调查
+- [12-18 02:53][The Verge] People are going viral turning GPT-6.3 Astra into a surveill
+- [12-18 02:43][华尔街见闻] 英伟达正在提出一种新的商业模式，根据该模式，该公司将在美国以外保留数据中心服务器的所有权，并与云服务商分享收入。 英伟达
+- [12-18 02:42][华尔街见闻] 英伟达公司已开始提出一种新商业模式的定价条款及其他细节，根据该模式，该公司将在美国以外保留数据中心服务器的所有权，并与云
+- [12-18 02:39][The Decoder] Anthropic publishes hundreds of AI-generated biology hypothe
+- [12-18 02:32][华尔街见闻] Anthropic在其他应用中新增Claude快速书写听写功能。
+- [12-18 02:29][TechCrunch] Mistral takes aim at China’s open AI dominance with two new 
+- [12-18 02:25][华尔街见闻] 标普500指数涨幅扩大至3%，纳斯达克100指数涨4.1%，半导体指数涨7.7%，银行指数涨2.9%。 莫德纳维持超过2
+- [12-18 02:22][华尔街见闻] 由维什瓦斯・帕特卡牵头的摩根士丹利策略师在研报中写道，随着2027年AI融资需求上升，信贷市场将迎来更高、但可预期性更强
+- [12-18 02:16][华尔街见闻] 周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元（交易对手4家），上个交易日报98.71
+- [12-18 02:14][华尔街见闻] 一份内部备忘录显示，美国国务院在发生一起“潜在安全事件”后，已将部分系统下线。国务院网络事件响应小组正在对此展开调查。如
+- [12-18 02:06][上海证券报] 岁末“超级央行周”“鹰”声来袭
+- [12-18 00:30][华尔街见闻] 欧洲STOXX 600指数收涨1.2%，报636.55点。 欧洲央行宣布加息当天（行长拉加德任期内最后一次主持政策会议）
+- [12-17 06:14][海外AI前沿] OpenAI Pushes for Federal AI Rules as States Sue Over Safety
