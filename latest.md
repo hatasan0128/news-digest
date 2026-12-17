@@ -1,4 +1,4 @@
-# 资讯采集 12-17 22:16（当日累积 1634 条 · 本轮新增 247 条）
+# 资讯采集 12-17 22:16（当日累积 1630 条 · 本轮新增 243 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -1397,6 +1397,7 @@
 - [12-17 21:17][国内政策] 新华社消息丨国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办 - 新华网
 - [12-17 21:13][国内政策] 菲律宾央行连续第五次加息 基准利率升至5.75% - 中国新闻网
 - [12-17 21:03][国内政策] 国家发改委发布首批支持民营企业参与的标志性重大应用场景项目 - 京报网
+- [12-17 20:58][国内政策] 工信部召开信息通信行业电信网络诈骗前端治理工作会议 - 21财经
 - [12-17 20:36][国内政策] 英国央行爆冷了 - 中国基金报
 - [12-17 22:15][金十数据] 【国家防减救灾委办公室、应急管理部调度部署新一轮大范围雨雪冰冻天气防范应对工作】金十数据12月17日讯，12月17日上午
 - [12-17 20:06][国内政策] 国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办 - 中国网新闻中心
@@ -1424,6 +1425,7 @@
 - [12-17 22:02][北京商报] 2027年拟建成5个智慧养老院，北京朝阳高质量推动养老事业产业融合发展
 - [12-17 22:02][扬眼] 数字赋能！盐城这座老泵站实现“智”变
 - [12-17 22:02][扬眼] 海安：“书记项目”提升民生温度
+- [12-17 22:01][南方都市报] 不用真机采集数据，自变量让机器人跟着人学干活
 - [12-17 22:01][新浪财经] 千万级优惠！
 - [12-17 22:00][中国新闻网] 甘肃地震一博主伪造百万捐款截图，实际仅捐0.1元，已被行拘，法律解读是否构成诈骗罪
 - [12-17 22:00][新浪财经] 石塘镇京群村：聚力典型村建设 绘就和美京群新画卷
@@ -1463,7 +1465,6 @@
 - [12-17 21:46][大河财立方] 为让企业买单 AI厂商帮企业算经营账
 - [12-17 21:46][21世纪经济报道] 中国商业航天的2026：回收落地 商业化提速
 - [12-17 21:46][新华财经] 研判金融安全与智能治理 专家建言金融高质量发展
-- [12-17 21:44][时代周报] 8部门如何服务企业出海？商务部答时代周报：一网办、一站式、一证通
 - [12-17 21:43][新黄河] 欧盟对TikTok罚款19.1亿欧元，TikTok指决定基于政治原因并将上诉
 - [12-17 21:40][央视新闻客户端] “数”说丰收！一组“三农”成绩单请查收
 - [12-17 21:37][第一财经] 进口增速时隔5年反超出口，AI产业链拉动“大进大出”
@@ -1478,7 +1479,6 @@
 - [12-17 21:30][华尔街见闻] 壁仞科技在港交所公告，于2026年12月17日向若干雇员参与者授出合共337.851万份H股股份激励计划奖励及90.86
 - [12-17 21:05][华尔街见闻] 夜盘期货开盘，LPG涨超4%，聚乙烯、原油、沪银、丙烯、乙二醇、甲醇涨超3%，纯苯、苯乙烯、燃油涨超2%。
 - [12-17 14:05][国内AI动态] 上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用 - 财联社
-- [12-17 11:10][国内AI动态] 智汇泰达·数启新程《天津经开区“人工智能+制造”发展报告》发布 - 新华网
 - [12-17 20:05][华尔街见闻] 元力股份公告，公司董事长、总经理许文显，董事、副总经理李立斌，副总经理姚世林，财务总监池信捷，董事会秘书罗聪于2026年
 - [12-17 20:05][华尔街见闻] 华映科技公告，2026年12月15日至12月16日，持股5%以上股东中华映管（百慕大）股份有限公司通过集中竞价交易累计被
 - [12-17 20:05][华尔街见闻] 天齐锂业公告，2026年12月16日TLH收到《修订评税通知书》，认定其2021年1月1日至2021年12月31日纳税年
@@ -1499,17 +1499,14 @@
 - [12-17 22:09][CNBC] European Central Bank follows Fed with rate hike after surpr
 - [12-17 22:04][CNBC] Jim Cramer's top 10 things to watch in the stock market Thur
 - [12-17 22:00][路透] EU adopts new Russia sanctions package targeting athletes an
-- [12-17 21:59][美国贸易政策] Dentons Capitol Insights – Sounding the Drumbeat in Washingt
 - [12-17 21:58][海外AI前沿] Former Employees Accuse OpenAI and Anthropic of Weakening AI
 - [12-17 21:57][路透] Wall St set to rise at open as chip rally rolls on; Lutnick 
 - [12-17 21:53][CNBC] Peterson: The financial system’s biggest cyber risk is the F
 - [12-17 21:51][CNBC] Up-and-coming cybersecurity companies may get edge in battle
 - [12-17 21:46][Bloomberg] Highland Spring Taps Bridge Lender as Owner’s Debt Sours
-- [12-17 21:45][美国贸易政策] Commerce Secretary Lutnick set to address Nvidia export cont
-- [12-17 21:41][美国贸易政策] Sen. Dave McCormick tightening U.S. export controls: There's
-- [12-17 21:39][美国贸易政策] Lutnick faces Senate grilling on how restricted Nvidia chips
-- [12-17 21:36][美国贸易政策] Lutnick Testifies as Hope for New Chip Export Law Fades: 8 K
 - [12-17 21:34][海外AI前沿] Four States Sue OpenAI, Anthropic and Google to Pause High-R
+- [12-17 21:29][WSJ（追踪）] Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ
+- [12-17 21:25][WSJ（追踪）] TikTok Hit by Record $2 Billion EU Fine - WSJ
 - [12-17 21:22][CNBC] Senate passes bill banning Chinese automakers in U.S. until 
 - [12-17 21:22][路透] Poland's Orlen halts gas trading after cyberattack - Reuters
 - [12-17 21:16][Bloomberg] Congo Tells Ivanhoe, Zijin Copper Mine to Cancel Open Pit Te
@@ -1523,10 +1520,10 @@
 - [12-17 20:49][CNBC] Moderna, Merck say individualized cancer vaccine showed prom
 - [12-17 20:49][Bloomberg] Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Em
 - [12-17 20:47][路透] TikTok fined record $2 billion by EU over harmful addictive 
-- [12-17 20:45][美国贸易政策] Commerce Secretary to testify: Sen. Mike Rounds on export co
+- [12-17 20:42][WSJ（追踪）] CarMax Profit Gains as Turnaround Continues - WSJ
 - [12-17 20:39][海外AI前沿] Four US states sue OpenAI, Anthropic, Google and Meta over h
+- [12-17 20:35][WSJ（追踪）] Merck, Moderna See Positive Results for Cancer Vaccine in Bl
 - [12-17 20:29][Bloomberg] BOE Keeps Rates on Hold in Surprise 5-4 Decision
-- [12-17 20:26][美国贸易政策] Lutnick to tout 'augmented and enhanced' export controls in 
 - [12-17 20:24][路透] EXCLUSIVE: US Senate panel to seek testimony from Nvidia boa
 - [12-17 20:18][路透] IKEA to roll out more than 200 city-centre stores in two yea
 - [12-17 20:02][美联储追踪] Bank of England holds interest rates at 4%, against expectat
@@ -1535,6 +1532,9 @@
 - [12-17 19:30][AI 芯片股] Chip stocks rally ahead of Lutnick's Nvidia grilling - CNBC
 - [12-17 19:24][美联储追踪] Gold gains as dollar weakens; Fed rate concerns linger - Reu
 - [12-17 19:00][AI 芯片股] Nvidia stock got cut in half — and the bond market saw it co
+- [12-17 18:56][AI 芯片股] China’s Military Orders Nvidia AI Chips for Robots and Drone
+- [12-17 22:16][金十数据] 【OpenAI首款硬件设备发布时间推迟，公司寻求企业级应用场景】金十数据12月17日讯，据The Information
+- [12-17 22:16][金十数据] 欧洲央行行长拉加德：欧洲央行正在审查所有网络安全措施。
 - [12-17 22:16][金十数据] 欧洲央行行长拉加德：人工智能对网络安全的影响是我们高度关注的事项。正在深化与银行业就网络安全问题的对话。
 - [12-17 22:14][金十数据] 欧洲央行行长拉加德：欧元走弱对通胀产生影响。
 - [12-17 22:14][金十数据] 欧洲央行行长拉加德：不执着于任何特定汇率，汇率是加剧通胀压力的因素之一。
@@ -1551,10 +1551,7 @@
 - [12-17 22:10][金十数据] 俄罗斯国防部称，俄武装力量打击了扎波罗热水电站用于运输武器的立交桥。
 - [12-17 22:10][金十数据] 【花旗：预计2027年铜价将升至1.3万美元/吨】金十数据12月17日讯，花旗周四表示，在基准情景下，预计明年铜价将上涨
 - [12-17 22:10][金十数据] 欧洲央行行长拉加德：关键利率“接近”限制性水平。
-- [12-17 22:09][金十数据] 欧洲央行行长拉加德：最近几周融资条件有所放松。
-- [12-17 22:09][金十数据] 欧洲央行行长拉加德：将在框架讨论中重新审视银行准备金问题。
 - [12-17 20:11][Bloomberg] China’s Cold Winter Tests the Limits of Global Coal Supplies
-- [12-17 20:11][美国贸易政策] Senate panel to seek Nvidia board chair’s testimony on expor
 - [12-17 20:08][Bloomberg] AI Gives Teenage Hackers Skills Once Reserved for Nations
 - [12-17 20:04][路透] Moderna and Merck say mid-stage bladder cancer vaccine trial
 - [12-17 20:00][CNBC] Airport terminals are more beautiful than ever, but delays a
@@ -1569,15 +1566,14 @@
 - [12-17 19:40][CNBC] Stellantis hits fresh low as China competition bites, invest
 - [12-17 19:37][路透] Senators to press Commerce Secretary over Nvidia chip smuggl
 - [12-17 19:36][海外AI前沿] OpenAI Wants to Hide the Complexity of AI Agents Behind a Si
-- [12-17 19:35][美国贸易政策] China’s rare earth export controls land on the G20 agenda as
 - [12-17 19:30][Bloomberg] Mali Frees 18 Hostages as Militant Threat Grows Near Mining 
 - [12-17 19:30][Bloomberg] Rising Living Costs Drive Lower-Income Americans to Tap Home
 - [12-17 19:24][路透] EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention des
-- [12-17 19:21][美国贸易政策] News US sanctions can catch freight forwarders – even after 
 - [12-17 19:18][海外AI前沿] OpenAI Meets Bank Resistance Over a Bigger Credit Line Befor
-- [12-17 19:00][美国贸易政策] Jamie Raskin Demands DOJ Briefing On Nvidia Export Control F
+- [12-17 19:16][WSJ（追踪）] We’re Watching the Wrong Stock Market Target - WSJ
 - [12-17 18:41][路透] What next for Le Pen's legal woes ahead of French presidenti
 - [12-17 18:36][路透] Trump gambles on Saudi nuclear deal to win Israel recognitio
+- [12-17 18:31][WSJ（追踪）] Exclusive | Gold Is Headed for Its Weakest Year Since 2013. 
 - [12-17 22:16][华尔街见闻] 为深入开展群众身边不正之风和腐败问题集中整治工作，上海警方依托“砺剑2026”专项行动，会同医保、药监等行政监管部门，发
 - [12-17 22:15][华尔街见闻] 浙江是滑雪杖、雪盔、雪镜等冰雪运动装备的主要生产地，产品不但满足内销，还大量出口。记者了解到，以往浙江冰雪装备企业的生产
 - [12-17 22:15][华尔街见闻] 欧洲央行行长拉加德：央行不执着于任何特定汇率。

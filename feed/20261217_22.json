@@ -2,7 +2,7 @@
  "generated_at": "2026-12-17 22:16",
  "slot": "2026-12-17 22:00",
  "window_hours": 3.8,
- "count": 247,
+ "count": 243,
  "items": [
   {
    "uid": "7d41872b786878bc",
@@ -99,6 +99,18 @@
    "zh_sum": "",
    "body": "国家发改委发布首批支持民营企业参与的标志性重大应用场景项目 京报网",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzdVJvM09PWmhqYkRrQUJWUVFyOFZHQjRYTnlxSzlmV2sxcktTNmZTN1NlNnZnOWtLU3RGXzRsX0lQV20xdUtkajBzMEx3OElzNS1TRXhnaU5zTHdGd0E?oc=5"
+  },
+  {
+   "uid": "9e7d08de17a797b7",
+   "t": "12-17 20:58",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "工信部召开信息通信行业电信网络诈骗前端治理工作会议 - 21财经",
+   "zh_sum": "",
+   "body": "工信部召开信息通信行业电信网络诈骗前端治理工作会议 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWtUa20zSEFKN005d0Q1Z3E0SnBfVFl4S0NCQU1sbWtSQVFnMnJyNmQ2NDVzZG1CUXFuVmtCcl9SaVV4ZFhtdXZxc0d3WW1EQjNFNGRCTTBEYmtiSnVCTDZRNF95RjRSU1pxN0lyalF5bEN6QW5IZGF3UnQwb0QxazBHbGhlZGU3OUVDeQ?oc=5"
   },
   {
    "uid": "abf6a48190406469",
@@ -423,6 +435,18 @@
    "zh_sum": "",
    "body": "转自：扬子晚报“老市场焕新颜，家门口又有烟火气了！”海安市李堡镇老旧农贸市场，经过集装箱式改造，昔日的民生治理短板，变成了即将亮相的“淘堡集市”。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkenfce6375773.shtml"
+  },
+  {
+   "uid": "ce315846888ed86f",
+   "t": "12-17 22:01",
+   "src": "南方都市报",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "不用真机采集数据，自变量让机器人跟着人学干活",
+   "zh_sum": "",
+   "body": "教机器人铺床、拉窗帘、打扫卫生，能否不用把机器人搬到家里，人类直接演示一遍，就能让机器人学会干活？12月17日，自变量机器人（XSquareRobot）正式发布XRZero-G1，一套覆盖无本体数据采集、自动化质量管理、目标任务后训练与跨本体部署的系统。",
+   "url": "https://finance.eastmoney.com/news/1355,202612173958228055.html"
   },
   {
    "uid": "d1843adf158d6107",
@@ -893,18 +917,6 @@
    "url": "https://finance.eastmoney.com/news/1352,202612173958189469.html"
   },
   {
-   "uid": "c7468ec3bea18d37",
-   "t": "12-17 21:44",
-   "src": "时代周报",
-   "zone": "domestic",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "8部门如何服务企业出海？商务部答时代周报：一网办、一站式、一证通",
-   "zh_sum": "",
-   "body": "当出海从少数企业的先锋战略，变成一场集体行动，该办哪些手续、找谁去咨询、如何合规，成为了每一个出海企业要辗转找寻的答案。今年9月，国务院将“企业出海服务”纳入了《“高效办成一件事”2026年度第二批重点事项清单》。",
-   "url": "https://finance.eastmoney.com/news/1355,202612173958191381.html"
-  },
-  {
    "uid": "856abd6204e605a8",
    "t": "12-17 21:43",
    "src": "新黄河",
@@ -1071,18 +1083,6 @@
    "zh_sum": "",
    "body": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用 财联社",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xZm1Tc2NITGlpaGxEUHgzN2FKWi1kMGRhOVF0VHotVmxnbWdIdF95cE1ZendiMWlRTllkRXhlRXRsNzlKdXdRMQ?oc=5"
-  },
-  {
-   "uid": "df3f552e384a2f36",
-   "t": "12-17 11:10",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "智汇泰达·数启新程《天津经开区“人工智能+制造”发展报告》发布 - 新华网",
-   "zh_sum": "",
-   "body": "智汇泰达·数启新程《天津经开区“人工智能+制造”发展报告》发布 新华网",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUcxNDVUTjNvSjV6WjJWcldOSGJ6OW03WXI0NEw5bEdKWHNGLWxISndBU0Y4NUFLU0xOT1JvUkJPYUJUUTJhV2hnbFVVR1Q4UjkwVTI2elF3QUE5eEE0Z2lkbWxQRXNXZWVpYXR2OXJmN21mQ3l4VUh4d2dSaThWVw?oc=5"
   },
   {
    "uid": "38a5121f968c926c",
@@ -1325,18 +1325,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5"
   },
   {
-   "uid": "58415ca55a3514a0",
-   "t": "12-17 21:59",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Dentons Capitol Insights – Sounding the Drumbeat in Washingt",
-   "zh_sum": "",
-   "body": "Dentons Capitol Insights – Sounding the Drumbeat in Washington – December 2026 Dentons",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmhpVl93aktqUXkzemVjNzJQNVNtSmdCNVNmdGhoNHBNN1lkaWNSSjIwNW1xd0NOU3M0dHVMMTItYXA2YWRsODJ2WXVzX0Z3ZGozd0xGQkltYkJKYzgzdThBWjVJVmV6Z3BhOXVIMm85dlNhRnhTLURPMW5pTmZUaHJiTlpZMDE2SGRPeENFWXg2WUpzSDZZUEdzZ0pjX1ZXOVItN084QTdHdTNzVkhhbHZTbzd6N3hSMm1HbnVEVzdkRFlfVEtxRnZ3QzNpc2ZidndtenpzeC1qUjhZZ2NoRGFqaVU?oc=5"
-  },
-  {
    "uid": "5a3e6f1935a84dbb",
    "t": "12-17 21:58",
    "src": "海外AI前沿",
@@ -1397,54 +1385,6 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/highland-spring-taps-bridge-lender-as-owner-s-debt-sours"
   },
   {
-   "uid": "fa70a1fe2931b85b",
-   "t": "12-17 21:45",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Commerce Secretary Lutnick set to address Nvidia export cont",
-   "zh_sum": "",
-   "body": "Commerce Secretary Lutnick set to address Nvidia export controls Fox News",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Cb1RQZUxTVElfU284VW96YTI4RU9yUDFESUNJNXRza1pqZ0JVcHRtN1dnMExYejUta2hMWEhNUHg5RVJ0b2MyQzFwanJlMnhadVlqSjFR?oc=5"
-  },
-  {
-   "uid": "22f705b43af5e3e9",
-   "t": "12-17 21:41",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Sen. Dave McCormick tightening U.S. export controls: There's",
-   "zh_sum": "",
-   "body": "Sen. Dave McCormick tightening U.S. export controls: There's been lots of holes in the system CNBC",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc2pSemRhUkt1OFNLeUpVNVMzYUFKNGFBajNaZWI3Rk9pNGVUbHVMTWNvR3ZTU0dNMXFGS1lZTk1zbnhrdWFtdFdrc21HSXpkRl9ZUy13XzFnSlBINHZ3NEhkNzQ5bUpLREEtTHkwanVQdTVleExSejlsWWtURjFmQ21ZclZJXy1rRGlyY0ttTWYyNUNTNHJaNHRKSk9ldHF0UDJqLUxPam5xLW5PNUIwOG1kZnc3N0Q1bWhVRlYtWXBiaXExMUVrM1ZLSm8?oc=5"
-  },
-  {
-   "uid": "c5b197d00d059c24",
-   "t": "12-17 21:39",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Lutnick faces Senate grilling on how restricted Nvidia chips",
-   "zh_sum": "",
-   "body": "Lutnick faces Senate grilling on how restricted Nvidia chips ended up in China NBC4 Washington",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNjFydjV3cjE0WWE5d2xjMnkwaXVxOFkwR0ZfY0NmM2k4LWdKSENxRUozZkJua3d4NFBDWEhEdGloc25OZ3FNN2lkalBkUGc0eFpIZDJ2ejhkSmltbzhjZGdkUklYM3B5bGM4QTN1VEpPMklxVDlkYmY0ajNOeDBERWt6X2hZdktWaFBWdnNNYVBGWWJXZkQtTS02TWsxNU5RYlZkVnVSRE9wVTd3dXpfdHBjT0lrR2pkdHcwb3NubnpaenNBVlZub3JmWdIB0wFBVV95cUxOOTIxQ2ZLekp4MUZtR2tOUHhMQ09PeXlRMnkxUlFPbGI4dUJpMzlCazdHbnVYSEh1SWJXZ29ualBiVGMzeUFwZHpLR2R0SEFjWXFXcUIwNFNCeG5wZGFEOEhTbURqM1hoS3U0ZktXRkZCYmI2M19aOThMOUIxWmotOHl5bWNreWZJSy05VjV6MFltV214Qlo4WC1oZHNpdHpGZldYcUhPLXlhNDVoZUZRTml1NTNfMXhwS3o3OHliUWpWVTFESW5Ha2xOM1QwUFIxamhV?oc=5"
-  },
-  {
-   "uid": "37d605d50e74eda2",
-   "t": "12-17 21:36",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Lutnick Testifies as Hope for New Chip Export Law Fades: 8 K",
-   "zh_sum": "",
-   "body": "Lutnick Testifies as Hope for New Chip Export Law Fades: 8 Key Items Shaping the Stock Market Thursday RealMoney Pro",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblFCXy1fdE9LX28xYTZDMUltTlZZM1Q2V3NlVHBqc3RLRmV2Vkh5eUdHQlFZamJrTFRDcmlMeXdHb0tFc1NWMm9rTWVqRXpQNkZLYk9XRHg5LW1GaXJqZkk0TjFwa3J0aFRQRGMzZFhwMEVMTXc5eE1xRk9FZC0xamZQcG1NTENhQTJySkNSNXMtSzNhN3p4eDl5NE40SEJZVGFwaXE1MDRRNFZiZkdLeXBxNFdyNHk1QzZtcGl1eDhvX2hUb3N2TjJvd2Z1LVhHR1pF?oc=5"
-  },
-  {
    "uid": "90355a89274b6257",
    "t": "12-17 21:34",
    "src": "海外AI前沿",
@@ -1455,6 +1395,30 @@
    "zh_sum": "",
    "body": "Four States Sue OpenAI, Anthropic and Google to Pause High-Risk Frontier AI, Citing CEOs' Own Warnings Latin Times",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHN4dnF2d2FoeWtxN1lKTURXU1dkeF9BWUgxNVhtOFZDVk1PZzVGR1dUazN1T0xibUdGQUlwOFhYWjAzMnFGb2VXeldUZzZkeFZTVTNJOFlkUDZYUFJNYzgwVlhxUnVsNTVxVmNSZmpVeEJGTUJpZGc5QnZhQUp6RFZpM2dJUQ?oc=5"
+  },
+  {
+   "uid": "7c8514e9297962e3",
+   "t": "12-17 21:29",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
+   "zh_sum": "",
+   "body": "Why Europe’s Central Banks Are Cooling on Rate Hikes WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5"
+  },
+  {
+   "uid": "76e54aa5964e98a7",
+   "t": "12-17 21:25",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "TikTok Hit by Record $2 Billion EU Fine - WSJ",
+   "zh_sum": "",
+   "body": "TikTok Hit by Record $2 Billion EU Fine WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa0JfR2hTNG1VMW50cWY1MG4tdl9VRmJwRDRLeXo2TXpuZUpvbWpadnJTdU1ZMDhzbDA0aHFRS24yUnJJRzVoRGsxOHZBa0NtME11ejhhN0gxSG1fRkFMWFRFMDI5ZUxOdWV6UU1tM1R5VEdSR0g3cUcwNFpycndRWm51WkNPRXBYY1VPM3JwdVZtcTI1?oc=5"
   },
   {
    "uid": "bc4b141ac49199ce",
@@ -1613,16 +1577,16 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5"
   },
   {
-   "uid": "9e1fb7bfd8e00372",
-   "t": "12-17 20:45",
-   "src": "美国贸易政策",
+   "uid": "0ea1aa4b27419a2a",
+   "t": "12-17 20:42",
+   "src": "WSJ（追踪）",
    "zone": "international",
    "cat": "other",
    "important": 0,
-   "zh_title": "Commerce Secretary to testify: Sen. Mike Rounds on export co",
+   "zh_title": "CarMax Profit Gains as Turnaround Continues - WSJ",
    "zh_sum": "",
-   "body": "Commerce Secretary to testify: Sen. Mike Rounds on export controls enforcement CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMzdkUF9XUk5Xc1Q1VkRoWDhPQnlTUGZybVp0UEh0dzkxamFxSjMzQWpfUExLb0RJV2FLMHc3WHJzNXN0YjA1S1oxcTIyM0N3VGFSTkVuUnAxMTZUTGlfbDNtVWMzUVMwWTZxekEzMjAwak9xS1htUXJrYjRpM29rdlhjdmIyeW9QbERoa2Y0aE5qRk10OHdySm5pbTZNdkFhMEIzOEQzUnJkYVliQ1VHWXBTeDNfNENXQzA4?oc=5"
+   "body": "CarMax Profit Gains as Turnaround Continues WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVFuQlRjSTBzaUgzMndyOGZWQVBZcXR0cWVPb04wTFRNXy1wbUhHbGxIbmwwZWVUV05ldDhmZVVPV3BhZDU4ZFZIV3lieHFCdmlXV2xjYjdkLVVmaWh4dTBLRXZVeWlaTE1pQ21EbTdUOUgyUVM1WXU5ZWEzN3RjbFg4YS1JMFpEaDM4NkRFSXdnQQ?oc=5"
   },
   {
    "uid": "e5d071df6c100d1b",
@@ -1637,6 +1601,18 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaG9ya1g5QTExaXJOTEM0Rk9LTC1uRlN5ZmZyMWlkaVNfQUM0eUNHNFNCbzZlTjFqRFhEMWcxelE0M21IaHo4YXlQcWhNRE9jaUN3WV94c1hNdTVqVzdOeFdLV3prRUMyMmFaX2lESVd5Z3dzWFpIMk9kQU9BY2l1cENpSzR2SHIxcHRhVGNPQXMtd2pnSW9VMS0tYw?oc=5"
   },
   {
+   "uid": "e94ce3053c14c101",
+   "t": "12-17 20:35",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Merck, Moderna See Positive Results for Cancer Vaccine in Bl",
+   "zh_sum": "",
+   "body": "Merck, Moderna See Positive Results for Cancer Vaccine in Bladder-Cancer Study WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0hoRUlLS1lNZmRXbml0RVFrVEF2ckhwMDR2eVdXb1FUWHo3WkhGMkJ6MldXZWZVN3ZnSmxYWU5lcEUxOHU1bVVmNUlCRkV1cUxYT2Q2bkNjYTRwTEw4dVJMMzJoN0FBNXdDRlotd1V1Q2ZqWHlZX2pNeTdkak95Zzd0azljZFBYTjB5bWNJbFdRWk5XZGdJUjQyOUcyTk1ScTEyRWVYc3ltZzJ1VmtvWUdXSGxZWHFiNGpnbA?oc=5"
+  },
+  {
    "uid": "125aa85fac6d666a",
    "t": "12-17 20:29",
    "src": "Bloomberg",
@@ -1647,18 +1623,6 @@
    "zh_sum": "",
    "body": "The Bank of England’s Monetary Policy Committee voted 5-4 to hold interest rates at 4% in its final meeting of the year. Economists surveyed by Bloomberg News expected an increase. Jonathan Ferro and Lisa Abramowicz have the details. (Source: Bloomberg)",
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video"
-  },
-  {
-   "uid": "fc19a732a4bb2970",
-   "t": "12-17 20:26",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Lutnick to tout 'augmented and enhanced' export controls in ",
-   "zh_sum": "",
-   "body": "Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUVheXlkd2FmUUM3R2M3Q2ktaTRWazcySmE5d21uN0lOS1pSb2dsd21FaXhFN1NhRlBldjM5cF81T2pnVUY0dm40dG5jamdHbTJkUzhsblFDeFNmbzV3czkyX1MtWmU5VnR3TUd1dHVVeUhnX015V2o3a3RBeXlZdHBYSWwycjBqVDAzYVo1N0oxaFFMNVI1Z0xoUTFKTU1yWmdIc1RUZEpYbHlmWDlVY2lWdlZjLWxVUXhzNkwwaldpd0UtV2dJZ0FTMzhtMldxRFFYWm5Za2Jvb1hL?oc=5"
   },
   {
    "uid": "1611ed4264f336be",
@@ -1755,6 +1719,42 @@
    "zh_sum": "",
    "body": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5"
+  },
+  {
+   "uid": "9cb7d5dad295207f",
+   "t": "12-17 18:56",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "China’s Military Orders Nvidia AI Chips for Robots and Drone",
+   "zh_sum": "",
+   "body": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16 WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYi1EdUY0bm8xMjh2MmhoTWE5SThfbG9iMWFlTXRhcHIzTFhjY0xINlVJak54aUQ3aGhtaUNSZ2hkalBTVlZWaTllcXU3eVAtZDBfc2N1YTNmVURRNUZ5eXB5eENYTHcyWElmc2RzNWdCdlNCZnlWNGxhZ3lwVGlQSWR2SndmT1NnWWNLNUpKQ3lfUTNNb2JLeFJiUWgySkJoSU1kcm1SNWRadFZ4b0I1SmZB?oc=5"
+  },
+  {
+   "uid": "0365c900f2f9e59b",
+   "t": "12-17 22:16",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "【OpenAI首款硬件设备发布时间推迟，公司寻求企业级应用场景】金十数据12月17日讯，据The Information",
+   "zh_sum": "",
+   "body": "【OpenAI首款硬件设备发布时间推迟，公司寻求企业级应用场景】金十数据12月17日讯，据The Information报道，知情人士透露，OpenAI首款硬件设备——一款预计采用甜甜圈形设计、搭载人工智能技术且零售价超过300美元的智能音箱，发布时间已从明年2月推迟至最早3月或4月。知情人士表示，OpenAI领导人萨姆·奥尔特曼和格雷格·布罗克曼近期一直在敦促硬件团队加快产品发布进度，以便公司能够尽早获得客户反馈。其中一名知情人士表示，布罗克曼已要求硬件团队确保该设备至少具备一种面向企业客户的应用场景，此举显然旨在使其更好地契合OpenAI整体向企业服务转型的战略。",
+   "url": ""
+  },
+  {
+   "uid": "875bef203b598e1d",
+   "t": "12-17 22:16",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "欧洲央行行长拉加德：欧洲央行正在审查所有网络安全措施。",
+   "zh_sum": "",
+   "body": "欧洲央行行长拉加德：欧洲央行正在审查所有网络安全措施。",
+   "url": ""
   },
   {
    "uid": "8a0692c3a9a97506",
@@ -1949,30 +1949,6 @@
    "url": ""
   },
   {
-   "uid": "e19f625c3a9f7299",
-   "t": "12-17 22:09",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "欧洲央行行长拉加德：最近几周融资条件有所放松。",
-   "zh_sum": "",
-   "body": "欧洲央行行长拉加德：最近几周融资条件有所放松。",
-   "url": ""
-  },
-  {
-   "uid": "0f604cf8ea6825e9",
-   "t": "12-17 22:09",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "欧洲央行行长拉加德：将在框架讨论中重新审视银行准备金问题。",
-   "zh_sum": "",
-   "body": "欧洲央行行长拉加德：将在框架讨论中重新审视银行准备金问题。",
-   "url": ""
-  },
-  {
    "uid": "ca07f3c72baa9940",
    "t": "12-17 20:11",
    "src": "Bloomberg",
@@ -1983,18 +1959,6 @@
    "zh_sum": "",
    "body": "While oil and gas prices retreat, the dirtiest fossil fuel has risen to a three-year high.",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/china-s-cold-winter-tests-the-limits-of-global-coal-supplies"
-  },
-  {
-   "uid": "8751bcab5e5971cd",
-   "t": "12-17 20:11",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Senate panel to seek Nvidia board chair’s testimony on expor",
-   "zh_sum": "",
-   "body": "Senate panel to seek Nvidia board chair’s testimony on export controls - report Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUV1TlZwZE8zd3BzLTFhQ2MyWkRRMk1yUk5GcXBXaUhQTndzbGJjT1hCZjV1YzZHRVhDcFN0UEhxcVFZY1BveEJGRW9mdml2YVdPYkpUZG1UMmRLZ2k4UjNfbktXbFVvaWVkeXJLeXVxOWk2MTQzYXgtRGtmZVppM3B3V3lqdWFBX0xTVTY2aGdhRUM1ZFY2SjktaVFVRWN6c2ROd3lYWENsRHBFa2wzZnJ3ajZEWWtOVkRnZVJjQ0liWHdHaGJ3YUY1YzRBU28?oc=5"
   },
   {
    "uid": "3075c8881df19559",
@@ -2165,18 +2129,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KcUNseDRiOXdSVEZqYjYtSmJNaFBOM29YTmVnbE5MdFdmd2tBRk00NU9mMjFjMUpnS2N0TWZ2QkMzR2tuMjFUWUR1dFM4MUswRjQybFdjTmczT3VFYk1tWkkxWi3SAWpBVV95cUxPSlEtSUYzYmEwVlJyVnNLUG44LTd0bHZBa2RpSTUxVXh1MlhuQ3IyOElPT1Z5d3o1Umx4ZmJ0NVBSUzRZYmVPOU01SFJRVVg2M1c3OVd3dUpubE9nWjNEaGxkVXhKYUI4c2x3?oc=5"
   },
   {
-   "uid": "a6de043fc9338d13",
-   "t": "12-17 19:35",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "China’s rare earth export controls land on the G20 agenda as",
-   "zh_sum": "",
-   "body": "China’s rare earth export controls land on the G20 agenda as licensing rules stay in place Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LQVpuRzhTN013SVNZbENlZ09OX3FacjEtTnotanhWY21abUotZXhRa3pqZDF6RTJ0VWZMNTlaeHdqTDFEZG9HVVR4UU9SSHh1ZGo1SmlIS2pIUTBtQk5oc1Z2Ny1TbVJhM2tob2pfRW10dw?oc=5"
-  },
-  {
    "uid": "20f01edefb1e9376",
    "t": "12-17 19:30",
    "src": "Bloomberg",
@@ -2213,18 +2165,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5"
   },
   {
-   "uid": "8a8071af039cde94",
-   "t": "12-17 19:21",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "News US sanctions can catch freight forwarders – even after ",
-   "zh_sum": "",
-   "body": "News US sanctions can catch freight forwarders – even after screening The Loadstar",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLV9lUWM2ZEdTLTBTbEwtYW40LWY2dTVQbDc3U05kaXdyY0g0SEZJZzVsRjZCaGVnUDhLSDlINTk4VjczMzNTcDFtNnZNRXZZVko3a2h5N25udXdMRUdZNW12d1lGQ1hrOFp5ZEM1M0t1elBUdEJPM0ltR29lcVhzcXV2V3Z6SjdkRkRXU2lwWXA?oc=5"
-  },
-  {
    "uid": "9e9c4c6b95d76cec",
    "t": "12-17 19:18",
    "src": "海外AI前沿",
@@ -2237,16 +2177,16 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdndKQXZZVTVlRXBkXzBVbzJSTHV5Wjg5Vlh6TGQ1OHNTWU9haXBPeVBKdlloWHRzSjJJNDJqOWlwanZWd1p1bkltUV9Ic0Q4LVNaVjVxdzZBUGg1X0Z1b2h4ZF83cUdDOUNmUkhUZ09JRUxWdTFuTnVBaXNvbXFoTzd1R2wzTUl5ZWlrbExXc2lKVmhTUXE0czd5T1lIZWFpWmd1eA?oc=5"
   },
   {
-   "uid": "9e5c6bc13ff952de",
-   "t": "12-17 19:00",
-   "src": "美国贸易政策",
+   "uid": "23025d6b653d4e9a",
+   "t": "12-17 19:16",
+   "src": "WSJ（追踪）",
    "zone": "international",
-   "cat": "ai_stock",
+   "cat": "other",
    "important": 0,
-   "zh_title": "Jamie Raskin Demands DOJ Briefing On Nvidia Export Control F",
+   "zh_title": "We’re Watching the Wrong Stock Market Target - WSJ",
    "zh_sum": "",
-   "body": "Jamie Raskin Demands DOJ Briefing On Nvidia Export Control Failures HuffPost",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTRuSU1IWGlkQ3dveENFYVpJQUVuekozZXc2U0ljazVxMzJkQ0xSN0N2TkZpbDVxb0c0dGFuMVgtLTNFUkV4WGhfWE1iLTZVcEUtM1A2eUlzRXlQSEtsVE9ZdTh1OV9hOVV4RkNJUTY4aHk5UUc4bExFZnhDZUJSMDhHRVhQYkdvbHhPTi1BSFQ2V1lr0gGaAUFVX3lxTFBrWkluMDlNcUN1ZU1tN0tMUTFpZHkySXo5ZThjSXpyNmVNWkhfVGZ3YXdDano4OTNMOFNRT1V0RzlkT2NzR3RZV3VxbUdZa0hLWXRjNUNENjRLcnFEWFBwX29lTVU4RXRxR3dxVDBWaDVUYmdTWXg1dHVlQ0ZBWFZWOS1UbEppTUgyVnQ4QTJ1bmkwYTdIeUl4OUE?oc=5"
+   "body": "We’re Watching the Wrong Stock Market Target WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWxVQlg5TVBSZHYyMFlSXzQ2V0s2T3U4MmRudUJFLWhkeGVhcnRTTjg0ZWdyYlpqV1hqNEZTVlE0LUtCcThMdmpta2piZzJqVmJldHNNQlhPdnZCZ1pzcHRjOWtnbXk3TFdJSDJqd0c2QnVYMlFsM0NxYzQtejlJUTU1QXZDMDg0MmdYWE1iZmk?oc=5"
   },
   {
    "uid": "10f7e9e1609c484f",
@@ -2271,6 +2211,18 @@
    "zh_sum": "",
    "body": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
+  },
+  {
+   "uid": "32ff1337a2d0e09a",
+   "t": "12-17 18:31",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. ",
+   "zh_sum": "",
+   "body": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around WSJ",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5"
   },
   {
    "uid": "f659f6e1ba6e2434",
