@@ -1,4 +1,4 @@
-# 资讯采集 12-18 02:11（当日累积 286 条 · 本轮新增 286 条）
+# 资讯采集 12-18 02:12（当日累积 308 条 · 本轮新增 22 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -288,3 +288,25 @@
 - [12-17 22:30][TechCrunch] Lutnick testifies on Megaspeed delay as senators ask, ‘Who k
 - [12-17 08:00][Hugging Face] Mapping the AI Evaluation Ecosystem: Expertise, Access and O
 - [12-17 08:00][Hugging Face] SmolSwarm: learning to collaborate through self-distillation
+- [12-17 23:17][国内AI动态] 爆火一整年的智能体，现在闯到哪一关了？八大趋势一文看尽 - 智东西
+- [12-17 22:44][国内AI动态] 梁晓晖博士谈发展权视域下人工智能的损抑与增益 - 南开大学新闻网
+- [12-17 22:28][国内AI动态] AI是“懒惰的超人”，但游戏行业缺的是驾驭它的“机长” - 上观新闻
+- [12-17 22:10][国内AI动态] 上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了 - wap.xinmin.cn
+- [12-17 21:48][国内AI动态] 我校举办“人工智能时代的法治战略”研讨会 - 华东政法大学
+- [12-17 21:17][国内AI动态] 开源大模型新势力：成本重构与技术生态的双重突破 - Baidu AI Cloud
+- [12-17 18:36][国内AI动态] 以算法对齐事实与规则 构建智能体生态平台——访深圳市迪博技术有限公司董事长胡为民 - 新华网
+- [12-18 02:07][上海证券报] “六张网”引领稳投资“量质并进”
+- [12-18 02:07][上海证券报] 开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察
+- [12-18 02:06][上海证券报] 焦炭 “三连跌”后迎来首轮涨价 成本倒挂困局仍在
+- [12-18 02:08][路透] In extraordinary act of defiance, Republican Congress moves 
+- [12-18 01:54][路透] US State Department takes some systems offline following 'po
+- [12-18 01:08][海外AI前沿] Hugging Face’s CEO raises a disturbing question about Anthro
+- [12-18 01:05][海外AI前沿] Hackers hide malware in Hugging Face AI models to gain remot
+- [12-18 00:47][海外AI前沿] Why Cisco open-sourced Quarry, its AI agent threat-detection
+- [12-17 22:00][AI 芯片股] Here's What $1,257 Invested in Nvidia Today Could Be Worth b
+- [12-17 23:20][海外AI前沿] OpenAI's first AI device may face delays until April - Break
+- [12-17 22:14][海外AI前沿] S.F. zoning debate targets AI labs flocking to the Mission -
+- [12-18 02:12][The Verge] You can use Claude to dictate text in other apps and website
+- [12-17 14:17][海外AI前沿] Hugging Face announces two-page AI policy memos, starting wi
+- [12-17 08:36][海外AI前沿] OpenAI, Meta, DeepSeek face four-state AI safety lawsuit - T
+- [12-17 03:30][海外AI前沿] States sue OpenAI, Meta, Anthropic and Chinese AI giants ove
