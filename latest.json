@@ -1,12 +1,12 @@
 {
  "day": "2026-12-17",
- "generated_at": "2026-12-17 19:25",
+ "generated_at": "2026-12-17 19:26",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 1329,
+ "count": 1338,
  "by_zone": {
-  "domestic": 648,
-  "international": 681
+  "domestic": 654,
+  "international": 684
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -15957,6 +15957,114 @@
    "zh_sum": "",
    "body": "接近2026年岁末，不少国际机构的盘点都显示今年国际投资对人工智能（AI）的大规模资本支出支撑了美国经济增长，提振了亚洲一些经济体的出口，这是一场持续的AI繁荣还是泡沫呢？这构成了面向2027年的万亿美元之问。",
    "url": "https://finance.eastmoney.com/news/11383,202612173958040851.html"
+  },
+  {
+   "uid": "a182247381fa083c",
+   "t": "12-17 19:08",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "关于黑龙江省第十八届“群星奖”评比结果的公示 - 黑龙江省文化和旅游厅",
+   "zh_sum": "",
+   "body": "关于黑龙江省第十八届“群星奖”评比结果的公示 黑龙江省文化和旅游厅",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMaVZ0VGFoaFEyOUMtZWdCekRLRk1OMDV3VGVSMVd0Zi1mUU9xRnJldkVEdUU0aF9qN0JNdVFDNEF6N0ZEM3g1RmJ5ZHZBa2FmQW16T1psRFBTUVpuSENxU2dsQ3BNQWtXTU5uMw?oc=5"
+  },
+  {
+   "uid": "64fd5c0f58128d1b",
+   "t": "12-17 15:49",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI大模型商业化遇阻：头部企业转向自研技术背后的成本博弈 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "AI大模型商业化遇阻：头部企业转向自研技术背后的成本博弈 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42YnRDUVNWVVVxNXlIVjNvdncyWWRZQVI5b0xwX05oQ05XU285ZUdTam96UGxCUEppTlpDSkxMaEJVZnVscWxlb3BQckpSQzNKaWF5M1l4dFVvSTA?oc=5"
+  },
+  {
+   "uid": "ca3da41553a52a91",
+   "t": "12-17 15:48",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "智能编程工具集成AI大模型：低成本高性能开发环境搭建指南 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "智能编程工具集成AI大模型：低成本高性能开发环境搭建指南 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56VjdLUk1CSl9YcG94WDdvWWhjZzRGNHhOdEdXa1B4aGhlQkF5OWdKYzJPX3FzdnlIV2RaSGlPblFwX011U1l0N3poVnZJOU9wVmdWNkRzQ0g4MXM?oc=5"
+  },
+  {
+   "uid": "b3ffe7b655094c09",
+   "t": "12-17 19:26",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "茂硕电源：济南市国资委拟将其持有的济南工控30%股权无偿划转至济南新旧动能，属国有资产内部无偿划转。划转完成后济南新旧动",
+   "zh_sum": "",
+   "body": "茂硕电源：济南市国资委拟将其持有的济南工控30%股权无偿划转至济南新旧动能，属国有资产内部无偿划转。划转完成后济南新旧动能将直接持有济南工控30%股权，公司控股股东仍为济南产发科技集团有限公司，实际控制人仍为济南产业发展投资集团有限公司，不涉及公司股份增减持及要约收购。",
+   "url": "https://wallstreetcn.com/livenews/3216849"
+  },
+  {
+   "uid": "b16f6febd38e8aec",
+   "t": "12-17 19:15",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "奉贤区各初中教育集团开展基础教育高质量发展系列活动",
+   "zh_sum": "",
+   "body": "为进一步推进区域基础教育高质量发展，近期，奉贤区各初中教育集团相继开展教学展示、专题研讨、调研分析、命题诊断等系列活动。",
+   "url": "https://finance.sina.com.cn/tjhz/2026-12-17/doc-inkemyvh6404070.shtml"
+  },
+  {
+   "uid": "f017be3389cce68f",
+   "t": "12-17 19:05",
+   "src": "中安在线",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "安徽一市最新通告：2027年法定节假日期间，采取“轮值”的形式，加班办理结婚登记业务",
+   "zh_sum": "",
+   "body": "滁州市婚姻登记机关2027年法定节假日加班办理结婚登记业务的通告广大市民朋友：为切实满足人民群众法定节假日期间办理结婚登记需求...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-17/doc-inkemyvh6404418.shtml"
+  },
+  {
+   "uid": "8da4faf8952a0c93",
+   "t": "12-17 18:04",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Befor",
+   "zh_sum": "",
+   "body": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX2FMMkJYa0w1TlRBaHpnQ2daM1lRQVZMSDVSaFVNZGFiZmxScXdUV2szMGpNY1B3eExWUnRJZ0gwQU9qd1NsOGpGR0h6b0p1Ylh1ZU9PYWQzc0NCSjFubXpxM0VjdGVjeG4tdzREb010M25FWEhjV2UyVTZtejl6SWJsSmRQMS1Lc0ZNZ0FyVlJ3UQ?oc=5"
+  },
+  {
+   "uid": "d479fce374281f56",
+   "t": "12-17 19:25",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "布伦特原油日内涨幅达2.00%，现报88.22美元/桶。",
+   "zh_sum": "",
+   "body": "布伦特原油日内涨幅达2.00%，现报88.22美元/桶。",
+   "url": ""
+  },
+  {
+   "uid": "7705415bef578c00",
+   "t": "12-17 14:09",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI faces resistance from banks in bid for additional cre",
+   "zh_sum": "",
+   "body": "OpenAI faces resistance from banks in bid for additional credit, sources say Jamaica Gleaner",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHZFVV95NE45UHdmbjNhbEozeWhPdENMWUhXX2prcUhwX083NHViUVluNUdWTzBKOHNPLThXUENwNHRqUjJ4OGhZdk1sbkhYZWxPT3pSZzJ4WGpKWmVQR2MtNFRrNHBITFAxdnJUWXcxeGl4eUJMZk0wRGw4OU9FUkpkcHNoUVVQYXVSTXR3cG80UkRkMjJMZjRSRnJydjV6LUw3ZlBLZWtjWHg4Rl9KR19CdVdLUEE?oc=5"
   }
  ]
 }
