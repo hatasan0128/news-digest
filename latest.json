@@ -1,12 +1,12 @@
 {
  "day": "2026-12-19",
- "generated_at": "2026-12-19 00:35",
+ "generated_at": "2026-12-19 00:37",
  "cumulative": true,
- "window_hours": 4.1,
- "count": 218,
+ "window_hours": 2.5,
+ "count": 227,
  "by_zone": {
-  "domestic": 102,
-  "international": 116
+  "domestic": 103,
+  "international": 124
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -2625,6 +2625,114 @@
    "zh_sum": "",
    "body": "美联储的威廉姆斯表示，预计美国明年将增长约2.5%。",
    "url": "https://forex.eastmoney.com/news/11722,202612183959333118.html"
+  },
+  {
+   "uid": "5ee0cf7571593855",
+   "t": "12-19 00:23",
+   "src": "扬眼",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "地下车库万元现金失窃！盐城公安在高速卡口擒获拉车门窃贼",
+   "zh_sum": "",
+   "body": "转自：扬子晚报岁末年初，各类侵财类案件易发多发，盐城大丰公安紧盯群众身边民生小案，坚持快接警、快研判、快抓捕，全力守护群众财产安全。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkequse0476276.shtml"
+  },
+  {
+   "uid": "9c7115893ca48667",
+   "t": "12-18 23:34",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Why Is Gold Down Today? Futures Fall 2.12% to $3,655.50 as F",
+   "zh_sum": "",
+   "body": "Why Is Gold Down Today? Futures Fall 2.12% to $3,655.50 as Fed Rate Hike Bets and a Strong Dollar Weigh Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWp1b0NDTjI5czY5b0swU0t2YXhoZU9GWFRhLVZFajRURGFneHZUWFFXMTBnazdzWWVTMEljRWhZUTlURlB1bTZMdnNscDBuTnNidGctbzF3MnBDb3NoMk5qLW85dkZaWHNHUE5tOE43UFRMZ2FmdHBFSU1UdFE0ZzNabG4wWE53Y2FJTlBoT21icHVwWjU3eUhqNHNUV0NoTndLS2dnRG45emxTd2JOYlRmRQ?oc=5"
+  },
+  {
+   "uid": "76e3fd8acc7811fe",
+   "t": "12-19 00:31",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Kagan: Lutnick's Comments Opens Up Doors For Further Investi",
+   "zh_sum": "",
+   "body": "Edgard Kagan, CSIS Senior Advisor and former US Ambassador to Malaysia, discusses Howard Lutnick's Congressional testimony and how this could affect negotiations for future trade deals involving the US. He speaks with Jonathan Ferro and Lisa Abramowicz on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/fmr-ambassador-kagan-on-lutnick-s-testimony-video"
+  },
+  {
+   "uid": "128c6e11c6feb8af",
+   "t": "12-18 23:57",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "U.S. to Issue Rule Easing Export Controls on Some Space Item",
+   "zh_sum": "",
+   "body": "U.S. to Issue Rule Easing Export Controls on Some Space Items TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGxXdy1LZWVCbWdCYUN4TmsxbGhLVmtJZVU5OU96RERLVHJNcGJXa0UyamFGS0l4ZHJ6cXFwSmR4RjdoRzJ5SUtTUmJGY3U1bDJ3bnAzM0RGR0VXNXhISk5sT2JrTzJFN1JRbzl0R3hfdDdUeTV3SXRwMnlBWTJ5VFRIMmdETTFQWEhmbnRyVl9rRDZCU09XMzdQNXR1YzItYW4xYVhzbnU2Ui1VOVB1Q3YwbGtGUEVlQzRUWTBCeXk?oc=5"
+  },
+  {
+   "uid": "0568f57a1fd8413e",
+   "t": "12-18 22:26",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Yen Pares Gains After BOJ Raises Rates With Two Dissents - B",
+   "zh_sum": "",
+   "body": "Yen Pares Gains After BOJ Raises Rates With Two Dissents Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5"
+  },
+  {
+   "uid": "4ae5b41934df0202",
+   "t": "12-19 00:36",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "美国财政部发布新的涉伊朗制裁措施。",
+   "zh_sum": "",
+   "body": "美国财政部发布新的涉伊朗制裁措施。",
+   "url": ""
+  },
+  {
+   "uid": "da64f227a719c73e",
+   "t": "12-19 00:36",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "加拿大正推动扩大钢铁和铝关税范围。",
+   "zh_sum": "",
+   "body": "加拿大正推动扩大钢铁和铝关税范围。",
+   "url": ""
+  },
+  {
+   "uid": "360dc30a27d6b42d",
+   "t": "12-19 00:35",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "美国总统特朗普：《农业法案》获得通过是一场两党合作的重大胜利，我期待未来还能签署更多此类法案。",
+   "zh_sum": "",
+   "body": "美国总统特朗普：《农业法案》获得通过是一场两党合作的重大胜利，我期待未来还能签署更多此类法案。",
+   "url": ""
+  },
+  {
+   "uid": "76407011de4d9c4a",
+   "t": "12-19 00:37",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "明晟公司MSCI北欧国家指数涨1.2%，创11月26日（收涨1.9%）以来最佳单日表现，报400.11点。 在十个板块中",
+   "zh_sum": "",
+   "body": "明晟公司MSCI北欧国家指数涨1.2%，创11月26日（收涨1.9%）以来最佳单日表现，报400.11点。 在十个板块中，北欧工业板块涨幅最大。 Verisure Plc.涨4.8%，在一众北欧个股里领跑。",
+   "url": "https://wallstreetcn.com/livenews/3217762"
   }
  ]
 }
