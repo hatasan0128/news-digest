@@ -1,12 +1,12 @@
 {
  "day": "2026-12-18",
- "generated_at": "2026-12-18 17:57",
+ "generated_at": "2026-12-18 17:59",
  "cumulative": true,
- "window_hours": 9.5,
- "count": 1160,
+ "window_hours": 2.5,
+ "count": 1169,
  "by_zone": {
-  "domestic": 503,
-  "international": 657
+  "domestic": 506,
+  "international": 663
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -13929,6 +13929,114 @@
    "zh_sum": "",
    "body": "US Dollar Beats Bitcoin, Gold and Stocks as Fed Rate Hike Fears Grow CryptoRank",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2xLQTlwa0ltMGt0WElncnUzeUV3eG04dEhZSXlVeTk1Rk5ucWs0aUZxRENRZVdqdWpfdmhxZ0xfZ3JqTXVqaE13MTZ4d2xCMGFZUlgwcFlLNm1ZR0tJT2VINDY3UEc1NkNGWjdTaktsWGxRRmg1eTZGdjMyUDBnQXZORUJ3bnBIRHI0NXFZMA?oc=5"
+  },
+  {
+   "uid": "6d5e8363418d7d01",
+   "t": "12-18 17:57",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "申通快递：2026年11月快递服务业务收入60.8亿元，同比增长0.85%；完成业务量26.61亿票，同比增长6.35%",
+   "zh_sum": "",
+   "body": "申通快递：2026年11月快递服务业务收入60.8亿元，同比增长0.85%；完成业务量26.61亿票，同比增长6.35%；快递服务单票收入2.28元，同比下降5.39%。",
+   "url": "https://wallstreetcn.com/livenews/3217514"
+  },
+  {
+   "uid": "cfbb71fdb18946c7",
+   "t": "12-18 17:57",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "福斯达：拟投资建设福斯达海洋工程与装备智能制造二期项目，总投资4.01亿元，其中对全资子公司福斯达海洋工程（江苏）有限公",
+   "zh_sum": "",
+   "body": "福斯达：拟投资建设福斯达海洋工程与装备智能制造二期项目，总投资4.01亿元，其中对全资子公司福斯达海洋工程（江苏）有限公司增资3.06亿元。项目主要生产大型海工装备、大型油气模块、大型化工容器等深冷技术延伸产品，建设期约18个月，目前处于前期筹备阶段，尚需取得土地使用权及项目备案、环评审批、建设规划许可、施工许可等前置审批。",
+   "url": "https://wallstreetcn.com/livenews/3217513"
+  },
+  {
+   "uid": "55530de849c7ce72",
+   "t": "12-18 17:35",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "一根链条串起千家民企 河南产业集群加速生长",
+   "zh_sum": "",
+   "body": "中新网郑州12月18日电(记者韩章云)12月18日，2026河南省民营经济高质量发展第五场新闻发布会在郑州举行。发布会通报，该省一批民营企业正由单点突破走向链条协同，龙头引领、配套跟进、集群成势的产业生态加速形成。“全球十顶假发，六顶许昌造。",
+   "url": "https://finance.eastmoney.com/news/11219,202612183959129269.html"
+  },
+  {
+   "uid": "c9984b785110094f",
+   "t": "12-18 17:55",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "UBS CIO on How to Build More Diversified 2027 Portfolio",
+   "zh_sum": "",
+   "body": "Mark Haefele, chief investment officer of global wealth management at UBS, discusses the outlook for markets and Federal Reserve policy in 2027 and why he sees value in European equities, health care stocks and bonds. (Source: Bloomberg)",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video"
+  },
+  {
+   "uid": "0aa3758ab91af973",
+   "t": "12-18 17:58",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "【安哥拉11月石油产量环比下降5.4%，跌破百万桶日产目标】金十数据12月18日讯，安哥拉11月石油产量降至每日100万",
+   "zh_sum": "",
+   "body": "【安哥拉11月石油产量环比下降5.4%，跌破百万桶日产目标】金十数据12月18日讯，安哥拉11月石油产量降至每日100万桶以下，凸显该国政府在实现明年产量目标方面面临的挑战。安哥拉国家石油、天然气和生物燃料管理局公布的数据显示，11月原油产量较10月下降5.4%，至每日978645桶，亦低于此前预计的每日986560桶。安哥拉政府2027年财政预算以日均石油产量100万桶、油价每桶71美元为假设基础。根据预算文件，安哥拉政府表示，石油产量下降主要是由于新项目投产延迟，以及现有生产设施运营效率低下。作为撒哈拉以南非洲第二大原油生产国，安哥拉于2023年因石油生产配额问题退出欧佩克，此后一直寻求通过吸引投资、提高老旧油田的生产效率，将石油产量维持在每日100万桶以上。",
+   "url": ""
+  },
+  {
+   "uid": "b0e1a21cdeee5e6a",
+   "t": "12-18 17:57",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "【广东省支持小微企业融资协调工作机制专题培训在广州举办】金十数据12月18日讯，12月15—16日，广东省发展改革委、广",
+   "zh_sum": "",
+   "body": "【广东省支持小微企业融资协调工作机制专题培训在广州举办】金十数据12月18日讯，12月15—16日，广东省发展改革委、广东金融监管局在广州召开广东省支持小微企业融资协调工作机制专题培训。会议要求，全省各地各单位要深刻把握机制常态化运行工作要求，始终保持工作力度不松、标准不降，持续优化融资对接全流程，健全跨部门联合会诊机制，强化财政金融政策协同，充分释放惠企政策效能，依托融资信用服务平台深化信用信息共享，不断提升小微企业金融服务获得感和满意度，助力金融更好服务实体经济。",
+   "url": ""
+  },
+  {
+   "uid": "75c97451ea87ce56",
+   "t": "12-18 17:58",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "在2026年Alpha峰会上，被誉为华尔街最准分析师Yardeni称，“展望明年，我认为明年年底标普500指数将达到85",
+   "zh_sum": "",
+   "body": "在2026年Alpha峰会上，被誉为华尔街最准分析师Yardeni称，“展望明年，我认为明年年底标普500指数将达到8500点，也许是9000点。到2029年底，也就是这十年结束时，目标是10000点。”他强调，“当事实发生变化时，我说事实改变了是合理的。但我始终坚持‘咆哮的2020年代’（Roaring 2020s）的情境。”其基准情景概率为70%。",
+   "url": "https://wallstreetcn.com/livenews/3217516"
+  },
+  {
+   "uid": "21fc5e7a2c19c6e4",
+   "t": "12-18 17:57",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "12月15—16日，广东省发展改革委、广东金融监管局在广州召开广东省支持小微企业融资协调工作机制专题培训。会议要求，全省",
+   "zh_sum": "",
+   "body": "12月15—16日，广东省发展改革委、广东金融监管局在广州召开广东省支持小微企业融资协调工作机制专题培训。会议要求，全省各地各单位要深刻把握机制常态化运行工作要求，始终保持工作力度不松、标准不降，持续优化融资对接全流程，健全跨部门联合会诊机制，强化财政金融政策协同，充分释放惠企政策效能，依托融资信用服务平台深化信用信息共享，不断提升小微企业金融服务获得感和满意度，助力金融更好服务实体经济。",
+   "url": "https://wallstreetcn.com/livenews/3217515"
+  },
+  {
+   "uid": "38a4aa02a771ddf4",
+   "t": "12-18 16:56",
+   "src": "科创板日报",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "全球存储芯片市场规模今年料首破万亿美元 三星有望重返DRAM王座",
+   "zh_sum": "",
+   "body": "根据最新发布的行业数据，韩国存储芯片巨头三星电子今年有望重夺全球DRAM市场的头把交椅。与此同时，全球存储芯片市场总规模预计将首次突破1万亿美元大关。",
+   "url": "https://finance.eastmoney.com/news/1355,202612183959066580.html"
   }
  ]
 }
