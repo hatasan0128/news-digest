@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18 09:55",
+ "generated_at": "2026-12-18 09:56",
  "slot": "2026-12-18 09:00",
  "window_hours": 2.5,
- "count": 443,
+ "count": 446,
  "items": [
   {
    "uid": "79c38d8b37f1850a",
@@ -5319,6 +5319,42 @@
    "zh_sum": "",
    "body": "Four US states want to stop development of the riskiest AI models. They fear catastrophic consequences Jablíčkář.cz",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeGFSaFBiUkM4QjkxSmdvOUJTdWVnMzROSU5RUFhESE9hMGl4OUNLVWlENnNxOER5Tkk2bjV5cmVSS285RFRfZTEtT2w4UmxSMUM1UHdUYXJ2aVRibGRuS3NJRHRHRmctV2RsZzBjeHNKcFAxYlVKenRDRzRXZW9ucXlxSWVKM0NtSFRLY19pNjViNmJPNm02S2s5eGwwa3paTGtkdV9tcUZycE0wV1dxZHVsS1dLclYxb3J1REtTdURLdzcwcjY0S05B?oc=5"
+  },
+  {
+   "uid": "58d257db9e271b0e",
+   "t": "12-18 08:08",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "国家发改委召开支持民营企业参与场景建设对接会 - 电子工程专辑EE Times China",
+   "zh_sum": "",
+   "body": "国家发改委召开支持民营企业参与场景建设对接会 电子工程专辑EE Times China",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hZEhuWUtTWG5RLWNaXzdPX29lWEFtYVYtblNlRGlqMDc2MVNmMkFveXcwelFaVW1hTUlKd1pwbzRqckE4Tlo1U3p1bkFteVZlOFQw?oc=5"
+  },
+  {
+   "uid": "f470bfa246f53a63",
+   "t": "12-18 09:54",
+   "src": "界面新闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "美国ITC发布对无线通信设备及其组件的337部分终裁",
+   "zh_sum": "",
+   "body": "【美国ITC发布对无线通信设备及其组件的337部分终裁】据中国贸易救济信息网，12月17日，美国国际贸易委员会（ITC）发布公告称，对特定无线通信设备及其组件作出337部分终裁：通过对2026年8月14日发布的最终初裁（FID）进行部分复审，确定本案不存在侵权，终止本案调查。",
+   "url": "https://finance.eastmoney.com/news/1416,202612183958832291.html"
+  },
+  {
+   "uid": "5790a2d661aa3cb4",
+   "t": "12-18 09:55",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "12月18日，由华尔街见闻和中欧国际工商学院联合主办的第九届Alpha峰会正式开幕。本届峰会为期两天（12月18日至19",
+   "zh_sum": "",
+   "body": "12月18日，由华尔街见闻和中欧国际工商学院联合主办的第九届Alpha峰会正式开幕。本届峰会为期两天（12月18日至19日），汇聚来自金融、投资及科技领域的多位知名专家与行业人士，围绕2027年全球宏观经济与市场展望、全球金融市场走势、AI技术与产业变革等热点议题展开交流。出席嘉宾包括Edward Yardeni、邢自强、付鹏、杨希雨、洪灏、刘刚、刘晨明、刘迪凡等。",
+   "url": "https://wallstreetcn.com/livenews/3217218"
   }
  ]
 }
