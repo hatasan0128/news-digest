@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18 18:55",
+ "generated_at": "2026-12-18 18:57",
  "slot": "2026-12-18 18:00",
  "window_hours": 2.5,
- "count": 134,
+ "count": 154,
  "items": [
   {
    "uid": "74b679ac787d71f3",
@@ -65,16 +65,16 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTDVKVTNfNnI5dFIxeGx2RHBlZEZpRDM3ckdVQXR1QklzVE51SzQ2MHJqRjdvM1FlWTM4RjFuWUJTdW1uOWw5ZkhPX2JkX05KQzhpV2ZTdjhvdWRNclhaNDV1LV9CSk4zU2prVHZwQ09DNGhCZDBsTWFsLXBsWUk1NU0tVzhkS2pRNWQ4Zw?oc=5"
   },
   {
-   "uid": "3ece940c2a50c609",
-   "t": "12-18 16:55",
-   "src": "国内政策",
+   "uid": "986db5a4ef0a5fe7",
+   "t": "12-18 18:56",
+   "src": "金十数据",
    "zone": "domestic",
-   "cat": "industry",
+   "cat": "cn_policy",
    "important": 0,
-   "zh_title": "中央农村工作会议在京召开 习近平对做好“三农” 工作作出重要指示 - 国家国防科技工业局",
+   "zh_title": "【王沪宁主持召开全国政协主席会议】金十数据12月18日讯，政协第十四届全国委员会第五十九次主席会议18日在京召开。中共中",
    "zh_sum": "",
-   "body": "中央农村工作会议在京召开 习近平对做好“三农” 工作作出重要指示 国家国防科技工业局",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GaVNNdE5xV2NKaFU1OUJKcS1pU3IyMzVFTzN3T3dtb0ZXQzFQNEJSNGtvTVlxMTZHNTc0VzZoaWRlSnFaQ0pFTi1RTm5yZV94UGt0dUtkUjlqZDBwUEZ4Q3phdzhvdk1QcGlETjBJQTgzSG15ZW1wRA?oc=5"
+   "body": "【王沪宁主持召开全国政协主席会议】金十数据12月18日讯，政协第十四届全国委员会第五十九次主席会议18日在京召开。中共中央政治局常委、全国政协主席王沪宁主持并讲话。会议传达学习贯彻中央经济工作会议精神、习近平总书记近期重要讲话和重要指示精神。王沪宁表示，要深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，把思想和行动统一到中共中央关于经济形势的科学判断和对明年经济工作的决策部署上来，组织引导政协委员围绕中央经济工作会议部署的重点任务加强调研协商，提出前瞻性、针对性、可操作性强的对策建议，做好引导预期、坚定信心的工作。",
+   "url": ""
   },
   {
    "uid": "800439993b56f0af",
@@ -161,6 +161,18 @@
    "url": ""
   },
   {
+   "uid": "3ece940c2a50c609",
+   "t": "12-18 16:55",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "中央农村工作会议在京召开 习近平对做好“三农” 工作作出重要指示 - 国家国防科技工业局",
+   "zh_sum": "",
+   "body": "中央农村工作会议在京召开 习近平对做好“三农” 工作作出重要指示 国家国防科技工业局",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GaVNNdE5xV2NKaFU1OUJKcS1pU3IyMzVFTzN3T3dtb0ZXQzFQNEJSNGtvTVlxMTZHNTc0VzZoaWRlSnFaQ0pFTi1RTm5yZV94UGt0dUtkUjlqZDBwUEZ4Q3phdzhvdk1QcGlETjBJQTgzSG15ZW1wRA?oc=5"
+  },
+  {
    "uid": "ca54dff226598d37",
    "t": "12-18 16:51",
    "src": "国内政策",
@@ -185,6 +197,18 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFc4RW9CdHFGakpndW0tQmkzbTdrSDBtTXdfQ0JqT1RWbENFeWszMWpfRFQ1THk0UzZ0dTBiVWtJT1ZYd0dFSU51bGJtZVJDd19hNWZKYjJTTzMySGlHQ3F0SXYzRzVFLVZVREctUE5xTUpSdUt5YUpwQmdmdk9KaHpCVnpDTm1lSTNsMGs2VHhGWUJTOFViNjZ2NURtODg?oc=5"
   },
   {
+   "uid": "d47539fbf806dc4f",
+   "t": "12-18 16:39",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "众联世纪案例入选《2026“人工智能+”应用案例成果展示册》 - 中国网",
+   "zh_sum": "",
+   "body": "众联世纪案例入选《2026“人工智能+”应用案例成果展示册》 中国网",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4Y2JEZ2lUX290SU44VnpFS0RfeDFUclZoQlFVWER1QlIzNmpGUmNSUG1iNTctX3hGRG0yRHZ5ZTBkeHU3bklpRzhubm1rZlJXcHBJajJlLUlsZTlsTFhweTJKakVSbFpJbW9FaHNhUQ?oc=5"
+  },
+  {
    "uid": "a15127d14645fe21",
    "t": "12-18 14:24",
    "src": "国内AI动态",
@@ -195,6 +219,42 @@
    "zh_sum": "",
    "body": "奇点今年夏天已来？Anthropic披露10月内部在岗AI智能体数量达员工8倍 财联社",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pT0g3eVRJME9oU25GU19Bdkw5R0FjNW9SNFk4a1FzLXItdlhFUDctWV8yclRjWEh5Ym5EYzM5WHFHUE1yT21vQw?oc=5"
+  },
+  {
+   "uid": "049ae458b50579d5",
+   "t": "12-18 18:56",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "莱茵生物：拟向全资子公司Layn Holding Group, Inc.增资2200万美元，资金全部计入资本公积，增资后",
+   "zh_sum": "",
+   "body": "莱茵生物：拟向全资子公司Layn Holding Group, Inc.增资2200万美元，资金全部计入资本公积，增资后持股比例不变，尚需政府相关部门备案或审核批准。",
+   "url": "https://wallstreetcn.com/livenews/3217578"
+  },
+  {
+   "uid": "09f7fd3dfe95f35b",
+   "t": "12-18 18:56",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "罗普斯金公告，公司拟与关联方中亿丰供应链管理（苏州）股份有限公司签署《股权转让协议》，转让所持苏州丰鑫源新材料科技有限公",
+   "zh_sum": "",
+   "body": "罗普斯金公告，公司拟与关联方中亿丰供应链管理（苏州）股份有限公司签署《股权转让协议》，转让所持苏州丰鑫源新材料科技有限公司24%股权，其中已实缴出资部分作价4919.29万元，未实缴出资部分零对价转让。交易完成后，公司持股由43%降至19%，中亿丰供应链持股由57%升至81%。",
+   "url": "https://wallstreetcn.com/livenews/3217577"
+  },
+  {
+   "uid": "24b4e79bbf59ad22",
+   "t": "12-18 18:55",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "韵达股份：2026年11月快递服务业务收入49.88亿元，同比增长6.17%；完成业务量22.28亿票，同比增长2.44",
+   "zh_sum": "",
+   "body": "韵达股份：2026年11月快递服务业务收入49.88亿元，同比增长6.17%；完成业务量22.28亿票，同比增长2.44%；快递服务单票收入2.24元，同比增长3.70%。",
+   "url": "https://wallstreetcn.com/livenews/3217576"
   },
   {
    "uid": "6fe4a6d07275cdb1",
@@ -230,7 +290,19 @@
    "zh_title": "晶方科技：拟发行境外上市外资股（H股）股票并申请在香港联交所主板挂牌上市。",
    "zh_sum": "",
    "body": "晶方科技：拟发行境外上市外资股（H股）股票并申请在香港联交所主板挂牌上市。",
-   "url": "https://wallstreetcn.com/livenews/3217573"
+   "url": "https://wallstreetcn.com/livenews/3217574"
+  },
+  {
+   "uid": "a05969fad9e37ff5",
+   "t": "12-18 18:52",
+   "src": "财中社",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "工商银行拟向总规模1000亿元的中国互联网投资基金出资100亿元",
+   "zh_sum": "",
+   "body": "12月18日，工商银行（601398）发布公告，公司拟以自有资金向中国互联网投资基金（有限合伙）出资100亿元。此前，子公司工银瑞信投资管理有限公司已认缴100亿元。工商银行拟置换该子公司已实缴的29亿元，并继续缴纳剩余71亿元。",
+   "url": "https://bank.eastmoney.com/news/11219,202612183959171841.html"
   },
   {
    "uid": "cf029e9506cff2a2",
@@ -385,8 +457,8 @@
    "important": 0,
    "zh_title": "今年以来，中国证监会对上市公司天普股份及收购人中昊芯英等相关主体在上市公司控制权变更交易中严重违反证券法规的行为立案调查",
    "zh_sum": "",
-   "body": "今年以来，中国证监会对上市公司天普股份及收购人中昊芯英等相关主体在上市公司控制权变更交易中严重违反证券法规的行为立案调查。经查，相关主体涉嫌财务造假、未按规定披露重大事项和内幕交易。一是收购人中昊芯英涉嫌严重虚增收入和利润，在收购报告书中披露的信息严重不实，不具备收购人资格。二是天普股份及中昊芯英等相关各方未如实披露控制权变更后上市公司原有资产、业务和人员的重要安排，信息披露存在重大遗漏。三是利益相关方涉嫌内幕交易获利巨大。中国证监会拟对相关违法主体罚没共计3.9亿元并责令改正违法收购行为，改正前限制收购人中昊芯英及其一致行动人行使表决权。对于可能涉及的证券犯罪线索，坚持应移尽移的工作原则依法移送公安机关追究刑事责任。对于因违法行为承受损失的适格投资者，中证中小投资者服务中心将积极发挥专业作用，综合运用支持诉讼等多种方式帮助投资者维权。",
-   "url": "https://wallstreetcn.com/livenews/3217568"
+   "body": "今年以来，中国证监会对上市公司天普股份及收购人中昊芯英等相关主体在上市公司控制权变更交易中严重违反证券法规的行为立案调查。经查，相关主体涉嫌财务造假、未按规定披露重大事项和内幕交易。一是收购人中昊芯英涉嫌严重虚增收入和利润，在收购报告书中披露的信息严重不实，不具备收购人资格。二是天普股份及中昊芯英等相关各方未如实披露控制权变更后上市公司原有资产、业务和人员的重要安排，信息披露存在重大遗漏。",
+   "url": "https://wallstreetcn.com/livenews/3217569"
   },
   {
    "uid": "f64954e65339f54f",
@@ -461,6 +533,18 @@
    "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqcun0657970.shtml"
   },
   {
+   "uid": "c5a2182776b5eb1e",
+   "t": "12-18 18:42",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "香港考评局今日（12月18日）出版2027年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。其中，考生不得在考场范",
+   "zh_sum": "",
+   "body": "香港考评局今日（12月18日）出版2027年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。其中，考生不得在考场范围内佩戴智能眼镜，包括配备人工智能（AI）或增强现实（AR）等功能的眼镜，或其他智能穿戴式设备。考生也不得将设备放在桌上、抽屉内或身上，不论设备是否已关掉，违规考生均会被取消全部考试成绩。（大湾区之声）",
+   "url": "https://wallstreetcn.com/livenews/3217564"
+  },
+  {
    "uid": "c9f1f79f2e0c2889",
    "t": "12-18 18:41",
    "src": "民政部网站",
@@ -471,6 +555,30 @@
    "zh_sum": "",
    "body": "转自：民政微语“不用跑社区、不用交材料，年龄到了自动认定、按时发钱，现在的政策真是越来越暖心。”老人吴英满欣喜地向记者介绍。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcuh5979550.shtml"
+  },
+  {
+   "uid": "e28f8339ca018e26",
+   "t": "12-18 18:41",
+   "src": "中国基金报",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "抢夺“AI汽车”机遇！华为、字节，密集出手",
+   "zh_sum": "",
+   "body": "华为、字节密集跨界入局，联合车企抢夺“AI汽车”机遇作者：邱德坤“AI汽车”正在霸榜汽车行业！12月16日，字节跳动旗下火山引擎发布豆包座舱助手双擎版，将豆包大模型首次部署在车载端侧，首搭车型是AI汽车品牌AIVA的首款车型AIVAME7。同一天，东风奕派官宣与火山引擎一同探寻“AI+新造车模式”；搭载新一代豆包智能座舱的东风奕派首款AI轿车，将于2027年上半年亮相。",
+   "url": "https://finance.eastmoney.com/news/11219,202612183959170761.html"
+  },
+  {
+   "uid": "5885b3a0d6445b17",
+   "t": "12-18 18:40",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "工商银行公告，公司拟向中国互联网投资基金（有限合伙）出资100亿元，置换前期子公司工银瑞信投资管理有限公司已实缴出资29",
+   "zh_sum": "",
+   "body": "工商银行公告，公司拟向中国互联网投资基金（有限合伙）出资100亿元，置换前期子公司工银瑞信投资管理有限公司已实缴出资29亿元，并继续出资剩余71亿元。基金总规模1000亿元、首期认缴301亿元，重点投向互联网基础关键技术与设施、网络安全、网络信息服务、云计算、大数据、人工智能、产业数字化等领域。",
+   "url": "https://wallstreetcn.com/livenews/3217563"
   },
   {
    "uid": "1ce3db5aa70426bb",
@@ -569,28 +677,16 @@
    "url": "https://finance.sina.com.cn/wm/2026-12-18/doc-inkeqcun0660299.shtml"
   },
   {
-   "uid": "5885b3a0d6445b17",
-   "t": "12-18 18:39",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "工商银行公告，公司拟向中国互联网投资基金（有限合伙）出资100亿元，置换前期子公司工银瑞信投资管理有限公司已实缴出资29",
-   "zh_sum": "",
-   "body": "工商银行公告，公司拟向中国互联网投资基金（有限合伙）出资100亿元，置换前期子公司工银瑞信投资管理有限公司已实缴出资29亿元，并继续出资剩余71亿元。基金总规模1000亿元、首期认缴301亿元，重点投向互联网基础关键技术与设施、网络安全、网络信息服务、云计算、大数据、人工智能、产业数字化等领域。",
-   "url": "https://wallstreetcn.com/livenews/3217559"
-  },
-  {
    "uid": "da20f787ff777249",
-   "t": "12-18 18:38",
-   "src": "市场资讯",
+   "t": "12-18 18:37",
+   "src": "财联社",
    "zone": "domestic",
    "cat": "cn_policy",
    "important": 0,
    "zh_title": "地方债提前偿还试点再扩围 6省市累计落地已超63亿",
    "zh_sum": "",
-   "body": "财联社12月18日讯（编辑 李响）地方债提前偿还试水正在加速。 财联社注意到，12月18日，山西省财政厅披露对5只项目收益已提前实现的专项债开展提前偿还，金额1.7667亿元...",
-   "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkeqcvf5986337.shtml"
+   "body": "财联社12月18日讯地方债提前偿还试水正在加速。财联社注意到，12月18日，山西省财政厅披露对5只项目收益已提前实现的专项债开展提前偿还，金额1.7667亿元，当天完成招标；甘肃省财政厅则计划22日提前偿还0.8亿元。至此，北京、陕西、天津、安徽、山西、甘肃六省市均已试水。财联社根据各地官方公告统计，截至目前，全国累计提前偿还地方债规模约63亿元，均为专项债。",
+   "url": "https://bond.eastmoney.com/news/1326,202612183959166724.html"
   },
   {
    "uid": "00a01cc1bebd3e6b",
@@ -845,6 +941,18 @@
    "url": "https://wallstreetcn.com/livenews/3217540"
   },
   {
+   "uid": "665dbdcdf6bd3ba7",
+   "t": "12-18 18:30",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "文远知行宣布全球首款前装量产右舵Robotaxi GXR正式下线，成为首家实现前装量产Robotaxi左右舵全覆盖的自动",
+   "zh_sum": "",
+   "body": "文远知行宣布全球首款前装量产右舵Robotaxi GXR正式下线，成为首家实现前装量产Robotaxi左右舵全覆盖的自动驾驶企业。该车与吉利远程研究院联合正向开发，与量产乘用车共线生产，满产状态每5分钟下线一台，将率先落地新加坡和中国香港。公司预计2027年右舵Robotaxi部署规模达200-300台，2032年有望增至数万台。",
+   "url": "https://wallstreetcn.com/livenews/3217539"
+  },
+  {
    "uid": "51692de15a03be69",
    "t": "12-18 18:30",
    "src": "财联社",
@@ -903,42 +1011,6 @@
    "zh_sum": "",
    "body": "金融消费纠纷时有发生，如何妥善处置投诉、增进消费者满意度，行业迎来了全新制度依据。国家金融监督管理总局12月18日修订发布《银行保险机构金融消费投诉处理管理办法》（下称《办法》），明确消费投诉处理工作原则等内容，进一步规范银行保险机构金融消费投诉处理工作，推动金融消费纠纷多元化解。",
    "url": "https://bank.eastmoney.com/news/1174,202612183959166878.html"
-  },
-  {
-   "uid": "fcc59c9466f86341",
-   "t": "12-18 18:23",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "欧陆通公告，拟通过全资子公司香港欧陆通科技有限公司作为锚定投资者，参与认购瑶芯微（上海）电子科技股份有限公司在香港联合交",
-   "zh_sum": "",
-   "body": "欧陆通公告，拟通过全资子公司香港欧陆通科技有限公司作为锚定投资者，参与认购瑶芯微（上海）电子科技股份有限公司在香港联合交易所的首次公开发行股份，认购金额为3000万元港币（包括经纪佣金、香港联合交易所交易费及香港证监会交易征费），最终认购股份数量将根据最终认购金额及发行价格及实际配售结果确定。因控股股东南京王越科王创业投资合伙企业（有限合伙）、实际控制人尚韵思女士在本次认购前已持有瑶芯微股份，本次认购构成与关联方共同投资的关联交易。",
-   "url": "https://wallstreetcn.com/livenews/3217534"
-  },
-  {
-   "uid": "3b20b5da9cabc746",
-   "t": "12-18 18:23",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "海源复材：拟以现金1.3亿元对全资子公司福建海源新材料科技有限公司增资，增资后注册资本由3.8亿元增至3.9亿元，持股比",
-   "zh_sum": "",
-   "body": "海源复材：拟以现金1.3亿元对全资子公司福建海源新材料科技有限公司增资，增资后注册资本由3.8亿元增至3.9亿元，持股比例仍为100%，不改变合并报表范围。",
-   "url": "https://wallstreetcn.com/livenews/3217533"
-  },
-  {
-   "uid": "ae2e2466c4a913b3",
-   "t": "12-18 18:22",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "listed",
-   "important": 0,
-   "zh_title": "东湖高新：拟以集中竞价交易方式回购股份，回购数量不低于400万股（含）且不超过800万股（含），占总股本0.38%~0.",
-   "zh_sum": "",
-   "body": "东湖高新：拟以集中竞价交易方式回购股份，回购数量不低于400万股（含）且不超过800万股（含），占总股本0.38%~0.75%，价格不超过9.50元/股（含），预计回购金额3800万元~7600万元，用于维护公司价值及股东权益，期限自董事会审议通过之日起3个月内。",
-   "url": "https://wallstreetcn.com/livenews/3217532"
   },
   {
    "uid": "57c2096dec2e81ce",
@@ -1097,18 +1169,6 @@
    "url": "https://finance.eastmoney.com/news/1355,202612183959132224.html"
   },
   {
-   "uid": "31daa4cacd9279db",
-   "t": "12-18 17:43",
-   "src": "21财经",
-   "zone": "domestic",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "福斯达：拟约4.01亿元投建海洋工程与装备智能制造二期项目",
-   "zh_sum": "",
-   "body": "21财经12月18日电，福斯达公告，公司拟投资建设海洋工程与装备智能制造二期项目。项目建设内容为生产大型海工装备、大型油气模块、大型化工容器等深冷技术延伸产品。项目总投资约4.01亿元，其中对全资子公司福斯达海洋工程（江苏）有限公司增资3.06亿元用于项目建设。资金来源为公司自有或自筹资金。建设地点位于江苏省启东市吕四港经济开发区环抱式港池东港区，建设周期约18个月。",
-   "url": "https://finance.eastmoney.com/news/11219,202612183959131927.html"
-  },
-  {
    "uid": "1383300ac8d620ea",
    "t": "12-18 18:30",
    "src": "AI 芯片股",
@@ -1119,6 +1179,30 @@
    "zh_sum": "",
    "body": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny WSJ",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1FIeHk2UlRuaUh1QjR5SXFxQnlaNGJGT3lYdDlmVW5wMFVDYmM1YXF5QmlxdWp3bG1qbUVBY000RURCVkI0TDdXems3Q1BPUWZIVHdhNUNFTUVVX0tDeVZNbFYxWFJfYnRlM1pxQUt2dTFKUl9aZmN2M2tmTy1lc0xHdUt2NEtUMW5Ya29JZWI3OEZlajJDSGtwV0U0MUU?oc=5"
+  },
+  {
+   "uid": "c2294d07dd8cf6e0",
+   "t": "12-18 18:00",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Gold Set For Second Weekly Fall On Hawkish Fed Expectations ",
+   "zh_sum": "",
+   "body": "Gold Set For Second Weekly Fall On Hawkish Fed Expectations Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWZ4c3dhcUZOMGRCQ1JZVGdqVURkZEVnTzhrYzlaeUx1QjFUUndSQmMtbjRTZFVNenBVWk1WMTV3VjVEeV95eVpRY3BqX1h6aW95UW5abXFjNUpXTG1BQlZJMjIxQno1MXNHQXJxNGc5MVpLNU5adDBfMTBCeUZtLW00Vl9JVGJJR2tsWg?oc=5"
+  },
+  {
+   "uid": "2a1bc97d85e596fc",
+   "t": "12-18 17:17",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Bank of Japan raises rates to 31-year high, signals more hik",
+   "zh_sum": "",
+   "body": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
   },
   {
    "uid": "99383e8385fda831",
@@ -1337,6 +1421,30 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFdjQkpacEhlVmhVT1FTcUNTV1hBWk1RNFFVc3dvdmJKemk1ZmZ1UTB4RDdMa3RSRHc0X01hSlVFVnE0TmRINkV5YmFkZl9DRlI3QU4wWGkyN2FSWUs1WmtBa0gyVlFqR29YeE5DR1VFMEpURFEzQzdYZUl5c2ZuQ21WSkpsREtoTnNSVzMzQTlIR1VGQnlHeU0wbDBMSnNaTUVDb2V4eXltYTZmUUlTVmk2elhQZnhfV0NR?oc=5"
   },
   {
+   "uid": "db5b476b6eb7e164",
+   "t": "12-18 18:56",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美银预计英国央行将在2027年2月和4月各加息25个基点，此前预测为2026年12月和2027年3月加息。",
+   "zh_sum": "",
+   "body": "美银预计英国央行将在2027年2月和4月各加息25个基点，此前预测为2026年12月和2027年3月加息。",
+   "url": ""
+  },
+  {
+   "uid": "cb2da63afb049430",
+   "t": "12-18 18:54",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "摩根士丹利：将美光科技(MU.O)目标价从1080美元下调至1000美元。",
+   "zh_sum": "",
+   "body": "摩根士丹利：将美光科技(MU.O)目标价从1080美元下调至1000美元。",
+   "url": ""
+  },
+  {
    "uid": "f250428b14b69296",
    "t": "12-18 18:50",
    "src": "金十数据",
@@ -1445,42 +1553,6 @@
    "url": ""
   },
   {
-   "uid": "5cbfc2a02c1a7365",
-   "t": "12-18 18:37",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "【中央气象台发布暴雪橙色预警】金十数据12月18日讯，中央气象台12月18日18时继续发布暴雪橙色预警：预计12月18日",
-   "zh_sum": "",
-   "body": "【中央气象台发布暴雪橙色预警】金十数据12月18日讯，中央气象台12月18日18时继续发布暴雪橙色预警：预计12月18日20时至19日20时，安徽中南部、湖北中东部和南部、湖南北部、江西西北部、浙江西部、贵州东北部、重庆东部等地部分地区有大到暴雪，其中，安徽南部、湖北东南部、湖南北部、江西西北部等地部分地区有大暴雪(20~25毫米)。上述部分地区新增积雪深度5~12厘米，局地可达20厘米以上。",
-   "url": ""
-  },
-  {
-   "uid": "afe1dfc2fa2a133b",
-   "t": "12-18 18:36",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "俄罗斯交通部：克里米亚大桥铁路交通恢复。",
-   "zh_sum": "",
-   "body": "俄罗斯交通部：克里米亚大桥铁路交通恢复。",
-   "url": ""
-  },
-  {
-   "uid": "5e1f600b9c21a47f",
-   "t": "12-18 18:35",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "俄罗斯央行：通胀上行风险有所上升。",
-   "zh_sum": "",
-   "body": "俄罗斯央行：通胀上行风险有所上升。",
-   "url": ""
-  },
-  {
    "uid": "8b9ab4314c7f7867",
    "t": "12-18 16:49",
    "src": "Bloomberg",
@@ -1491,6 +1563,18 @@
    "zh_sum": "",
    "body": "India is preparing sweeping reforms of its state-owned banking sector, with a bill set to be introduced in Parliament aimed at attracting more foreign capital without ceding government control, according to people familiar with the matter.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks"
+  },
+  {
+   "uid": "63ad8a004b9d3bf4",
+   "t": "12-18 18:43",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "北京证券交易所、全国中小企业股份转让系统有限责任公司共同修订了《北京证券交易所 全国中小企业股份转让系统证券公司专业质量",
+   "zh_sum": "",
+   "body": "北京证券交易所、全国中小企业股份转让系统有限责任公司共同修订了《北京证券交易所 全国中小企业股份转让系统证券公司专业质量评价指标及计算方法》及《北京证券交易所 全国中小企业股份转让系统证券公司执业质量负面行为清单》，现予以发布，自2027年1月1日起施行。为确保评价结果的连续性、一致性，证券公司2026年年度执业质量评价按2022年12月30日发布的《专业质量评价方法》及《负面行为清单》（北证办发〔2022〕67号）执行。",
+   "url": "https://wallstreetcn.com/livenews/3217567"
   },
   {
    "uid": "0d7ae26a34b8d654",
@@ -1529,6 +1613,78 @@
    "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
   },
   {
+   "uid": "05f266b06b3a2c7d",
+   "t": "12-18 18:37",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Anthropic美股盘前涨超3%。",
+   "zh_sum": "",
+   "body": "Anthropic美股盘前涨超3%。",
+   "url": "https://wallstreetcn.com/livenews/3217557"
+  },
+  {
+   "uid": "482af334400fe9db",
+   "t": "12-18 18:33",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "俄罗斯央行：下半年经济以温和速度增长。 通胀并未放缓。",
+   "zh_sum": "",
+   "body": "俄罗斯央行：下半年经济以温和速度增长。 通胀并未放缓。",
+   "url": "https://wallstreetcn.com/livenews/3217549"
+  },
+  {
+   "uid": "5da993377e41b355",
+   "t": "12-18 18:32",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "欧洲央行管委Kazaks：由于存在高度不确定性，必须对利率保持开放态度。",
+   "zh_sum": "",
+   "body": "欧洲央行管委Kazaks：由于存在高度不确定性，必须对利率保持开放态度。",
+   "url": "https://wallstreetcn.com/livenews/3217546"
+  },
+  {
+   "uid": "9c898cfc7856df60",
+   "t": "12-18 18:30",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "俄罗斯央行维持基准利率在14.00%不变，符合预期。",
+   "zh_sum": "",
+   "body": "俄罗斯央行维持基准利率在14.00%不变，符合预期。",
+   "url": "https://wallstreetcn.com/livenews/3217537"
+  },
+  {
+   "uid": "3c6b2548427829ab",
+   "t": "12-18 18:29",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "诺和诺德已获得美国批准，可销售其新一代减重注射剂，为希望获得比其重磅产品 Wegovy 通常减重效果更强的患者提供新选择",
+   "zh_sum": "",
+   "body": "诺和诺德已获得美国批准，可销售其新一代减重注射剂，为希望获得比其重磅产品 Wegovy 通常减重效果更强的患者提供新选择。诺和诺德在一份声明中表示，该药物通用名为 cagrisema，在美国将以商品名Glemway销售。对于自费患者，公司将以149美元的一次性入门价提供部分剂量，后续剂量价格为299美元。诺和诺德未披露使用医保患者的费用。未来一年，Glemway 的商业成功对这家丹麦制药公司至关重要。诺和诺德需要借助这款新产品，与礼来市场领先的Zepbound展开竞争，同时又不能蚕食Wegovy的销售额。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3217536"
+  },
+  {
+   "uid": "feafb23d47fe5ce3",
+   "t": "12-18 18:24",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "瑞士私人银行宝盛集团据称计划放弃金融机构客户。（彭博）",
+   "zh_sum": "",
+   "body": "瑞士私人银行宝盛集团据称计划放弃金融机构客户。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3217535"
+  },
+  {
    "uid": "3470c5fdd403bf53",
    "t": "12-18 18:24",
    "src": "界面新闻",
@@ -1539,6 +1695,30 @@
    "zh_sum": "",
    "body": "诺和诺德12月17日宣布，美国食品药品监督管理局（FDA）已批准Glemway?（每周一次皮下注射液CagriSema2），用于减轻多余体重并长期维持减重效果。Glemway?是目前唯一获批用于体重管理的GLP-1与胰淀素类似物复合疗法，由司美格鲁肽与胰淀素类似物cagrilintide组成。",
    "url": "https://finance.eastmoney.com/news/1355,202612183959158627.html"
+  },
+  {
+   "uid": "8f231424372c54a4",
+   "t": "12-18 18:12",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Anthropic PBC的英国员工2025年平均薪酬约为120万英镑（150万美元），是上年水平的两倍以上，凸显人工智",
+   "zh_sum": "",
+   "body": "Anthropic PBC的英国员工2025年平均薪酬约为120万英镑（150万美元），是上年水平的两倍以上，凸显人工智能(AI)行业从业人员所能获得的丰厚回报。根据向英国公司注册机构提交的一份文件，员工薪酬大部分以股份支付的形式发放，相关金额从上年的不足1000万英镑增至8250万英镑。员工人数从2024年的43人增至103人。英国国家统计局的最新数据显示，英国信息技术及科技行业管理人员和高级员工的平均薪资约为10万英镑，远低于Anthropic英国员工的薪酬水平。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3217530"
+  },
+  {
+   "uid": "9799c961ae0a665b",
+   "t": "12-18 18:08",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "上交所本周对80起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对全球芯片LOF等溢价较高的基金进行重点监控，",
+   "zh_sum": "",
+   "body": "上交所本周对80起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对全球芯片LOF等溢价较高的基金进行重点监控，对34起上市公司重大事项等进行专项核查。",
+   "url": "https://wallstreetcn.com/livenews/3217528"
   },
   {
    "uid": "b62efa3352b83b78",
@@ -1553,6 +1733,30 @@
    "url": "https://finance.eastmoney.com/news/1351,202612183959138134.html"
   },
   {
+   "uid": "5bf223c5b7fc8b69",
+   "t": "12-18 18:07",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "据Telegram上的一份声明，俄罗斯交通部表示，在乌克兰无人机袭击导致克里米亚大桥的列车服务暂时中断后，预计该桥交通将",
+   "zh_sum": "",
+   "body": "据Telegram上的一份声明，俄罗斯交通部表示，在乌克兰无人机袭击导致克里米亚大桥的列车服务暂时中断后，预计该桥交通将在数小时内恢复。",
+   "url": "https://wallstreetcn.com/livenews/3217527"
+  },
+  {
+   "uid": "1631a7a4bd983edb",
+   "t": "12-18 18:07",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "波兰总理唐纳德·图斯克表示，人工智能(AI)被越来越多地用于针对该国的不断升级的网络攻击之中。他周五在华沙出席一场活动时",
+   "zh_sum": "",
+   "body": "波兰总理唐纳德·图斯克表示，人工智能(AI)被越来越多地用于针对该国的不断升级的网络攻击之中。他周五在华沙出席一场活动时表示，波兰金融机构仅11月遭受的网络攻击次数就超过过去两年的总和。周四发生的一场大规模网络攻击导致波兰最大炼油企业Orlen SA旗下加油站的支付系统瘫痪。波兰第二大公用事业公司Tauron SA也受到影响。图斯克表示，鉴于此类攻击只会愈发严重，政府正在针对国有企业及其他领域制定网络安全指引。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3217526"
+  },
+  {
    "uid": "16b8122329029e24",
    "t": "12-18 18:03",
    "src": "The Decoder",
@@ -1563,6 +1767,54 @@
    "zh_sum": "",
    "body": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder.",
    "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
+  },
+  {
+   "uid": "cbfcad811b32d598",
+   "t": "12-18 18:03",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "欧洲央行管理委员会成员Peter Kazimir表示，欧洲央行明年可能不得不继续加息，但仍保留政策选择的灵活性，以便根据",
+   "zh_sum": "",
+   "body": "欧洲央行管理委员会成员Peter Kazimir表示，欧洲央行明年可能不得不继续加息，但仍保留政策选择的灵活性，以便根据最新经济数据作出应对。我们审慎有度的政策方针继续奏效，货币政策正在发挥应有的作用，然而，最新经济展望表明，我们可能还需要采取更多行动。",
+   "url": "https://wallstreetcn.com/livenews/3217524"
+  },
+  {
+   "uid": "c8f5d13a3561ba45",
+   "t": "12-18 18:02",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "德国央行：德国经济2027年料增长1.1%，2028年料增长1%，2029年料增长0.9%。",
+   "zh_sum": "",
+   "body": "德国央行：德国经济2027年料增长1.1%，2028年料增长1%，2029年料增长0.9%。",
+   "url": "https://wallstreetcn.com/livenews/3217523"
+  },
+  {
+   "uid": "4651922e280f94e3",
+   "t": "12-18 18:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "欧元区10月季调后建筑业产出环比 -0.4%，前值 0.1%。",
+   "zh_sum": "",
+   "body": "欧元区10月季调后建筑业产出环比 -0.4%，前值 0.1%。",
+   "url": "https://wallstreetcn.com/livenews/3217521"
+  },
+  {
+   "uid": "dae0e383945062ff",
+   "t": "12-18 18:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "欧元区10月工作日调整后建筑业产出同比 -2.9%，前值 -1.5%。",
+   "zh_sum": "",
+   "body": "欧元区10月工作日调整后建筑业产出同比 -2.9%，前值 -1.5%。",
+   "url": "https://wallstreetcn.com/livenews/3217520"
   },
   {
    "uid": "2db8677ec7f5f794",
@@ -1599,18 +1851,6 @@
    "zh_sum": "",
    "body": "中新经纬12月18日电12月18日，美股盘前时段，SK海力士一度跌5.86%。截至发稿，SK海力士跌5.47%，报129.34美元/股。消息面上，据韩国科技新闻媒体TheElec报道，业内人士12月17日透露，三星电子正寻求用其他供应商的产品替换目前从日本堀场制作所采购的质量流量控制器(MFC)。此举正值堀场株式会社(Horiba)面临交付进度困难之际。",
    "url": "https://finance.eastmoney.com/news/11228,202612183959147059.html"
-  },
-  {
-   "uid": "99a584304885d78a",
-   "t": "12-18 16:41",
-   "src": "黄金市场",
-   "zone": "international",
-   "cat": "gold",
-   "important": 0,
-   "zh_title": "MTS Gold指出黄金接近底部，建议在56,000泰铢支撑位分批建仓 - TNN",
-   "zh_sum": "",
-   "body": "MTS Gold指出黄金接近底部，建议在56,000泰铢支撑位分批建仓 TNN",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gem4zMzN4LUVpQ2hjTlc3NkRRVHIzZG5Fal8walhtZ3ZEc0xIdFhDd3JXMnhsVThfZzFUaVEwMmpCZmt4Z01rbl92amtGWjBvNFpaWlEzSXhQRGRFT3FIRkE1VjYxQWs?oc=5"
   }
  ]
 }
