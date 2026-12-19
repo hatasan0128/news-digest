@@ -1,11 +1,11 @@
 {
  "day": "2026-12-19",
- "generated_at": "2026-12-19 23:40",
+ "generated_at": "2026-12-19 23:41",
  "cumulative": true,
- "window_hours": 3.2,
- "count": 1435,
+ "window_hours": 2.5,
+ "count": 1437,
  "by_zone": {
-  "domestic": 722,
+  "domestic": 724,
   "international": 713
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
@@ -17229,6 +17229,30 @@
    "zh_sum": "",
    "body": "也门胡塞武装19日称，该组织袭击了沙特阿拉伯贾赞地区的三座发电站，“造成了大面积的破坏和停电”。（新华社）",
    "url": "https://wallstreetcn.com/livenews/3218004"
+  },
+  {
+   "uid": "464159536ee7e56b",
+   "t": "12-19 21:34",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "王毅发布中方支持世界人工智能合作组织发展务实举措 - 中国新闻网",
+   "zh_sum": "",
+   "body": "王毅发布中方支持世界人工智能合作组织发展务实举措 中国新闻网",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcTZlb3ZVaFpxbkN3MjVCbUUxWWszT2lULUhqV3l5QndhYUl0Ry1kZjczTUxDNEE3b2RCbC10Y2QyMlZaRjFPdE9OeDZDcFJ1dEtKVTJrU3NBdWJvNXlDWUJLeG1qeERE?oc=5"
+  },
+  {
+   "uid": "0b42770a9a2d85c4",
+   "t": "12-19 16:40",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "具身公司的城墙会被大模型“冲垮”吗？ - ThePaper.cn",
+   "zh_sum": "",
+   "body": "具身公司的城墙会被大模型“冲垮”吗？ ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OcmJaZVpXZGtjSjhzcmFvbjNuX01zOFV2eUNNS0FfUFlkTk5CRVVBTEVuRV93QlVELTF6VDhRa1JQLXdKQWtWblRPRVVSNTFEQzR4aW10RS1DT0hDdWI0cA?oc=5"
   }
  ]
 }
