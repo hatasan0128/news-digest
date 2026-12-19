@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19 17:33",
+ "generated_at": "2026-12-19 17:36",
  "slot": "2026-12-19 17:00",
- "window_hours": 9.1,
- "count": 228,
+ "window_hours": 2.5,
+ "count": 232,
  "items": [
   {
    "uid": "cba83b5e0e7cc3f8",
@@ -2739,6 +2739,54 @@
    "zh_sum": "",
    "body": "🏆[ 每周] 黄金复苏势头减弱——美联储鹰派立场令3600 美元支撑位承压📉⚠️ 周四黄金短暂反弹至3734…｜长桥证券 Longbridge",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWFJ0ZVhBUklHRW1GajJWdnhFQk5FMDJxVmZESVZQZHRLT3ZJQWk3V3M3VDk1elV6X29XY1JMbmdpbTJIdVdGeVdhZC1HR3BOWFV3dnkyUWVhOXdpU1hQVw?oc=5"
+  },
+  {
+   "uid": "27830996153e60f3",
+   "t": "12-19 17:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "培训现场对接海外订单！松江这套“组合拳”助力先进材料企业抢抓海外机遇",
+   "zh_sum": "",
+   "body": "（来源：上观新闻）一场企业出海培训，不止有政策解读、合规辅导，还直接带来实打实的海外采购需求。12月18日，2026年松江区“扬帆云间”护企出海（先进材料专场）活动举办...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkeshth5401600.shtml"
+  },
+  {
+   "uid": "a6deeaea3ccb41c7",
+   "t": "12-19 17:09",
+   "src": "清河发布",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "放假3天，不调休！准备买票",
+   "zh_sum": "",
+   "body": "元旦假期快要来啦根据安排2027年元旦假期放假3天1月1日（周五）至3日（周日）不调休！你准备去哪玩？记得提前做好购票准备本周四（12月17日）起可以购买元旦假期前一日的火...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkeshur8778560.shtml"
+  },
+  {
+   "uid": "171347d7a77d9dc7",
+   "t": "12-19 17:34",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "沙特民防部门：纳吉兰地区的危险已经过去。",
+   "zh_sum": "",
+   "body": "沙特民防部门：纳吉兰地区的危险已经过去。",
+   "url": ""
+  },
+  {
+   "uid": "2246bfbe0fb94c50",
+   "t": "12-19 17:32",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "【王兴持续减持理想汽车：12个交易日套现1.54亿美元】金十数据12月19日讯，美团创始人王兴12月持续减持理想汽车。据",
+   "zh_sum": "",
+   "body": "【王兴持续减持理想汽车：12个交易日套现1.54亿美元】金十数据12月19日讯，美团创始人王兴12月持续减持理想汽车。据美国证券交易委员会（SEC）12月18日披露的文件，王兴在12月16日和17日再次减持了理想汽车的A类普通股。12月以来，王兴有12个交易日都减持了理想汽车A类普通股。截至12月18日，王兴12笔减持合计2703.36万股，套现约1.54亿美元。王兴本轮减持通过家族信托的持股公司ZijinGlobalInc.进行，减持后ZijinGlobalInc.持有理想汽车约8277万股A类普通股。美团全资子公司InspiredEliteInvestmentsLimited持有理想汽车A类普通股约2.58亿股，本轮减持中没有变动。本轮减持后，王兴在理想汽车A类普通股中的持股权益比例降至19.87%。",
+   "url": ""
   }
  ]
 }
