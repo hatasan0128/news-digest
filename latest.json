@@ -1,12 +1,12 @@
 {
  "day": "2026-12-19",
- "generated_at": "2026-12-19 21:09",
+ "generated_at": "2026-12-19 21:10",
  "cumulative": true,
- "window_hours": 3.7,
- "count": 1278,
+ "window_hours": 2.5,
+ "count": 1282,
  "by_zone": {
-  "domestic": 640,
-  "international": 638
+  "domestic": 642,
+  "international": 640
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -15345,6 +15345,54 @@
    "zh_sum": "",
    "body": "【美议员：美政府企图绕过国会 推进对以军售】当地时间18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色列出售价值约60亿美元的武器装备。声明中批评称，美国政府在国会议员即将开启假期之际提交军售清单，是意图绕过国会，强行推进对以军售。",
    "url": "https://finance.eastmoney.com/news/1959,202612193959767279.html"
+  },
+  {
+   "uid": "1076fc431adaa5fb",
+   "t": "12-19 18:18",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "王毅出席世界人工智能合作组织理事会全体会议 - 驻刚果共和国大使馆",
+   "zh_sum": "",
+   "body": "王毅出席世界人工智能合作组织理事会全体会议 驻刚果共和国大使馆",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UeGt1WGJpUE9WNnR5R3Q1cms2cXp4azhHNDlKOWkyQ3lEWTB1cFo0UWVfc3dfYzhkTVU4cTRLQk0xWnJmWE56dzQtMWtlMWJ2M3czVWpMS0Vma2xYRzhRblRmd2VLU0dGS1dSRGZ3RVd1ZWdH?oc=5"
+  },
+  {
+   "uid": "d853f9770d6237ee",
+   "t": "12-19 17:31",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "MiniMax发布金融智能体评测基准 - 东方财富",
+   "zh_sum": "",
+   "body": "MiniMax发布金融智能体评测基准 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdDFlSWhqa2UzNGdhZmFOUVJ0ZFZRSlRjOGpWYkVsRktfb04yY1ozbkttY0VaZ3NUcUo3WUVmWWluVENGNnZOaE5RUjJGbWxlSUpjN2t2ODFQU2J0c3NTNWFQbnQzUQ?oc=5"
+  },
+  {
+   "uid": "57d004d54c6b875b",
+   "t": "12-19 19:15",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027? - ",
+   "zh_sum": "",
+   "body": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027? The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDY2QjB1R283X0xHdC1mWjRuekpiZWJuRWdrZGVDMEhvSHAySXhrWERrUG5pdF9LbFdPMFYtN0Q5WlJ1WDh3bm9TdndkNGY1QkxQRkhnQ29kNEc2emdPSHNXaUdhRFBzWUVfeGFERVRad1lWbGhRbjlpaWVSU3FZMlJxNDlFT0tDbG0xd3pjbmJyTk5qMW5HU1dfblVUdw?oc=5"
+  },
+  {
+   "uid": "8518f861359647d9",
+   "t": "12-19 21:09",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "据俄罗斯媒体19日报道，莫斯科市中心一餐厅当天发生火灾，已致9人受伤。",
+   "zh_sum": "",
+   "body": "据俄罗斯媒体19日报道，莫斯科市中心一餐厅当天发生火灾，已致9人受伤。",
+   "url": ""
   }
  ]
 }
