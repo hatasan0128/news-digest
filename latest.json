@@ -1,12 +1,12 @@
 {
  "day": "2026-12-19",
- "generated_at": "2026-12-19 18:26",
+ "generated_at": "2026-12-19 18:27",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 1097,
+ "count": 1101,
  "by_zone": {
-  "domestic": 528,
-  "international": 569
+  "domestic": 530,
+  "international": 571
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -13173,6 +13173,54 @@
    "zh_sum": "",
    "body": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况结构强度设计存在问题江淮将启动召回商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税实施期限为5年国家能源局：2026年11月份全社会用电量同比增长4.3%工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。",
    "url": "https://finance.eastmoney.com/news/11219,202612193959761317.html"
+  },
+  {
+   "uid": "2c0689bce6c943a8",
+   "t": "12-19 18:19",
+   "src": "每日经济新闻",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "“全球直驱第一股”本末科技创始人兼CEO张笛：要干掉减速器，先把 \"敌人\" 放在离自己最近的地方",
+   "zh_sum": "",
+   "body": "12月11日，OpenAI在华首家实体公司浮出水面：奥链（上海）供应链管理有限公司，注册在上海。市场对此高度关注，因为这是OpenAI在中国落下的“第一子”。",
+   "url": "https://finance.eastmoney.com/news/11223,202612193959765284.html"
+  },
+  {
+   "uid": "368410106d14702d",
+   "t": "12-19 18:19",
+   "src": "一财网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "艺人失德牵连影视项目，出品方能否索赔？",
+   "zh_sum": "",
+   "body": "艺人违法失德，导致参演作品被迫调整，片方往往要承担单人过错带来的高额代价。一名艺人的违法行为，最后往往要由整个剧组和投资方共同承担损失。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkeshuw4202494.shtml"
+  },
+  {
+   "uid": "b1908d7eac436209",
+   "t": "12-19 13:49",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Why does Nvidia matter? It's a pillar of the AI industry, Wa",
+   "zh_sum": "",
+   "body": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5"
+  },
+  {
+   "uid": "21fd4a4fd677d0da",
+   "t": "12-19 15:03",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Is AI heading for its ‘Chernobyl moment’? Google researcher’",
+   "zh_sum": "",
+   "body": "Is AI heading for its ‘Chernobyl moment’? Google researcher’s chilling warning before quitting The News International",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc3AxcnNyWlJ4bzZQeWNJaVhSbWFKaTZFd1dxRFFNSVhCdjRRNE5LaTk4SGpaa3lqTmpqcXcza0djN3pvdUVlRUJkOEwxLWtqS3p6bWo5Tjl3anZKeUdiUUdtTFZCcjVFMGx0Undra2ZzUnVVRzhWcHQ5NDU2TDJXSXpBeUpxTkNPb2NkWmItV1pHcWk3VjJKWjJPdkNNNTFpTC14WDRkVkk5R0x2blR4czAweXFUVlU4U1R4RnpqM3d2UjcwMGl1RWpRTzPSAcgBQVVfeXFMTmluOS1iaHMwTnlCWmVobFpMbVhBdlVUOTJXVzh6U242TTlCWlFRUzMzTEREMjZzVEVKcmV4MjJRdF95VlJQV1VFa0tfMzloZ0xpSXBfMWxEeFJwaEpQNmZTUVlxS25MUFRmZ0V0UHFaTEx5N3haeTFtakpxOW54Rmlpck1XQ2ZEUml5WHhTVWh0QmtQZ0FvaXpPdWZXRXlaZ3BGTlFjUUlvS3BWemZ2WXpUbzc2VEF6SHQ5MGk0UHpBaXpLU2RFRU8?oc=5"
   }
  ]
 }
