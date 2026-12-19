@@ -1,12 +1,12 @@
 {
  "day": "2026-12-19",
- "generated_at": "2026-12-19 09:50",
+ "generated_at": "2026-12-19 09:54",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 769,
+ "count": 781,
  "by_zone": {
-  "domestic": 329,
-  "international": 440
+  "domestic": 340,
+  "international": 441
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -9237,6 +9237,150 @@
    "zh_sum": "",
    "body": "The dire wolf story is coming apart.",
    "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+  },
+  {
+   "uid": "404ee7ad0b04f5b6",
+   "t": "12-19 09:36",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "市政府党组召开扩大会议 - 济南市人民政府",
+   "zh_sum": "",
+   "body": "市政府党组召开扩大会议 济南市人民政府",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVTYzUDh0ZzdpMVFXVjlIYlVvbjI4WTBNbjlrM2FoX01zY3hPaFhIeXFXWXF2dWFCRmtQX1NEZ2dSVTQ3X2JXdUxjTUhLZkJKWFFORTE1bmEwdW5kZ2dGUDRfdkxYckZQaEc2cnlzY0xNMXlWSU10M29tNi1hRkVxTVVqZHpKMHdMV0lRT0Jn?oc=5"
+  },
+  {
+   "uid": "4d376f1b05e60f65",
+   "t": "12-19 09:21",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2027济南激光产业大会明年2月开幕 - 济南市人民政府",
+   "zh_sum": "",
+   "body": "2027济南激光产业大会明年2月开幕 济南市人民政府",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUxwSnA5VGN4dnBITlBiUmQ1bVVtVFdXTGFFWlIyNTRUU1l3TWxtTUV5NTdEXzRiZkNQUHNrR091M0NHN29GXzFOU3pZQUxIY2thRDZ0bllIa3I3SHRvNm9WOEJVOWFzOS00Vm12aFZ0SWFfbS1XNldja21nQ2ZvOHVrY1E2TjUyN2VDU1pB?oc=5"
+  },
+  {
+   "uid": "f9e8f35fa7936910",
+   "t": "12-19 09:50",
+   "src": "每日甘肃网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【微海报】划重点！甘肃省委十四届十一次全会决议要点速览",
+   "zh_sum": "",
+   "body": "转自：新甘肃客户端责任编辑：白柳",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvu0256535.shtml"
+  },
+  {
+   "uid": "3e5ad177c062f448",
+   "t": "12-19 09:50",
+   "src": "每日甘肃网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2027年元旦假期火车票开售 兰州车站多措并举保障出行",
+   "zh_sum": "",
+   "body": "2027年元旦假期火车票开售兰州车站多措并举保障出行每日甘肃网12月19日讯 据兰州晚报报道 2027年元旦假期为1月1日至1月3日，共3天。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvp0854544.shtml"
+  },
+  {
+   "uid": "d34ba7bbcef1b503",
+   "t": "12-19 09:49",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "汽车早报【12月19日】",
+   "zh_sum": "",
+   "body": "12月狭义乘用车零售预计182.0万辆12月18日，乘联分会12月厂商调研结果显示，本月市场预测182万辆，环比增长6.0%，同比下降约19.5%，市场仍维持在相对较低平台区间。其中，新能源预计可达124万辆，渗透率小幅回落至68.1%，渗透率的回落主要是因为年末燃油车冲量与渠道压库，而并非新能源需求的走弱。",
+   "url": "https://finance.eastmoney.com/news/11231,202612193959703619.html"
+  },
+  {
+   "uid": "24ff81fc52745369",
+   "t": "12-19 09:46",
+   "src": "山西发布",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "【关注】山西两地入选全国绿色消费试点",
+   "zh_sum": "",
+   "body": "转自：山西发布12月17日，商务部办公厅发布《关于公布绿色消费试点单位名单的通知》，经各地推荐、专家评审和社会公示，确定绿色消费试点单位36个，山西省太原市小店区...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrvq5497193.shtml"
+  },
+  {
+   "uid": "44fb8946159f5f22",
+   "t": "12-19 09:46",
+   "src": "山西发布",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【央媒看山西】山西电网最大用电负荷首次突破4500万千瓦",
+   "zh_sum": "",
+   "body": "转自：山西发布据国网山西省电力有限公司消息，12月18日11时43分，山西电网最大用电负荷首次突破4500万千瓦，达4500.9万千瓦，创历史新高。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrww2134567.shtml"
+  },
+  {
+   "uid": "88df0f7d34e2ef52",
+   "t": "12-19 09:44",
+   "src": "江南都市报",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "江西一地领导干部任前公示",
+   "zh_sum": "",
+   "body": "上饶领导干部任前公示根据《党政领导干部选拔任用工作条例》等有关规定，经市委研究同意，现将以下拟任人选的有关情况予以公示。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkerrvq5495453.shtml"
+  },
+  {
+   "uid": "e8b5946744cf00e3",
+   "t": "12-19 09:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "入选！姜堰11家",
+   "zh_sum": "",
+   "body": "近日江苏省新质生产力促进中心发布2026年江苏独角兽企业和瞪羚企业评估结果姜堰共有11家企业入围其中潜在独角兽企业2家瞪羚企业9家独角兽企业>>>独角兽企业指通过...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkerrvu0256131.shtml"
+  },
+  {
+   "uid": "aca8aab7863b59de",
+   "t": "12-19 09:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "人大代表风采（6） | 盘文祝：“双语”搭桥化矛盾 初心履职护团结",
+   "zh_sum": "",
+   "body": "（来源：相约老山）麻栗坡县猛硐瑶族乡是全县唯一的少数民族乡，辖区汉瑶杂居、邻里交错，日常生产生活中，语言不通、沟通不畅，往往是引发误会隔阂...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkerrww2134106.shtml"
+  },
+  {
+   "uid": "429f9c8fa7c90cb8",
+   "t": "12-19 09:21",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "中共巍山县委组织部县管干部任前公示公告",
+   "zh_sum": "",
+   "body": "（来源：巍山微视）中共巍山县委组织部县管干部任前公示公告巍组干任公示〔2026〕第13号 根据《党政领导干部选拔任用工作条例》及有关规定...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkerrvq5496071.shtml"
+  },
+  {
+   "uid": "0900dbc34e5ca148",
+   "t": "12-19 07:46",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia reportedly calls on customers to help comply with exp",
+   "zh_sum": "",
+   "body": "Nvidia reportedly calls on customers to help comply with export controls WGME",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNnVpeWdYSVFYWTNENno3elYtWFQxWTBjOF9YWHhDaFo5OGNZdl9iM2I3YnZKQXA3RmZrMzBrd2tXZHFuRVBEMEVoeFFlMnVOanNwOFgtTHBZcFhPSWZiX0NSQTZIaTVzYVhiR0FENllJX0VPTkRVQkxWR1NJekhRZ3FKTXM4NHdVWmZlVjZfcjU4dERiU0JzY19vWFF5NDlMQV9pbmRyR1JjdFpZV1ZCWld5QlFjazJhQVRZWkVvVnNUZ0N5U1JRSWR4eWJIOTAtaGZQbGZkVUtJZThCVUo4OVctTjhvdw?oc=5"
   }
  ]
 }
