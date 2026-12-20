@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20 09:38",
+ "generated_at": "2026-12-20 09:41",
  "slot": "2026-12-20 09:00",
  "window_hours": 2.5,
- "count": 65,
+ "count": 69,
  "items": [
   {
    "uid": "9ccdbbec049d39ed",
@@ -125,6 +125,18 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtb2tieHZ0MFBsb3o0ZXUyT0Vuenltc2VXcXFSSlVhNTVxbzhzclpBVzdadG1HMFhXMURYSUlYb1JzekdZalYtRncxcDJibkxZQm4yeXF0SHFqNEhLaWdrbWl5NA?oc=5"
   },
   {
+   "uid": "b184c8243686fc04",
+   "t": "12-20 01:50",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "多模型协同架构：AI智能体的任务优化与混合调用实践 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "多模型协同架构：AI智能体的任务优化与混合调用实践 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQkRFRGc1MWZLQTlhOGEtSTJ2d0hvX3NYaTJnNXVKQk9RVUR0UzhsMDFNMGZsZTJ3OGFzWVdxbGxXUXlmYk00M0gzOTRJT3ViVVZmSkhXTnZlalk?oc=5"
+  },
+  {
    "uid": "a652642081a26729",
    "t": "12-20 09:37",
    "src": "新浪财经",
@@ -137,6 +149,18 @@
    "url": "https://finance.sina.com.cn/roll/2026-12-20/doc-inketuwe3724416.shtml"
   },
   {
+   "uid": "3dccc54db9e26786",
+   "t": "12-20 09:33",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "强冷空气来袭 我县多措并举协同筑牢民生安全防线",
+   "zh_sum": "",
+   "body": "（来源：乳源发布）受今冬强冷空气影响，近日，我县部分高寒山区气温已跌破-4℃，大桥、洛阳等高海拔区域供水、供电设施防冻压力大，道路通行风险上升。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuvx8334815.shtml"
+  },
+  {
    "uid": "f3bd0a8d8c5a6022",
    "t": "12-20 09:31",
    "src": "澎湃新闻",
@@ -147,6 +171,30 @@
    "zh_sum": "",
    "body": "极光新闻客户端 12月19日，国务院食安办等四部门就有关企业宰销濒死病猪问题约谈哈尔滨市政府后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为...",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwe3721813.shtml"
+  },
+  {
+   "uid": "de3a65e1170e0194",
+   "t": "12-20 09:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "怀柔好学校、好医院加速建在百姓家门口",
+   "zh_sum": "",
+   "body": "（来源：北京怀柔）近日，记者从怀柔区获悉，在“十四五”民生答卷巩固拓展的基础上，怀柔区2027年将围绕“七有”“五性”持续改善群众生活品质，把教育...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9814836.shtml"
+  },
+  {
+   "uid": "7bf2c78a65c4f43c",
+   "t": "12-20 09:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "北京扫雪铲冰拟出新规：人行道须打通双向，融雪剂使用精准减量",
+   "zh_sum": "",
+   "body": "（来源：千龙网）今后，北京市民雪天出行将更有保障。近日，北京市地方标准《城市道路扫雪铲冰作业规程》征求意见稿在北京市市场监管局网站公开征求意见。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuut9815311.shtml"
   },
   {
    "uid": "e55e957402c9e322",
@@ -209,16 +257,28 @@
    "url": "https://finance.eastmoney.com/news/1351,202612203959806810.html"
   },
   {
-   "uid": "709af2b575a92c19",
+   "uid": "5bfd57ddb6194f04",
+   "t": "12-20 09:24",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "定了！安徽多地寒假时间公布",
+   "zh_sum": "",
+   "body": "截止到目前安徽多地公布中小学寒假时间宿 州义务教育阶段学校寒假从2027年1月25日(腊月十八)开始；普通高中学校高一、高二年级寒假从2027年1月29日(腊月二十二)开始...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuut9815201.shtml"
+  },
+  {
+   "uid": "562d25919f3c3336",
    "t": "12-20 09:24",
    "src": "第一财经",
    "zone": "domestic",
    "cat": "us_rate",
    "important": 0,
-   "zh_title": "下周关注丨12月LPR报价将出炉，这些投资机会最靠谱",
+   "zh_title": "下周关注：12月LPR报价将出炉 这些投资机会最靠谱",
    "zh_sum": "",
    "body": "【重磅新闻】12月LPR报价将出炉12月21日，1年、5年期贷款市场报价利率(LPR)将公布。11月1年期LPR为3.0%，5年期以上LPR为3.5%，两大报价均与前值保持一致，已连续18个月保持不变。东方金诚首席宏观分析师王青认为，10月宏观数据有所走弱，但更多属于月度正常波动，四季度经济增长动能仍有上行趋势，完成全年“4.5%至5.0%”的经济增长目标难度不大。",
-   "url": "https://finance.eastmoney.com/news/11134,202612203959807064.html"
+   "url": "https://stock.eastmoney.com/news/11134,202612203959807064.html"
   },
   {
    "uid": "9b8c6e0d90710497",
@@ -557,40 +617,16 @@
    "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuwe3703581.shtml"
   },
   {
-   "uid": "3f65505a268e8bf0",
-   "t": "12-20 08:39",
-   "src": "四川发布",
+   "uid": "814ddabad2d78517",
+   "t": "12-20 00:05",
+   "src": "国内AI动态",
    "zone": "domestic",
-   "cat": "other",
+   "cat": "ai_leader",
    "important": 0,
-   "zh_title": "早安四川 | 一口糯叽叽，冬日甜滋滋",
+   "zh_title": "新一代大模型技术突破：输出能力跃升与专业场景深度适配 - Baidu AI Cloud",
    "zh_sum": "",
-   "body": "",
-   "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inketuwe3706868.shtml"
-  },
-  {
-   "uid": "ab6eee1cc689ac6b",
-   "t": "12-20 08:39",
-   "src": "西部网",
-   "zone": "domestic",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "陕西：创新扎根 拔节生长",
-   "zh_sum": "",
-   "body": "12月18日，西安市未央区秦创原机器人产业创新聚集区，一间装配车间格外热闹。一台宇树机器人站在场地中央，先用一句地道的陕西话打招呼，又切换成外语讲解，断网状态下...",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwa9160658.shtml"
-  },
-  {
-   "uid": "2ee5eb290a7afc39",
-   "t": "12-20 08:36",
-   "src": "专业版微博",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "那曲市第十九届农畜产品展销会开幕",
-   "zh_sum": "",
-   "body": "本网那曲12月19日电（记者 汪纯 万靖）19日上午，以“牧业强市兴羌塘、极地好品保供应、产销两旺助增收”为主题的那曲市第十九届农畜产品展销会在那曲物流园区农贸市场开幕。...",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketuwe3693688.shtml"
+   "body": "新一代大模型技术突破：输出能力跃升与专业场景深度适配 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Vll5UVRnaGxtYzh0aWdCQ3FxUk5mbmlSTFlwUGZiblZ6VG5jeXg3cEtDR2NoTWpFQndMRkRSUmpXQ1kyVllDRlZrdDF2cEtTOC1pbVk1LWwtV1k?oc=5"
   },
   {
    "uid": "664eccf96b1265f9",
@@ -606,7 +642,7 @@
   },
   {
    "uid": "d3b211eb95cd2f54",
-   "t": "12-20 09:00",
+   "t": "12-20 08:59",
    "src": "WSJ（追踪）",
    "zone": "international",
    "cat": "other",
@@ -639,18 +675,6 @@
    "zh_sum": "",
    "body": "Micron’s Free Cash Flow Will Be “100 Billion Dollars Plus” in 12 Months, per Jim Lebenthal. Buybacks Can Get Bigger Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ09RZm55b2hFdmJxb2VZNnlobkVEWU5BQzM2NUVqMUY5NExuZHJSZHg2RlRWQmRrZUM3eUxhTlh3czNqV011T3RLZk9hNEZvdkU3Q1YtbFhzODlrSlRkd1p3R1UtTkRRdTJwTUFmY0NLSnN0a0tTcHpvRE1mdDJXM1dyMk9Sd0hsdWNyckRuTXYxTHhW?oc=5"
-  },
-  {
-   "uid": "8919e5e1b623cc04",
-   "t": "12-20 09:27",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "【智利勒令英美资源集团旗下铜矿停产10天】金十数据12月20日讯， 英美资源集团旗下位于智利的Los Bronces铜矿",
-   "zh_sum": "",
-   "body": "【智利勒令英美资源集团旗下铜矿停产10天】金十数据12月20日讯， 英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。智利环境监管机构SMA周六表示，位于圣地亚哥附近山区的Los Bronces铜矿最新发生的泄漏事故导致含有大量金属的酸性浸出液流入马波乔河的一条支流。英美资源将这些事故归咎于厄尔尼诺天气现象期间安第斯山脉积雪异常迅速地融化，给其防泄漏系统带来了压力。",
-   "url": ""
   },
   {
    "uid": "d119ecc89942632b",
@@ -689,18 +713,6 @@
    "url": ""
   },
   {
-   "uid": "0678a95b2a661dc5",
-   "t": "12-20 09:17",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10",
-   "zh_sum": "",
-   "body": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。全球最大铜生产国智利已经接连遭遇生产受挫，该国环境监管机构此次下达的停产令进一步加剧了市场对全球铜供应的担忧。",
-   "url": "https://wallstreetcn.com/livenews/3218031"
-  },
-  {
    "uid": "41847953c7310b1b",
    "t": "12-20 09:00",
    "src": "金十数据",
@@ -723,6 +735,30 @@
    "zh_sum": "",
    "body": "比亚迪李云飞：比亚迪Ti7（方程豹钛7）将于明年2月中旬在澳洲上市。目前Ti7全球销量接近40万台。",
    "url": ""
+  },
+  {
+   "uid": "15909d62eb511448",
+   "t": "12-20 07:55",
+   "src": "黄金市场",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "萨南科罗钻探结果令人鼓舞 - Mining Review Africa",
+   "zh_sum": "",
+   "body": "萨南科罗钻探结果令人鼓舞 Mining Review Africa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNTJfeXd1OU9Xdm9YbVN4aFhqX0xoNV9Ha0VuaFc2dEt4YTgybmpoM0szNGk1Q3NtNlVZNnpvNk9XaXJZa0lpb0hfLThSSXlVVEptMm45TEhtS2JPMFRRTnhIYzFaaDRaR1IxWEhIVTdQdm1KX1BnWlM2LU5HWU1YRGsya9IBiwFBVV95cUxPTE9PTGZNWDdoUV9NZjdfZ1owT3FsOU9rdFoyNURCalh1dVU1bWJJU21JTmN3eWhyTkNQdWE0VGdhWUdGUE5CMkNhNUY2LTJxVVhfSnBlMG5nbGJUc1VjNWtpcm5abDhOZjF3N3hNb0Z0SXdCSXhkZ2tnWWxub05jTWZKbFpSV1g4eEhn?oc=5"
+  },
+  {
+   "uid": "0678a95b2a661dc5",
+   "t": "12-20 09:17",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10",
+   "zh_sum": "",
+   "body": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。全球最大铜生产国智利已经接连遭遇生产受挫，该国环境监管机构此次下达的停产令进一步加剧了市场对全球铜供应的担忧。",
+   "url": "https://wallstreetcn.com/livenews/3218031"
   },
   {
    "uid": "1838d3b75b0cfba7",
@@ -771,6 +807,18 @@
    "zh_sum": "",
    "body": "新华财经巴黎12月20日电（记者李文昕孙毅）历经两个多月的议会辩论和党派博弈，法国政府2027年财政预算案18日最终获得议会通过，有望避免此前两年未能在新年到来前完成预算立法的情况。分析人士认为，预算案的通过并不意味着法国的财政经济困境能很快缓解。在政府债务高企、经济增长乏力的背景下，政治分化和社会矛盾进一步加大了法国财政整顿和结构性改革的难度。",
    "url": "https://finance.eastmoney.com/news/1352,202612203959806129.html"
+  },
+  {
+   "uid": "bc93f7d23e24a665",
+   "t": "12-19 20:07",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Neel Nanda Leaves Google DeepMind and Calls for Slowing Down",
+   "zh_sum": "",
+   "body": "Neel Nanda Leaves Google DeepMind and Calls for Slowing Down AI Brief IA",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSEZGY1ZkejlMU01BUDJwbGdqUC05bnczdjQ1MTcwekwyTW94dUNTMkFVZThJX2FtNzBGaDhBSFpRbVJjWEQ2VXJIT2M5ZXlPeWRhTnN6NmdDdlJJWko2clBMdVFDcl9iWEMzTEY3bmh0dU05a09OLXpFd1kyNTB2QVdXZWhkU1dJa01HU3EwYWVfNlB4anJHalcyUjVtUQ?oc=5"
   },
   {
    "uid": "4db7cadab7fc3e7d",
