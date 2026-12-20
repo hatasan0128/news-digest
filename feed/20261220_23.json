@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20 23:55",
+ "generated_at": "2026-12-20 23:56",
  "slot": "2026-12-20 23:00",
  "window_hours": 2.5,
- "count": 179,
+ "count": 182,
  "items": [
   {
    "uid": "9ef0c238c848b7c4",
@@ -2151,6 +2151,42 @@
    "zh_sum": "",
    "body": "Meta表示将在以色列的WhatsApp上恢复Instinct。",
    "url": "https://finance.eastmoney.com/news/1351,202612203959916865.html"
+  },
+  {
+   "uid": "cdbea42dc7ff6af9",
+   "t": "12-20 16:02",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI大模型海外上架策略解析：技术实现与商业化路径 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "AI大模型海外上架策略解析：技术实现与商业化路径 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aX0txZnlSaEx2cVhsWTJqOERVSDJ0ektLUnV4Q2FrRHBqZmY2RV9CbE9LUVZmLThtbkFVdW4xWFU1RkRBd3BjWUQxdWZ1bVJEMG9uRUZuRmxiVFE?oc=5"
+  },
+  {
+   "uid": "1910dde46e80b618",
+   "t": "12-20 23:55",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【伊朗汽车爆炸致2人死亡 疑为暗杀事件】金十数据12月20日讯，据伊朗法尔斯通讯社20日报道，伊朗首都德黑兰以西的马拉德",
+   "zh_sum": "",
+   "body": "【伊朗汽车爆炸致2人死亡 疑为暗杀事件】金十数据12月20日讯，据伊朗法尔斯通讯社20日报道，伊朗首都德黑兰以西的马拉德县当天发生两辆汽车爆炸事件，造成2人死亡。初步调查显示，这是一起疑似“定点暗杀”事件。报道说，死者为事发地附近一私营科技企业的负责人及其司机。事件仍在进一步调查中。另据伊朗塔斯尼姆通讯社报道，该事件涉及安全问题，并非普通事故。报道援引德黑兰省司法部门负责人纳赛尔·阿塔巴蒂的话说，司法部门已要求对该事件展开调查，相关专家和技术人员已抵达现场，正在司法部门监督下开展调查。目前，尚无官方机构就爆炸原因及事件性质作出说明。",
+   "url": ""
+  },
+  {
+   "uid": "cce149c5b73f1a43",
+   "t": "12-20 21:31",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Chips Export Controls Pass US Senate, Head to House for Vote",
+   "zh_sum": "",
+   "body": "Chips Export Controls Pass US Senate, Head to House for Votes Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXdIZHZYZHBCd0VtV2tmejJlcXdyaFRONnp2TE1zQi1HNWFrSTJFdU5RSURsVFlicDlPaVp1dHplMDFiSUl0bFZqQjhSUU94Z2NXNFdzM3hEOUpoczU5SUNzZzJTUkRWWE9GTFhSQmhXOENtM0twWkhQZi15WXg3RWZhaDZNWTItTU1qOXFZWWRhUk54V1V5ZGxIdlpMbGpRdk0wZ3RoZ1ZiOFJGYnhuVEJqWk82T0w0ZDFEd0ZhZ3lsN0x0NkFFeHNScw?oc=5"
   }
  ]
 }
