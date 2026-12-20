@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20 17:40",
+ "generated_at": "2026-12-20 17:42",
  "slot": "2026-12-20 17:00",
- "window_hours": 4.2,
- "count": 168,
+ "window_hours": 2.5,
+ "count": 174,
  "items": [
   {
    "uid": "b46abdcd8446ce39",
@@ -2019,6 +2019,78 @@
    "zh_sum": "",
    "body": "当地时间12月19日，路透社援引美国国会参议院外交关系委员会候任主席、民主党参议员克里斯·孔斯的话报道称，明年1月新一届国会履职后，调查美国对伊朗开战的决策过程将成为该委员会的优先事项之一。此前一天，众议院民主党领袖杰弗里斯也将结束伊朗战争列入了新一届国会的首批立法议程。",
    "url": "https://finance.eastmoney.com/news/1959,202612203959830622.html"
+  },
+  {
+   "uid": "a48793b75c16f9b6",
+   "t": "12-20 16:28",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "深化“AI向实” 加速布局“AI新基建” - 中国科技网",
+   "zh_sum": "",
+   "body": "深化“AI向实” 加速布局“AI新基建” 中国科技网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qMXI5Q2JiTEd1RjNIQlZwT2hFbGhmUEFfTVV2NS1GaV80N19HT1pGWTM1UVN1Tl92WkF6XzdDQmpfV0x3OC1FaGxCUkUwQ1UxQ0ptWjVtclZ6amNpREtrMkFjUjMteUNMSXFnMEphWXE?oc=5"
+  },
+  {
+   "uid": "c3ad899ea1fbc175",
+   "t": "12-20 12:10",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "苹果Siri团队正研发新一代AI智能体 - ThePaper.cn",
+   "zh_sum": "",
+   "body": "苹果Siri团队正研发新一代AI智能体 ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4Y1VJWnpLbjBhNXQ0YWN6SV9tZEhlRm5uWDlZaHh0dzF1MC1iNlBsT2xGWmlkcGh2bklaOVBaQWNPTkhOZWhQZGZfX1Z0OTZvQ0ZlQkpjNGRMdVUtdUhuZQ?oc=5"
+  },
+  {
+   "uid": "94b2275fa0ec46e6",
+   "t": "12-20 11:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "苹果Siri团队正研发新一代AI智能体 - 东方财富",
+   "zh_sum": "",
+   "body": "苹果Siri团队正研发新一代AI智能体 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wRVpTdVB1bFVyNnRJSVViQm8zcEtJZU1fZXNQQXRuUHFkM0VoM0lKSGNFNDBwMEw1Y3RzTFl6WVp5dldzN2x4ck1RdV9LV1MtS1hBa1k5X081d0lWdDlIQzJsSQ?oc=5"
+  },
+  {
+   "uid": "b21da503b98e4af3",
+   "t": "12-20 17:37",
+   "src": "看看新闻",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "浦东青创政策落地：新引进青年人才38万",
+   "zh_sum": "",
+   "body": "12月19日，2026浦东国际人才港论坛在张江科学会堂举行。论坛以“创奇迹·共未来——打造青创第一城 建设人才新高地”为主题，设置1场主论坛、4场分论坛...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3480374.shtml"
+  },
+  {
+   "uid": "ea6f6d9b11ad2f67",
+   "t": "12-20 17:34",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "韩文秀：关注就业结构性矛盾加强对人工智能就业影响监测应对",
+   "zh_sum": "",
+   "body": "来源：@第一财经日报微博【韩文秀：#关注就业结构性矛盾##加强对人工智能就业影响监测应对#】据央视新闻，第18届中国经济年会（2026—2027）今天在北京举办。",
+   "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-20/doc-inkeurzs8967192.shtml"
+  },
+  {
+   "uid": "5d5712ab49901c9a",
+   "t": "12-20 17:26",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "发1.8亿老板正面回应被疑发钱避税：我做任何事儿经得起任何人推敲",
+   "zh_sum": "",
+   "body": "（来源：猛犸新闻）【#发1.8亿老板正面回应被疑发钱避税#：我做任何事儿经得起任何人推敲】#崔培军谈被疑发钱避税说对得起良心#12月20日报道，河南新乡。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzs8967063.shtml"
   }
  ]
 }
