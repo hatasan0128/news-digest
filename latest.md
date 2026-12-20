@@ -1,4 +1,4 @@
-# 资讯采集 12-20 21:13（当日累积 878 条 · 本轮新增 182 条）
+# 资讯采集 12-20 21:14（当日累积 879 条 · 本轮新增 183 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -701,10 +701,10 @@
 - [12-20 20:39][国内政策] 管涛：美欧日央行加息齐步走，英国央行再度落后 - 大河财立方
 - [12-20 20:30][国内AI动态] 飞18小时专程来上海，他们现场请AI“看病”，还想把中国AI带回家 - 上观新闻
 - [12-20 20:20][国内政策] 黑龙江风电出力创历史新高 - 黑龙江省人民政府
-- [12-20 20:13][国内AI动态] 多国嘉宾上海探访AI创新场景 点赞中国开放合作理念 - 中新经纬
 - [12-20 20:05][国内AI动态] 宋海涛谈AI发展与治理：变化与合作丨“新民环球智库”岁末盘点视频② - 上观新闻
 - [12-20 19:47][国内AI动态] 会“用脑”的智能体和会“动手”的机器人 浙江省人民医院发布“双集群”十大创新成果 - 浙江新闻
 - [12-20 19:45][国内政策] 尊界V800调查结果公布，工信部等三部门认定支架强度设计问题 - 新浪网
+- [12-20 19:19][国内AI动态] 参观模速空间后，多国政要感叹：希望和中国加强AI合作！ - 上观新闻
 - [12-20 20:49][金十数据] 【12月沪深IPO终止数量创年内新高，发行端同步降温】金十数据12月20日讯，随着时间步入12月，沪深IPO市场的终止现
 - [12-20 20:24][金十数据] 【总投资21.6亿元 国内单体规模最大偏光片生产基地投产】金十数据12月20日讯，近日，湖北利友光电黄冈基地正式投产。项
 - [12-20 20:00][金十数据] 【香港证监会原主席梁定邦：金融业应用人工智能，需警惕模型“黑箱”与“羊群效应”】金十数据12月20日讯，“人工智能面临的
@@ -718,6 +718,7 @@
 - [12-20 21:00][每日经济新闻] 中通快递全面自查自纠，暂停涉事网点国际业务；市场监管总局“附条件”批准美团收购麦芽田｜一周未来商业
 - [12-20 21:00][新浪财经] 清甜爽脆~小楼迟菜心采收中！
 - [12-20 20:55][工人日报] 不送外卖了还可以干什么？一些骑手正在寻找Plan B
+- [12-20 20:55][新浪财经] 2027年元旦起，2场所焕新开放！
 - [12-20 20:50][丹东发布] 《丹东新闻》（2026年12月20日）
 - [12-20 20:48][上海证券报·中国证券网] 解码郑州：两个34.7 “未来之城”加速崛起
 - [12-20 20:48][三亚发布] 连休3天，不调休！
@@ -743,7 +744,6 @@
 - [12-20 20:33][新浪财经] 我市12个亿元以上招商项目落地开工
 - [12-20 20:32][新浪财经] 中央考核巡查组11月23日进驻，企业11月24日放假，这“精准放假”把戏背后有没有内部通风报信？
 - [12-20 20:32][新浪财经] 从五棵松到五源河，华熙 LIVE 开启演艺产业运营新篇章
-- [12-20 20:31][新浪财经] 【新视点】上海“梧桐区”新商业新治理记
 - [12-20 20:30][上观新闻] 飞18小时专程来上海，他们现场请AI“看病”，还想把中国AI带回家
 - [12-20 20:28][华尔街见闻] 国民财富发展研究合作平台“创新生态”大会今日在北京举行。 无问芯穹联合创始人兼CEO夏立雪认为，明年Token消耗主力依
 - [12-20 20:27][新华财经] 浦东“明珠杯”三年吸引近2500个项目：帮助青年创业拿到“第一笔投资”
@@ -773,7 +773,6 @@
 - [12-20 19:35][消费日报财经] 明年养老金将适当提高！官方最新明确
 - [12-20 19:14][东西问] “LABUBU”、“duanju”、“六小龙”……民营经济“十五五”怎么干，国是论坛这么说
 - [12-20 18:08][黄金市场] 中国黄金投资金条价格今天多少一克（2026年12月19日）_金饰价格 - 黄金网
-- [12-20 12:08][国内AI动态] 新一代混合架构大模型技术解析：性能突破与成本革命 - Baidu AI Cloud
 - [12-20 19:12][经济参考网] 中国社会科学院副院长李雪松：服务业、新产业、新业态是吸纳就业主要渠道
 - [12-20 18:49][证券时报] 美联储加息，最新消息！重磅数据将出炉！这些信息，或影响一周市场
 - [12-20 18:44][21世纪经济报道] 事关明年养老金，官方最新明确；“尊界V800事件”调查结果公布丨周末要闻速递
@@ -786,8 +785,8 @@
 - [12-20 17:59][大河财立方] 中信证券：2027年港股较A股更有望受益于国内消费复苏
 - [12-20 17:53][新华财经] 新华财经周报：12月14日至12月20日
 - [12-20 17:50][证券时报网] 中信证券：2027年港股有望较A股更受益于国内消费复苏
-- [12-20 20:45][AI 芯片股] Micron: Why We Are Still Bearish After Record Earnings (NASD
 - [12-20 20:06][AI 芯片股] Opinion | The number that explains a big part of Jensen Huan
+- [12-20 19:57][AI 芯片股] Nvidia's Jensen Huang faces Congress: three big questions - 
 - [12-20 19:41][AI 芯片股] Prediction: A $10,000 Investment in AMD Made Now Will Be Wor
 - [12-20 19:36][AI 芯片股] Oracle Has Just Delivered Incredible News for Nvidia Investo
 - [12-20 19:21][AI 芯片股] Prediction: A $10,000 Investment in AMD Made Now Will Be Wor
@@ -808,11 +807,12 @@
 - [12-20 20:05][路透] French prosecutors say €220 million estimate for Credit Mutu
 - [12-20 20:02][WSJ（追踪）] Trump’s Peace Gambit Raises Fears of a New Russian Sphere of
 - [12-20 19:56][美国贸易政策] Nvidia Export Controls: Cloud Firms Told to Vet Customers - 
+- [12-20 19:48][WSJ（追踪）] House of the Week: A 1850s Stone Mansion Built for a Wiscons
 - [12-20 19:31][Bloomberg] China Approves Arrests in Sick-Pig Meat Probe, Report Says
 - [12-20 19:18][海外AI前沿] OpenAI faces stricter lender demands as doubts about future 
+- [12-20 19:01][AI 芯片股] Megaspeed denies link to intermediary in Chinese Nvidia chip
 - [12-20 18:47][AI 芯片股] Nvidia board 'does not intend to reinstate' Jensen Huang - A
 - [12-20 18:45][AI 芯片股] Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Sho
-- [12-20 18:45][AI 芯片股] Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He 
 - [12-20 18:41][美联储追踪] Trump-Warsh relationship faces 2027 tests - Washington Exami
 - [12-20 18:27][美联储追踪] President Trump Picked Kevin Warsh to Cut Interest Rates. In
 - [12-20 18:25][美联储追踪] President Trump Picked Kevin Warsh to Cut Interest Rates. In
@@ -843,6 +843,7 @@
 - [12-20 18:30][WSJ（追踪）] Exclusive | How Artex Became the Open-Source Weapon for Glob
 - [12-20 18:17][路透] India and Pakistan summon diplomats over border gunfire inci
 - [12-20 18:00][美国贸易政策] China records first shipment of gallium to the US since 2023
+- [12-20 13:00][AI 芯片股] The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - The
 - [12-20 21:06][华尔街见闻] 伊拉克总理办公室：（中央政府）同意设立联合行动室以管理包括库尔德斯坦地区在内的所有国际边境安全。
 - [12-20 21:05][华尔街见闻] 据媒体报道：两艘油轮在伊拉克巴士拉港的船对船转运区遭无人机袭击。
 - [12-20 21:04][CCTV国际时讯] 日本将在冲绳新建雷达基地

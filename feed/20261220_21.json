@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20 21:13",
+ "generated_at": "2026-12-20 21:14",
  "slot": "2026-12-20 21:00",
  "window_hours": 3.7,
- "count": 182,
+ "count": 183,
  "items": [
   {
    "uid": "6f03f877f556015a",
@@ -41,18 +41,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41QWVpM3hoSy0zMVdkSzhGQUMtdXY0bTV2aTBBSEF2N09VMENxeFc3cTdDTHJtWUxueG1SVkd5cVhSa2UtdVhxaHJBUFNGam92UUZYR3UyTm1qUmlscVJZaF90Znp5SVphMzBWOQ?oc=5"
   },
   {
-   "uid": "a06fd342fc16ca00",
-   "t": "12-20 20:13",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "多国嘉宾上海探访AI创新场景 点赞中国开放合作理念 - 中新经纬",
-   "zh_sum": "",
-   "body": "多国嘉宾上海探访AI创新场景 点赞中国开放合作理念 中新经纬",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51cUxLOVZYUnNJWnRkVmRGYU9hX3R1Z3MwQ0d5TEZTenEyMjh2TVFyQTZVU1VaTy1ISnp5RC1HZE8tSFRicXdLWGFkV3NiRWdFVlZveUdNd3NpLVVtV1N4ZFh0MlI?oc=5"
-  },
-  {
    "uid": "fe331cc38f8030ac",
    "t": "12-20 20:05",
    "src": "国内AI动态",
@@ -87,6 +75,18 @@
    "zh_sum": "",
    "body": "尊界V800调查结果公布，工信部等三部门认定支架强度设计问题 新浪网",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YUTBSdGlXYndYRUVLVjFfVFFfMDNiUlB5c1J5eWtzSkU5d3haWkZTaGg2R085SG4yYUk5M1JuNEk1QnBTNEZmY2Q4Y2FUbDlUbUdOUG5vVVJJdnp4V0E5RFNlLXBvSHlmbjNMaVVuVlR3bHM?oc=5"
+  },
+  {
+   "uid": "2d596c156b90fcb5",
+   "t": "12-20 19:19",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "参观模速空间后，多国政要感叹：希望和中国加强AI合作！ - 上观新闻",
+   "zh_sum": "",
+   "body": "参观模速空间后，多国政要感叹：希望和中国加强AI合作！ 上观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WTHpFMXdRblNVdzRyTDk4Mm9Sc085OUxFUlRmbll1RVMzcGlUSmFXR1FkbXlhX3czbVFvTXNWZ0VmM19lT2hQTkNsa3ZUaGVtdWtNVlNvZ0J0UQ?oc=5"
   },
   {
    "uid": "9c791e882194f007",
@@ -243,6 +243,18 @@
    "zh_sum": "",
    "body": "背着工具包，一户户敲门、检查管道、更换燃气金属包管……在辽宁一家燃气公司的户内安检维修岗位上，小于师傅干得一丝不苟。",
    "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwhf9600391.shtml"
+  },
+  {
+   "uid": "40943a8c7cae03d8",
+   "t": "12-20 20:55",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2027年元旦起，2场所焕新开放！",
+   "zh_sum": "",
+   "body": "（来源：临沧融媒）占地7000多平方米今年2月开土动工的云县人民会场和象山公园升级改造项目工程已基本完成进入收尾阶段这地处老城区中心...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeuwhf9604800.shtml"
   },
   {
    "uid": "5020e5c90d9e41c2",
@@ -543,18 +555,6 @@
    "zh_sum": "",
    "body": "（来源：财菁在线）华熙 LIVE 带入海口的不仅是一套成熟的场馆运营能力，更是让每一场演出与赛事的人流，沉淀为这座城市消费与生活活力的新入口。",
    "url": "https://finance.sina.com.cn/china/2026-12-20/doc-inkeuwiq8948441.shtml"
-  },
-  {
-   "uid": "3154bb9217b42de2",
-   "t": "12-20 20:31",
-   "src": "新浪财经",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "【新视点】上海“梧桐区”新商业新治理记",
-   "zh_sum": "",
-   "body": "（来源：上观新闻）上海徐汇，是时尚风貌区，因为不少大道的行道树广植高大的梧桐，被称“梧桐区”。其中湖南路街道，更是时尚新潮商铺云集，被称作“青春经济”的新地标。",
-   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwiq8944847.shtml"
   },
   {
    "uid": "d9cc6c2621f3dcf9",
@@ -905,18 +905,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91Q1Y1a2FxNW9pTHIxSWxYQkVXbldPbUxyMi1UZ1J1a2hzeDNjZFVJN0pUNkZfRTUtMGxkd0xEeEFyQjhUb1NXMnVoMUY0V3JDdUdLanVJUmNjb2NodmpaaU8zY0d3UFpvUFE?oc=5"
   },
   {
-   "uid": "e4eb7a26d221a1e8",
-   "t": "12-20 12:08",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "新一代混合架构大模型技术解析：性能突破与成本革命 - Baidu AI Cloud",
-   "zh_sum": "",
-   "body": "新一代混合架构大模型技术解析：性能突破与成本革命 Baidu AI Cloud",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUEtUb0pkSmNVTmRnQkd3TGg5VGhkaVo1UXNWdldYQ3lBT2hqU3AyNlc2aHNweXZveU5jaENieFQ3cF85QXcyLVFJX01wTFVnTV9DXzFYZTl3NzA?oc=5"
-  },
-  {
    "uid": "aa394a9a1bf2c9f2",
    "t": "12-20 19:12",
    "src": "经济参考网",
@@ -1061,18 +1049,6 @@
    "url": "https://hk.eastmoney.com/news/11215,202612203959879526.html"
   },
   {
-   "uid": "29a79beab14ddec6",
-   "t": "12-20 20:45",
-   "src": "AI 芯片股",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Micron: Why We Are Still Bearish After Record Earnings (NASD",
-   "zh_sum": "",
-   "body": "Micron: Why We Are Still Bearish After Record Earnings (NASDAQ:MU) Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlpjY1VobGVENXQwaXJuSFd1REpUWnQtLThVWXdSc3FsX1pBWExhX0dTd2pwazNWNGFXV3pSU2wxWHMtR1N0a2pvaHJIQXpnM0FMVjVJeERXTzFKRkwtTnowc1FLemtiVEZ4MmlxZHF0aEhydWdBbU5EQkZZVWNLUERrejlfVUxBM0hJZ2NIUTdPU19wajZjVnlB?oc=5"
-  },
-  {
    "uid": "b826c405ba17b93a",
    "t": "12-20 20:06",
    "src": "AI 芯片股",
@@ -1083,6 +1059,18 @@
    "zh_sum": "",
    "body": "Opinion | The number that explains a big part of Jensen Huang’s problems The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2NCRXdzTXlkSTAwaGxCSHFoUVNBTlBuMlEybGt1UkFuMkx0X0p5YkFVT2ItN1ZGb3R0ZE5xZ0NxNDZwTS1OQk1fWFJzcUNHamE5MkZkSHk2a0xGb3NIMWxWYjNvOE1oMkp2Ul9VUXpfRnMwYlg4S2JjYTIxdG02U2tjQzFEelR2Qk1EMnhWQVdDRkxTUm5Idm5ZN1VDSDd0WmhVaFFIeFlYZjRpWEdKdkN3?oc=5"
+  },
+  {
+   "uid": "575af15a2f0a7d7f",
+   "t": "12-20 19:57",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia's Jensen Huang faces Congress: three big questions - ",
+   "zh_sum": "",
+   "body": "Nvidia's Jensen Huang faces Congress: three big questions AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JYjNVRjVrdkFDTU1EaU9aVWRxeDkxalQyMmJDM1lQWUhsT095c0lHWld6LUktOHIzTy0xYkRqRXB5TWNWYVNGX1I4UQ?oc=5"
   },
   {
    "uid": "e12245d711482943",
@@ -1325,6 +1313,18 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFMya0ZfeHoyeTk2NjhSS3FvZXJBV2tXTndZd2s0R0RvODRoLThtcVJQejZWTC1vTkJNZlNnM3p3bENWenpuc0F4NDJ6OVZyU2txSExWVEJmSXRacThSS04yb21Mb2FQX3dRZzE2WmU0NWVqZERnQ3BIM0tuT3owNWhEcmJiNmpyQjFZREhnRmg1cHRRRXF1WkY3QnZxclNHUG9jZnhXVzVHRThkdUtVVQ?oc=5"
   },
   {
+   "uid": "2c30f7a3cdba96f0",
+   "t": "12-20 19:48",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "House of the Week: A 1850s Stone Mansion Built for a Wiscons",
+   "zh_sum": "",
+   "body": "House of the Week: A 1850s Stone Mansion Built for a Wisconsin Mayor WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORkJXaTdSY012LWpCM0h4S19VUC10ZWtVQ3M3TG1mZFZ4czZ5ODQ2VzMtTVFGRS1MYmN0c1RZX2QxRE5LMkZzXzRMRmxST1M0MHlpeTdmMmVMWG4yeDNWVUR5NGhYWjJWcVliU1U5Y0lXa0JPZnE1VXNDR3RlOEJMbGN1MjhqTHlEaElHc2YwZVJWWi1rTUN3?oc=5"
+  },
+  {
    "uid": "ed981cb2fead0e4c",
    "t": "12-20 19:31",
    "src": "Bloomberg",
@@ -1349,6 +1349,18 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON0kzX3BpcGtSZlp6MTd5NHBDZTVhUGliNGRiSEZoM3JqQnBvMmhpNExVNm8tWjlxYUZVaUpQNWU3MzZPelFZOWpmMUc3UnIwUHVBT0Y5U1RsZlNIa3lFRXhjcnpTUFVNTk5GMURLeE8yZVBmWGRWWXlpMy1aZUp6Y1ZMem5wQ1NvWkdOOVA5dkd4ZEZVc25DQ2JPSQ?oc=5"
   },
   {
+   "uid": "361d844bb4a0fc46",
+   "t": "12-20 19:01",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Megaspeed denies link to intermediary in Chinese Nvidia chip",
+   "zh_sum": "",
+   "body": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBbWpwM3N6YVhWNkNobjM1ZjE0bmtCUFA1V3FGbUY1MzRHYktONjdSLVJHcF9NWnJRaGYyeHJrLWhUWjUtbEZjYWhHQQ?oc=5"
+  },
+  {
    "uid": "4fa084d028867562",
    "t": "12-20 18:47",
    "src": "AI 芯片股",
@@ -1371,18 +1383,6 @@
    "zh_sum": "",
    "body": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead? The Motley Fool",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakg2T2Z4RlJheDdmSkV6SkdnNTlmakpfVDlEN0paZnN3TEVya3lpdG0zRGs1LVptVUN5ZkF6TXI3RWxqRzQ2TDBLTjdYeU1SMmN2c19sNUZ1c2VXTXJHVFQ3WUkzQ1FJR3dlWnlsYzBQZmtHbjZkZHBkLVR5S18zNWZmTk9FSWNKck1NbkYyMXI4Rm5XMF9mMnRKeTBxQ3k2LTlKeGx1TQ?oc=5"
-  },
-  {
-   "uid": "3ae26d36b0e8b030",
-   "t": "12-20 18:45",
-   "src": "AI 芯片股",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He ",
-   "zh_sum": "",
-   "body": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender. The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzdiTHdVTmtWVkFiby1OOHpTR2hqMktSTFJVaDlyS2U1LWZuTDBweWh0ZlpLNk9BZ01uaDdZcEozQ3JucE5VLVRRdXQtM2pEd0JqelhfM19kOHFDV0hUT1ZYUUd4ZmVQTFZtclRoUHZldkFxV0xuZmk0MWxSLXVSbldJVmNrZmFzR3RXeWtDM0lpZTZmckpEaFQwa1pVMDBTcU9IWHM4QUhLdnVhWlp3WU9jVmFGUXBJaVAxbXd5T1F5ZWZaZ0dsTlN5Q3NuSG4xYTlBdFlrNkJMR1BTWWxGT09SbWlQNmhHdWdKRFlEU0g?oc=5"
   },
   {
    "uid": "832c024285a47c3c",
@@ -1743,6 +1743,18 @@
    "zh_sum": "",
    "body": "China records first shipment of gallium to the US since 2023 Lexington Herald Leader",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DRnZQOEljc2RDc3RpZDZvSUlCVzBJSUVkSjJWaUxqR193cjdqRGhNX0NXS3QycVVSNEgxYXk0MVdIazJYNWxWSW1WOWp4S3VrRjM5UDFUak5tMHgzckVFQXNvVkdiT01jQk1iYUlSVU1ROWNzcnpoQ2t6UFY5Zw?oc=5"
+  },
+  {
+   "uid": "6bfdd5ce9b2b8fd7",
+   "t": "12-20 13:00",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - The",
+   "zh_sum": "",
+   "body": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0ZReFRhdHI5ZzNMY0plVU5SQ0ZXVXk3TWFCRDlvQXVVQ1FvX0VJU0pPWXJqYjNFMlB5d2pUdV8tb2NZNXlvdTdabU9kVmd5MXo5MXZPSWVMMy16MVYxQVRwam1pVU43dzBVLWN5ZHN3bWlmSW9jZTE1U1ZSZ2p2cGJCYTY0bEN0N2ljT2R4QVItc1VkYTE5anZsQnlDUQ?oc=5"
   },
   {
    "uid": "79cf062d8b2a35a8",
