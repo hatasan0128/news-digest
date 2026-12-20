@@ -1,4 +1,4 @@
-# 资讯采集 12-20 18:32（当日累积 689 条 · 本轮新增 74 条）
+# 资讯采集 12-20 18:35（当日累积 696 条 · 本轮新增 7 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -691,3 +691,10 @@
 - [12-20 17:40][财联社] 中信建投：欧洲混动配额影响11月出口 零售数据回暖渗透率持续走高
 - [12-19 20:10][海外AI前沿] PyTorch and vLLM Bet on Hugging Face to Fix AI's Container P
 - [12-19 18:41][海外AI前沿] Former employees say OpenAI and Anthropic prioritized winnin
+- [12-20 18:34][金十数据] 【中信证券：新一轮智能爆发拉动产业热度在2027年一季度重新跃升的概率正在增加】金十数据12月20日讯，中信证券研报指出
+- [12-20 18:14][财联社] 单抗生物药集采进入开标倒计时：340亿元市场迎规则大考 两种情形中选也无量
+- [12-20 17:21][美联储追踪] Federal Reserve raises interest rates for the 1st time since
+- [12-20 17:18][AI 芯片股] Nvidia board reportedly preparing to oust CEO Jensen Huang a
+- [12-20 17:40][美国贸易政策] China records first shipment of gallium to the US since 2023
+- [12-20 16:31][AI 芯片股] Nvidia subpoenaed by Justice Department in alleged AI chip s
+- [12-20 18:33][金十数据] 【700项重要国家标准发布！涉高新、安全、民生】金十数据12月20日讯，记者今天了解到，市场监管总局批准发布700项重要

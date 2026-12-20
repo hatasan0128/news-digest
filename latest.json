@@ -1,12 +1,12 @@
 {
  "day": "2026-12-20",
- "generated_at": "2026-12-20 18:32",
+ "generated_at": "2026-12-20 18:35",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 689,
+ "count": 696,
  "by_zone": {
-  "domestic": 394,
-  "international": 295
+  "domestic": 396,
+  "international": 300
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -8277,6 +8277,90 @@
    "zh_sum": "",
    "body": "Former employees say OpenAI and Anthropic prioritized winning over safety KCCU",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDF6aTdDM0JUZFpTX3NnOTJXNDBUVUtWbVFJNEl3ejZfMTRWajVaeTBzTUkzMnRScHJEVTNFa0V6cjdIblJhQm1xbm0zeVpIbU01c1V3Y2FrR3F1bHpra1NHb3hsUWVGWjRmUV85YnVwWWFBbm5MR2kyTmFYc0JqMHdiMW1FLXF3QVRRbFBkR3M5THZ5bUNWbElSbm9HVm5pNF9aNWhvazg?oc=5"
+  },
+  {
+   "uid": "56c250fd43bbb9ba",
+   "t": "12-20 18:34",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "【中信证券：新一轮智能爆发拉动产业热度在2027年一季度重新跃升的概率正在增加】金十数据12月20日讯，中信证券研报指出",
+   "zh_sum": "",
+   "body": "【中信证券：新一轮智能爆发拉动产业热度在2027年一季度重新跃升的概率正在增加】金十数据12月20日讯，中信证券研报指出，当前A股处于类平准基金主动托底、场内短线结构轮动、场外增量节前观望与期指持续深贴水的低波均衡状态，破局必须依托独立于存量博弈的新线索。科技股的大级别买点通常出现在产业加速升温但股价反应钝化的短窗口，当下A股AI定价反应指数其实已处于低位，股价对产业进展和外部利好越来越不敏感，但产业热度指数尚未跃升，这是与2025年4至5月买点期的差别；考虑到自Gemini4Carbon以来北美模型智能水平与质价比快速迭代，叠加近期Token单价反弹印证用户向高阶闭源模型迁移，新一轮产业热度在2027年一季度跃升的概率正在明显增加。宏观层面，12月以来人民币已由脱敏强美元切回跟随美元双向波动，明年初顺风减弱并扭转单边升值一致预期的概率上升，人民币走平或温和走弱将为广义出海板块带来2027年一季报的盈利催化。配置上在平衡打破前建议维持低波质量底仓，逐步增配港股高股息，待汇率预期转向后右侧布局高海外敞口板块一季报修复。",
+   "url": ""
+  },
+  {
+   "uid": "58775f60d86fb381",
+   "t": "12-20 18:14",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "单抗生物药集采进入开标倒计时：340亿元市场迎规则大考 两种情形中选也无量",
+   "zh_sum": "",
+   "body": "《科创板日报》12月20日讯（记者史士云）在单抗生物药集采1号文发布后不到一个月，全国单抗类制剂联盟采购办公室在寒冬的深夜正式发布了《全国药品联盟集中带量采购（单克隆抗体类）采购文件》（简称“2号文”）。",
+   "url": "https://finance.eastmoney.com/news/11134,202612203959873447.html"
+  },
+  {
+   "uid": "47209333494500de",
+   "t": "12-20 17:21",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Federal Reserve raises interest rates for the 1st time since",
+   "zh_sum": "",
+   "body": "Federal Reserve raises interest rates for the 1st time since 2023 ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5"
+  },
+  {
+   "uid": "0dfff7df44918c1e",
+   "t": "12-20 17:18",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia board reportedly preparing to oust CEO Jensen Huang a",
+   "zh_sum": "",
+   "body": "Nvidia board reportedly preparing to oust CEO Jensen Huang after alleged affairs ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGsxN3hIdFQ2cDJMTGlJeG1XbU1wUm1LUEpvNi1YYXJoODU4OFIyekdFR0FEUE5iSVlXRjlrSVFrMVRzUk1wb21MOEsxZHRRYlZabHJ5a01RY0FzYzQ1X2FBeWV2ZDFsQXM2MmE0MzkwOENSbjJlSHItNS15Z0ZETWFzZUxkNjZELVBNaUh1Xy1la0tQSU1PTUpyUHgwUdIBowFBVV95cUxNVjRDYWZfVjJTLWNEVXFXbkhLR3ZTYkNONFpZOGhULWY2MlJYeHdqdHpWRFJOQXZ2RzlWR1ZiRGR4X1pZUjMwNjhmaWJGbVhXYjl1ZFdwQno2ZmRlTVR1bFJVaHMtRVNyUHM4aEtMaG1nX2JaWjRZMXRpeTVKWFVEb0VYMHFFMGoxRUkzMURIaDdReXItaWpQdUY0amdLcjdhNV9B?oc=5"
+  },
+  {
+   "uid": "e7ce323ce97b64a4",
+   "t": "12-20 17:40",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "China records first shipment of gallium to the US since 2023",
+   "zh_sum": "",
+   "body": "China records first shipment of gallium to the US since 2023 The Mighty 790 KFGO",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbjQ0aGxKSG1FY05WMmhxbkxLa1JpZDVkN0M1QXBOaUZzbHVYWFNPVWw5c2R1S2trT25uZHExUW9LbnRUMjVfa2QzRFFubFB6UUFPZGVId3ZyQnlqM3drY1FUbC1SWDVwek5UWlAzOHhPLUJmZFYtUFVsQmtOWG5NNmZBWTJjeXhFODh0VUlObEFVVk0?oc=5"
+  },
+  {
+   "uid": "2593b809a9c16a3e",
+   "t": "12-20 16:31",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia subpoenaed by Justice Department in alleged AI chip s",
+   "zh_sum": "",
+   "body": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5"
+  },
+  {
+   "uid": "eac963f419e62baf",
+   "t": "12-20 18:33",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "【700项重要国家标准发布！涉高新、安全、民生】金十数据12月20日讯，记者今天了解到，市场监管总局批准发布700项重要",
+   "zh_sum": "",
+   "body": "【700项重要国家标准发布！涉高新、安全、民生】金十数据12月20日讯，记者今天了解到，市场监管总局批准发布700项重要国家标准及国家标准化指导性技术文件。其中，强制性国家标准21项，推荐性国家标准614项，国家标准化指导性技术文件65项。涉及高新技术、产业发展、安全生产、百姓生活等领域。该批标准发布后将在推动产业高质量发展、提升人民群众生活品质、保障生命财产安全等方面发挥重要作用。在高新技术方面，发布飞机电气连接器试验程序、飞机滑行灯系统通用要求、飞机智能接触器等20项国家标准，助力航空产业高质量发展。发布生物数字标本数据交换规范国家标准，促进数据交换与国际生物多样性信息基础设施互联互通。发布半导体、集成电路等10项国家标准，规范芯片封装与试样方法，提升芯片封装质量。发布数据、通信等33项国家标准，统一数据基础设施及通信测试评价，强化数据治理和产品合规。发布智能制造、智能装备等9项国家标准，规范智能感知和协作检测要求，助力能力评价与测试验收。",
+   "url": ""
   }
  ]
 }
