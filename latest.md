@@ -1,4 +1,4 @@
-# 资讯采集 12-20 23:38（当日累积 1037 条 · 本轮新增 158 条）
+# 资讯采集 12-20 23:55（当日累积 1058 条 · 本轮新增 21 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -1039,3 +1039,24 @@
 - [12-20 21:15][The Decoder] Maybe your AI setup doesn't need a whole team of agents afte
 - [12-20 21:15][华尔街见闻] OPPO于12月20日在印尼市场推出Reno 17 F 5G手机，售价暂未公布。该机后置三摄，下放Find X10系列调
 - [12-20 20:39][大河财立方] 管涛：美欧日央行加息齐步走，英国央行再度落后
+- [12-20 23:52][国内AI动态] 世界人工智能合作组织理事会全体会议在上海召开 - 新浪网
+- [12-20 23:33][新浪财经] 南昌西将增开一趟高铁直达香港，二等座票价513元，经停吉安西、兴国西等站
+- [12-20 23:31][北京青年报] “00后”小姐妹99天从成都走到北京
+- [12-20 23:31][吉林日报] 连续64天，长春这里有烟花秀
+- [12-20 23:23][新浪财经] 通城县农业农村局：落实防寒防冻举措 筑牢冬季农业生产安全屏障
+- [12-20 23:23][新浪财经] 通城：风雪中连夜施救 被困沥青运输车成功脱困
+- [12-20 22:59][华声在线] 长赣高铁湖南段雪后复工，湘江特大桥进入主塔施工阶段
+- [12-20 21:30][人民日报经济社会] 三大机遇，是中国赋予世界的确定性
+- [12-20 23:44][美联储追踪] Global Monetary Tightening — Central Banks Accelerate Rate H
+- [12-20 23:48][Bloomberg] PIMCO Sees Strong Outlook for Bonds in 2027
+- [12-20 23:46][美国贸易政策] US Senate passes chip export restrictions in wake of Nvidia 
+- [12-20 23:39][海外AI前沿] Google engineer second in days to resign with dire warning a
+- [12-20 23:35][美国贸易政策] U.S. Adds Korean Semiconductor Distributors to Export Contro
+- [12-20 23:02][路透] Two oil tankers struck by drone at Iraq's Basra ports, say s
+- [12-20 22:25][路透] US Senate bans sexual relations between members and staff - 
+- [12-20 21:11][AI 芯片股] Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More 
+- [12-20 23:40][金十数据] 马斯克：就Grok而言，所谓的“基于你的数据进行训练”，其实就是指，当Bot出错时，能够明确该如何进行修正。这就像特斯拉
+- [12-20 23:54][The Decoder] Tech companies are using terms of service to block independe
+- [12-20 23:47][新华社] 伊朗汽车爆炸致2人死亡 疑为暗杀事件
+- [12-20 23:39][央视财经] 法国官宣：征税，还贷！
+- [12-20 23:05][财联社] Meta表示将在以色列的WhatsApp上恢复Instinct
