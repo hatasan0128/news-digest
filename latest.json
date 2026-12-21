@@ -1,12 +1,12 @@
 {
  "day": "2026-12-22",
- "generated_at": "2026-12-22 05:25",
+ "generated_at": "2026-12-22 05:26",
  "cumulative": true,
- "window_hours": 5.9,
- "count": 560,
+ "window_hours": 2.5,
+ "count": 564,
  "by_zone": {
-  "domestic": 228,
-  "international": 332
+  "domestic": 230,
+  "international": 334
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -6729,6 +6729,54 @@
    "zh_sum": "",
    "body": "【伊拉克高速公路路段上一汽车起火致2死1伤】当地时间21日，伊拉克济加尔省议会安全委员会主席阿基勒称，巴格达省通往巴士拉省高速公路路段一餐厅附近一辆汽车起火，事故已造成至少2人死亡，1人受伤，车上载有1名民兵组织领导人及2名伊朗人。",
    "url": "https://finance.eastmoney.com/news/1351,202612223960585366.html"
+  },
+  {
+   "uid": "398adcfff9d471c5",
+   "t": "12-22 03:19",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "欧洲央行新一任掌门释放政策信号：支持渐进加息 必要时将果断出手遏制通胀 - 财联社",
+   "zh_sum": "",
+   "body": "欧洲央行新一任掌门释放政策信号：支持渐进加息 必要时将果断出手遏制通胀 财联社",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jX1RZdVJsbXF5bVA5V1I2OFp5VjBjd09xaFl6RlNDTXZZbDVqSmxzU0hHQkU5TldaWmxkWTNUTjV0NFpobFcySg?oc=5"
+  },
+  {
+   "uid": "50751f294d91e6f5",
+   "t": "12-21 23:55",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "多模态大模型本地部署新突破：解析开源生态适配与工具链优化 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "多模态大模型本地部署新突破：解析开源生态适配与工具链优化 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlRDh6OVk0WmRSdWFiRUZKbnZfX1hsT0xkMmFpMERLWUhjSEZrS3I0NmQ4OU12NHByNFBnQ2xWUEpzNXFKYlhVZV9iNENQTUVUSXJSVGxjcy0xXzA?oc=5"
+  },
+  {
+   "uid": "9cbcd6ca0081d778",
+   "t": "12-22 03:31",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang B",
+   "zh_sum": "",
+   "body": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5"
+  },
+  {
+   "uid": "6a1c5300378dbb7e",
+   "t": "12-22 05:25",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "沙特民防部门就东部省潜在危险发布警报。",
+   "zh_sum": "",
+   "body": "沙特民防部门就东部省潜在危险发布警报。",
+   "url": ""
   }
  ]
 }
