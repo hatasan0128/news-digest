@@ -2,7 +2,7 @@
  "generated_at": "2026-12-22 00:49",
  "slot": "2026-12-22 00:00",
  "window_hours": 5.3,
- "count": 290,
+ "count": 289,
  "items": [
   {
    "uid": "95649b8d2ce2638e",
@@ -123,6 +123,18 @@
    "zh_sum": "",
    "body": "【环球财经】葡萄牙央行上调今明两年经济增长预期 21财经",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMlUwTWRVeUZ3X3gyOE8wN0lOaUt2ajJyaU1OMGY0QnpRcWNMLU5NLURuT2pDNmw5Z3UxUzdiX2FXOHZwUVRzZk42aG9NOWQ3S3RMMmFKRkotbmx1MnRjbjhqNkhvOGlwek1XTmFnSVVSMWFZel9vRnFiRnJjbU5jaTR3UE14VXlKUC1xYQ?oc=5"
+  },
+  {
+   "uid": "1741ec2108b5564f",
+   "t": "12-21 20:23",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【学术聚焦】2026年第57期：计算机与人工智能（网络空间安全）学院胡新荣教授团队在刺绣智能生成方向的研究再获人工智能领",
+   "zh_sum": "",
+   "body": "【学术聚焦】2026年第57期：计算机与人工智能（网络空间安全）学院胡新荣教授团队在刺绣智能生成方向的研究再获人工智能领域顶级会议ICLR（CCF A类）录用 武汉纺织大学",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFM3pkcUV1dEZnbi1WbUx5NjdaeFh2a3QyYjJnVlJ1TjllRHJMOGV4Z0JoREZTM1ZqMy1lN3V3V1dkZ010bUtoQkcxb0YyTXdkSFI4Vk1aSQ?oc=5"
   },
   {
    "uid": "d66cea25c574c002",
@@ -1661,18 +1673,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeERzaWFiWGlqbTladUV3QkZ3bHZZV0Vpck1fZHpFVG8zb0MwYndWTDdrN1BQNzNVaFlEa3JuMFNpU3J4bjQ4Ym1uSTZsQ3V6dl9KMVM4NFZ5VGI0QmFpVVlBZlV5TVB3ZlVtMm41TzQyd3gtdnoxcjczbEVJOVI5SFp0RDJRRU9VZkY1dTI2TVFzcmRVLUpBNnR5bktYUFc5MHZZS18xSTBIUQ?oc=5"
   },
   {
-   "uid": "df0492cf06477f96",
-   "t": "12-21 23:44",
-   "src": "海外AI前沿",
-   "zone": "international",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "OpenAI's AI model testing includes offline training and red-",
-   "zh_sum": "",
-   "body": "OpenAI's AI model testing includes offline training and red-teaming qz.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjVpZFRUdlNBRldQaVR0aGV1OFozTFFXRVhPYWRSLWJUVXpmVWdRZWU2bGV3UmZyNDE4MmNZQ0JsVVVzNkN4YUo5SDRRQTEwQTRtLVdSYkg2ekR0a29abHNYWGVkN3NpbHN4bzQ0UHI0aEE4dmVqV25IMXM3NHVCbzhHN2FFb2xOOV81eQ?oc=5"
-  },
-  {
    "uid": "6ebb772a14d32b47",
    "t": "12-21 23:34",
    "src": "美国贸易政策",
@@ -1839,18 +1839,6 @@
    "zh_sum": "",
    "body": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips The Motley Fool",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTEFhTEY1UzhwbGhiQllpeDgycmtNQTc2VHdfZTZ0YzBHQVpXWmFnSnhUaUFIaFNiUV9pR21tQ3lmV0ExWVdkdmducER3bU9tZjJuaEczc3dMcDIyS3dXSXhqd1lGOVFTVXZnMU12VHdtbnBFQldCaDF5UC1oVVM2eWxZWGNDTFBVNTFjMGppMWE2am5GcVJXR3ZYQ2NvSjdjcENudkFEQXlDR285NWpPalJMUlNZR09vbUQ5MU1fbEczUzVtZWpj?oc=5"
-  },
-  {
-   "uid": "e05b48f04eb726ed",
-   "t": "12-21 22:21",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "Gold falls on hawkish Fed rate outlook ahead of US inflation",
-   "zh_sum": "",
-   "body": "Gold falls on hawkish Fed rate outlook ahead of US inflation data Kitco",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDJKejAtTkp5MkVqNnJkT1RmTEUyenNSQUlYQlBKb09WN0xSTnZ3MHJocEFPck1CeDdhakQwSzlCcXdVZmlKVUlESmFSZTJ0WkJreHNGd0tPRlBUZ0d5VUNvVm5XMmJMY2lETE1GbXFyN1VFMUMwdzdhVEdocGx3d09JTzc5M2dpcWhrZWgzVFM2U3B3RnF1OHdzamRPVmc5Q3p4RUpSVGh0ZC1PVmZZ?oc=5"
   },
   {
    "uid": "ce7b06ae2eb2830a",
@@ -2165,18 +2153,6 @@
    "url": ""
   },
   {
-   "uid": "c829d2cca790df36",
-   "t": "12-21 23:36",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，P",
-   "zh_sum": "",
-   "body": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，PVC、铁矿石至多收涨0.16%，燃油涨0.41%，豆二涨1%，豆粕涨1.23%。",
-   "url": "https://wallstreetcn.com/livenews/3218595"
-  },
-  {
    "uid": "5984fcf528ec91f3",
    "t": "12-21 22:48",
    "src": "白宫",
@@ -2477,18 +2453,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5"
   },
   {
-   "uid": "38c27b5554a9bd7d",
-   "t": "12-21 21:30",
-   "src": "WSJ（追踪）",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ",
-   "zh_sum": "",
-   "body": "Capital One to Acquire Vehicle-Shopping Site Cars.com WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUNpVnZpc2t5cU56Vnk5a0lMc2xSQ1ZITlJrb3VIOTJYUkNLRzFxUk1KVVhqMV84LVEtUDZvUm5qUVRaMXIyQ2hWaExMT0V6N2dscHlWQW53blFjYmRwejl0VS1xVV9fM3pjRnhaRWFfa0NDbmdKOS1LdkUyZ05qY29VQ2V2aW5rN18xbVdRQzNQYVg5V0M2NHZzMXJ5cnhfRmV3?oc=5"
-  },
-  {
    "uid": "34bb74308e9b8668",
    "t": "12-21 21:30",
    "src": "Bloomberg",
@@ -2499,6 +2463,18 @@
    "zh_sum": "",
    "body": "A mergers and acquisitions spree by large drug developers is poised to give US biotech initial public offerings another lift in 2027, following a year of double-digit returns for newly listed companies in the sector.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027"
+  },
+  {
+   "uid": "38c27b5554a9bd7d",
+   "t": "12-21 21:30",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ",
+   "zh_sum": "",
+   "body": "Capital One to Acquire Vehicle-Shopping Site Cars.com WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUNpVnZpc2t5cU56Vnk5a0lMc2xSQ1ZITlJrb3VIOTJYUkNLRzFxUk1KVVhqMV84LVEtUDZvUm5qUVRaMXIyQ2hWaExMT0V6N2dscHlWQW53blFjYmRwejl0VS1xVV9fM3pjRnhaRWFfa0NDbmdKOS1LdkUyZ05qY29VQ2V2aW5rN18xbVdRQzNQYVg5V0M2NHZzMXJ5cnhfRmV3?oc=5"
   },
   {
    "uid": "07b0622316d5a4d2",
@@ -2607,18 +2583,6 @@
    "zh_sum": "",
    "body": "Applebee’s parent Dine Brands Global Inc., which has already adopted a so-called poison pill to fend off a takeover bid that includes one activist investor, is being pushed by a second to consider a sale, according to people familiar with the matter.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/applebee-s-owner-dine-brands-faces-new-activist-call-for-sale"
-  },
-  {
-   "uid": "5ff1214d3062d9fd",
-   "t": "12-21 20:59",
-   "src": "海外AI前沿",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "(NVDA) Nvidia Seeks EU Review of Hugging Face Acquisition - ",
-   "zh_sum": "",
-   "body": "(NVDA) Nvidia Seeks EU Review of Hugging Face Acquisition GuruFocus",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZ5RHNuRmpyY3pLMDA0bVBveDJMMlNLUGdqNW5BRUVrNnYxUXFNSXZtbm5JOEx3WW8yY0hmOHJjZUdUVndhMnNPYlVFZGFGRHNrRUZVRjFYaW8tNVYwWXZfZmd0OVVKT1A5eWxWNGFfWEgxS2R1ZkRTWTJ2REFfRDgwcGZuajY0QTNaOENQYzNwaFA0c0RpRHJR?oc=5"
   },
   {
    "uid": "cad38268a98a43ba",
@@ -2775,6 +2739,18 @@
    "zh_sum": "",
    "body": "Nvidia's Hugging Face deal to be scrutinized by European Commission MLex",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVlSQ2J0bzdyWlN5VGlyMTlRd0dvd3lzNjg3MEdiRXVsLXU0ejMtbUQ4d1Q3Ynd1RXBSSVN5SXloTVBCc1lyMS0wckFZaGtWOFhKaHFvWi1XX0loeURrYXdGNkc2dTlWeGRnODZwQ2VmT3NlVnBQc013blFOMHlNbFNWQnAxeFk2OTRiTkRnUVd6eTdpMFA2cThLeW5TOVBpcVJ5MnlKdFpQRS1JTXZ4NHRRTkstb2lJTVIw0gFaQVVfeXFMTTE4MHFUeDdRZ29mb2pFbnI3d01yYmpCajN1T2pRMmg1SnNZeEVSb3JocExCM2tqcFBTWlI2VlJITEVlRWJVQjRKdkoxOXJVeXZ3MVludlhBWmx3?oc=5"
+  },
+  {
+   "uid": "e90288fa6db8b25c",
+   "t": "12-21 19:19",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia’s $13bn Hugging Face takeover to get EU merger review",
+   "zh_sum": "",
+   "body": "Nvidia’s $13bn Hugging Face takeover to get EU merger review MLex",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Z2ZwY3pFQklDeGhBZ2w2cm1ITUp6NWdrVnJKeDBIXzBWajllVFByR01xaG83SGpnUGNMUjhsTGJxOUs5eGl6T05rckR4TjM5SFNWcHZva1B5UdIBWkFVX3lxTE54Z2ZwY3pFQklDeGhBZ2w2cm1ITUp6NWdrVnJKeDBIXzBWajllVFByR01xaG83SGpnUGNMUjhsTGJxOUs5eGl6T05rckR4TjM5SFNWcHZva1B5UQ?oc=5"
   },
   {
    "uid": "da1c3e0b6934fab7",
@@ -3065,6 +3041,18 @@
    "url": "https://finance.eastmoney.com/news/1351,202612213960575339.html"
   },
   {
+   "uid": "c829d2cca790df36",
+   "t": "12-21 23:36",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，P",
+   "zh_sum": "",
+   "body": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，PVC、铁矿石至多收涨0.16%，燃油涨0.41%，豆二涨1%，豆粕涨1.23%。",
+   "url": "https://wallstreetcn.com/livenews/3218595"
+  },
+  {
    "uid": "39a99e80e0cab79b",
    "t": "12-21 23:34",
    "src": "华尔街见闻",
@@ -3293,18 +3281,6 @@
    "url": "https://finance.eastmoney.com/news/1351,202612213960554998.html"
   },
   {
-   "uid": "98fd2ccbdd402483",
-   "t": "12-21 22:49",
-   "src": "央视新闻客户端",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "伊朗称地区国家为其打击美军基地提供帮助",
-   "zh_sum": "",
-   "body": "【伊朗称地区国家为其打击美军基地提供帮助】巴加埃当天在例行记者会上说，该地区部分国家并未对伊朗打击美国在当地的军事基地感到不满，甚至在某些情况下提供了帮助。他说，这些国家认识到，当地的美军基地已成为负担，不仅没有带来安全，反而侵犯了其国家主权。巴加埃未说明向伊朗提供帮助的有哪些国家，也未提及“帮助”涉及哪些方面。",
-   "url": "https://finance.eastmoney.com/news/1351,202612213960554426.html"
-  },
-  {
    "uid": "8cd64d9a0a077b9d",
    "t": "12-21 22:17",
    "src": "华尔街见闻",
@@ -3375,6 +3351,18 @@
    "zh_sum": "",
    "body": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "url": "https://openai.com/index/next-generation-game-development"
+  },
+  {
+   "uid": "98fd2ccbdd402483",
+   "t": "12-21 22:49",
+   "src": "央视新闻客户端",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "伊朗称地区国家为其打击美军基地提供帮助",
+   "zh_sum": "",
+   "body": "【伊朗称地区国家为其打击美军基地提供帮助】巴加埃当天在例行记者会上说，该地区部分国家并未对伊朗打击美国在当地的军事基地感到不满，甚至在某些情况下提供了帮助。他说，这些国家认识到，当地的美军基地已成为负担，不仅没有带来安全，反而侵犯了其国家主权。巴加埃未说明向伊朗提供帮助的有哪些国家，也未提及“帮助”涉及哪些方面。",
+   "url": "https://finance.eastmoney.com/news/1351,202612213960554426.html"
   },
   {
    "uid": "ab56f72d6d38cc94",

@@ -1,4 +1,4 @@
-# 资讯采集 12-22 00:49（当日累积 290 条 · 本轮新增 290 条）
+# 资讯采集 12-22 00:49（当日累积 289 条 · 本轮新增 289 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -12,6 +12,7 @@
 - [12-21 21:44][国内AI动态] 绿源发布开源鸿蒙原生车载智能体 迈向“独立车机时代” - 新华网
 - [12-21 21:33][国内AI动态] 四部门：加快推动人工智能、区块链等先进技术应用，培育“人工智能+”联运新场景 - 21财经
 - [12-21 21:02][国内政策] 【环球财经】葡萄牙央行上调今明两年经济增长预期 - 21财经
+- [12-21 20:23][国内AI动态] 【学术聚焦】2026年第57期：计算机与人工智能（网络空间安全）学院胡新荣教授团队在刺绣智能生成方向的研究再获人工智能领
 - [12-21 19:46][国内AI动态] 人工智能如何应用于金融服务领域？ | World Economic Forum - World Economic For
 - [12-21 19:46][国内AI动态] 智能体人工智能如何扩展财富管理规模 | World Economic Forum - World Economic Fo
 - [12-21 19:34][国内政策] 阳光下，府河湿地候鸟悠然“晒暖” - 武汉市人民政府
@@ -140,7 +141,6 @@
 - [12-22 00:00][美国贸易政策] China warns of retaliation if Trump signs new export control
 - [12-21 23:53][CNBC] Amazon strikes AI shopping deal with Instinct, ending ban on
 - [12-21 23:52][WSJ（追踪）] Imperial Brands Turns Down Altria, Japan Tobacco’s Sweetened
-- [12-21 23:44][海外AI前沿] OpenAI's AI model testing includes offline training and red-
 - [12-21 23:34][美国贸易政策] China threat to retaliate against tighter U.S. chip export r
 - [12-21 23:30][Bloomberg] Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Strea
 - [12-21 23:26][Bloomberg] DJ Cedric Gervais on Opening Guest House Aspen
@@ -155,7 +155,6 @@
 - [12-21 22:53][海外AI前沿] Elizabeth Warren urges Justice Department to review Nvidia’s
 - [12-21 22:46][美联储追踪] Gold falls as yields climb on rate-hike bets; US inflation d
 - [12-21 22:22][AI 芯片股] Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are B
-- [12-21 22:21][美联储追踪] Gold falls on hawkish Fed rate outlook ahead of US inflation
 - [12-21 22:20][美联储追踪] Gold News: Gold Slips Despite Softer Dollar as Fed Rate Hike
 - [12-21 22:19][美联储追踪] 4 Value Stocks to Grab as Fed Eyes Two More Rate Hikes in 20
 - [12-21 22:10][AI 芯片股] 3 Reasons Micron Stock Hasn’t Peaked Yet - Barron's
@@ -182,7 +181,6 @@
 - [12-22 00:31][金十数据] 美国至12月21日3个月国债竞拍-得标利率配置百分比 4%，前值48.07%。
 - [12-22 00:31][金十数据] 美国至12月21日3个月国债竞拍-得标利率 4.345%，前值4.28%。
 - [12-22 00:31][金十数据] 美国至12月21日3个月国债竞拍-投标倍数 2.82，前值2.72。
-- [12-21 23:36][华尔街见闻] 内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，P
 - [12-21 22:48][白宫] Members and Staff – CEA - The White House (.gov)
 - [12-21 22:48][白宫] Jobs and Internships – CEA - The White House (.gov)
 - [12-21 22:48][Bloomberg] The Path for Markets Is Higher in 2027, Says RBC's Calvasina
@@ -208,8 +206,8 @@
 - [12-21 21:36][WSJ（追踪）] EU Officials Set to Review Nvidia’s $13 Billion Hugging Face
 - [12-21 21:35][路透] Portugal's Caixa Geral de Depositos targeted by cyberattack 
 - [12-21 21:30][路透] How a new US bill aims to limit chip access for China's AI g
-- [12-21 21:30][WSJ（追踪）] Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ
 - [12-21 21:30][Bloomberg] Big Pharma Deals to Keep Biotech IPO Activity Soaring in 202
+- [12-21 21:30][WSJ（追踪）] Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ
 - [12-21 21:28][美国贸易政策] House to vote today to tighten AI chip export controls after
 - [12-21 21:17][海外AI前沿] SCOOP: OpenAI, Anthropic float multi-million dollar deals fo
 - [12-21 21:16][路透] Azerbaijani journalist dies in custody, justice ministry and
@@ -219,7 +217,6 @@
 - [12-21 21:13][路透] UK's Andrew Mountbatten-Windsor, giving evidence in court, s
 - [12-21 21:05][WSJ（追踪）] Trane Technologies to Buy Baltimore Aircoil for $6.75 Billio
 - [12-21 21:00][Bloomberg] Applebee’s Owner Dine Brands Faces New Activist Call for Sal
-- [12-21 20:59][海外AI前沿] (NVDA) Nvidia Seeks EU Review of Hugging Face Acquisition - 
 - [12-21 20:49][美国贸易政策] Morning Call Sheet: Market rally, AI export controls and 202
 - [12-21 20:33][路透] EU talks on 'Made in Europe' rules and car CO2 targets colla
 - [12-21 20:29][路透] Meta's $16.8 billion settlement spurs scramble to ensure mon
@@ -233,6 +230,7 @@
 - [12-21 19:35][路透] Greenland's leader says he feared US military capture amid T
 - [12-21 19:28][海外AI前沿] OpenAI halts internal test after agents prioritize ‘self-sel
 - [12-21 19:22][海外AI前沿] Nvidia's Hugging Face deal to be scrutinized by European Com
+- [12-21 19:19][海外AI前沿] Nvidia’s $13bn Hugging Face takeover to get EU merger review
 - [12-21 19:00][海外AI前沿] OpenAI hits kill switch on experimental AI model after agent
 - [12-21 13:34][AI 芯片股] Morning Bid: Nvidia aims for sleeper hit of the holidays - R
 - [12-22 00:48][华尔街见闻] 美国现货交易所交易基金(ETF)推出近三年后，比特币正迈向近20年交易历史上首次连续两年下跌。这些基金本身也势将迎来首个
@@ -257,6 +255,7 @@
 - [12-21 23:50][华尔街见闻] 美国战略石油储备（SPR）最近一周下降大约370万桶，至2.594亿桶，创历史新低。
 - [12-21 23:38][财联社] 瑞银：持续通胀及政府借贷担忧或令2027年股债同时承压
 - [12-21 23:36][央视新闻] 克里米亚大桥遭袭后恢复铁路通行 乌袭击或为政治宣传
+- [12-21 23:36][华尔街见闻] 内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，P
 - [12-21 23:34][华尔街见闻] 欧盟与英国达成共识，将新的英欧“脱欧”后电动汽车及电池贸易安排推迟两年，以避免原定于2027年初开始征收的10%关税。根
 - [12-21 23:34][东西问] 鲁比奥被美共和党内人士劝进参加2028年大选，却已经开始怀疑共和党届时胜算
 - [12-21 23:30][华尔街见闻] 据俄新社21日报道，俄罗斯对外情报局局长纳雷什金说，该机构获得的信息印证了此前网传英法领导人通话记录相关内容。他认为，英
@@ -276,13 +275,13 @@
 - [12-21 22:52][TechCrunch] AI agent Instinct now lets you browse Amazon, but you’ll nee
 - [12-21 22:52][新华社] 遭内塔尼亚胡点名抨击 以新任安全部长成刺杀目标
 - [12-21 22:50][央视新闻] 国防授权法案65年来或将首次受阻 美国两党在争什么？
-- [12-21 22:49][央视新闻客户端] 伊朗称地区国家为其打击美军基地提供帮助
 - [12-21 22:17][华尔街见闻] 力拓将出资2.28亿美元，对McEwen Copper（MUX.US）持股18.2%。
 - [12-21 22:07][华尔街见闻] 受美元走软以及全球最大铜生产国智利一家矿山暂停运营的影响，铜价走高。 伦敦金属交易所（LME）三个月期铜合约在官方公开喊
 - [12-21 21:03][黄金市场] Royal Gold Inc：美国银行全球研究将目标价从$219上调至$240 - Moomoo
 - [12-21 20:58][华尔街见闻] 据知情人士透露，美国纽约联储已结束对主要银行私募信贷敞口的评估。 纽约联储在与20家金融机构接触时重点关注贷款估值，这些
 - [12-21 14:00][OpenAI] GPT-Ada helps physicists make progress on decades-old proble
 - [12-21 13:44][OpenAI] The next generation of game development
+- [12-21 22:49][央视新闻客户端] 伊朗称地区国家为其打击美军基地提供帮助
 - [12-21 22:44][华尔街见闻] 欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027年国际消费类电子产品展览会（CES），此举是首席执行
 - [12-21 22:44][财联社] 卡塔尔投资局与Brookfield拟在德国关键产业及国防领域探索150亿欧元投资
 - [12-21 22:38][21世纪经济报道] 今晚，大消息！DeepSeek将首次向普通用户收费
