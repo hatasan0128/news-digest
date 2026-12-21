@@ -1,4 +1,4 @@
-# 资讯采集 12-22 05:26（当日累积 564 条 · 本轮新增 4 条）
+# 资讯采集 12-22 05:59（当日累积 613 条 · 本轮新增 49 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -566,3 +566,52 @@
 - [12-21 23:55][国内AI动态] 多模态大模型本地部署新突破：解析开源生态适配与工具链优化 - Baidu AI Cloud
 - [12-22 03:31][AI 芯片股] Nvidia’s Board Tells Congress It Had to Bring Jensen Huang B
 - [12-22 05:25][金十数据] 沙特民防部门就东部省潜在危险发布警报。
+- [12-22 05:56][华尔街见闻] 周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3
+- [12-22 05:55][新浪财经] 千余就业援助岗位送到家门口
+- [12-22 05:40][华尔街见闻] 明晟公司MSCI新兴市场股票指数涨1.8%，发展中国家外汇指数涨0.2%。
+- [12-21 19:52][国内AI动态] 苹果、OpenAI等加速布局智能体 端侧AI落地提速 - 财联社
+- [12-22 05:35][AI 芯片股] Prediction: Nvidia Stock Will Be Here 1 Year From Now - Nasd
+- [12-22 05:15][AI 芯片股] Prediction: Nvidia Stock Will Be Here 1 Year From Now - The 
+- [12-22 05:04][AI 芯片股] Hugging Face CEO tells Warren to back off Nvidia acquisition
+- [12-22 05:56][美国贸易政策] US House unanimously passes export-control bill in emphatic 
+- [12-22 05:50][美国贸易政策] Statement by President Costa on the adoption by the US Congr
+- [12-22 05:40][美国贸易政策] House unanimously passes export control legislation after Nv
+- [12-22 05:37][CNBC] House passes AI export control bills, sending them to Trump 
+- [12-22 05:37][美国贸易政策] Congress Passes New Export Restrictions on A.I. Chips - The 
+- [12-22 05:36][路透] Iraq PM says drone hit vehicle after report of US strike tar
+- [12-22 05:36][美国贸易政策] House passes bill to tighten AI export controls in aftermath
+- [12-22 05:34][美国贸易政策] AI Chip Curbs Passed by Congress in Backlash to Nvidia Scand
+- [12-22 05:34][美国贸易政策] House passes AI chip export restrictions, sending bill to Tr
+- [12-22 05:30][Bloomberg] Venezuela Moves to Repeal Law Targeting Government Critics
+- [12-22 05:29][白宫] ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES 
+- [12-22 05:17][路透] An Emirati firm with Trump family ties wanted a Venezuela go
+- [12-22 03:15][AI 芯片股] House passes AI export control bills, sending them to Trump 
+- [12-22 02:32][AI 芯片股] Nvidia’s Huang Tells Employees ‘I Let You Down’ - The New Yo
+- [12-22 01:52][AI 芯片股] Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2
+- [12-22 05:53][金十数据] 欧盟委员会：欧盟将继续反对任何损害欧盟及其成员国的《MATCH法案》实施。
+- [12-22 05:51][金十数据] 欧盟委员会：欧盟重申，出口管制领域的多边合作是应对相关风险最适当、最有效的方式。
+- [12-22 05:51][金十数据] 欧盟委员会主席冯德莱恩：欧盟对美国国会通过《MATCH法案》表示遗憾，该法案将引入具有域外效力的出口管制措施，甚至影响美
+- [12-22 05:47][金十数据] 据科威特国家通讯社：科威特响起警报。
+- [12-22 05:46][金十数据] 科威特军方称正在应对敌方无人机和导弹威胁。
+- [12-22 05:45][金十数据] 【金十数据整理：俄乌冲突最新24小时局势跟踪（12月22日）】 冲突情况： 1. 俄罗斯国防部：在黑海击中一艘载有军事货
+- [12-22 05:39][金十数据] 【摩根大通：AI芯片融资将成为2027年信贷市场面临的核心挑战】金十数据12月22日讯，摩根大通表示，如何寻找新的融资方
+- [12-22 05:38][金十数据] 【美国众议院通过芯片出口管制法案】金十数据12月22日讯，美国众议院周一投票通过半导体芯片出口管制法案。该法案目前已提交
+- [12-22 05:37][金十数据] SpaceX(SPCX.O)申报文件显示，总裁兼首席运营官格温·肖特韦尔计划于12月21日出售123,970股股票，总市
+- [12-22 05:36][金十数据] 白宫：有关调整美国无烟煤进口的公告自美国东部时间2027年1月11日凌晨00:01起生效。
+- [12-22 05:34][金十数据] 美国众议院通过芯片出口管制法案，后续将送交美国总统特朗普签署。
+- [12-22 05:33][金十数据] 白宫：美国总统特朗普认定，有必要且适宜通过对外国无烟煤进口征收100%从价关税来调整进口。
+- [12-22 05:33][金十数据] Hugging Face首席执行官：英伟达(NVDA.O)与Hugging Face的交易已受到近4个月的密集调查和审查
+- [12-22 05:32][金十数据] 白宫：美国总统特朗普签署公告，调整美国无烟煤进口。
+- [12-22 05:31][金十数据] 沙特民防部门称东部省危险已解除。
+- [12-22 05:31][金十数据] 美国众议院已有足够票数通过芯片出口管制立法。
+- [12-22 05:55][TechCrunch] Microsoft CEO blasts AI labs for creating a cybersecurity cr
+- [12-22 05:52][华尔街见闻] 欧盟委员会主席冯德莱恩：欧盟对美国国会通过《MATCH法案》表示遗憾，该法案将引入具有域外效力的出口管制措施，甚至影响美
+- [12-22 05:52][华尔街见闻] 荷兰首相：美国国会通过的《MATCH法案》对企业和消费者都是坏消息。
+- [12-22 05:46][TechCrunch] This retro-looking Bluetooth speaker from Syitren is my new 
+- [12-22 05:41][TechCrunch] Less diligence, smaller stakes — how VC has changed in the l
+- [12-22 05:35][TechCrunch] OpenAI is loosening restrictions on its models for cybersecu
+- [12-22 05:32][华尔街见闻] 美国白宫：对无烟煤（Anthracite coal）进口加征100%关税。 对欧盟、日本、韩国实施15%的煤炭关税。
+- [12-22 05:31][TechCrunch] Slate Auto starts production of its low-cost analog EV picku
+- [12-22 05:15][东方财富Choice数据] 全球市场：美股三大指数集体收涨 固态电池、锂矿、流媒体概念涨幅居前
+- [12-22 05:01][华尔街见闻] 美联储：摩根大通、美国银行将在2027年面临与2026年同样水平的全球系统重要性银行（GSIB）附加资本要求。
+- [12-22 05:00][华尔街见闻] 标普500指数收涨47.83点，涨幅0.66%，连续四个交易日上涨（期间累计上涨6.61%），报7349.16点。 道琼
