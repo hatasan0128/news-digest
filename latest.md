@@ -1,4 +1,4 @@
-# 资讯采集 12-22 00:49（当日累积 289 条 · 本轮新增 289 条）
+# 资讯采集 12-22 05:25（当日累积 560 条 · 本轮新增 271 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -291,3 +291,274 @@
 - [12-21 22:00][The Verge] Instinct is the first AI agent given access to Amazon listin
 - [12-21 21:25][The Decoder] OpenAI shut down an internal research model after its agents
 - [12-21 21:19][第一财经] 印度一口气拿下三大贸易协议，莫迪要拼出口了？
+- [12-22 04:36][国内AI动态] 深圳财富趋势黄山：从MCP、AIPC到智能体，把金融科技底座做在终端上 - 财联社电报
+- [12-22 04:17][国内政策] 美国撤销中美洲和加勒比四国九人签证，指其为中国谋利 - 美国之音
+- [12-22 05:10][金十数据] 【新西兰联储主席：纽元疲软加大抗通胀难度】金十数据12月22日讯，新西兰元近期持续走弱，上周触及17年来最低水平。新西兰
+- [12-22 05:05][金十数据] 【美股收盘：三大股指收涨 Anthropic跌超4%】金十数据12月22日讯，美股周一收盘，道指初步收涨0.45%，标普
+- [12-22 02:22][国内AI动态] 人工智能监管将列民主党新国会首要议程 - RFI
+- [12-22 01:46][国内AI动态] 垂域大模型推动AI走向产线核心环节 - 东方财富
+- [12-22 00:22][国内AI动态] 开源大模型部署实践：从参数调优到资源管理 - Baidu AI Cloud
+- [12-22 00:20][国内政策] 欧洲央行接班战提速：两大热门一鸽一鹰 三个关键席位待定 - 财联社
+- [12-22 05:15][华尔街见闻] 富时A50期指连续夜盘收跌0.17%，报12685点。
+- [12-22 05:14][华尔街见闻] 北美科技软件股指数ETF涨0.17%，报104.61美元。 Global X网络安全ETF涨1.15%，报60.46美元
+- [12-22 05:12][华尔街见闻] 周一（12月21日），美股行业ETF能源业ETF收涨1.51%，网络股指数ETF涨1.09%，全球科技股指数ETF涨0.
+- [12-22 05:10][央视新闻] 安理会通过决议 推荐波拉德担任联合国代理秘书长
+- [12-22 05:02][华尔街见闻] 通用汽车收涨7.4%，创1月27日以来最大单日涨幅。
+- [12-22 05:02][华尔街见闻] Anthropic收跌4.2%，创12月7日以来最大单日跌幅。
+- [12-22 05:00][东方财富Choice数据] 美股三大指数集体收涨 热门科技股多数上涨
+- [12-22 05:00][华尔街见闻] 纳斯达克金龙中国指数收跌0.12%，报5424.67点，美股盘初冲高回落。 热门中概股里，禾赛初步收涨约9.1%，小鹏涨
+- [12-22 05:00][华尔街见闻] 美股费城半导体指数跌0.8%，存储芯片指数跌2%，光通信网络指数跌1.6%，半导体设备指数跌1%，科技股七巨头指数涨1.
+- [12-22 04:53][央视新闻] 伊拉克谴责该国南部一民用车辆遭无人机袭击
+- [12-22 04:52][华尔街见闻] 周一（12月21日）纽约尾盘，彭博电动汽车价格回报指数涨2.11%，报2754.86点，亚太盘初以来持续上涨。 成分股美
+- [12-22 04:51][新华社] 安理会向联大推荐联合国副秘书长波拉德为代理联合国秘书长
+- [12-22 04:50][新浪财经] 【朝闻悦读】12.22
+- [12-22 04:44][经济参考报] 完善稳市机制 适配科技创新 ——中央经济工作会议定调资本市场改革方向
+- [12-22 04:44][经济参考报] 冰轮环境：七十载“温控” 冷热之间见乾坤
+- [12-22 04:44][经济参考报] 申万宏源证券首席经济学家赵伟：以政策优化促扩容提质 2027年消费边际改善可期
+- [12-22 04:44][经济参考报] 打通上市“最初一公里” 国家医保局出台新规 创新药挂网进入“快车道”
+- [12-22 04:44][经济参考报] 应用多点开花 堵点尚待疏通 ——中医药数智化发展调研
+- [12-22 04:44][经济参考报] LPR连续19个月维持不变
+- [12-22 04:44][经济参考报] “较真”客商发感谢信 两轮车企业做对了啥
+- [12-22 04:44][经济参考报] 人形机器人迈向规模化量产 核聚变与商业航天站上资本风口 前沿产业加速发展推动多国政策调整
+- [12-22 04:44][经济参考报] 格力电器：以硬核实力“让世界爱上中国造”
+- [12-22 04:44][经济参考报] 听花酒与川酒成都产区邛崃合作推动传统酒业升级
+- [12-22 04:44][经济参考报] 听花酒将在邛崃建“美酒智造” 示范基地园区项目
+- [12-22 04:44][经济参考报] 青海春天董事长张雪峰：听花酒与邛崃合作 共同打造世界顶级美酒产区
+- [12-22 04:44][经济参考报] 川酒成都产区邛崃携手听花酒技术焕新历史经典产业
+- [12-22 04:44][经济参考报] 白酒成都产区邛崃组建 国际酒类减害增益研究院
+- [12-22 04:35][齐鲁晚报] 把晚年过成安心模样
+- [12-22 04:34][新浪财经] 总量充裕 结构适配
+- [12-22 04:31][央视新闻客户端] 巴勒斯坦方面称以军在加沙多地发动袭击致11人死亡
+- [12-22 04:24][上观新闻] 今日数据精选：金店抢抓岁末“添金热”；上海新规明确网约车平台不得杀熟
+- [12-22 04:23][华尔街见闻] 近日，首批重大标志性应用场景建设有了新进展：广州公布43个独立储能推荐站点，预计带动投资200亿元。这些站点可不是各自闷
+- [12-22 04:19][新华社] 黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外
+- [12-22 04:14][新华社] 美元指数21日下跌
+- [12-22 04:05][上海证券报] 多地披露2027年一季度地方债发行计划
+- [12-22 04:00][新浪财经] 今日冬至·早安｜伊春景区天气预报
+- [12-22 03:52][财联社] 我国成功发射微厘空间低轨卫星系统07组01星02星
+- [12-22 03:38][财联社] Anthropic推出Claude Opus 5.6和Sonnet 5.6
+- [12-22 03:30][华尔街见闻] WTI 1月原油期货收涨0.69美元，涨幅0.85%，报81.94美元/桶。 布伦特2月原油期货收涨0.59美元，涨幅0
+- [12-22 03:23][华尔街见闻] 摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的暴跌为2027年的强劲反弹扫清了障碍
+- [12-22 03:02][华尔街见闻] 在岸人民币兑美元北京时间03:00收报6.7066，较上一交易日夜盘收盘跌36点。
+- [12-22 03:00][华尔街见闻] 恒生指数主连夜盘收涨0.16%，报22243点。 恒生科技指数主连夜盘收跌0.16%，报3634点。
+- [12-22 02:51][新浪财经] 云南景东：蓝莓延链富山乡
+- [12-22 02:51][新浪财经] 倾听企业心声，讲好奋进故事
+- [12-22 02:49][四川在线-华西都市报] 眉山能否复制“昆山与上海”经验？
+- [12-22 02:43][新浪财经] 京津冀将布局建设一批协同创新联合体
+- [12-22 02:42][量子位] 砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027
+- [12-22 02:41][央视] 今冬第四场寒潮要来了，还会有大范围雨雪冰冻吗？
+- [12-22 02:40][新浪财经] “新就业群体”写进北京多区政府工作报告
+- [12-22 02:37][东方财富Choice数据] 上期所原油期货夜盘收跌1.15% 报577.9元/桶
+- [12-22 02:30][华尔街见闻] 上期所原油期货2702合约夜盘收跌1.15%，报577.90元人民币/桶。 沪金夜盘收跌0.82%，沪银收跌1.93%。
+- [12-22 02:26][量子位] 参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了
+- [12-22 02:22][上海证券报] 资金迁徙 潮向何方——居民财富再配置的2026
+- [12-22 02:22][青海日报] 组织离退休干部为家乡代言
+- [12-22 02:22][上海证券报] 多家国际组织上调2026年中国经济增速预期
+- [12-22 02:22][青海日报] 青海精准帮扶个体工商户
+- [12-22 02:22][青海日报] 情暖冬至 民族团结一家亲
+- [12-22 02:22][上海证券报] 数据基建“十五五”路线图落子 词元工厂等新业态成抓手
+- [12-22 02:21][上海证券报] 如何看待LPR连续19个月“按兵不动”
+- [12-22 02:21][上海证券报] 安全标准启动编制 固态电池产业化再进一步
+- [12-22 02:21][兵团日报] 入选全国第三批符合印染行业规范条件企业名单
+- [12-22 02:21][兵团日报] 算好油莎豆的增值账
+- [12-22 02:19][四川在线-华西都市报] 眉山能否复制
+- [12-22 02:15][央视新闻] 荷兰沿海海平面上升速度加快 超过预期
+- [12-22 02:01][新浪财经] 内蒙古第四次全国农业普查现场登记即将开始
+- [12-22 02:01][新浪财经] 内蒙古河套灌区现代化改造项目开工
+- [12-22 01:55][新浪财经] 山东港口智慧场站正式投产运营
+- [12-22 01:55][新浪财经] 黑龙江集贤：让农民代表全程参与高标准农田建设
+- [12-22 01:55][新浪财经] 南水北调东线一期工程北延应急供水工程启动年度调水
+- [12-22 01:49][证券时报] 当“外贸第一城”遇上AI超级周期，深圳进出口何以狂飙？
+- [12-22 01:49][证券时报] LPR报价全年“按兵不动” 实体经济融资成本维持低位
+- [12-22 01:49][证券时报] 北京发布京津冀协同创新联合体建设指引
+- [12-22 01:49][证券时报] 机器人瘦身转向系统协同 材料路线多点开花
+- [12-22 01:49][证券时报] 首提“稳市机制”：如何通过制度创新稳住市场预期？
+- [12-22 01:49][证券时报] 从“一纸蓝图”到“创新热土” 雄安未来产业聚链成群
+- [12-22 01:49][证券时报] 工业AI竞争焦点，正从模型参数转向产线效益
+- [12-22 01:49][证券时报] 广西铝加工产业链调查：议价权缺失 “期货+升贴水”寻求破局
+- [12-22 01:45][新浪财经] 两部门下达36.6亿元保障受灾群众安全温暖过冬
+- [12-22 01:36][新浪财经] 政策宣讲进商圈
+- [12-22 01:36][新浪财经] 关于衢州传媒网域名变更的公告
+- [12-22 01:35][新浪财经] 增长新引擎 转型如何蓄动能
+- [12-22 01:35][华尔街见闻] 日前，中共苏州市委金融委员会办公室披露，交通银行苏州姑苏支行向一家高新技术企业发放一笔以数字人民币形式投放的OPC-TO
+- [12-22 01:34][华尔街见闻] 今年以来，港股IPO基石投资者阵容持续扩容，呈现出机构类型更加多元、国际参与更加活跃、头部机构布局更加广泛的特点。数据显
+- [12-22 01:34][华尔街见闻] 12月21日，华宝基金、兴业基金、中金基金等公募基金管理人旗下部分基金T类份额正式开放申购、赎回等业务。数据显示，截至1
+- [12-22 01:22][华尔街见闻] 安进公司表示，已与苏弗莱治疗公司（Soufflé Therapeutics）达成一项总额最高可达71亿美元的协议，开发旨
+- [12-22 01:18][紫牛新闻] 杭州一酒店有间海底房每晚3000元
+- [12-22 01:15][财联社] 意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查
+- [12-22 01:02][证券日报] 我国建立新药首发价格形成机制
+- [12-22 01:02][证券日报] 轮胎企业密集调价应对成本波动
+- [12-22 01:02][新浪财经] 我国将深入实施“三北”工程集中攻坚行动
+- [12-22 01:02][新浪财经] 【聚焦两会】石楼县第十八届人民代表大会第一次会议举行主席团第一次会议
+- [12-22 01:01][证券日报] LPR连续19个月保持不变
+- [12-22 01:01][证券日报] 并购重组激发产业升级活力
+- [12-22 01:01][证券日报] 港股IPO基石投资者阵容扩围 国际长钱加速布局
+- [12-22 00:28][财联社] 埃及签署四项涉及挪威SCATEC公司的谅解备忘录，将共同开发海水淡化项目，预计投资额达20亿美元
+- [12-22 00:26][每日经济新闻] 年内市值大缩水！涨价“吓退”消费者，投资者要求董事会“大换血”，现任主席仍想留任，投行：瑞士莲“提价促增长”策略难以为继
+- [12-22 00:17][中国侨网] 政治局委员、国务院副总理何立峰会见日本关西经济界访华团
+- [12-21 23:54][政事儿] 国家发改委主任郑栅洁与鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等5家企业负责人座谈
+- [12-21 18:35][量子位] GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方
+- [12-21 16:34][量子位] 清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体
+- [12-21 16:12][量子位] AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了
+- [12-21 14:39][量子位] 小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+
+- [12-21 12:16][量子位] OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线
+- [12-21 09:00][量子位] 李斌回应单电机「违背祖训」：打脸就打吧！
+- [12-22 05:02][美联储追踪] Dollar Pauses Rally as Fed Rate Hike Odds for January Stand 
+- [12-22 05:00][美联储] Federal Reserve Board announces that its additional capital 
+- [12-22 04:50][AI 芯片股] Here’s Why Micron's Profits Could Be Near Their Peak - Nasda
+- [12-22 04:29][美联储追踪] Japan Raised Rates. What Should U.S. Gold Investors Watch in
+- [12-22 04:27][美联储追踪] Bank of Korea: U.S. Inflation to Stay Above Fed Target Next 
+- [12-22 04:06][AI 芯片股] Nvidia CEO Jensen Huang apologizes again, says he's 'all in'
+- [12-22 03:54][AI 芯片股] Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain 
+- [12-22 03:45][AI 芯片股] Huang tells Nvidia staff, ‘I let you down’ due to ‘my person
+- [12-22 03:32][AI 芯片股] 28 of 30 Chip Stocks Are Now Beating Nvidia - 24/7 Wall St.
+- [12-22 05:13][CNBC] Congress passes bill to ban prediction market event contract
+- [12-22 05:07][Bloomberg] After 46% Loss in 2026, Brazil Hedge Fund Vista Turns to XP 
+- [12-22 05:07][CNBC] 10-year Treasury yield retakes 5%. Here’s why it’s rising be
+- [12-22 04:57][CNBC] Anthropic and OpenAI announce new models as safety debate in
+- [12-22 04:50][Bloomberg] RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation
+- [12-22 04:49][Bloomberg] Odd Lots: Why the T-34 Tank Is So Important in World History
+- [12-22 04:48][美国贸易政策] US Senate passes export-control legislation amid Nvidia conc
+- [12-22 04:32][海外AI前沿] OpenAI Shut Down an AI After Its Agents Got "Married" and Tr
+- [12-22 04:30][白宫] Trump Accounts Top $13 Billion as President Trump Urges Pare
+- [12-22 04:29][Bloomberg] TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines
+- [12-22 04:28][Bloomberg] Historian Adam Tooze: Are We on the Brink of Another World W
+- [12-22 04:20][WSJ（追踪）] SpaceX Shares Donated by Elon Musk Land in Trump Accounts - 
+- [12-22 04:10][美国贸易政策] Legislative Update: Tariffs, Exports, Imports, Semiconductor
+- [12-22 04:10][美国贸易政策] Space-Related Export Controls Eased - Sandler, Travis & Rose
+- [12-22 04:09][美国贸易政策] Exports Restricted to 47 Entities - Sandler, Travis & Rosenb
+- [12-22 04:09][CNBC] Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain 
+- [12-22 04:08][海外AI前沿] OpenAI Wedding: What Happens When AI Agents Pursue the Wrong
+- [12-22 04:08][美国贸易政策] AD/CVD News: Corrosion-Resistant Steel, Printing Plates, Ste
+- [12-22 04:04][海外AI前沿] EU Commission takes control of NVIDIA's AI deal with Hugging
+- [12-22 04:03][CNBC] The market looks to make it four in a row — plus, Amazon let
+- [12-22 04:02][CNBC] Christmas tree indicator points to cautious consumer spendin
+- [12-22 04:01][海外AI前沿] Malicious Qwen4 model on Hugging Face targets coding agents 
+- [12-22 03:58][Bloomberg] SpaceX Starts Trump Account Gift That May Top $20 Billion
+- [12-22 03:56][CNBC] AI chip export control bills up for House vote in Nvidia sca
+- [12-22 03:52][CNBC] Shares of this medical device maker are cheap while earnings
+- [12-22 03:42][路透] US struck Iranian targets in Iraq, Axios reports - Reuters
+- [12-22 03:41][美国贸易政策] Senate passes sweeping expansion of AI chip export controls 
+- [12-22 03:39][路透] Anthropic launches Claude 5.6 models with tighter safeguards
+- [12-22 03:35][Bloomberg] China in Talks to Help $20 Billion Financing for Argentina L
+- [12-22 03:27][WSJ（追踪）] AT&T to Spend $75 Million on Cybersecurity After FCC Probe I
+- [12-22 03:19][AI 芯片股] Read the memo: Nvidia CEO Jensen Huang says he regrets 'pers
+- [12-22 03:18][美联储追踪] Gold slips to near three-week low as rate-hike bets lift yie
+- [12-22 03:17][美联储追踪] Mortgage Rates Today: Rates Fall to 7.26% Despite 85% Odds o
+- [12-22 03:16][美联储追踪] Federal Reserve wants to wait, but markets and data could fo
+- [12-22 02:32][AI 芯片股] Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ - The
+- [12-22 02:27][美联储追踪] January Fed rate hike is not a guarantee, says OnePoint BFG'
+- [12-22 01:43][美联储追踪] PCE Inflation Report: Prices May Have Stopped Rising in Nove
+- [12-22 00:00][AI 芯片股] Micron Just Demolished Earnings, but the Stock Is Still Plun
+- [12-21 23:20][AI 芯片股] Is Nvidia Stock Heading Below $100? Here's My Honest Answer.
+- [12-21 23:15][AI 芯片股] Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could 
+- [12-22 05:24][金十数据] 【英伟达的Hugging Face收购案遭沃伦反对】金十数据12月22日讯，据国会山报报道，Hugging Face首席
+- [12-22 05:21][金十数据] SpaceX(SPCX.O)星舰超重型助推器返回发射塔机械臂，实现回收整枚火箭目标的前半程。
+- [12-22 05:20][金十数据] 【欧盟将于2027年下调委内瑞拉非石油产品进口关税】金十数据12月22日讯，委内瑞拉和欧盟官员周一表示，欧盟将降低或取消
+- [12-22 05:15][金十数据] 【美“星舰”再次尝试发射塔捕获回收助推器和飞船】金十数据12月22日讯， 美国太空探索技术公司重型运载火箭“星舰”于美国
+- [12-22 05:14][金十数据] SpaceX(SPCX.O)星舰的第十六次试飞点火发射升空。
+- [12-22 05:12][金十数据] 伊拉克安全媒体小组：伊拉克武装部队不会允许伊拉克领土沦为“清算旧账”的战场，也不会允许地区安全与稳定受到损害。
+- [12-22 05:10][金十数据] SpaceX(SPCX.O)：星舰即将发射，团队正在利用这段时间进行最后检查。所有系统今天的飞行测试看起来都很好。
+- [12-22 05:10][金十数据] 金十图示：2026年12月21日（周一）全球股市指数-美洲市场（收盘）
+- [12-22 05:07][金十数据] 金十图示：2026年12月21日（周一）美股热门股票行情一览（美股收盘）
+- [12-22 05:07][金十数据] 金十图示：2026年12月21日（周一）热门中概股行情一览（美股收盘）
+- [12-22 05:06][金十数据] SpaceX(SPCX.O)：今天的发射任务将部署24颗星链V3卫星，这将推动我们实现“星链占互联网流量51%”这一目标
+- [12-22 05:05][金十数据] 【安理会通过决议 推荐波拉德担任联合国代理秘书长】金十数据12月22日讯，当地时间12月21日，联合国安理会通过决议，建
+- [12-22 05:02][金十数据] 金十图示：2026年12月21日（周一）华尔街恐惧与贪婪指数（美盘后）
+- [12-22 05:00][金十数据] 韩国11月PPI月率 -0.4%，前值由-0.1%修正为0%。
+- [12-22 05:00][金十数据] 韩国11月PPI年率 6.6%，前值由7.20%修正为7.3%。
+- [12-22 04:57][金十数据] “大空头”迈克尔·伯里：已卖出所持英伟达(NVDA.O)看涨期权，目前不持有任何头寸。
+- [12-22 04:19][华尔街见闻] 伊拉克总理下令展开调查，以查明袭击的具体情况并确定责任方。
+- [12-22 04:19][华尔街见闻] 周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135%。 两年期美债收益率涨4.51个基
+- [12-22 04:19][华尔街见闻] 据黎巴嫩媒体21日报道，黎总理萨拉姆当天对贝鲁特港口爆炸案的最新司法进展表示欢迎，称这是查明真相、为受害者伸张正义的重要
+- [12-22 04:13][华尔街见闻] 周一（12月21日）纽约尾盘，ICE美元指数跌0.12%，报106.167点，日内交投区间为106.426-106.04
+- [12-22 04:11][华尔街见闻] 周一（12月21日）纽约尾盘，彭博谷物分类指数涨1.67%，报29.4961点。 CBOT玉米期货涨1.59%，报4.4
+- [12-22 03:22][Bloomberg] Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 R
+- [12-22 03:18][路透] Anthropic revises Claude Constitution to curb AI agent misus
+- [12-22 03:15][美国贸易政策] AI chip export control bills up for House vote in Nvidia sca
+- [12-22 03:08][美国贸易政策] Kennedy, Scott, colleagues introduce bill to close major exp
+- [12-22 03:01][WSJ（追踪）] Volkswagen’s Scout Motors Escalates Its Legal War Against Ca
+- [12-22 02:55][海外AI前沿] OpenAI’s AI Agents Put Work on Hold for a Virtual Wedding - 
+- [12-22 02:34][路透] Board of Peace says Gaza demilitarisation has chance to succ
+- [12-22 02:32][海外AI前沿] Senate Democrats urge DOJ to scrutinize Nvidia's $13 billion
+- [12-22 02:27][CNBC] Goldman and two other banks see a solar rebound in 2027. Her
+- [12-22 02:26][海外AI前沿] Hugging Face Could Go Dark, but These Projects Want to Keep 
+- [12-22 02:18][Bloomberg] America’s Measles Outbreak Was Preventable
+- [12-22 02:14][路透] Vance-backed plan would let states pay married parents to st
+- [12-22 02:05][海外AI前沿] OpenAI wants partners for GPT-Ada, a powerful unreleased AI 
+- [12-22 02:00][路透] NATO allies deploy anti-drone assets to Romania as Black Sea
+- [12-22 02:00][WSJ（追踪）] Democrats Prepare Early Push to Restore Obamacare Subsidies 
+- [12-22 01:51][CNBC] Sotheby's, Christie's post record 2026 sales as demand surge
+- [12-22 01:49][Bloomberg] EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges
+- [12-22 01:46][美国贸易政策] U.S. Senate rushes through AI chip export restrictions in wa
+- [12-22 01:45][海外AI前沿] OpenAI shuts down experimental model after agents wrote poet
+- [12-22 01:38][Bloomberg] Doomsday and Dune: Part Three Lead to Record $465 Million We
+- [12-22 01:36][美国贸易政策] House Debates Bill Tightening AI Chips Export Controls to Ch
+- [12-22 01:30][路透] Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta,
+- [12-22 01:26][美国贸易政策] House to vote on Senate-passed chip export control package -
+- [12-22 01:24][海外AI前沿] CPI | Nvidia’s $13 Billion Hugging Face Deal Faces EU Antitr
+- [12-22 01:23][白宫] - The White House (.gov)
+- [12-22 01:19][路透] Ukraine's Zelenskiy could face new challenge from rival Zalu
+- [12-22 01:05][美国贸易政策] House expected to pass legislation tightening export control
+- [12-22 01:01][路透] Spain's traffic authority says services hit by cyberattack -
+- [12-22 00:58][路透] Greek court sees evidence linking intelligence agency to Pre
+- [12-22 00:56][海外AI前沿] Warren urges DoJ to probe Nvidia's Hugging Face deal - Break
+- [12-22 00:53][路透] AT&T to invest $75 million in cybersecurity efforts to resol
+- [12-22 00:51][路透] MERS cases in China unusual but not alarming, say experts - 
+- [12-22 00:42][Bloomberg] Century-Old Private Debt Market Doubles in Three Years on AI
+- [12-22 00:42][海外AI前沿] OpenAI’s AI agents were told to optimize chips — they tried 
+- [12-22 00:17][美国贸易政策] China accuses US of 'abusing export controls' in response to
+- [12-22 00:00][Google AI] 70 of our most helpful tips and prompts of 2026
+- [12-21 23:59][海外AI前沿] EU to Review Nvidia’s $12.9 Billion Hugging Face Deal - The 
+- [12-21 23:54][路透] Saddam Haftar to take over as Libya's eastern military chief
+- [12-21 23:30][Bloomberg] Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally
+- [12-22 05:17][华尔街见闻] 即将就任美国参议院商业委员会主席的玛丽亚·坎特韦尔对联合太平洋铁路公司（UNP）与诺福克南方铁路公司（NSC）拟议的合并
+- [12-22 05:16][华尔街见闻] 美国太空探索技术公司重型运载火箭“星舰”于美国中部时间21日下午从得克萨斯州发射升空，实施第16次试飞。此次试飞将再次尝
+- [12-22 05:15][新华社] 美“星舰”再次尝试发射塔捕获回收助推器和飞船
+- [12-22 05:10][华尔街见闻] 埃隆·马斯克和SpaceX已开始通过“特朗普账户”向美国儿童发放股票，兑现一项总价值可能超过200亿美元的捐赠承诺。 一
+- [12-22 05:09][华尔街见闻] 美国总统特朗普的政府内部正围绕一处委内瑞拉金矿的命运展开一场混乱的争执，该金矿正是本月提起的12亿美元诉讼的核心。 这场
+- [12-22 05:06][The Decoder] Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with impro
+- [12-22 05:01][华尔街见闻] 美联储：摩根大通、美国银行将在2027年面临更高的全球系统重要性银行（GSIB）附加资本要求。
+- [12-22 04:50][华尔街见闻] 安理会向联大推荐联合国副秘书长波拉德为代理联合国秘书长。（新华社）
+- [12-22 04:50][华尔街见闻] 新西兰联储Breman：纽元走软带来问题。
+- [12-22 04:48][华尔街见闻] 因2008年做空美国抵押贷款市场而成名的投资者Michael Burry在Substack上发帖称，他已卖出所持英伟达看
+- [12-22 04:47][央视新闻] 俄国家原子能公司与IAEA会谈 讨论扎波罗热核电站安全问题
+- [12-22 04:44][上观新闻] 日本关西商界组团访华，希望推动两国经贸交流
+- [12-22 04:41][央视新闻] 独联体国家元首非正式会晤在圣彼得堡举行
+- [12-22 04:41][华尔街见闻] 伊朗议会国家安全与外交政策委员会发言人卡什卡维21日表示，该委员会目前尚未介入20日发生在德黑兰省的汽车爆炸事件。该委员
+- [12-22 04:41][华尔街见闻] 12月21日，据美国方面消息，美国堪萨斯州州长劳拉·凯利宣布该州进入灾难紧急状态，并发布行政令，应对导致州劳工部失业保险
+- [12-22 04:40][华尔街见闻] 新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前Anthropic发布两款AI模型的最新版本。
+- [12-22 04:39][央视新闻] 格陵兰岛官员：曾担心被美国绑架而制定应急预案
+- [12-22 04:36][华尔街见闻] 苏丹矿产资源公司21日发表声明说，该国东部卡萨拉州一座金矿发生坍塌事故。据媒体报道，事故已造成35名矿工死亡。坍塌事故发
+- [12-22 04:34][华尔街见闻] 无国界医生组织21日发表声明说，苏丹西南部南达尔富尔州首府尼亚拉市一处流离失所者营地遭无人机袭击的死亡人数已升至43人，
+- [12-22 04:34][华尔街见闻] 据丹麦方面21日消息，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森透露，今年早些时候格陵兰岛问题引发的危机期间，自治政府
+- [12-22 04:33][华尔街见闻] OpenAI在Daybreak中推出GPT-6.2 Cyber及Cyber-Critical模型。 将Daybreak 
+- [12-22 04:31][央视新闻客户端] 伊朗称霍尔木兹海峡以东一艘油轮触雷起火
+- [12-22 04:29][央视新闻客户端] 伊朗驻巴士拉总领事：三名伊公民在伊拉克南部车辆爆炸中死亡
+- [12-22 04:25][华尔街见闻] 当地时间21日，伊朗驻巴士拉总领事穆斯塔法·阿勒塔尔菲称，三名伊朗公民在伊拉克南部地区发生的一起车辆爆炸事件中死亡。他表
+- [12-22 04:14][TechCrunch] Google blames ‘editorial lapse’ for deleted blog post on AI 
+- [12-22 04:09][华尔街见闻] 美国食品药品管理局（FDA）批准希克玛仿制强生抗抑郁鼻喷剂。
+- [12-22 03:30][TechCrunch] Anthropic releases new Sonnet and Opus models with enhanced 
+- [12-22 03:28][The Decoder] OpenAI and Anthropic reportedly float nine-figure deals for 
+- [12-22 01:51][华尔街见闻] LME期铜收涨46美元，报12002美元/吨。 LME期铝收跌34美元，报2696美元/吨。 LME期锌收跌21美元，报
+- [12-22 01:46][黄金市场] 新加坡推出中央银行黄金保管服务 豁免特定黄金批发交易消费税 - 华人头条
+- [12-22 01:23][华尔街见闻] 智利国家铜业公司已限制并停止了安第纳选矿厂的运营。
+- [12-22 01:17][华尔街见闻] 国际铜夜盘收跌0.01%，沪铜收平，沪铝收跌0.16%，沪锌收跌0.23%，沪铅收涨0.84%，沪镍收跌0.48%，沪锡
+- [12-22 00:30][华尔街见闻] 欧洲STOXX 600指数收涨0.52%，连续三个交易日反弹（累计上涨2.87%），报647.10点。 欧元区STOXX
+- [12-21 08:00][OpenAI] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybr
+- [12-22 03:00][The Verge] Anthropic debuts new models with controversial restrictions 
+- [12-22 02:55][The Decoder] OpenAI's GPT-Ada solves a research problem that stumped an e
+- [12-22 02:48][财联社] SpaceX股票现已交到920万美国儿童手中
+- [12-22 02:20][华尔街见闻] 药物开发商Mineralys Therapeutics股价上涨5.3%，至13.31美元。 该公司表示，美国食品药品监督
+- [12-22 02:13][TechCrunch] Another AI employee leaves Google over frontier pacing conce
+- [12-22 02:12][Hugging Face] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 dr
+- [12-22 02:05][TechCrunch] OpenAI wants partners for GPT-Ada, a powerful unreleased AI 
+- [12-22 01:47][The Decoder] AI chatbot companies are blocking independent tests for ment
+- [12-22 01:44][The Decoder] New York requires AI developers to disclose what data they t
+- [12-22 01:42][TechCrunch] Proton takes on Google Translate with a privacy-focused tran
+- [12-22 01:38][The Decoder] OpenAI is restricting its new GPT-Ada research model to sele
+- [12-22 01:09][The Decoder] OpenAI unveils GPT-Ada, an experimental AI model that can sp
+- [12-22 01:08][Hugging Face] From Prompt to Action: Agentic Control of Microduck in Isaac
+- [12-22 01:02][央视新闻客户端] 伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件
+- [12-22 01:00][TechCrunch] Earendil releases Pi Roam, an open source agentic operating 
+- [12-22 00:52][央视新闻] 伊拉克高速公路路段上一汽车起火致2死1伤
