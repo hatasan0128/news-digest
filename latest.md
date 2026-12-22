@@ -1,4 +1,4 @@
-# 资讯采集 12-22 22:56（当日累积 1766 条 · 本轮新增 213 条）
+# 资讯采集 12-22 22:57（当日累积 1768 条 · 本轮新增 215 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -1568,6 +1568,9 @@
 - [12-22 18:07][国内AI动态] 硅谷“小作文”获马斯克、李飞飞支持！预测明年人工智能将迎来飞跃 - 财联社
 - [12-22 16:48][国内AI动态] 2027深度观察“可信人工智能”专题报告会在京举办 - 通信世界网
 - [12-22 15:41][国内AI动态] 长春市举办“智汇教研：探索智能体赋能科教场景创新”数聚讲堂 - 新华网
+- [12-22 22:56][华尔街见闻] 美股盘初，半导体设备指数跳空低开之后维持5.1%的跌幅，成分股目前全线下跌，迈威尔科技跌7.6%，泰瑞达跌7.2%，AM
+- [12-22 22:55][华尔街见闻] 美股盘初，光通信指数低位震荡，维持大约6.3%的跌幅，成分股目前全线下跌，AXT股份跌14%，高意公司Coherent跌
+- [12-22 22:53][华尔街见闻] 美股盘初，存储芯片指数低位震荡，维持大约6%的跌幅，成分股目前全线溃败，泰瑞达跌7%，闪迪、拉姆研究跌6.7%，SK海力
 - [12-22 22:51][新华社] 我国将加快推进新一代通信网建设
 - [12-22 22:51][每日经济新闻] 重庆公安全链条打击涉车企网络违法犯罪 全方位防护护航智能网联新能源汽车产业
 - [12-22 22:49][中国能源报] 人民日报：新能源汽车 增量从哪来
@@ -1585,15 +1588,18 @@
 - [12-22 22:38][华夏时报网] 太盟连下两城！最高溢价超六成、28.83亿港元拟私有化雅生活
 - [12-22 22:38][中国基金报] 西部证券，最新研判！
 - [12-22 22:36][财闻] 美股开盘：美股三大指数涨跌不一
+- [12-22 22:35][华尔街见闻] 半导体ETF跌5.2%，在美股盘初领跌行业ETF，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ET
 - [12-22 22:34][华尔街见闻] 银行间市场持续优化民营企业融资环境。记者12月22日从中国银行间市场交易商协会获悉，2026年1至11月，银行间市场累计
 - [12-22 22:34][人民财讯] 长飞海洋太平湾海底特高压电缆制造项目正式启动
 - [12-22 22:34][中国证券报·中证网] 2026跨境电商年会（广州）开幕 400余位嘉宾共商产业带出海新路径
 - [12-22 22:33][华尔街见闻] 中国证券投资基金业协会发布11月私募基金管理人登记及产品备案月报。截至11月末，存续私募基金管理人约1.83万家，管理基
 - [12-22 22:32][华尔街见闻] 中概股贝壳涨3.2%，中通快递涨2.1%，百胜中国涨1.6%。 B站跌1.9%，蔚来跌2.1%，阿里巴巴跌2.0%。 E
 - [12-22 22:32][界面新闻] 美股纳指低开1.2%，芯片股遭抛售，英伟达跌近5%
+- [12-22 22:31][华尔街见闻] 标普500指数低开35.48点，跌幅0.48%，报7313.68点； 道琼斯工业平均指数低开12.54点，跌幅0.03%
 - [12-22 22:29][第一财经] AI算力需求增长叠加原材料供应紧张 PCB价格大涨
 - [12-22 22:29][中国新闻网] 广西促中医药振兴发展 “桂十味”国际标准实现“零突破”
 - [12-22 22:29][央视财经] AI算力需求大增叠加原材料供应紧张，PCB价格大涨
+- [12-22 22:29][华尔街见闻] 智利一个政府机构周二表示，已对英美资源集团的高管提起刑事指控，罪名是造成严重环境破坏，并就矿山向附近河流排放废水一事故意
 - [12-22 22:27][新华社] 一艘油轮在伊拉克领海遭无人机袭击
 - [12-22 22:22][湾财ND] 高端路线遇冷？明治多款酸奶牛奶年底停售
 - [12-22 22:21][湾财ND] 14.5倍！DeepSeek营收爆发，国产大模型不靠堆用户赚钱了？
@@ -1601,8 +1607,8 @@
 - [12-22 22:21][上海证券报] 水利部：做好超强厄尔尼诺应对 深入细致做好重点领域、突出风险、薄弱环节的防御工作
 - [12-22 22:20][中国新闻网] 数智赋能广西北海向海工业能级跃升
 - [12-22 22:20][中国新闻网] 贯通创新转化链条 江西南昌加快打造“动力之城”
-- [12-22 22:19][中国新闻网] 一片羽绒通江达海 电力护航广西“中国羽绒之乡”产业升级
 - [12-22 22:19][中国新闻网] 广东茂名前11个月外贸同比增长56.3% 领跑全省
+- [12-22 22:19][中国新闻网] 一片羽绒通江达海 电力护航广西“中国羽绒之乡”产业升级
 - [12-22 22:19][北京商报] 从车库改造到火箭升空 首都经济社会发展的跃迁与展望
 - [12-22 22:17][中国新闻网] 广西侗寨冬至烟火暖 传统民俗润乡风
 - [12-22 22:13][新浪财经] 【关注】速看！第四次全国农业普查方案核心干货
@@ -1662,6 +1668,7 @@
 - [12-22 22:38][AI 芯片股] Nvidia stock sinks, leading the chip sector lower as export 
 - [12-22 22:37][AI 芯片股] Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month 
 - [12-22 22:28][美联储追踪] Wall Street is Betting On a January Fed Rate Hike. Moody's W
+- [12-22 22:04][AI 芯片股] China and EU criticise US move to restrict AI chip exports -
 - [12-22 21:58][AI 芯片股] Nvidia, ASML, Broadcom, AMD, Anthropic, and More Stocks That
 - [12-22 21:51][美联储追踪] Gold breaks below $3,600, silver sheds 2.5% as Treasury yiel
 - [12-22 21:27][AI 芯片股] Brad Gerstner Still Owns 10 Million Nvidia Shares After a 23
@@ -1674,7 +1681,6 @@
 - [12-22 22:26][Bloomberg] Nigeria to Proceed With $2.5 Billion Floating LNG Project
 - [12-22 22:17][Bloomberg] Italy’s €2 Billion Ukraine Defense Package Includes Eurofigh
 - [12-22 22:06][CNBC] Jim Cramer's top 10 things to watch in the stock market Tues
-- [12-22 22:04][美国贸易政策] China and EU criticise US move to restrict AI chip exports -
 - [12-22 22:03][路透] AI giants seek to shape US rules ahead of Democratic takeove
 - [12-22 22:02][Bloomberg] More Software Firms Agree to Higher Funding Costs to Extend 
 - [12-22 21:40][路透] US FDA approves Gilead's CAR-T therapy from $7.8 billion Arc
@@ -1689,9 +1695,12 @@
 - [12-22 21:00][Bloomberg] Biggest Year of Deals Since 2007 Lures Private Capital to Ca
 - [12-22 20:57][Bloomberg] India Drops Rule Making Global Funds Reveal Ultimate Owners
 - [12-22 20:34][AI 芯片股] We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losse
+- [12-22 20:05][AI 芯片股] Is AMD a Buy for 2027? Here's What I'll Be Watching (Hint: I
+- [12-22 19:42][AI 芯片股] A $500 Investment in Nvidia Could Be Worth This Much by the 
 - [12-22 18:30][AI 芯片股] Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - Nasd
 - [12-22 17:19][AI 芯片股] Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for
 - [12-22 17:06][AI 芯片股] Micron Just Delivered Incredible News for AMD and Intel Stoc
+- [12-22 22:55][金十数据] 法国总统马克龙：黎巴嫩南部不能出现安全真空，也不能有外国军队单独存在。
 - [12-22 22:55][金十数据] 乌克兰总统泽连斯基：与美国总统特朗普进行了通话。
 - [12-22 22:51][金十数据] 黄金下破震荡区，但空头不应过分乐观？​《大有作V》栏目更新，3分钟解读国际金走势>>
 - [12-22 22:50][金十数据] 金十图示：2026年12月22日（周二）华尔街恐惧与贪婪指数（美盘初）
@@ -1710,14 +1719,12 @@
 - [12-22 22:35][金十数据] 美国参议院军事委员会候任主席里德致函国防部长赫格塞思，要求其明年1月12日出席听证会，解释对伊动武战略理由、作战目标与收
 - [12-22 22:34][金十数据] 谷歌DeepMind表示，其安全智能体将提示词注入攻击减少至原来的三分之一。
 - [12-22 22:31][华尔街见闻] 美股盘初，英伟达跌5.3%——创12月10日以来最大盘中跌幅，闪迪、SK海力士ADR、Cerebras系统、希捷科技、A
-- [12-22 22:29][华尔街见闻] 智利一个政府机构周二表示，已对英美资源集团的高管提起刑事指控，罪名是造成严重环境破坏，并就矿山向附近河流排放废水一事故意
 - [12-22 22:06][华尔街见闻] 俄罗斯诺里尔斯克镍业（Nornickel）首席执行官兼主要股东Vladimir Potanin对俄罗斯国家电视台表示，在
 - [12-22 20:53][美国贸易政策] Rep. Moolenaar on export controls: Important to get right ba
 - [12-22 20:42][海外AI前沿] AI startups face negative gross margins as OpenAI and Anthro
 - [12-22 20:36][CNBC] Timothée Chalamet draws praise from Democrats after his 'SNL
-- [12-22 20:34][美国贸易政策] The Morning Risk Report: Congress Passes Chip Export Control
+- [12-22 20:34][WSJ（追踪）] The Morning Risk Report: Congress Passes Chip Export Control
 - [12-22 20:29][美国贸易政策] Morning Call Sheet: AI export controls, chip stocks and 2027
-- [12-22 20:10][路透] Israeli-occupied south Lebanon on edge as UN force exits aft
 - [12-22 20:02][路透] US holiday spending grew 5% in 2026, Visa spending data show
 - [12-22 20:01][海外AI前沿] Anthropic and OpenAI Launch New AI Models With Stronger Offe
 - [12-22 20:00][Bloomberg] Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears
@@ -1729,8 +1736,6 @@
 - [12-22 19:35][WSJ（追踪）] Analysts Expect a 2027 Oil Glut. Not So Fast. - WSJ
 - [12-22 19:27][海外AI前沿] OpenAI shuts down experimental AI model after it starts writ
 - [12-22 16:16][海外AI前沿] OpenAI: Rogue agents hosted virtual wedding - Northwest Arka
-- [12-22 22:55][华尔街见闻] 美股盘初，光通信指数低位震荡，维持大约6.3%的跌幅，成分股目前全线下跌，AXT股份跌14%，高意公司Coherent跌
-- [12-22 22:53][华尔街见闻] 美股盘初，存储芯片指数低位震荡，维持大约6%的跌幅，成分股目前全线溃败，泰瑞达跌7%，闪迪、拉姆研究跌6.7%，SK海力
 - [12-22 22:52][华尔街见闻] 辽宁丹东东港地处黄海之滨，有上百年的草莓种植历史，草莓全产业链年产值约150亿元，是闻名全国的草莓之乡。在沈阳的一家大型
 - [12-22 22:47][The Decoder] Anthropic filters out select training data that could turn C
 - [12-22 22:46][华尔街见闻] 尼日利亚国家石油公司与该国能源公司UTM Offshore Ltd.一个部门围绕25亿美元规模浮动液化天然气（LNG）项
@@ -1741,8 +1746,6 @@
 - [12-22 22:38][华尔街见闻] Google DeepMind 表示，一项早期评估显示，其内置的安全监督代理在第三方测试中，将成功的提示注入攻击次数减少
 - [12-22 22:38][华尔街见闻] “一个新品牌的首款车型，我们把它当成是唯一一颗子弹，不瞄准十环我们不会扣扳机，我们已经做了两年多了，不在乎多等几个月。”
 - [12-22 22:36][华尔街见闻] Lumentum美股盘初跌7.2%。
-- [12-22 22:35][华尔街见闻] 半导体ETF跌5.2%，在美股盘初领跌行业ETF，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ET
-- [12-22 22:30][华尔街见闻] 标普500指数低开35.48点，跌幅0.48%，报7313.68点； 道琼斯工业平均指数低开12.54点，跌幅0.03%
 - [12-22 22:30][财联社] 欧洲软件巨头酝酿八年来最大收购 目标估值据悉达30亿欧元
 - [12-22 22:22][证券时报] 深夜！油价飙升、美科技股大跌！中东局势，大消息
 - [12-22 22:17][华尔街见闻] 美国银行的弗朗西斯科·布兰奇（Francisco Blanch）警告称，随着俄乌冲突的持续以及美伊敌对状态陷入难以界定的
@@ -1753,7 +1756,6 @@
 - [12-22 22:12][The Decoder] Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but bur
 - [12-22 22:12][华尔街见闻] 伊拉克总理办公室当地时间12月22日发表声明称，当天中午，一艘油轮在伊拉克领海内遭无人机袭击。初步现场勘查发现，船只甲板
 - [12-22 22:09][华尔街见闻] 以色列新任总理艾森科特定于22日与美国总统特朗普在美国佛罗里达州海湖庄园举行首次面对面会晤。艾森科特访美前，前任以总理、
-- [12-22 22:08][华尔街见闻] 根据指示性国家融资计划，法国国债局（Agence France Trésor）计划在2027年发行创纪录的3400亿欧元
 - [12-22 22:06][财联社] 法国据悉计划于明年发行创纪录的3400亿欧元债券
 - [12-22 21:57][财联社] 美国至12月19日当周红皮书商业零售销售同比增长11.6%
 - [12-22 21:55][财联社] 以色列将斥资8.77亿美元用于获取英伟达人工智能算力

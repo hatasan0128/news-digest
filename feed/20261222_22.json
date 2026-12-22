@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22 22:56",
+ "generated_at": "2026-12-22 22:57",
  "slot": "2026-12-22 22:00",
- "window_hours": 3.4,
- "count": 213,
+ "window_hours": 3.5,
+ "count": 215,
  "items": [
   {
    "uid": "5a973912d72543a6",
@@ -159,6 +159,42 @@
    "zh_sum": "",
    "body": "长春市举办“智汇教研：探索智能体赋能科教场景创新”数聚讲堂 新华网",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGtxSjFLQTl5Y2FmNFNQLWVrUUFvV2hSZU1ZOVltNlN4TU14MUpPaGItRnVxQ0NObTJreFJaelQ1Q3V6bW5ITDh2bnlEcllrVlBCRUNETlY0NDJBallfVVRmU2R0SDFYYVd5aHhpemptUEpxY2JEQ2JJSUU1NVVTcVRB?oc=5"
+  },
+  {
+   "uid": "984c334062c70954",
+   "t": "12-22 22:56",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "美股盘初，半导体设备指数跳空低开之后维持5.1%的跌幅，成分股目前全线下跌，迈威尔科技跌7.6%，泰瑞达跌7.2%，AM",
+   "zh_sum": "",
+   "body": "美股盘初，半导体设备指数跳空低开之后维持5.1%的跌幅，成分股目前全线下跌，迈威尔科技跌7.6%，泰瑞达跌7.2%，AMD跌7.1%跌幅第三大，美光科技、英伟达跌超4%表现居中，思佳讯跌1.3%表现“顺数第二”，微芯科技跌0.9%。",
+   "url": "https://wallstreetcn.com/livenews/3219233"
+  },
+  {
+   "uid": "08a330a94daaabcd",
+   "t": "12-22 22:55",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "美股盘初，光通信指数低位震荡，维持大约6.3%的跌幅，成分股目前全线下跌，AXT股份跌14%，高意公司Coherent跌",
+   "zh_sum": "",
+   "body": "美股盘初，光通信指数低位震荡，维持大约6.3%的跌幅，成分股目前全线下跌，AXT股份跌14%，高意公司Coherent跌12.2%，应用光电公司跌8.4%，Astera Labs跌8.1%，Credo科技集团控股跌6.6%跌幅第十大，思科跌0.6%“表现相对最佳”。",
+   "url": "https://wallstreetcn.com/livenews/3219232"
+  },
+  {
+   "uid": "d3dbd606e146ba13",
+   "t": "12-22 22:53",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "美股盘初，存储芯片指数低位震荡，维持大约6%的跌幅，成分股目前全线溃败，泰瑞达跌7%，闪迪、拉姆研究跌6.7%，SK海力",
+   "zh_sum": "",
+   "body": "美股盘初，存储芯片指数低位震荡，维持大约6%的跌幅，成分股目前全线溃败，泰瑞达跌7%，闪迪、拉姆研究跌6.7%，SK海力士ADR跌5.2%，西部数据跌4.3%，美光跌3.9%。",
+   "url": "https://wallstreetcn.com/livenews/3219231"
   },
   {
    "uid": "f2a4f98ecf76f6ae",
@@ -365,6 +401,18 @@
    "url": "https://finance.eastmoney.com/news/11228,202612223961577644.html"
   },
   {
+   "uid": "54912bd67f5e0498",
+   "t": "12-22 22:35",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "半导体ETF跌5.2%，在美股盘初领跌行业ETF，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ET",
+   "zh_sum": "",
+   "body": "半导体ETF跌5.2%，在美股盘初领跌行业ETF，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ETF至多跌2.8%，能源业ETF涨1.0%。 标普科技板块跌2.3%，工业板块跌0.4%，能源板块涨1%，保健板块涨1.1%。",
+   "url": "https://wallstreetcn.com/livenews/3219220"
+  },
+  {
    "uid": "e9da57fd6621860f",
    "t": "12-22 22:34",
    "src": "华尔街见闻",
@@ -437,6 +485,18 @@
    "url": "https://finance.eastmoney.com/news/11228,202612223961578539.html"
   },
   {
+   "uid": "b98b6765d1bfe2a9",
+   "t": "12-22 22:31",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "标普500指数低开35.48点，跌幅0.48%，报7313.68点； 道琼斯工业平均指数低开12.54点，跌幅0.03%",
+   "zh_sum": "",
+   "body": "标普500指数低开35.48点，跌幅0.48%，报7313.68点； 道琼斯工业平均指数低开12.54点，跌幅0.03%，报49787.29点； 纳斯达克综合指数低开279.88点，跌幅1.12%，报24737.41点。 美股盘初，英伟达跌4.4%，闪迪、SK海力士ADR、Cerebras系统、希捷科技、AMD、美光科技、西部数据、戴尔科技、台积电、Nebius集团、博通、恩智浦、英特尔、CoreWeave、高通、甲骨文、Anthropic等至多跌7%。",
+   "url": "https://wallstreetcn.com/livenews/3219215"
+  },
+  {
    "uid": "5684c077772b7ea9",
    "t": "12-22 22:29",
    "src": "第一财经",
@@ -471,6 +531,18 @@
    "zh_sum": "",
    "body": "印制电路板PCB，是承载并连接电子元器件的基础部件，广泛应用于家电、汽车、通信设备和服务器，被称为“电子产品之母”。今年以来，AI算力需求快速增长，叠加上游电子布、覆铜板等原材料供应紧张，带动了PCB价格快速上涨。相关企业负责人告诉记者，用于家电产品的PCB价格最高时翻倍。“原来双层板PCB价格在每平方米650元左右，从6月份开始，涨到1100元。",
    "url": "https://finance.eastmoney.com/news/1355,202612223961578651.html"
+  },
+  {
+   "uid": "4f04a98c1df7c794",
+   "t": "12-22 22:29",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "智利一个政府机构周二表示，已对英美资源集团的高管提起刑事指控，罪名是造成严重环境破坏，并就矿山向附近河流排放废水一事故意",
+   "zh_sum": "",
+   "body": "智利一个政府机构周二表示，已对英美资源集团的高管提起刑事指控，罪名是造成严重环境破坏，并就矿山向附近河流排放废水一事故意向当局提交不完整信息。 国家防御委员会（State Defense Council）在一份声明中表示，这份由其提交的诉讼点名了Los Bronces铜矿总经理Felipe Rau Parot和该矿环境经理Kattherine Ferrada Fuentes。",
+   "url": "https://wallstreetcn.com/livenews/3219213"
   },
   {
    "uid": "f59a625ad386c58c",
@@ -557,18 +629,6 @@
    "url": "https://finance.eastmoney.com/news/1355,202612223961569260.html"
   },
   {
-   "uid": "af9b3f976883852d",
-   "t": "12-22 22:19",
-   "src": "中国新闻网",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "一片羽绒通江达海 电力护航广西“中国羽绒之乡”产业升级",
-   "zh_sum": "",
-   "body": "中新网广西贵港12月22日电题：一片羽绒通江达海电力护航广西“中国羽绒之乡”产业升级作者林艳华陈钦荣黄雪琼12月下旬，广西贵港市港南区寒意袭人，桥圩羽绒产业园内机器轰鸣，水洗、分毛、烘干等工序有序进行，洁白的羽绒在自动化生产线上翻滚提纯。南方电网广西贵港供电局上门开展园区专项用电服务。",
-   "url": "https://finance.eastmoney.com/news/1355,202612223961569175.html"
-  },
-  {
    "uid": "16238862157a469d",
    "t": "12-22 22:19",
    "src": "中国新闻网",
@@ -579,6 +639,18 @@
    "zh_sum": "",
    "body": "中新网茂名12月22日电(梁盛周鲁丽)广东茂名海关22日向媒体披露，今年前11个月，茂名市外贸进出口总值231.5亿元，同比增长56.3%，增速位列广东省各地市首位，高出全省增速30.6个百分点。其中，出口57.1亿元，同比增长18.7%；进口174.4亿元，同比增长74.4%。",
    "url": "https://finance.eastmoney.com/news/1352,202612223961569026.html"
+  },
+  {
+   "uid": "af9b3f976883852d",
+   "t": "12-22 22:19",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "一片羽绒通江达海 电力护航广西“中国羽绒之乡”产业升级",
+   "zh_sum": "",
+   "body": "中新网广西贵港12月22日电题：一片羽绒通江达海电力护航广西“中国羽绒之乡”产业升级作者林艳华陈钦荣黄雪琼12月下旬，广西贵港市港南区寒意袭人，桥圩羽绒产业园内机器轰鸣，水洗、分毛、烘干等工序有序进行，洁白的羽绒在自动化生产线上翻滚提纯。南方电网广西贵港供电局上门开展园区专项用电服务。",
+   "url": "https://finance.eastmoney.com/news/1355,202612223961569175.html"
   },
   {
    "uid": "9279bbef86a12ecc",
@@ -1289,6 +1361,18 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXZ1BHOVhtTWY3aDlKYkxxR04zNmI4c2c0aFNHM0NGcFZMLVJybWVJY1VmOUZORXdDdWdzdXNpMWdSVVRrMDNuUzJRQzlEUmRJOWZ3NlhVY0VSQU5lR0lFMWJyVjZ3S1lmcmlKNmlYNUxpa0x4X2xSMFJwcENCODg?oc=5"
   },
   {
+   "uid": "325b7943e786be7e",
+   "t": "12-22 22:04",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "China and EU criticise US move to restrict AI chip exports -",
+   "zh_sum": "",
+   "body": "China and EU criticise US move to restrict AI chip exports BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5"
+  },
+  {
    "uid": "67214cae1b294b52",
    "t": "12-22 21:58",
    "src": "AI 芯片股",
@@ -1433,18 +1517,6 @@
    "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html"
   },
   {
-   "uid": "325b7943e786be7e",
-   "t": "12-22 22:04",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "China and EU criticise US move to restrict AI chip exports -",
-   "zh_sum": "",
-   "body": "China and EU criticise US move to restrict AI chip exports BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5"
-  },
-  {
    "uid": "17c850b886760aa1",
    "t": "12-22 22:03",
    "src": "路透",
@@ -1493,7 +1565,7 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRkdwdXFrRm9zTS1DU1dnbllEZV9LWEdsd3pnRERUMDE4ZDJ6UE1HSmtCU056YXBiMWpiUVFIY1JuTjQxZ0hBZm9BUEw4VDdZZURXYzNseWFqXzhneGM2YjZtXy0xd0N1YVk1ZGpXVjRjRlZVZ1JrVDZzZ1lIazVkQTVNNkxXV3JpdmtLYlpIRG0yUVBLbUstNTVFVXd1TXM2V3VFVXBhLU9wNHhIa09zdl9B?oc=5"
   },
   {
-   "uid": "445a2eca9317d076",
+   "uid": "e2beaf452f313acc",
    "t": "12-22 21:30",
    "src": "美国贸易政策",
    "zone": "international",
@@ -1501,8 +1573,8 @@
    "important": 0,
    "zh_title": "Stalled rule at secretive export control office highlights U",
    "zh_sum": "",
-   "body": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction WXXI News",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnhOaWtkT0V5Q2Y2Vlpxelk4Q1U5bldxMmNZcGhyTHc3UUxMNEVNM1FQekZyYXdEVHc3c0tVS29FcGpxcUNPbXpURWxybnlNSThYQzlBM0dyQ25uTkNTNFN4VXFOMUoxS1VPSVdySW9rZkJYR2pPaDVUUmI3VjlLV0Z5TjYtRFZkS21FWmd3M1EwSjgwaFVhYTVlaU5BLV9Gd1c5R05YTi1ab3FqbVZwbzZrN19PNjhLNDVUUHRvVVhiMU9lSDIw?oc=5"
+   "body": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction NPR",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5"
   },
   {
    "uid": "98fbff1b6b7d70be",
@@ -1613,6 +1685,30 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5"
   },
   {
+   "uid": "2b3420c834d9a1e3",
+   "t": "12-22 20:05",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Is AMD a Buy for 2027? Here's What I'll Be Watching (Hint: I",
+   "zh_sum": "",
+   "body": "Is AMD a Buy for 2027? Here's What I'll Be Watching (Hint: It's Not AI Chip Sales). Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcENmTzRiOXNLRlpVMkpsbHBWdV81MTRsT0t6NENYOWE2Ukx1RDZpUkVET0xzTGRhUUpwcWxtV3A5dlFIeTZidW5DQVY1dzZWcWFpV3N4bGxKdk5udVhreHdEckE5VlhGd3JRd1RGc0lBT2xSQWxMZDNTVTNlRF8wdFJUVUxOSFhxU20tOW8yYjZTazUzSm1wRVY3WEkyOFU?oc=5"
+  },
+  {
+   "uid": "a02f5c6a579e0d89",
+   "t": "12-22 19:42",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "A $500 Investment in Nvidia Could Be Worth This Much by the ",
+   "zh_sum": "",
+   "body": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027 Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU9pbnRheVJXc3g3eEZBODVzYW9PUVBBNlFYWEd4ZXRMTE85V0ZpUVIxLS1seEJEd3ljc0FKOGZVMzZ2RlpVWVhaTm9FcGhqdkRHZGhuZk1WMzM2OEpXZzN5X3BCOE9VUFdzcDZkM2VIVy13NHBKWU9rY2NVdGtLVFBfcTNzT3VuM3c?oc=5"
+  },
+  {
    "uid": "dc3f2513366c305b",
    "t": "12-22 18:30",
    "src": "AI 芯片股",
@@ -1647,6 +1743,18 @@
    "zh_sum": "",
    "body": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027 The Motley Fool",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5"
+  },
+  {
+   "uid": "34319d0fc091a468",
+   "t": "12-22 22:55",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "法国总统马克龙：黎巴嫩南部不能出现安全真空，也不能有外国军队单独存在。",
+   "zh_sum": "",
+   "body": "法国总统马克龙：黎巴嫩南部不能出现安全真空，也不能有外国军队单独存在。",
+   "url": ""
   },
   {
    "uid": "37bb091c51934c07",
@@ -1865,18 +1973,6 @@
    "url": "https://wallstreetcn.com/livenews/3219216"
   },
   {
-   "uid": "4f04a98c1df7c794",
-   "t": "12-22 22:29",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "智利一个政府机构周二表示，已对英美资源集团的高管提起刑事指控，罪名是造成严重环境破坏，并就矿山向附近河流排放废水一事故意",
-   "zh_sum": "",
-   "body": "智利一个政府机构周二表示，已对英美资源集团的高管提起刑事指控，罪名是造成严重环境破坏，并就矿山向附近河流排放废水一事故意向当局提交不完整信息。 国家防御委员会（State Defense Council）在一份声明中表示，这份由其提交的诉讼点名了Los Bronces铜矿总经理Felipe Rau Parot和该矿环境经理Kattherine Ferrada Fuentes。",
-   "url": "https://wallstreetcn.com/livenews/3219213"
-  },
-  {
    "uid": "7180829458693ac3",
    "t": "12-22 22:06",
    "src": "华尔街见闻",
@@ -1927,7 +2023,7 @@
   {
    "uid": "8d600c4c033189dd",
    "t": "12-22 20:34",
-   "src": "美国贸易政策",
+   "src": "WSJ（追踪）",
    "zone": "international",
    "cat": "other",
    "important": 0,
@@ -1947,18 +2043,6 @@
    "zh_sum": "",
    "body": "Morning Call Sheet: AI export controls, chip stocks and 2027 market outlook CNBC",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1F2R2g5blNFd0JRZ3lLcWN0aG5nMTZiRW5jbXFnVDBVUmF5UUdLcnJERVdVQmVZbTdWT2N5czM4NV80cXFFTXlyaUtMem1OLXd0S1dwWF9UUmg5c3g2SlNmdklqMlFnNEF0ME9RUjFFLVF5aW9Ya1ZnaFRtOThKSUtEOEpaNTE3RUYzamV5cm5jRXczQ3c4cXhkUjBtTU1fczJ0V0xKVkZvd1UyS1JGN3U4c2JmT00?oc=5"
-  },
-  {
-   "uid": "68d18db56e7bbab6",
-   "t": "12-22 20:10",
-   "src": "路透",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Israeli-occupied south Lebanon on edge as UN force exits aft",
-   "zh_sum": "",
-   "body": "Israeli-occupied south Lebanon on edge as UN force exits after decades Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRSR0YyOEVDN2hZUDFRWWM0bmxsa1BORWNoVEIzRzNIZUthOEhJT1ZOaWJ3TnFKTWRFdDVxbzVXbWVkN1pwRWdSeWVyWU9lM0RXSVBmRG5VV2hVaUN0dGhpRGJkeTBndzJraEthMkNYZ2hsendOZHpWNzlIbnI4amtNeWkwbXdnb0NNMC1aa19IMXhXX2JSbU05SG0ydGtWU2h5Zm9vSGhNdUZON285dWFQYUxDNzlRWGc?oc=5"
   },
   {
    "uid": "452027acba2739c0",
@@ -2093,30 +2177,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3lBRFhadndvaVhFYk1MT1I3a01LUVJjQWVnamdNOXQ0UEVUdGpKa254RjM2SzR2YVFiRDFfSGlSbjBQaTZKazNjR2xiMWprdW05S3MzNzZsaHRacy0yZWxwR25qc1d1OGRJWkNIZXJwNE9zcEkwaDdrd2w1VHBHaXJyVnVCRklLOHRzME9zVQ?oc=5"
   },
   {
-   "uid": "08a330a94daaabcd",
-   "t": "12-22 22:55",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_market",
-   "important": 0,
-   "zh_title": "美股盘初，光通信指数低位震荡，维持大约6.3%的跌幅，成分股目前全线下跌，AXT股份跌14%，高意公司Coherent跌",
-   "zh_sum": "",
-   "body": "美股盘初，光通信指数低位震荡，维持大约6.3%的跌幅，成分股目前全线下跌，AXT股份跌14%，高意公司Coherent跌12.2%，应用光电公司跌8.4%，Astera Labs跌8.1%，Credo科技集团控股跌6.6%跌幅第十大，思科跌0.6%“表现相对最佳”。",
-   "url": "https://wallstreetcn.com/livenews/3219232"
-  },
-  {
-   "uid": "d3dbd606e146ba13",
-   "t": "12-22 22:53",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "美股盘初，存储芯片指数低位震荡，维持大约6%的跌幅，成分股目前全线溃败，泰瑞达跌7%，闪迪、拉姆研究跌6.7%，SK海力",
-   "zh_sum": "",
-   "body": "美股盘初，存储芯片指数低位震荡，维持大约6%的跌幅，成分股目前全线溃败，泰瑞达跌7%，闪迪、拉姆研究跌6.7%，SK海力士ADR跌5.2%，西部数据跌4.3%，美光跌3.9%。",
-   "url": "https://wallstreetcn.com/livenews/3219231"
-  },
-  {
    "uid": "b50923fe135b1ba8",
    "t": "12-22 22:52",
    "src": "华尔街见闻",
@@ -2237,30 +2297,6 @@
    "url": "https://wallstreetcn.com/livenews/3219221"
   },
   {
-   "uid": "54912bd67f5e0498",
-   "t": "12-22 22:35",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "半导体ETF跌5.2%，在美股盘初领跌行业ETF，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ET",
-   "zh_sum": "",
-   "body": "半导体ETF跌5.2%，在美股盘初领跌行业ETF，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ETF至多跌2.8%，能源业ETF涨1.0%。 标普科技板块跌2.3%，工业板块跌0.4%，能源板块涨1%，保健板块涨1.1%。",
-   "url": "https://wallstreetcn.com/livenews/3219220"
-  },
-  {
-   "uid": "b98b6765d1bfe2a9",
-   "t": "12-22 22:30",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "标普500指数低开35.48点，跌幅0.48%，报7313.68点； 道琼斯工业平均指数低开12.54点，跌幅0.03%",
-   "zh_sum": "",
-   "body": "标普500指数低开35.48点，跌幅0.48%，报7313.68点； 道琼斯工业平均指数低开12.54点，跌幅0.03%，报49787.29点； 纳斯达克综合指数低开279.88点，跌幅1.12%，报24737.41点。",
-   "url": "https://wallstreetcn.com/livenews/3219214"
-  },
-  {
    "uid": "502911b13781fa42",
    "t": "12-22 22:30",
    "src": "财联社",
@@ -2379,18 +2415,6 @@
    "zh_sum": "",
    "body": "以色列新任总理艾森科特定于22日与美国总统特朗普在美国佛罗里达州海湖庄园举行首次面对面会晤。艾森科特访美前，前任以总理、现反对派领导人内塔尼亚胡21日抛出言论称，他于本月9日、即艾森科特政府上台前一天，作为看守政府总理下令军方做好准备，在接下来的几天内对伊朗发动军事打击，不论美方是否参与。",
    "url": "https://wallstreetcn.com/livenews/3219208"
-  },
-  {
-   "uid": "abcbc0b75e3b7763",
-   "t": "12-22 22:08",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "根据指示性国家融资计划，法国国债局（Agence France Trésor）计划在2027年发行创纪录的3400亿欧元",
-   "zh_sum": "",
-   "body": "根据指示性国家融资计划，法国国债局（Agence France Trésor）计划在2027年发行创纪录的3400亿欧元中长期债务（扣除回购后）。那将较2026年增长大约10%。 该机构在周二的一份声明中表示，法国国债局将“根据市场需求进行调整，以保障其证券市场的流动性”。 与法国和欧洲通胀指数挂钩的债券将占中长期净债务发行量的约10%。 根据市场情况，2027年可能会回购债务（包括短期国债BTFs，以及名义和通胀挂钩国债OATs）。",
-   "url": "https://wallstreetcn.com/livenews/3219207"
   },
   {
    "uid": "304c392d29e255d7",
