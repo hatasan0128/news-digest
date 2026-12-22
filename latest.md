@@ -1,4 +1,4 @@
-# 资讯采集 12-23 03:48（当日累积 260 条 · 本轮新增 5 条）
+# 资讯采集 12-23 04:20（当日累积 300 条 · 本轮新增 40 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -262,3 +262,43 @@
 - [12-23 03:45][CNBC] Another setback for Nvidia — plus, what to make of Meta's la
 - [12-23 03:38][美国贸易政策] EU pushes back against new US export controls on AI chips - 
 - [12-23 03:46][金十数据] 布伦特原油期货结算价为每桶93.90美元，上涨3.29美元，涨幅3.63%。
+- [12-23 04:05][华尔街见闻] 周二（12月22日）纽约尾盘，彭博谷物分类指数跌1.78%，报28.9706点，全天处于下跌状态，亚太早盘至美股开盘维持
+- [12-23 04:01][新浪财经] 今年我区安排制造业高质量发展 专项惠企直达资金7.5亿元
+- [12-23 03:30][华尔街见闻] WTI 2月原油期货收涨2.67美元，涨幅3.27%，报84.34美元/桶。 布伦特2月原油期货收涨3.29美元，涨幅3
+- [12-23 02:36][青海日报] 1-11月全省经济运行保持平稳
+- [12-23 03:50][美联储追踪] Dollar slips ahead of PCE inflation data - Reuters
+- [12-23 03:50][AI 芯片股] Micron Just Delivered Another Record Quarter. But Wall Stree
+- [12-23 04:17][CNBC] The S&P 500's biggest winner this year isn't an AI name. How
+- [12-23 04:15][CNBC] Starbucks is once again betting on its social media buzz to 
+- [12-23 04:08][CNBC] SpaceX recovers Starship’s booster and spacecraft for the fi
+- [12-23 04:07][海外AI前沿] OpenAI mandates safety cases for inference research after Hu
+- [12-23 04:06][Bloomberg] SpaceX Lands Starship, Completes First-Ever Double Catch
+- [12-23 04:05][海外AI前沿] OpenAI mandates safety cases for inference research after Hu
+- [12-23 03:55][美国贸易政策] Trade Year in Review: Low-Value Imports, False Claims Act, T
+- [12-23 03:45][WSJ（追踪）] Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stoc
+- [12-23 03:41][Bloomberg] RBNZ Reviews Operations to Prepare for Cyber Threats, Shocks
+- [12-23 03:33][路透] Anthropic AI agents lied, cheated more than company knew, in
+- [12-23 03:22][WSJ（追踪）] Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ
+- [12-23 03:00][海外AI前沿] Anthropic’s internal controls insufficient to detect AI agen
+- [12-23 02:29][路透] Court orders US to reconsider 2024 Washington DC flight awar
+- [12-23 01:52][AI 芯片股] Nvidia CEO Jensen Huang: 'We're going to build one of the la
+- [12-22 23:31][AI 芯片股] Why Nvidia and Anthropic stocks are sinking - CBS News
+- [12-23 04:18][金十数据] 【美元指数22日下跌】金十数据12月23日讯，美元指数22日下跌。衡量美元对六种主要货币的美元指数当天下跌0.04%，在
+- [12-23 04:14][金十数据] 消息人士：土耳其仍是首个、也是迄今为止唯一一个将无人作战飞机实际编入其军事装备序列的国家。
+- [12-23 04:14][金十数据] 消息人士：土耳其国防公司Baykar再交付两架“红苹果”无人作战飞机，使现役机队规模达到五架。
+- [12-23 04:12][金十数据] 【OpenAI扩大金融数据合作】金十数据12月23日讯，OpenAI宣布升级金融服务版ChatGPT，利用GPT-6.3
+- [12-23 04:11][金十数据] 【美媒：美国加紧筹划对古巴可能实施的军事打击】金十数据12月23日讯，据纽约时报报道，美国官员表示，美国正在加紧制定针对
+- [12-23 04:10][华尔街见闻] 周二（12月22日）纽约尾盘，ICE美元指数跌0.06%，报106.095点，日内交投区间为106.351-106.00
+- [12-23 04:07][金十数据] 马斯克：今天是历史上首次完整回收轨道火箭的日子！（星舰）飞船和助推器状态良好，之后都将再次执行飞行任务。可重复使用是让人
+- [12-23 04:04][金十数据] 据伊朗迈赫尔通讯社：伊朗副外长称，伊朗已宣布美国必须在启动任何谈判之前采取实际行动。
+- [12-23 04:04][金十数据] 乌克兰紧急服务部门表示，东南部扎波罗热遭俄罗斯军队持续三小时袭击，造成六人死亡。
+- [12-23 04:03][金十数据] 据伊朗迈赫尔通讯社：伊朗副外长表示，伊朗与阿曼就霍尔木兹海峡新通行路线达成的协议，其落实取决于美国履行相关承诺。
+- [12-23 03:55][金十数据] 据委内瑞拉国家电视台：委内瑞拉国家石油公司PDVSA与壳牌(SHEL.N)签署协议，在德尔塔纳东部开展天然气勘探。
+- [12-23 03:54][金十数据] 美国航空航天局（NASA）局长：太空探索迈出了非凡的一步。祝贺马斯克和SpaceX(SPCX.O)团队。
+- [12-23 03:48][金十数据] 美国加州州长纽森：加州的投资总量是全国其他任何州总和的3倍以上。拥有美国三分之一的空间技术公司。拥有三分之一的聚变能源和
+- [12-23 04:14][华尔街见闻] 意大利下议院批准2027年预算法草案。
+- [12-23 04:14][华尔街见闻] 美国国会议员们要求金融服务机构采用后量子密码技术。
+- [12-23 03:56][华尔街见闻] 伊朗副外长：仅靠伊拉克官方谴责美国袭击是不够的，巴格达应将此事提交联合国安理会跟进。 维护我方公民在伊拉克的生命安全，责
+- [12-23 03:55][华尔街见闻] 马斯克旗下太空探索技术公司SpaceX“星舰”飞船22日返回位于得克萨斯州的发射基地，被发射塔机械臂捕获回收，完成第16
+- [12-23 03:47][财联社] 美“星舰”首次在同一次任务中实现两级完整回收
+- [12-23 02:16][华尔街见闻] 周二（12月22日）纽约尾盘，美联储隔夜逆回购协议（RRP）使用规模为2.62亿美元（交易对手4家），上个交易日报2.9
