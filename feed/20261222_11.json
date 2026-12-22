@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22 11:39",
+ "generated_at": "2026-12-22 11:40",
  "slot": "2026-12-22 11:00",
  "window_hours": 2.5,
- "count": 362,
+ "count": 368,
  "items": [
   {
    "uid": "52e482da6e5e8282",
@@ -4347,6 +4347,78 @@
    "zh_sum": "",
    "body": "隔夜SHIBOR报1.2650%，下降4.00个基点。 7天SHIBOR报1.2960%，下降3.90个基点。 3个月SHIBOR报1.3800%，上涨0.00个基点。",
    "url": "https://wallstreetcn.com/livenews/3218793"
+  },
+  {
+   "uid": "fe54e98366c3983d",
+   "t": "12-22 11:38",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "A股午评：沪指跌0.47%、创业板指跌1.88% 超4200只个股下跌",
+   "zh_sum": "",
+   "body": "（来源：财菁在线）截至午间收盘，A股主要股指全线走弱。深证成指报10702.73点，跌幅1.20%；上证指数报3607.21点，跌幅0.47%；创业板指表现偏弱，报2320.79点，跌幅1...",
+   "url": "https://finance.sina.com.cn/china/2026-12-22/doc-inkeypka0994340.shtml"
+  },
+  {
+   "uid": "fd7dbd0b40b85262",
+   "t": "12-22 11:38",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "东方证券：四川外电入川通道目标1600万千瓦，特高压直流与背靠背工程带动设备采购",
+   "zh_sum": "",
+   "body": "（来源：财菁在线）12月22日，东方证券发表研究报告指出：近日发布的《四川省新型能源体系建设“十五五”规划》，提出建成投运陇电入川...",
+   "url": "https://finance.sina.com.cn/china/2026-12-22/doc-inkeypit7265450.shtml"
+  },
+  {
+   "uid": "223add8b5817cd6c",
+   "t": "12-22 11:33",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "国泰海通证券：AI系统性融合深化，传媒文娱迎价值重估",
+   "zh_sum": "",
+   "body": "（来源：财菁在线）12月22日，国泰海通证券发表研究报告分析指出：AI正由单点突破转向系统性融合，由降本工具升级为新供给能力。",
+   "url": "https://finance.sina.com.cn/china/2026-12-22/doc-inkeypka1924949.shtml"
+  },
+  {
+   "uid": "16db8d24dfa266e7",
+   "t": "12-22 11:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "岩超聚能仿星器三维超导磁体项目入选2026年浦东新区高成长性青年科创项目",
+   "zh_sum": "",
+   "body": "转自：中国经营网张静 中经记者 石英婧 上海报道近日，上海市浦东新区科技和经济委员会公示2026年浦东新区高成长性青年科创项目（第二批）拟立项名单...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeypiy2658498.shtml"
+  },
+  {
+   "uid": "0bc0b3d26fed7004",
+   "t": "12-22 11:25",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "惠及1.7万户！宁波银行探索轻资产小微企业融资新路径",
+   "zh_sum": "",
+   "body": "（来源：财菁在线）深圳一科技型企业2024年、2025年纳税申报销售额分别为298万元、101万元，按传统授信标准难以达到贷款门槛。2026年...",
+   "url": "https://finance.sina.com.cn/china/2026-12-22/doc-inkeypka0994318.shtml"
+  },
+  {
+   "uid": "8097c34eed4d2712",
+   "t": "12-22 11:38",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "【机构：下调2027年DRAM及NAND Flash位元需求预期】金十数据12月22日讯，集邦咨询发布最新研究报告，下调",
+   "zh_sum": "",
+   "body": "【机构：下调2027年DRAM及NAND Flash位元需求预期】金十数据12月22日讯，集邦咨询发布最新研究报告，下调2027年DRAM及NAND Flash位元需求预期，预计DRAM市场或由供不应求转为小幅供过于求。这一预测与美光近日公布的市场展望形成鲜明对比。美光认为，2027年及2028年DRAM供应将较2026年更加紧张，NAND闪存则将维持今年的紧缺程度，同时其2027年HBM产能已全部售罄。",
+   "url": ""
   }
  ]
 }
