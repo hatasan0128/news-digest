@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23 03:47",
+ "generated_at": "2026-12-23 03:48",
  "slot": "2026-12-23 03:00",
- "window_hours": 6.3,
- "count": 255,
+ "window_hours": 2.5,
+ "count": 260,
  "items": [
   {
    "uid": "0d8df5e9978d776c",
@@ -3063,6 +3063,66 @@
    "zh_sum": "",
    "body": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+  },
+  {
+   "uid": "1e84edbff6caf31f",
+   "t": "12-23 03:42",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "Gold hits more than three-week low as energy-driven inflatio",
+   "zh_sum": "",
+   "body": "Gold hits more than three-week low as energy-driven inflation fears lift yields Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+  },
+  {
+   "uid": "88c26d76d1b438e7",
+   "t": "12-23 03:46",
+   "src": "Bloomberg",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Som Seif’s Purpose Investments Misled, Canada Regulator Find",
+   "zh_sum": "",
+   "body": "Canadian entrepreneur Som Seif and his asset management firm, Purpose Investments Inc., misled investors when they marketed their investment funds, according to the country’s top securities watchdog. The finding is a victory for the Ontario Securities Commission, which had been heavily criticized on Bay Street for bringing the case.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds"
+  },
+  {
+   "uid": "3642f3986db498ab",
+   "t": "12-23 03:45",
+   "src": "CNBC",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Another setback for Nvidia — plus, what to make of Meta's la",
+   "zh_sum": "",
+   "body": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html"
+  },
+  {
+   "uid": "8904ac8712ebca98",
+   "t": "12-23 03:38",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "EU pushes back against new US export controls on AI chips - ",
+   "zh_sum": "",
+   "body": "EU pushes back against new US export controls on AI chips DW.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5"
+  },
+  {
+   "uid": "d154d5c107cba741",
+   "t": "12-23 03:46",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "布伦特原油期货结算价为每桶93.90美元，上涨3.29美元，涨幅3.63%。",
+   "zh_sum": "",
+   "body": "布伦特原油期货结算价为每桶93.90美元，上涨3.29美元，涨幅3.63%。",
+   "url": ""
   }
  ]
 }

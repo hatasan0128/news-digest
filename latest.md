@@ -1,4 +1,4 @@
-# 资讯采集 12-23 03:47（当日累积 255 条 · 本轮新增 255 条）
+# 资讯采集 12-23 03:48（当日累积 260 条 · 本轮新增 5 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -257,3 +257,8 @@
 - [12-22 23:10][央视新闻] 泽连斯基：已与特朗普通话 讨论俄乌停火及被俘人员交换
 - [12-22 23:00][财联社] 美国12月谘商会消费者信心指数为92.2 预期102
 - [12-22 23:00][TechCrunch] Are we in the middle of the next crypto war?
+- [12-23 03:42][美联储追踪] Gold hits more than three-week low as energy-driven inflatio
+- [12-23 03:46][Bloomberg] Som Seif’s Purpose Investments Misled, Canada Regulator Find
+- [12-23 03:45][CNBC] Another setback for Nvidia — plus, what to make of Meta's la
+- [12-23 03:38][美国贸易政策] EU pushes back against new US export controls on AI chips - 
+- [12-23 03:46][金十数据] 布伦特原油期货结算价为每桶93.90美元，上涨3.29美元，涨幅3.63%。
