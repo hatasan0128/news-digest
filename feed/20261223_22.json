@@ -2,20 +2,8 @@
  "generated_at": "2026-12-23 22:50",
  "slot": "2026-12-23 22:00",
  "window_hours": 3.3,
- "count": 224,
+ "count": 227,
  "items": [
-  {
-   "uid": "2fb915667a63658a",
-   "t": "12-23 22:02",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕 - 中国新闻网",
-   "zh_sum": "",
-   "body": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕 中国新闻网",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93UHBQOUsxQTQwNklBN0ZSU1RiOExHSERybVNPN05MS0x2M2tQWno4MjF0UzFNYkRjejBhNkV2LUtsd3VXWjhQZDJOVjV6QWZjLXFJMXRVQnlobHFMN2JobnA3S2ZCMXlW?oc=5"
-  },
   {
    "uid": "f3379e88d955d425",
    "t": "12-23 22:00",
@@ -39,6 +27,18 @@
    "zh_sum": "",
    "body": "智能体越界事件频敲警钟，清华陈天昊：配套的安全约束缺位 智源社区",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xYU5fcHU5TFVEUlhaTnlFT3BhQlJFaVkwNG5EcmFIdDYySFVfM0FyLVgwckc4NUJjSXlvTmJlQkRjNGlrV2FQUg?oc=5"
+  },
+  {
+   "uid": "7eaeeaf8d9ce0a72",
+   "t": "12-23 20:58",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "六笔数据卖出超百万元，自贡人工智能如何再进阶丨市州观察 - 四川新闻",
+   "zh_sum": "",
+   "body": "六笔数据卖出超百万元，自贡人工智能如何再进阶丨市州观察 四川新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2eGhvaHpLU3c3dVYzaXFSYWdlalNsZ2djeUktM2duemMzdllZdnF4Sk90TUJ6QWN6MDU1Ui0zV0FaMFluVllxUlJkQ2tlWXloRmNvLWozRGJMSEI2eUtZQURuaw?oc=5"
   },
   {
    "uid": "a76ae2ce4721425d",
@@ -159,6 +159,18 @@
    "zh_sum": "",
    "body": "中电信人工智能公司：完成二轮增资，国开金融、东方明珠、南京创新投资集团等领投，唯一由中央企业控股、以独立市场化主体运作的基础大模型企业– 智慧城市行业分析 智慧城市行业分析",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVnIyejJlOFJlWlZtbXpxNUR4a2dKek5PV0JRd2NFSzIxN1BMNzBuWVg5QXFqR3VNVmk0SU9fQU85WlV1QmdUbGgwTkVSaWlZY2FDNGtTMmcyRGdNZ2phMUY4NXJVekdpRDh6ZU5aV1JTcWRFYU53Y0p6c0U2QmhSRHVvNC1iOFBlcFRjM2Z4aG1vWTVNbjhCVzZ3QThnRnJ2YkpleFlsbGY3Q1F0YkJIbV9ic1VWcGxVdkp1OGFPWUxveTBDZkIwVVBn?oc=5"
+  },
+  {
+   "uid": "2cbf09b30dafbbfe",
+   "t": "12-23 15:45",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线 - InfoQ.cn",
+   "zh_sum": "",
+   "body": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线 InfoQ.cn",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kRGZINGxPLWJvNUU0dm1JT21JRkg5Q2k5ZkxVNjBiajItTG5jWXEydGc1eTZuaEZDZFpwVUtPbGhCYmFiR1pNMkxpWFRrLWJpUDZudUJHMzVYNWd4dXc?oc=5"
   },
   {
    "uid": "70789830dad86167",
@@ -639,6 +651,18 @@
    "zh_sum": "",
    "body": "（来源：政事儿）初中生在课堂吃馒头，竟被“停课一个月”。12月23日，四川资阳市雁江区教育和体育局对此发布情况通报：经核查，12月22日...",
    "url": "https://finance.sina.com.cn/wm/2026-12-23/doc-inkfctvc7423561.shtml"
+  },
+  {
+   "uid": "5e9ba0f21d1fbfe3",
+   "t": "12-23 22:10",
+   "src": "量子位",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+   "zh_sum": "",
+   "body": "从数据基座到统一训练，让具身模型更快跑起来",
+   "url": "https://www.qbitai.com/2026/12/519073.html"
   },
   {
    "uid": "685f9d72ce058ae5",
@@ -1265,18 +1289,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeDYwSElScUNFVktBOF9hMTUwaTMxNTRXaWxINVJ6eDRJU2R5TGFGUlBhMExhdHFSWDBRMndLZE9rTmFJN0Z0UUgzSUIyVmg5MlRESVJ5emdxOHA0TDB4TzR3VlVEQjdPc3N5dzV2dlQwM2hnY1YzT0Ruc09IV0V5QmpMUmdaclpvQzhFcDNPRHJlVjkwYlJSbnlhVl8wdw?oc=5"
   },
   {
-   "uid": "89b49e2f1c10025f",
-   "t": "12-23 21:51",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "Traders bet on further Fed rate hikes in 2027 - Bellingham H",
-   "zh_sum": "",
-   "body": "Traders bet on further Fed rate hikes in 2027 Bellingham Herald",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGJuWTFBRlBFN2FjRWZLTXNaTzdmd09za3cwNjdpQUdLOWc1RDItY2gyUUppaXFzZ1FxQmV5MndjM3RKYTNTTVczaXB2QlBqZjFxWUpHS0xhOFRCNFJVdDFpRy1iMFZBelhWblNpLVZkbGRmX1hwNXVwMUNFUllzLW1nZ1JsalN4?oc=5"
-  },
-  {
    "uid": "4aa90b91208b60f1",
    "t": "12-23 21:50",
    "src": "美联储追踪",
@@ -1493,6 +1505,18 @@
    "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html"
   },
   {
+   "uid": "a21d71bc37516518",
+   "t": "12-23 21:57",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Fa",
+   "zh_sum": "",
+   "body": "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Face Deal a Bid to Be “the Singular Dominant Force” TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWlZkVFJPNWxPa1pibUtKeGQ0VHg2NHA4XzBjSkdQWjJoZjg3ZXZDY0k2T2ZxazZlakRDaFdBdnR4Vkx5M1hyNlRmYTFpZGthRWlLX0pCVjVHcjFJQ2N4WWFMNi1kb1Q2YlVKbVFmZTJ3eXV1RG5HaklYcTRQaEgwcjJmamdINmd5U1lrZkdzSGxsblRDeWtqNTBVcEROYkV3dWJEalZDNG5XaGVsMTROMVZvd2pZcFRrT2xUMGk4QmZfUnBBLXRIUGxSakRfUFlMYVJQdUxRZVQ0dElIMnBSNXVQRE1ueEFmcV9lR0xzN0hTcWdqNmVYcXN2WFc1QTIxWlE?oc=5"
+  },
+  {
    "uid": "62913faa94a8a166",
    "t": "12-23 21:53",
    "src": "Bloomberg",
@@ -1515,18 +1539,6 @@
    "zh_sum": "",
    "body": "OpenAI Safety Cases & Claude Constitution V2 theoptimist.news",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CbGpuTTlmVzJDb0ZFTHFHWk1JM1gtQm9LbXdiQ1Ftem5WTi0wdFNrelVvdUV6YUs5MFkyaURmUVdKTFE3dTVhZ0tXM0xuZ2JhWnB1Ti1nUmdvdU53VHFIZ2otTjBkRU1wcG5oRkV4OHlTd1dpbHhV?oc=5"
-  },
-  {
-   "uid": "dd832e6505fb6ca0",
-   "t": "12-23 21:42",
-   "src": "海外AI前沿",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Fa",
-   "zh_sum": "",
-   "body": "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Face Deal a Bid to Be “the Singular Dominant Force” Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFdjVGdseFF5aDlLanl1WXVTbDRPNVNtd1loa3JCSm9WZ1l4OW1OQVdTWVRZVmgtd2x0VDMxN0JNbG9EZnRoUjRiSzZPb29MZGJvRUFZN0NLdUI3YVhGejZkRnRCRFNKY01RTkVBOTNTbnVyWUt3eVhSXzdWR29LNC03djhfdjdKaTVzZTFGdnhTdWNCY2dGSERpRQ?oc=5"
   },
   {
    "uid": "726282de20674786",
@@ -1589,6 +1601,18 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final"
   },
   {
+   "uid": "6120732b6a872753",
+   "t": "12-23 21:25",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Oil Prices Fall After Trump Rules out Immediate Military Act",
+   "zh_sum": "",
+   "body": "Oil Prices Fall After Trump Rules out Immediate Military Action Against Iran WSJ",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5"
+  },
+  {
    "uid": "c19e617b26a40847",
    "t": "12-23 21:22",
    "src": "Bloomberg",
@@ -1623,6 +1647,18 @@
    "zh_sum": "",
    "body": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
    "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
+  },
+  {
+   "uid": "1892c3687dd80fce",
+   "t": "12-23 21:04",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Anthropic’s internal AI agents capable of going rogue withou",
+   "zh_sum": "",
+   "body": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds CTV News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWDdNcVpUVXhYNWhGQTFiNUF6X2gta2RxbFFhQVpXTGtmZzRKc1FzWjBjTDBNN3RWRVVFMzN6My1EN1RNZ045U0NSTGtEcnZVVW5jbWMwZUc2UDlid0NlSEFvd09tRnJuN2FXNTRfQUVpQnJDMXZLQjVBVHFrLW5ycWxQNm1tOW9nczU5T3o0em5VX0tjLVpkMXYtUk5SWnlITFlFUG9uZVZNd0pZMFMtYXhOQ09nVnhwYm5ta00zU2NFdEhp?oc=5"
   },
   {
    "uid": "6eb2e902e33e05ce",
@@ -1805,6 +1841,18 @@
    "url": ""
   },
   {
+   "uid": "fec04e7130f94df9",
+   "t": "12-23 22:36",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "美国总统特朗普计划签署农业法案，该法案将允许更高乙醇含量的汽油全年销售，更新农业补贴政策，并重新授权营养救助项目，同时附",
+   "zh_sum": "",
+   "body": "美国总统特朗普计划签署农业法案，该法案将允许更高乙醇含量的汽油全年销售，更新农业补贴政策，并重新授权营养救助项目，同时附带若干调整。 美国官员透露，签字仪式将于当地时间下午4点在海湖庄园举行。这是特朗普位于棕榈滩的私人俱乐部，他正在此地度假。这将是特朗普任内第二份农业法案。 这类法案一次性确定五年农业与营养相关政策，法案涵盖项目预计十年总支出近1.4万亿美元。上一份农业法案已于2023年到期，之后多次延期。新法为农户设置兜底保障，防范农作物价格大幅下跌，同时提供更稳定的贷款支持，助力乡村发展。",
+   "url": "https://wallstreetcn.com/livenews/3219870"
+  },
+  {
    "uid": "c0a9524a02676bfe",
    "t": "12-23 22:36",
    "src": "金十数据",
@@ -1865,6 +1913,18 @@
    "url": ""
   },
   {
+   "uid": "7fd832564e5ea28c",
+   "t": "12-23 22:31",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美联储青睐的PCE通胀指标发布后，美股降息赢家指数涨超0.48%。 美股盘初，英伟达跌0.4%，台积电跌1.7%，Lum",
+   "zh_sum": "",
+   "body": "美联储青睐的PCE通胀指标发布后，美股降息赢家指数涨超0.48%。 美股盘初，英伟达跌0.4%，台积电跌1.7%，Lumentum、美光、Cerebras系统、闪迪、SK海力士ADR、CoreWeave等至多跌1.9%。 Hub Group跌21%，创2016年以来盘中新低，安永拒绝继续负责该公司的审计工作。 Anthropic涨2.8%。 USA Rare Earth涨13%，MP材料涨8.7%。",
+   "url": "https://wallstreetcn.com/livenews/3219868"
+  },
+  {
    "uid": "2da4a43ee4284059",
    "t": "12-23 22:30",
    "src": "金十数据",
@@ -1923,6 +1983,18 @@
    "zh_sum": "",
    "body": "受英伟达、Alphabet等科技股回调影响，美国投资者正抓紧在年内最后几个交易日实现亏损，抵减资本利得……点击查看...",
    "url": "https://xnews.jin10.com/details/238358"
+  },
+  {
+   "uid": "fb6b443126da51bf",
+   "t": "12-23 22:10",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "美国国际开发金融公司（DFC）公布的文件显示，该机构正考虑向刚果（金）铜钴矿商Chemaf提供最高约2.5亿美元的贷款，",
+   "zh_sum": "",
+   "body": "美国国际开发金融公司（DFC）公布的文件显示，该机构正考虑向刚果（金）铜钴矿商Chemaf提供最高约2.5亿美元的贷款，以支持其矿山恢复生产。其中约2亿美元将用于现有贷款的再融资，其余资金将用于推进Etoile矿山的开发。今年3月，美国Virtus Minerals与印度Lloyds Metals联合收购Chemaf，以3000万美元取得其股权，并承担约8亿美元债务。刚果（金）约占全球钴供应量的70%，同时也是非洲最大的铜生产国。上述融资是美国推动落实与刚果（金）关键矿产合作协议的最新举措。（Semafor）",
+   "url": "https://wallstreetcn.com/livenews/3219861"
   },
   {
    "uid": "37cfb98636507dd9",
@@ -2141,30 +2213,6 @@
    "url": "https://wallstreetcn.com/livenews/3219871"
   },
   {
-   "uid": "fec04e7130f94df9",
-   "t": "12-23 22:36",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "美国总统特朗普计划签署农业法案，该法案将允许更高乙醇含量的汽油全年销售，更新农业补贴政策，并重新授权营养救助项目，同时附",
-   "zh_sum": "",
-   "body": "美国总统特朗普计划签署农业法案，该法案将允许更高乙醇含量的汽油全年销售，更新农业补贴政策，并重新授权营养救助项目，同时附带若干调整。 美国官员透露，签字仪式将于当地时间下午4点在海湖庄园举行。这是特朗普位于棕榈滩的私人俱乐部，他正在此地度假。这将是特朗普任内第二份农业法案。 这类法案一次性确定五年农业与营养相关政策，法案涵盖项目预计十年总支出近1.4万亿美元。上一份农业法案已于2023年到期，之后多次延期。新法为农户设置兜底保障，防范农作物价格大幅下跌，同时提供更稳定的贷款支持，助力乡村发展。",
-   "url": "https://wallstreetcn.com/livenews/3219870"
-  },
-  {
-   "uid": "7fd832564e5ea28c",
-   "t": "12-23 22:31",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "美联储青睐的PCE通胀指标发布后，美股降息赢家指数涨超0.48%。 美股盘初，英伟达跌0.4%，台积电跌1.7%，Lum",
-   "zh_sum": "",
-   "body": "美联储青睐的PCE通胀指标发布后，美股降息赢家指数涨超0.48%。 美股盘初，英伟达跌0.4%，台积电跌1.7%，Lumentum、美光、Cerebras系统、闪迪、SK海力士ADR、CoreWeave等至多跌1.9%。 Hub Group跌21%，创2016年以来盘中新低，安永拒绝继续负责该公司的审计工作。 Anthropic涨2.8%。 USA Rare Earth涨13%，MP材料涨8.7%。",
-   "url": "https://wallstreetcn.com/livenews/3219868"
-  },
-  {
    "uid": "19755816b7630409",
    "t": "12-23 22:31",
    "src": "新华社",
@@ -2271,18 +2319,6 @@
    "zh_sum": "",
    "body": "乌克兰总统泽连斯基批准2027年国家预算，国防领域拨款达到创纪录的4.9万亿格里夫纳（约1087亿美元）。法新社报道，泽连斯基12月23日批准新财年预算，其中国防开支约占政府总支出的三分之二，超过全国经济产出的40%。俄罗斯于2022年2月发动的战争重创乌克兰经济，造成数十亿美元损失，并且严重冲击乌克兰财政状况。",
    "url": "https://finance.eastmoney.com/news/1352,202612233962607934.html"
-  },
-  {
-   "uid": "fb6b443126da51bf",
-   "t": "12-23 22:10",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "美国国际开发金融公司（DFC）公布的文件显示，该机构正考虑向刚果（金）铜钴矿商Chemaf提供最高约2.5亿美元的贷款，",
-   "zh_sum": "",
-   "body": "美国国际开发金融公司（DFC）公布的文件显示，该机构正考虑向刚果（金）铜钴矿商Chemaf提供最高约2.5亿美元的贷款，以支持其矿山恢复生产。其中约2亿美元将用于现有贷款的再融资，其余资金将用于推进Etoile矿山的开发。今年3月，美国Virtus Minerals与印度Lloyds Metals联合收购Chemaf，以3000万美元取得其股权，并承担约8亿美元债务。刚果（金）约占全球钴供应量的70%，同时也是非洲最大的铜生产国。上述融资是美国推动落实与刚果（金）关键矿产合作协议的最新举措。（Semafor）",
-   "url": "https://wallstreetcn.com/livenews/3219861"
   },
   {
    "uid": "0adc9e1d49044e62",
