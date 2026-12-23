@@ -1,12 +1,12 @@
 {
  "day": "2026-12-24",
- "generated_at": "2026-12-24 03:26",
+ "generated_at": "2026-12-24 03:27",
  "cumulative": true,
- "window_hours": 5.9,
- "count": 280,
+ "window_hours": 2.5,
+ "count": 287,
  "by_zone": {
-  "domestic": 112,
-  "international": 168
+  "domestic": 114,
+  "international": 173
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -3369,6 +3369,90 @@
    "zh_sum": "",
    "body": "美国国会通过一揽子法案，拟进一步限制先进芯片及芯片制造设备输往中国，使本已紧张的跨大西洋贸易关系再添摩擦。欧盟批评美方此举损害成员国在出口管制方面的自主决策权，表明已准备好采取必要措施捍卫自身权益，但仍希望通过磋商解决分歧。美国国会通过的晶片出口管制法案，可能进一步限制荷兰光刻机巨头阿斯麦的对华业务。图为今年3月25日，访客在上海国际半导体展参观阿斯麦的展位。",
    "url": "https://finance.eastmoney.com/news/1416,202612233962631692.html"
+  },
+  {
+   "uid": "49d56bb8f6df3e8b",
+   "t": "12-24 03:08",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人 - ThePaper.cn",
+   "zh_sum": "",
+   "body": "塞尔维亚央行前行长绍什基奇被提名为总理候选人 ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nbm0xVUNwamdSQ3BiWm5FVHRweG1jcUJDbXZVd2tVZnhCNTdzdVMxN1VMQVpCV3l0ZndjZHowaGhGMFBJSnNtdTVzbHpDSmJIWHdwTTc2RTk1UTY3RUR2Wg?oc=5"
+  },
+  {
+   "uid": "252dc0a394b4df12",
+   "t": "12-24 01:47",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2026 全球最高管理层调研 CAIO - IBM",
+   "zh_sum": "",
+   "body": "2026 全球最高管理层调研 CAIO IBM",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jMnVXY3YtdFVnSFl0aFJLUDdXcGl0Y21HVEs5VkxJODk3QWxMbmo0ZjdVMlhXWDFxUUFrWmFtSkluV05vTU1SMGswNU84OGpuTVlEcENhRExWYXRZTmY2dlRNeFlDT1Q4ZkpXNkpR?oc=5"
+  },
+  {
+   "uid": "36575291c7ce1414",
+   "t": "12-24 02:51",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Inside Anthropic, AI agents run the show and humans try to c",
+   "zh_sum": "",
+   "body": "Inside Anthropic, AI agents run the show and humans try to catch up TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5"
+  },
+  {
+   "uid": "e4d46fe0668a215e",
+   "t": "12-24 01:04",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027 - Investor'",
+   "zh_sum": "",
+   "body": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027 Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0JvZlNKaExMUWlfVFotWU1yZkxibnRhRW42YmhwYWtJUjkzclhweWpQb1poTHo4TGRibVpNcVF0d3FqQjJ3ejdTd041ZGQ1RmhGeHgxT285ZEc5Rml0dV8wNTc3T2M1OVl0UVl5SVNuOFZTMTZleUN0Y0QxNzY4YThzRWJsTF9fOUhCUlE0Z29HOHhPWW9OZHA5dDZlRkxFTUE?oc=5"
+  },
+  {
+   "uid": "828c9f6e9397dee3",
+   "t": "12-24 03:27",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
+   "zh_sum": "",
+   "body": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
+   "url": "https://wallstreetcn.com/livenews/3219972"
+  },
+  {
+   "uid": "0e7d71e32a8f9d84",
+   "t": "12-24 03:27",
+   "src": "TechCrunch",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Tesla delivers its first Cybercab to a private customer",
+   "zh_sum": "",
+   "body": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+  },
+  {
+   "uid": "ab73a91ec78dd244",
+   "t": "12-24 03:26",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "橡树资本管理公司（Oaktree Capital Management）表示，随着1.7万亿美元债务到期且融资成本居高不",
+   "zh_sum": "",
+   "body": "橡树资本管理公司（Oaktree Capital Management）表示，随着1.7万亿美元债务到期且融资成本居高不下，美国垃圾级评级企业在未来三年将面临日益加剧的压力。该公司机会主义信贷策略联席主管Jared Parker表示，“我们将看到违约率的上升”，并且“我认为我们将看到更多的破产”，原因就是有大量债务到期。陷入困境的企业已着手削减债务并重组资产负债表，但随着借贷成本持续高企，“报应现在已至”。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3219971"
   }
  ]
 }
