@@ -1,12 +1,12 @@
 {
  "day": "2026-12-23",
- "generated_at": "2026-12-23 11:02",
+ "generated_at": "2026-12-23 11:04",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 702,
+ "count": 715,
  "by_zone": {
-  "domestic": 330,
-  "international": 372
+  "domestic": 339,
+  "international": 376
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -8433,6 +8433,162 @@
    "zh_sum": "",
    "body": "Texas Bill Would Ban AI Marriage as OpenAI Bots Stage Wedding Law Commentary",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0N4US05dWpMVGEwbTFtTWxEQnJVZTFiRXVLX2JvMl9OY3VCbzRPQVRRVUdLa056WDR5ZzJ1VE9pTEl0eEhPNzAtbzFqOVREMll6VEhjX0JoMzRnMnh5WHphS0M3bFNseVJLeDIwbnJNdlpPeExzUmdMQ2tBSkEwUXF2RlFzaUU?oc=5"
+  },
+  {
+   "uid": "8b715ec4b53fdb63",
+   "t": "12-23 11:03",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "【国台办回应美国总统称芯片在中国制造】金十数据12月23日讯，12月23日上午，国台办举行例行新闻发布会。记者：近日，美",
+   "zh_sum": "",
+   "body": "【国台办回应美国总统称芯片在中国制造】金十数据12月23日讯，12月23日上午，国台办举行例行新闻发布会。记者：近日，美国总统特朗普在接受采访时多次表示，“芯片是在台湾制造的，确切地说，芯片是在中国制造的。”引发舆论关注。民进党当局回应称，这是“错误言论”，“台湾制造”就是“台湾制造”。请问对此有何评论？国台办发言人张晗：台湾是中国的一部分。一个中国原则是中美关系的政治基础，也是国际社会的普遍共识和国际关系的基本准则。“台独”分裂没有生存空间，民进党当局妄图挑战国际社会坚持一中格局，只会自取其辱，必遭失败。",
+   "url": ""
+  },
+  {
+   "uid": "be9a1e455fc77fd4",
+   "t": "12-23 08:45",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美元八周连涨后迎PCE考验 主要央行政策分化延续 - CME Group",
+   "zh_sum": "",
+   "body": "美元八周连涨后迎PCE考验 主要央行政策分化延续 CME Group",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMV9meGJIZWoteldTUGhvLWFTWk96QjBIeDlwbGZKTHcxdGVFcjlHX2NFUjlnSWZ2LTVsQ0tWMU44dDZ4QlZwWmJLY3V1MEJGb2dNclI0d0FfbVYzeXNpa19YMjRhN2tJSGlrdmx5RG5uSlRUY1lDdGZCdm0zN1Z0UXprVjB5VHlz?oc=5"
+  },
+  {
+   "uid": "439b16520ba573af",
+   "t": "12-23 11:02",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "12月23日，国台办举行例行新闻发布会。有记者问：12月16日，“2026上海台北城市论坛”在台北举行，请发言人介绍本次",
+   "zh_sum": "",
+   "body": "12月23日，国台办举行例行新闻发布会。有记者问：12月16日，“2026上海台北城市论坛”在台北举行，请发言人介绍本次论坛的主要成果。发言人张晗表示，两市代表深入交流互动，达成许多积极共识，在深化两岸城市交流互动和各领域交流合作上取得新成果，给两市民众带来了实实在在的好处，受到两岸同胞的广泛关注与欢迎。我们将继续秉持“两岸一家亲”理念，在坚持“九二共识”、反对“台独”的政治基础上，积极推动两岸交流合作、融合发展，维护台海和平稳定，造福两岸同胞。（央视）",
+   "url": "https://wallstreetcn.com/livenews/3219467"
+  },
+  {
+   "uid": "ded7b70908cf5329",
+   "t": "12-23 11:01",
+   "src": "澎湃新闻",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "贵州贵安新区一农旅项目留下九年“烂尾账”，企业投资方：招商承诺未兑现，回购清算没有完成",
+   "zh_sum": "",
+   "body": "12月9日，当贵州高峰花海生态园开发有限公司（以下简称高峰花海公司）的股东代表周宇站在10年前的项目原址上，眼前是一派破败、荒凉的景象。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfasii1212551.shtml"
+  },
+  {
+   "uid": "8885bc4717a6f73b",
+   "t": "12-23 11:01",
+   "src": "红网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "新旧动能转换的压力，为何也是中国经济前行的动力（读者点题·共同关注）",
+   "zh_sum": "",
+   "body": "转自：人民网－人民日报有专家说，一些企业钱不好赚，一些求职者工作不好找，这是新旧动能转换带来的压力。压力之下，中国经济前行的动力是否充沛？",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfasik7820057.shtml"
+  },
+  {
+   "uid": "1f7ea21e6b818822",
+   "t": "12-23 10:49",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "赤城县关于禁止燃放烟花爆竹的通告",
+   "zh_sum": "",
+   "body": "（来源：赤城发布）赤城县人民政府关于禁止燃放烟花爆竹的通告为加强我县烟花爆竹安全管理，切实保障人民群众生命财产安全，有效防止环境污染和噪音污染...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-23/doc-inkfasht6845197.shtml"
+  },
+  {
+   "uid": "bfcedfe8ee710bc3",
+   "t": "12-23 10:48",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "按下“由镇转城”加速键！肇庆这个地方宜居宜业",
+   "zh_sum": "",
+   "body": "来源：肇庆发布走进位于肇庆市高要区金利镇的深国际·肇庆先进制造供应链产业园，三栋双层仓库建筑映入眼帘，叉车、货车忙碌装卸。",
+   "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfasik7820623.shtml"
+  },
+  {
+   "uid": "f0b9c91cb4ee93cc",
+   "t": "12-23 10:46",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "琼州海峡客滚船春运前安全检查大会战启动",
+   "zh_sum": "",
+   "body": "来源：羊城派12月23日，记者从湛江海事局获悉，日前，湛江海事部门联合海口海事部门、中国船级社及琼州海峡客滚运输企业，在海口港对“紫荆XX”轮开展春运前专项安全检查...",
+   "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfasii1211964.shtml"
+  },
+  {
+   "uid": "a42eae7283a7f5c7",
+   "t": "12-23 10:40",
+   "src": "三河发布",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "都是硬功夫！22号线这样从工地走到站台",
+   "zh_sum": "",
+   "body": "轨道上的京津冀穿越2000余处风险源，沉降摁在毫米级 首条跨省集中供电线路无先例可循2000余处风险源23项外电源手续1800多次应急演练01一处一策...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfasii1212673.shtml"
+  },
+  {
+   "uid": "809d9b9bfd212b6f",
+   "t": "12-23 11:04",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "阿富汗塔利班政府发言人：巴基斯坦空袭造成12人死亡。",
+   "zh_sum": "",
+   "body": "阿富汗塔利班政府发言人：巴基斯坦空袭造成12人死亡。",
+   "url": ""
+  },
+  {
+   "uid": "6669c581ae7c0e32",
+   "t": "12-23 11:04",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "【中证500ETF华夏大幅放量】金十数据12月23日讯，中证500ETF华夏（512500）大幅放量，近5分钟成交额超5",
+   "zh_sum": "",
+   "body": "【中证500ETF华夏大幅放量】金十数据12月23日讯，中证500ETF华夏（512500）大幅放量，近5分钟成交额超5亿元，当前成交额12亿元。较昨日全天成交额放量超95%。",
+   "url": ""
+  },
+  {
+   "uid": "6a4b8d25ffd670e4",
+   "t": "12-23 11:02",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "12月21日芝加哥商业交易所（CME）外汇类商品成交量报告已在金十数据中心更新！欢迎点击查看",
+   "zh_sum": "",
+   "body": "12月21日芝加哥商业交易所（CME）外汇类商品成交量报告已在金十数据中心更新！欢迎点击查看",
+   "url": ""
+  },
+  {
+   "uid": "45ebc0a854cd2ed6",
+   "t": "12-23 11:02",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "12月21日芝加哥商业交易所（CME）能源类商品成交量报告已在金十数据中心更新！欢迎点击查看",
+   "zh_sum": "",
+   "body": "12月21日芝加哥商业交易所（CME）能源类商品成交量报告已在金十数据中心更新！欢迎点击查看",
+   "url": ""
   }
  ]
 }
