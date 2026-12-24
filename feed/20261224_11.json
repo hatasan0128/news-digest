@@ -1,0 +1,80 @@
+{
+ "generated_at": "2026-12-24 11:00",
+ "slot": "2026-12-24 11:00",
+ "window_hours": 2.5,
+ "count": 6,
+ "items": [
+  {
+   "uid": "e4b62b8795bb937b",
+   "t": "12-24 09:19",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "百年京张人工智能创新带上，这个科技园即将开园—— - 京报网",
+   "zh_sum": "",
+   "body": "百年京张人工智能创新带上，这个科技园即将开园—— 京报网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTlNYZDBwWkc2aTNYWThaeXgyaTNRSUxIeW1XRTZOQ09yVXJIRnFBNmRfX2djS2FFRUhucC13X0txWEFmMWdaRHhoU0FDc3BxT0l0YzRWV25xUDFyNHZEeW01a3dodVRrZ2JaOHlKMlNiQQ?oc=5"
+  },
+  {
+   "uid": "d351900d53d27ed0",
+   "t": "12-24 10:59",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "【高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%】金十数据12月24日讯，高盛研究",
+   "zh_sum": "",
+   "body": "【高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%】金十数据12月24日讯，高盛研究部预计，2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%。高盛首席中国股票策略分析师刘劲津在报告中表示，分市场来看，2027年港股盈利增速有望高于趋势水平。推动力主要来自互联网板块和广义软科技板块，预计二者盈利增速将分别从2026年的-3%和14%升至2027年的18%和22%，得益于利润率正常化（补贴导致的餐饮外卖亏损减少）以及AI/云收入稳健增长。与之相反，占沪深300指数40%盈利权重的AI硬科技板块的盈利增速可能从2026年的85%放缓至明年的46%。",
+   "url": ""
+  },
+  {
+   "uid": "e0ade334ef4facce",
+   "t": "12-24 08:53",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "天堑变通途 跨滇黔两省索道将于2027年投用 - 国务院国有资产监督管理委员会",
+   "zh_sum": "",
+   "body": "天堑变通途 跨滇黔两省索道将于2027年投用 国务院国有资产监督管理委员会",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4aW80WmxGdFVaMDdBRjRFd0VBNE1sTWxxMllUSUVGSU02cmZyekRwQXRDOWlfMGJfVVhpdnBxcTdhc3JDQ2VKZjRXeV91Uk9lWFRXT0piZG1BSjJVVlZrVG9LVl83djRaZTZDWDRnbU5kdw?oc=5"
+  },
+  {
+   "uid": "cfa121d8ee2c521a",
+   "t": "12-24 10:15",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
+   "zh_sum": "",
+   "body": "Here's Where Nvidia Will Be by 2030 The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5"
+  },
+  {
+   "uid": "032fa8cb5be50ea6",
+   "t": "12-24 10:00",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Open-Source AI Camp Assembles in Washington! Hugging Face an",
+   "zh_sum": "",
+   "body": "Open-Source AI Camp Assembles in Washington! Hugging Face and Mozilla Form Alliance to Counter Congressional Regulation and Closed-Source Lobbying mashdigi.com",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9waTNXZ1lQMzZTTFRXeFBvOTJFemR4ZUJWWnA2S0tjekM4ZGUtQ2pBX0luRW00OUZCc3VNTHJuc2tmU0pMWUMxNWdhMWQ0MXhfZkJ1LWlWd3lQcElRNlp0dnY3UmtxRURmMXkyamh3VnBQVzQyNmdlbi1VSUNldw?oc=5"
+  },
+  {
+   "uid": "c9ebf0d289ddc1b8",
+   "t": "12-23 22:40",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Waxa ku cusub habka OpenAI ee warbixinnada badbaadada - Open",
+   "zh_sum": "",
+   "body": "Waxa ku cusub habka OpenAI ee warbixinnada badbaadada OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybDh4aXRRV0JEYjBvVkdrdWp5Q29uYkhDQVFKT2pNRHphR1lNSi02LXRFeVk2TDd2T0lXVnNIQVhiR19HMGx3ZFM4Sm45Y1ItYWpIWnpTZ1M1LXJicTYxMXI3Mi1vMVhPeXc?oc=5"
+  }
+ ]
+}

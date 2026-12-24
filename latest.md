@@ -1,4 +1,4 @@
-# 资讯采集 12-24 10:59（当日累积 678 条 · 本轮新增 95 条）
+# 资讯采集 12-24 11:00（当日累积 684 条 · 本轮新增 6 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -680,3 +680,9 @@
 - [12-24 00:25][海外AI前沿] OpenAI Model Writes Poems and Plans a Wedding: What You Need
 - [12-23 18:00][海外AI前沿] Weekly Recap: NVIDIA ends H200 sales to China and House pass
 - [12-23 11:47][海外AI前沿] OpenAI mandates safety approvals for inference research afte
+- [12-24 09:19][国内AI动态] 百年京张人工智能创新带上，这个科技园即将开园—— - 京报网
+- [12-24 10:59][金十数据] 【高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%】金十数据12月24日讯，高盛研究
+- [12-24 08:53][国内政策] 天堑变通途 跨滇黔两省索道将于2027年投用 - 国务院国有资产监督管理委员会
+- [12-24 10:15][AI 芯片股] Here's Where Nvidia Will Be by 2030 - The Motley Fool
+- [12-24 10:00][海外AI前沿] Open-Source AI Camp Assembles in Washington! Hugging Face an
+- [12-23 22:40][海外AI前沿] Waxa ku cusub habka OpenAI ee warbixinnada badbaadada - Open
