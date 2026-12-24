@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24 22:47",
+ "generated_at": "2026-12-24 22:48",
  "slot": "2026-12-24 22:00",
  "window_hours": 3.3,
- "count": 200,
+ "count": 201,
  "items": [
   {
    "uid": "6c682367ca745c5d",
@@ -137,18 +137,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MdU1TczZRbFZFWmtIYXE0RXJCRHRVbVU1NWVTSlNFOVlqOFpMTWU3RlNEMmtpU2dKLXNoVUstOGxmdU1iY3NnTUR6ekoyS0ZaWnVOYkRxWHBPdVBjUUctcDJB?oc=5"
   },
   {
-   "uid": "af443debe613e055",
-   "t": "12-24 20:48",
-   "src": "国内政策",
-   "zone": "domestic",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "央行、证监会共同研究资本市场稳市工作 - 紫牛新闻",
-   "zh_sum": "",
-   "body": "央行、证监会共同研究资本市场稳市工作 紫牛新闻",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xbGRjYXk4Wm1iaXdGVlVpSUhiazFCTGZSdUNCV2NsRnJaR0h4ZGtOeDA4TFVQbEQySzBGRUl0T3U0X1NfbDJPVVZMd291aTlUUmFZY00yekdMX3RnalEyUlFmMEV2WHVf?oc=5"
-  },
-  {
    "uid": "5f766102a6fb6e66",
    "t": "12-24 22:20",
    "src": "金十数据",
@@ -171,6 +159,18 @@
    "zh_sum": "",
    "body": "金价跌了，中国的实物黄金需求反而更旺盛了 NAI500",
    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOWjBsVExMRFZPcVZibm5teEJIM3RrZEFXa3phNE9XSENWc3dKd0swS2pIYUtLbUhsNDQ0bmpMU2RULW1xN3NybENvZktjX2tPZTFRSVBsUVZCVzVDODR0eEI3WlZiTHFpWlZhTnV2aHJROFBvYTQwMFZyWV9CbzJjRUJ2NzBYdXY2eHB6U0swNTNyQ2c3azRKZmJQYXh2QjQ2S2JtU0RHTXFicXpWRW9LcktsUW1WeXlYSUxzTXU0cVY2Mjg3QVFLMXRrbXdFY25JTEYzVUVWZGtXSUdvVzM1LTlGV0NqeXBsZWNzWVZwMzBZUmRmYXVCNEhWS2NCcE1CWVlmQl9HWkhTSV9lc3FzNEdXdHAyR3lmZjJ6Ui1iQkxIbUY3SmJZU1pTWE9EWTFSMV9mQWIxUkRkRHlpQzRrRUVwYw?oc=5"
+  },
+  {
+   "uid": "af443debe613e055",
+   "t": "12-24 20:48",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "央行、证监会共同研究资本市场稳市工作 - 紫牛新闻",
+   "zh_sum": "",
+   "body": "央行、证监会共同研究资本市场稳市工作 紫牛新闻",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xbGRjYXk4Wm1iaXdGVlVpSUhiazFCTGZSdUNCV2NsRnJaR0h4ZGtOeDA4TFVQbEQySzBGRUl0T3U0X1NfbDJPVVZMd291aTlUUmFZY00yekdMX3RnalEyUlFmMEV2WHVf?oc=5"
   },
   {
    "uid": "db787951a33cb9c1",
@@ -243,6 +243,18 @@
    "zh_sum": "",
    "body": "道指涨0.34%，标普500指数涨0.25%，纳指涨0.34%。Anthropic涨超2%，股价创上市以来新高；特斯拉、微软涨超1%。",
    "url": "https://finance.eastmoney.com/news/11228,202612243963669391.html"
+  },
+  {
+   "uid": "6245aed6267dd6d4",
+   "t": "12-24 22:34",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "行业ETF美股盘初普遍上涨，网络股指数ETF涨0.7%，可选消费ETF、科技行业ETF、能源业ETF涨约0.4%，半导体",
+   "zh_sum": "",
+   "body": "行业ETF美股盘初普遍上涨，网络股指数ETF涨0.7%，可选消费ETF、科技行业ETF、能源业ETF涨约0.4%，半导体ETF跌超0.1%。",
+   "url": "https://wallstreetcn.com/livenews/3220495"
   },
   {
    "uid": "0bf9344bd19590be",
@@ -365,18 +377,6 @@
    "url": "https://finance.eastmoney.com/news/1355,202612243963658138.html"
   },
   {
-   "uid": "450eb53bea52d7e5",
-   "t": "12-24 22:28",
-   "src": "中国新闻网",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "绿色转型“新信号”：中国电碳融合指数项目启动",
-   "zh_sum": "",
-   "body": "中新网广州12月24日电(记者王坚)“中国电碳融合指数”项目介23日在广州南沙正式启动。一度电中，蕴含着怎样的绿色转型信号？长期以来，用电量被视为观察经济运行的“晴雨表”。如今，每一度电所对应的碳排放，也成为观察经济发展方式转变的重要窗口。",
-   "url": "https://finance.eastmoney.com/news/1352,202612243963658513.html"
-  },
-  {
    "uid": "3f9a0a68ce37c0db",
    "t": "12-24 22:28",
    "src": "中国新闻网",
@@ -399,6 +399,18 @@
    "zh_sum": "",
    "body": "中新网重庆12月24日电(钟旖解杨明谢曦)24日，重庆市巴南区2026年第四季度重点项目集中开工暨完工投产活动举行。本次活动共涉及重点项目21个，总投资达47.12亿元。其中，集中开工项目12个、总投资22.59亿元；集中完工投产项目9个、总投资24.53亿元，项目覆盖先进制造、基础设施、生态环保、民生保障等多个领域，呈现产业支撑强、民生分量足、带动效应好的特点。图为活动现场。",
    "url": "https://finance.eastmoney.com/news/11219,202612243963658067.html"
+  },
+  {
+   "uid": "450eb53bea52d7e5",
+   "t": "12-24 22:28",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "绿色转型“新信号”：中国电碳融合指数项目启动",
+   "zh_sum": "",
+   "body": "中新网广州12月24日电(记者王坚)“中国电碳融合指数”项目介23日在广州南沙正式启动。一度电中，蕴含着怎样的绿色转型信号？长期以来，用电量被视为观察经济运行的“晴雨表”。如今，每一度电所对应的碳排放，也成为观察经济发展方式转变的重要窗口。",
+   "url": "https://finance.eastmoney.com/news/1352,202612243963658513.html"
   },
   {
    "uid": "ef1d11315d3f4ac0",
@@ -653,18 +665,6 @@
    "url": "https://finance.eastmoney.com/news/1355,202612243963647285.html"
   },
   {
-   "uid": "562682466ce8ee6d",
-   "t": "12-24 22:10",
-   "src": "中国新闻网",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "我国首部循环金融认定标准在穗发布",
-   "zh_sum": "",
-   "body": "中新网广州12月24日电(记者王坚)《循环金融指南》(简称《指南》)23日在“2026年广东绿色金融改革创新推进会暨循环金融指南等标准发布会”上正式发布。发布现场。",
-   "url": "https://bank.eastmoney.com/news/1174,202612243963646730.html"
-  },
-  {
    "uid": "1ed5538a5ee274d2",
    "t": "12-24 22:10",
    "src": "中国新闻网",
@@ -675,6 +675,18 @@
    "zh_sum": "",
    "body": "中新网成都12月24日电(江幽蓓张卓)24日，成都天府国际空港综合保税区(以下简称“天府综保区”)“区港一体化”通关正式投运。该模式以监管流程再造为核心、以统一信息化底座为支撑，推动综保区与机场口岸由“物理直连”升级为“监管直通”，着力将空间优势和通关便利转化为开放发展优势。天府综保区“区港一体化”通关投运。",
    "url": "https://finance.eastmoney.com/news/1355,202612243963646845.html"
+  },
+  {
+   "uid": "562682466ce8ee6d",
+   "t": "12-24 22:10",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "我国首部循环金融认定标准在穗发布",
+   "zh_sum": "",
+   "body": "中新网广州12月24日电(记者王坚)《循环金融指南》(简称《指南》)23日在“2026年广东绿色金融改革创新推进会暨循环金融指南等标准发布会”上正式发布。发布现场。",
+   "url": "https://bank.eastmoney.com/news/1174,202612243963646730.html"
   },
   {
    "uid": "f78d0c5deccd3297",
@@ -990,7 +1002,7 @@
   },
   {
    "uid": "103a8ea676761826",
-   "t": "12-24 21:45",
+   "t": "12-24 21:44",
    "src": "华尔街见闻",
    "zone": "domestic",
    "cat": "other",
@@ -998,7 +1010,7 @@
    "zh_title": "近段时间以来，香港金融安全风险事件频发引发关注。围绕相关问题，香港金管局发言人24日回应称，金管局正筹备更多措施，包括与",
    "zh_sum": "",
    "body": "近段时间以来，香港金融安全风险事件频发引发关注。围绕相关问题，香港金管局发言人24日回应称，金管局正筹备更多措施，包括与业界共同制订全新“网络韧性测试框架”，为银行提供一套系统性的测试方法，评估其应对实际入侵情境及从中恢复的能力。（界面新闻）",
-   "url": "https://wallstreetcn.com/livenews/3220478"
+   "url": "https://wallstreetcn.com/livenews/3220476"
   },
   {
    "uid": "9f8acea4db62b67c",
@@ -1371,6 +1383,18 @@
    "zh_sum": "",
    "body": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart MarketWatch",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5"
+  },
+  {
+   "uid": "908ea6b2a2a4ad37",
+   "t": "12-24 20:51",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Micron, Sandisk, or SK Hynix? Here's the 1 Memory Stock I'd ",
+   "zh_sum": "",
+   "body": "Micron, Sandisk, or SK Hynix? Here's the 1 Memory Stock I'd Buy for 2027. Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYk5VQjFxSk1xWDhVQ0dWYzJpNXlPaU8wTzNQZG5lX3hzUUM2M1ZFUFNDTkNNc0s4RWhTSm00QWRrU1hFaHZwclE0endsS2p5dkk0VDQ0TS1JVjFZV1p3UVNIWl9idnBlZmpTbXdXQlRLOFp3NEdHOTR1T0VYZ1UxTVg3RVRMSlRPZEhOcnJGM1d4N0tWcVE?oc=5"
   },
   {
    "uid": "d63e32270814443c",
@@ -1973,6 +1997,18 @@
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video"
   },
   {
+   "uid": "b4c7f30afb08b7ce",
+   "t": "12-24 19:50",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Hugging Face’s new local AI leaderboard asks: nice score, bu",
+   "zh_sum": "",
+   "body": "Hugging Face’s new local AI leaderboard asks: nice score, but will it fit? Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqcjJBNWFEU1kxRmxzLXZ0Y0JkeVFwY05xSlk1RDNJeU1pVTBmaWoxUDdDZVVnWUNVTUNqNGt0VGFxQzJW?oc=5"
+  },
+  {
    "uid": "91326037f7f83800",
    "t": "12-24 19:46",
    "src": "WSJ（追踪）",
@@ -1997,28 +2033,16 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NzSTFFdUttakFLcTJhaXY3Yjk2a3ZmdVdkVFEzaThfaEZzUGxvZXRfb2tvR3RSYmU2TlJ4UXhzdDl1aXl4MUpMNGY1ZjhZX0JyYXlMTVBQSFRxMmp1VVJZdXJjSk83LVdrRmI4b3lTc3BFeWdOelZZNlYzcmtYb004T2hseG9Md000NV9PYmt1MnZXcTVnTHc4VGc3eHdYeUVYRlRQZkZHUHI4bEdBa004MVM0WFNzMGlPZEF1cGZEQ1hZQTVFZThQYWVJYTA?oc=5"
   },
   {
-   "uid": "6245aed6267dd6d4",
-   "t": "12-24 22:34",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "行业ETF美股盘初普遍上涨，网络股指数ETF涨0.7%，可选消费ETF、科技行业ETF、能源业ETF涨约0.4%，半导体",
-   "zh_sum": "",
-   "body": "行业ETF美股盘初普遍上涨，网络股指数ETF涨0.7%，可选消费ETF、科技行业ETF、能源业ETF涨约0.4%，半导体ETF跌超0.1%。",
-   "url": "https://wallstreetcn.com/livenews/3220495"
-  },
-  {
    "uid": "dd2f7c29301cfd40",
-   "t": "12-24 22:30",
+   "t": "12-24 22:31",
    "src": "华尔街见闻",
    "zone": "international",
-   "cat": "industry",
+   "cat": "ai_stock",
    "important": 0,
    "zh_title": "标普500指数高开17.91点，涨幅0.24%，报7396.35点； 道琼斯工业平均指数高开128.47点，涨幅0.26",
    "zh_sum": "",
-   "body": "标普500指数高开17.91点，涨幅0.24%，报7396.35点； 道琼斯工业平均指数高开128.47点，涨幅0.26%，报50234.93点； 纳斯达克综合指数高开82.09点，涨幅0.33%，报25111.05点。",
-   "url": "https://wallstreetcn.com/livenews/3220492"
+   "body": "标普500指数高开17.91点，涨幅0.24%，报7396.35点； 道琼斯工业平均指数高开128.47点，涨幅0.26%，报50234.93点； 纳斯达克综合指数高开82.09点，涨幅0.33%，报25111.05点。 美股盘初，Anthropic涨2.3%，特斯拉、谷歌A、Nebius集团、苹果、CoreWeave等至多涨1%，Cerebras系统、阿斯麦ADR、英伟达、美光、闪迪、SK海力士ADR至多跌1.5%。阿里巴巴涨0.4%。 三星电子和SK海力士已将部分存储芯片长期供应协议的期限从此前的最长5年延长至7年；美光科技据悉也在延长长期供应协议。SK海力士已不再向其128层V6 NAND生产线投入新晶圆，生产线将在既有晶圆完成制造后停产。 美国总统特朗普称台积电在得州投资将攀升至4000亿-4500亿美元，与台积电官方宣布的226亿美元相差巨大。他还警告称，无法在18个月内完成工厂建设的制造商将面临美国的高额关税。 据媒体报道，OpenAI据悉正开发一项新功能，未来用户有望通过长按安卓手机电源键，直接与ChatGPT个人AI助手Dot对话。 美股今晚提前3小时至北京时间02:00收盘，盘后交易时段为次日02:00至次日06:00。12月25日休市。",
+   "url": "https://wallstreetcn.com/livenews/3220494"
   },
   {
    "uid": "4cfc081c4815e983",
@@ -2319,18 +2343,6 @@
    "zh_sum": "",
    "body": "伊朗总统周四与法国总统马克龙通电话，讨论了地区及双边问题。",
    "url": "https://wallstreetcn.com/livenews/3220460"
-  },
-  {
-   "uid": "e50823f055f47662",
-   "t": "12-24 11:04",
-   "src": "海外AI前沿",
-   "zone": "international",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "Anthropic Blocks Claude Pre-Training Research, Citing 'Emerg",
-   "zh_sum": "",
-   "body": "Anthropic Blocks Claude Pre-Training Research, Citing 'Emergency' as US-China AI Gap Narrows to 6-12 Months BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TN3ZqTXJzbm1SZmZNMEpNRF9sdGZwWFR4UHMxOEJfQTdkWDNYVEh6WmJmZXdCS25yM0xaVnZsa2xDWi1DN2JFbzlxbEFXb05rUmRvd0dHN01ZVUo4ckFPMG5YUE5BVkR2cWFnajlMR2E0ZGc2Z0E?oc=5"
   },
   {
    "uid": "1b9a8c26ffe41baa",
