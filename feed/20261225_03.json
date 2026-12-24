@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25 03:21",
+ "generated_at": "2026-12-25 03:23",
  "slot": "2026-12-25 03:00",
- "window_hours": 5.9,
- "count": 234,
+ "window_hours": 2.5,
+ "count": 238,
  "items": [
   {
    "uid": "5a3ff53d065e115b",
@@ -2811,6 +2811,54 @@
    "zh_sum": "",
    "body": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  {
+   "uid": "76e3f934b91215db",
+   "t": "12-25 01:08",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "只待新雷第一声 ——人工智能法草案审议前的法治回顾与展望 - Lexology",
+   "zh_sum": "",
+   "body": "只待新雷第一声 ——人工智能法草案审议前的法治回顾与展望 Lexology",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1dwZk81OGNXRmJpd0I4T1ctWFJxU0dKWWJUTG5nQklTdXB3M0UtS1M5VkpDbFRfSmJXOUdhYmIxSGR5MnZsa2ZkY2VWdVZYZ3Bxd0ZrclNWMTJWNkJjdm5kWU9SMEJRUWZKSDZXcU16VzBpTDdwRGZ2eTJzSzhYT1JVMHdRRHQ3Nmhz?oc=5"
+  },
+  {
+   "uid": "060eb8809c9eb82a",
+   "t": "12-24 23:09",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "北京海淀众智园启动 三大核心功能平台发布 - 央广网",
+   "zh_sum": "",
+   "body": "北京海淀众智园启动 三大核心功能平台发布 央广网",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BaThXVXV0WVpZMFlTc2RNVVJQMU5za1hJUXFoeHVGWndIaTJmeE9tUjBVU2hoeXVRWDFYNTU0ZHBqVV9ESjhJd2ZtUzhKU2RGemJJT2FQT2N3WktMN3NyX25kd2NhZHJ4aW1OLVRn?oc=5"
+  },
+  {
+   "uid": "5c9e80802b90074e",
+   "t": "12-25 01:33",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Floods kill 115 in Congo's capital this week, health ministr",
+   "zh_sum": "",
+   "body": "Floods kill 115 in Congo's capital this week, health ministry report shows Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5"
+  },
+  {
+   "uid": "939fc93e47653fd0",
+   "t": "12-25 03:22",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "【配合美国封锁措施 以色列据称制定对伊军事行动方案】金十数据12月25日讯，以色列总理埃森科特周四召开安全内阁会议，向部",
+   "zh_sum": "",
+   "body": "【配合美国封锁措施 以色列据称制定对伊军事行动方案】金十数据12月25日讯，以色列总理埃森科特周四召开安全内阁会议，向部长通报首次会见美国总统特朗普的情况。据以色列第12频道报道，埃森科特正优先确定伊朗境内的潜在打击目标，并协调军方与政治层面的行动计划。埃森科特还向内阁表示，以色列正在制定一项军事行动方案，以配合美国对伊朗实施的封锁。",
+   "url": ""
   }
  ]
 }

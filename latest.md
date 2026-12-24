@@ -1,4 +1,4 @@
-# 资讯采集 12-25 03:21（当日累积 234 条 · 本轮新增 234 条）
+# 资讯采集 12-25 03:23（当日累积 238 条 · 本轮新增 4 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -236,3 +236,7 @@
 - [12-24 23:12][国际金融报] 从1000点到2.5万点，拆解印度股市30年增长逻辑 | 国际金融观察
 - [12-24 23:01][The Decoder] How Claude Code's creator Boris Cherny changed the way he wo
 - [12-24 23:00][TechCrunch] Popular to-do app Things now works with ChatGPT and Claude
+- [12-25 01:08][国内AI动态] 只待新雷第一声 ——人工智能法草案审议前的法治回顾与展望 - Lexology
+- [12-24 23:09][国内AI动态] 北京海淀众智园启动 三大核心功能平台发布 - 央广网
+- [12-25 01:33][路透] Floods kill 115 in Congo's capital this week, health ministr
+- [12-25 03:22][金十数据] 【配合美国封锁措施 以色列据称制定对伊军事行动方案】金十数据12月25日讯，以色列总理埃森科特周四召开安全内阁会议，向部
