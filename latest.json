@@ -1,12 +1,12 @@
 {
  "day": "2026-12-25",
- "generated_at": "2026-12-25 10:52",
+ "generated_at": "2026-12-25 10:54",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 599,
+ "count": 605,
  "by_zone": {
-  "domestic": 286,
-  "international": 313
+  "domestic": 290,
+  "international": 315
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -7197,6 +7197,78 @@
    "zh_sum": "",
    "body": "美联储明年下半年转向降息？花旗银行在最新一份研究报告中指出，美联储很可能会在2027年年底前转向降息。花旗表示，政策利率已经达到可能放缓AI相关投资的水平，而AI投资正是美国经济增长的关键驱动力。如果美联储明年由鹰转鸽，科技股、黄金等有望迎来新的机会。",
    "url": "https://finance.eastmoney.com/news/11253,202612253964180059.html"
+  },
+  {
+   "uid": "a5dccca5ac5a5446",
+   "t": "12-25 09:55",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "给AI当老师，一道题能挣1500元：他们正在训练可能替代自己的 AI - 21财经",
+   "zh_sum": "",
+   "body": "给AI当老师，一道题能挣1500元：他们正在训练可能替代自己的 AI 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmNyVE5hSlN6eWxraE1WWFpFay1NRUp6Wmh1LVdHNG5WU25hUTJEbGRwbEdqUFJXYkk4RFVRb1VFVnZDX0RSX2RWRVMyQnppUEpNb1IxeHdSZHpUcXVMSEJEMTlVaVNYV1dTMncxUFBRbThlSWxUcFc1N1VmV0RnWHNCVXdtRjIzRHZkaQ?oc=5"
+  },
+  {
+   "uid": "9812cbf663be6155",
+   "t": "12-25 10:46",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "出行请注意！12月27日长常高速这一路段封闭施工",
+   "zh_sum": "",
+   "body": "为改善G5517长常北线高速益阳段新花园枢纽匝道通行条件、提升通行服务水平，12月27日，将分阶段封闭该枢纽部分匝道，届时，将对出行造成一定的影响...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfiepp6642388.shtml"
+  },
+  {
+   "uid": "ef4d7bae171b2f52",
+   "t": "12-25 10:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "象州县农业农村局关于严禁收购出售屠宰病害畜禽、进一步规范病死畜禽无害化处理的告知书",
+   "zh_sum": "",
+   "body": "（来源：微观象州）各畜禽养殖场（户）、定点屠宰企业、无害化处理单位、畜禽运输经营者：近期，外省个别企业低价收购濒死病猪屠宰加工的有关情况经媒体曝光后...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfiepr7223668.shtml"
+  },
+  {
+   "uid": "3dacbc63e729167c",
+   "t": "12-24 23:55",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI大模型本地化部署新突破：量化技术助力成本与性能双优化 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "AI大模型本地化部署新突破：量化技术助力成本与性能双优化 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zdUFWdG4tUlcyeUlYd0cxVTZjZS1GTHpLcHFKSkd0ZXB1eDVtdXJIaWZadkItWFRQOFEzaldyUEVfanFkUjlDeVZycWJjbk5PUTNxb1l3VFZlYXc?oc=5"
+  },
+  {
+   "uid": "14da5f0f8f1313b6",
+   "t": "12-25 10:35",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2",
+   "zh_sum": "",
+   "body": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WjhFd0NJOWV4b3I5UmM5azh4S09ad0VKSFVRa1Vha3Myem8zWHJtU25meVN6NjRUNGxWSzAzcWk2T1JXV2YxVTNUVXYyWWZKaTNoWnBnRXR2aUJZcHBKYzV6S19aWnFJdU1lU216dWowNkItdGc?oc=5"
+  },
+  {
+   "uid": "612c6d2b261df412",
+   "t": "12-25 10:52",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "金十图示：2026年12月25日（周五）港A科技互联网公司市值排名TOP 50一览",
+   "zh_sum": "",
+   "body": "金十图示：2026年12月25日（周五）港A科技互联网公司市值排名TOP 50一览",
+   "url": ""
   }
  ]
 }
