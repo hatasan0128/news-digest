@@ -1,12 +1,12 @@
 {
  "day": "2026-12-25",
- "generated_at": "2026-12-25 18:58",
+ "generated_at": "2026-12-25 19:00",
  "cumulative": true,
- "window_hours": 9.5,
- "count": 881,
+ "window_hours": 2.5,
+ "count": 887,
  "by_zone": {
-  "domestic": 454,
-  "international": 427
+  "domestic": 457,
+  "international": 430
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -10581,6 +10581,78 @@
    "zh_sum": "",
    "body": "“需要制造制造机器的机器”",
    "url": "https://www.qbitai.com/2026/12/519455.html"
+  },
+  {
+   "uid": "e38028925b66a690",
+   "t": "12-25 17:56",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "国务院安委办、应急管理部视频调度岁末年初安全防范工作 - ThePaper.cn",
+   "zh_sum": "",
+   "body": "国务院安委办、应急管理部视频调度岁末年初安全防范工作 ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1cEdWdnJNTi1HOXlQQW1XS3lpMDFacE1CUFh6T2hqSUhTVUxZWlFEX1RIa09xcTdwNXR6SDI5MkxlTnJ0LXlFTEVTbXpRbk8wOGZvcTdZU3dkNkNUXy1fUw?oc=5"
+  },
+  {
+   "uid": "a8f9e507d77bae61",
+   "t": "12-25 18:58",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "【长鑫科技：首次回购公司股份1352.04万股，支付5亿元】金十数据12月25日讯，长鑫科技公告，公司此前审议通过以集中",
+   "zh_sum": "",
+   "body": "【长鑫科技：首次回购公司股份1352.04万股，支付5亿元】金十数据12月25日讯，长鑫科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币25亿元且不超过人民币50亿元，回购价格不超过人民币63.78元/股，回购股份用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。2026年12月25日，公司首次通过上海证券交易所系统以集中竞价交易方式回购公司股份1352.04万股，占公司总股本678.84亿股的比例为0.02%，回购成交最高价37.41元/股，最低价36.53元/股，支付资金总额为人民币5亿元（不含交易费用）。",
+   "url": ""
+  },
+  {
+   "uid": "9d665e406bed556a",
+   "t": "12-25 18:55",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 生产半导体用12英寸硅单晶抛光片及外延片",
+   "zh_sum": "",
+   "body": "【西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 生产半导体用12英寸硅单晶抛光片及外延片】西安奕材(688783.SH)公告称，公司拟在武汉项目基础上追加投资约60亿元建设奕斯伟武汉硅材料基地扩产项目，其中资本金20亿元，武汉东湖新技术开发区管理委员会投资平台出资6亿元，公司以自有资金、引进市场化投资机构等方式出资14亿元，其余约40亿元由项目公司通过银行贷款等方式解决。",
+   "url": "https://finance.eastmoney.com/news/11134,202612253964470943.html"
+  },
+  {
+   "uid": "1b6777c3d9c82beb",
+   "t": "12-25 18:07",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia Stock Cut Puts AI Data Center Financing In Focus - Ya",
+   "zh_sum": "",
+   "body": "Nvidia Stock Cut Puts AI Data Center Financing In Focus Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa09SWnYwc3h6VFN2eW5WUmswVUpTTVM2cFgybFVyQ3FTWnhNeXdjU25xUG5ub01ZZGZkdWxvdjBMcDVOanpCSENfNjNxN0l4YlBTZjlWbU1wbm91TlFmZzQ1N1VkVkFjNExuUEFhVXBuY1ZqUVBuT0ViQmFjdVNHdUZmaFg5S2J3ZjdSbkIxWnI2Zw?oc=5"
+  },
+  {
+   "uid": "d77384f1716a0a8a",
+   "t": "12-25 18:58",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【八天四板天融信：股票交易异常波动 后量子密码及AI安全业务暂未形成大规模收入】金十数据12月25日讯，天融信公告，公司",
+   "zh_sum": "",
+   "body": "【八天四板天融信：股票交易异常波动 后量子密码及AI安全业务暂未形成大规模收入】金十数据12月25日讯，天融信公告，公司提示，后量子密码算法标准尚未发布，暂未形成相关产品收入；AI安全业务处于初期发展阶段，暂未形成大规模收入，不会对当期经营业绩产生重大影响。公司商誉资产金额较大，商誉减值存在不确定性。2026年前三季度营收8.5亿元，同比下降29.28%；净利润为-4.85亿元，同比下降106.01%。",
+   "url": ""
+  },
+  {
+   "uid": "3d0fc657526dfdcf",
+   "t": "12-25 18:57",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "【佳禾智能：拟3.3亿元现金收购华泽电子55%股权，审计评估已完成】金十数据12月25日讯，佳禾智能公告，公司此前披露拟",
+   "zh_sum": "",
+   "body": "【佳禾智能：拟3.3亿元现金收购华泽电子55%股权，审计评估已完成】金十数据12月25日讯，佳禾智能公告，公司此前披露拟以现金方式收购东莞市华泽电子科技有限公司55%股权，截至公告披露日，标的公司审计、评估工作已完成。2026年12月25日，公司与标的公司及交易对方签署《购买资产协议》及补偿协议，确定标的公司100%股权价格为6亿元，55%股权交易价格为3.3亿元。业绩承诺方承诺标的公司2026年度、2027年度、2028年度净利润分别不低于5400万元、5700万元、6000万元，三年累计不低于1.71亿元。交易完成后华泽电子将纳入公司合并报表范围。",
+   "url": ""
   }
  ]
 }
