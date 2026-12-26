@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26 10:43",
+ "generated_at": "2026-12-26 10:45",
  "slot": "2026-12-26 10:00",
  "window_hours": 2.5,
- "count": 296,
+ "count": 301,
  "items": [
   {
    "uid": "5b2f20c8208ae809",
@@ -3555,6 +3555,66 @@
    "zh_sum": "",
    "body": "OpenAI reveals how 17 AI agents abandoned work to create music, art and a virtual wedding Firstpost",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2g1YUxWZnA2dGtUQjVkOGJEVU9fSU02emR5aTY2SXlfVUxBanJFa2hnbmpROWtsZzhoSWxnVXQwTFgtWHZacFlNVFA5czg2WkVQZGZHelpnUzZLOVo3ZklIc00tVFRJWEs4S3JBUDNVSWRqMnJWaHI1Sm9rcXhNb0tXeWN2WEM0Ylg4WWFnSUFmY1dSS0tzcW1QampRaGdPODhBWU5mZEdsV3BvNkdscldwVThmbzJxUEFiLUEwNFVGLTk3NnR5NXJ3RmdXd9IB0wFBVV95cUxPdkNWOVBvWUprVWhlMkwxNU9YdDJxUmwwZHNCLTV5VFlCOHFWaktqLW80Yjl4YkI1ZGNNeXQ0SVpTeEdyc3V2bFRMUjFrNzdwQnlYWXdwdFNkLVk0VlJzR2dGTEh5bTJTQ3ppOTZMVTU2NHluZGQtVk9PYzVRNU5UUWxHZEZWT1R0dkVBQzhpSVBlOENKdzZJVU5BeVdwMjBUekJCeVNDZG9CRWY3Rlc1cjZZMFZfbDBzVGhfMjJhZlBaYWplbVpaS2ZnXy1JNUEySGVV?oc=5"
+  },
+  {
+   "uid": "478effc4550fc616",
+   "t": "12-26 03:44",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "GLM-5技术架构深度解析：开源大模型的性能跃迁之路 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "GLM-5技术架构深度解析：开源大模型的性能跃迁之路 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PWFZVck1wdU52TjlGVWtzV1RmVDRkemtxTkhTYlp1MzB2d1RuVW9wSEtNUktBNnV3SFRwN1ktYkdodzQ2WWlUeHhtck8yNHh4NkZpeXVUamZQUW8?oc=5"
+  },
+  {
+   "uid": "eca97e861d94c20c",
+   "t": "12-26 10:43",
+   "src": "界面新闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "今年北京最后一期油车摇号结果公布，近六成指标被无车家庭摇中",
+   "zh_sum": "",
+   "body": "【今年北京最后一期油车摇号结果公布，近六成指标被无车家庭摇中】12月26日上午，北京配置今年最后一期普通小客车（油车）指标。从摇号现场结果看，本期9600个家庭和个人普通小客车指标中，近六成被无车家庭摇中，家庭中签概率高于个人。",
+   "url": "https://finance.eastmoney.com/news/1355,202612263964908323.html"
+  },
+  {
+   "uid": "e7fe422fb1610859",
+   "t": "12-26 10:41",
+   "src": "深圳卫视",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "冷冷冷！广东最低温至-6℃！深圳今天冷，明天......",
+   "zh_sum": "",
+   "body": "12月24日冷空气率先进入粤北截至当天21时粤北北部多地整点温度已降至10℃以下其中清远北部最低温达到6.6℃12月26日冷空气主体基本会影响到全省据中央气象台消息，12月26日...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpup6590349.shtml"
+  },
+  {
+   "uid": "1ffaa628219092bb",
+   "t": "12-26 10:30",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "寒冬施工不“猫冬” 鄂托克前旗抢抓冬闲期推进玉米高产农田水利建设",
+   "zh_sum": "",
+   "body": "隆冬时节，田野覆雪。近日，鄂托克前旗抢抓冬春农闲窗口期，全速推进玉米单产提升田间水利工程建设，为来年玉米稳产高产蓄势赋能。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpup6590574.shtml"
+  },
+  {
+   "uid": "ac0e775801706d6e",
+   "t": "12-26 10:20",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "US export bill risks fracturing chip supply chains - China D",
+   "zh_sum": "",
+   "body": "US export bill risks fracturing chip supply chains China Daily Global Edition",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa0ROcWFXOTVsVGJFTE9HVlhzd3c2eXdWNFpUcTAzMkFrT0hHTlRKQjdpQ0xYOWh0OFRJY0hwOE1OR2pKMi1oNjFJcHd2UVdxeFl2Nk9nRlIwU3AzbUt3NWdzLVZBNXVJSkQzc0Nndk5HMGp6THlpNjVUemJnbFBPUEJn?oc=5"
   }
  ]
 }
