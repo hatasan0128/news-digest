@@ -1,4 +1,4 @@
-# 资讯采集 12-27 01:55（当日累积 127 条 · 本轮新增 127 条）
+# 资讯采集 12-27 02:45（当日累积 147 条 · 本轮新增 20 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -129,3 +129,23 @@
 - [12-26 23:11][央视新闻] 伊拉克与伊朗两国外长通话 强调避免局势升级
 - [12-26 23:00][TechCrunch] The 18 top ag, food, energy, and clean tech startups from Di
 - [12-26 22:22][新华社] 胡塞武装打击沙特电站和雷达设施
+- [12-27 02:38][国内政策] 工信部定调2027十项任务，AI终端与银发经济迎新增长点 - 新浪网
+- [12-27 02:07][青海日报] 省总工会补助经费向基层倾斜
+- [12-27 01:29][新浪财经] 95后单身女生怕被哥嫂“吃绝户”，提前立遗嘱把大部分财产留给朋友：生病时听到哥嫂讨论她的房子和钱，“令人心寒”
+- [12-26 16:35][国内AI动态] 国产大模型技术突破：GLM-5.3海外技术认可与生态扩展 - Baidu AI Cloud
+- [12-26 16:06][国内AI动态] 新一代开源模型发布：解码GLM-5.3的技术突破与落地价值 - Baidu AI Cloud
+- [12-27 01:35][AI 芯片股] Should You Forget Micron and Buy This Other AI Memory Stock 
+- [12-27 01:33][AI 芯片股] SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend E
+- [12-27 01:21][AI 芯片股] Prediction: A $3,000 Investment in Nvidia Made Today Will Be
+- [12-27 01:51][Bloomberg] Christmas Saturday Special
+- [12-27 01:16][路透] Hezbollah stages longest sit-in yet outside Beirut airport, 
+- [12-27 01:11][路透] Iraq puts security forces on highest alert after militia thr
+- [12-27 00:13][AI 芯片股] Nvidia stock was once the tech world's darling. Now it might
+- [12-26 20:50][AI 芯片股] If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphab
+- [12-27 02:39][金十数据] 【美国常驻联合国代表：古巴政权正在失去立足之地】金十数据12月27日讯，据美国国会山报，美国常驻联合国代表迈克·华尔兹（
+- [12-27 02:35][金十数据] 伊朗外长阿拉格齐表示，尽管伊朗是《核不扩散条约》的坚定签署国，但其核设施在最近的战争中遭到攻击，而没有一个西方国家认为有
+- [12-27 02:20][金十数据] 【以色列总理否认计划从叙利亚缓冲区撤军】金十数据12月27日讯，以色列总理埃森科特26日在社交媒体发文，否认以方计划从叙
+- [12-27 02:13][金十数据] 【受洪水影响 厄瓜多尔国家石油公司暂停主要炼油厂生产】金十数据12月27日讯，厄瓜多尔国家石油公司（Petroecuad
+- [12-27 02:10][金十数据] 【俄罗斯LNG船赶在欧盟进口禁令生效前加紧运抵欧洲】金十数据12月27日讯，随着欧盟即将禁止从俄罗斯海运进口液化天然气（
+- [12-26 23:04][海外AI前沿] AI can help manage your finances. Banks have concerns - WHEC
+- [12-27 02:25][TechCrunch] Study finds AI chatbots abandon safe medical advice when use
