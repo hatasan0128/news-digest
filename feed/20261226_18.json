@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26 18:29",
+ "generated_at": "2026-12-26 18:32",
  "slot": "2026-12-26 18:00",
- "window_hours": 9.0,
- "count": 252,
+ "window_hours": 2.5,
+ "count": 264,
  "items": [
   {
    "uid": "9c310151c33eedf0",
@@ -3027,6 +3027,150 @@
    "zh_sum": "",
    "body": "12月26日菜百首饰黄金价格1092元/克_综合资讯_期货 证券之星",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZ2dRdWNMdkE2Mm12U2Jhc0dONElhYy02YlJSOEFUUndub2VNcHY5Q0NteURtQlRPT3haR1otR2dBNkNfdy0yTVVhM1FwOUxuZGxCWUVpQUpha29jOGRjUg?oc=5"
+  },
+  {
+   "uid": "dae46808666f9376",
+   "t": "12-26 17:45",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 - 中华人民共和国生态环境部",
+   "zh_sum": "",
+   "body": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 中华人民共和国生态环境部",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LZUZjQXVxYUxqUkZ6Nm9LOVg4dFF4S1BKdnVhZHVUaENRcWRhWWJtbFFrM0dhYy1DZEFiRW8xVjFTNUlzSkZVY0ZKTGc0d0lDUlcwYnRIM3d5Y2I5M1lGUjJLcXFQeVlwR2E5dEpVWks?oc=5"
+  },
+  {
+   "uid": "342d625697a0f638",
+   "t": "12-26 16:32",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "面向超级个体及小型团队，光智OPC社区投用 - 北京日报",
+   "zh_sum": "",
+   "body": "面向超级个体及小型团队，光智OPC社区投用 北京日报",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ21nTERyN3NRV0xwcHJMekFnV21xUV9SOXhXMGJQTWROX2JKal9FREUtdmdsQjRZUExXZ0tTQVk4TTdUbVJ3X1k4b0hiOXh3NVlfVVUta3VPV1RVcUc5Zk9nZi12WnRncGYwNDV5TkJaVHhlYVNjYWoxdXQxUEtKS0pRVDc4czNMMUhieGJHMGtZMUI3WXJrdkpfb3Btc0pzb1ctc3B1NFlYOXRCSUE?oc=5"
+  },
+  {
+   "uid": "a142d7b8a941af5d",
+   "t": "12-26 13:51",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Claude架构解析：从模型对齐到企业级智能体协同 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "Claude架构解析：从模型对齐到企业级智能体协同 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53eWI3WGYyc0RVWGZSa3V4NWkxMUswS0V0MnhhSWNyWjYyNVZYd290XzFvMXd1RTZuQ1hNY1V5b2w3bVUzaFBNSjlWUnJPckUzRUloWENIYnhlQ2M?oc=5"
+  },
+  {
+   "uid": "d168ac3ec14df9a7",
+   "t": "12-26 13:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "深度解析：大模型推理框架安全漏洞与生态选择之争 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "深度解析：大模型推理框架安全漏洞与生态选择之争 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91ZElLMzhUWW1FX3h3VnJTVC13cDR0eE1xN3FsQS1BSmpQTTktazk0b05zOHhGNW1hVnRTdnQxa2Z2Wi1hZHhObzctUW43a2Y1ZXRzb1VQSlVHZ0k?oc=5"
+  },
+  {
+   "uid": "5a117ada93a43f95",
+   "t": "12-26 12:29",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "新一代大模型API定价革命：成本重构如何重塑AI应用生态？ - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "新一代大模型API定价革命：成本重构如何重塑AI应用生态？ Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OdFdjX2xFODBjM3V1NlVKVDJIdmJRal9mRGVEYVhGeXRPUjYyR281c3NfdDQxZ2N4NVhUWUVncXQ4VjNrN3JZZGM1bFdCNzhXc3VTOFlXOThRUXc?oc=5"
+  },
+  {
+   "uid": "fb96e7c95a3db0e6",
+   "t": "12-26 11:56",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "开源编程与智能体模型：基于微调架构的全场景实践方案 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "开源编程与智能体模型：基于微调架构的全场景实践方案 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mT2NDYXlmWU5YVFFLMjF5NTZUNzJBNUFZTFYzMllGR0NqRHg2a01SWktEQTlJbndJSk16cWZkcHdCT1ljc2h6YjJsYmNoSmliVEg4NHZjRkViNWM?oc=5"
+  },
+  {
+   "uid": "d235d8fa7044d34b",
+   "t": "12-26 18:32",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_market",
+   "important": 0,
+   "zh_title": "固态电池独角兽北京卫蓝新能源科技股份有限公司宣布日前完成Pre-IPO轮融资，合计募集资金约20亿元。募集资金将重点用于",
+   "zh_sum": "",
+   "body": "固态电池独角兽北京卫蓝新能源科技股份有限公司宣布日前完成Pre-IPO轮融资，合计募集资金约20亿元。募集资金将重点用于技术研发、产线建设与业务拓展。 据悉，本轮投资方覆盖国家级、省级产业引导基金及专业股权投资机构，包括锡创投、惠山国资、恒健资产、同新汇金、国科智投、正悦投资、中国石油昆仑资本、粤财创投、工银资本、昭德投资、陕投基金、万石资本、甘肃公航旅基金、锡高投、善达投资、西部优势资本、广花基金、陕西金控、凯得创新投资等。（上证报）",
+   "url": "https://wallstreetcn.com/livenews/3221225"
+  },
+  {
+   "uid": "0877156c9058e2d9",
+   "t": "12-26 18:08",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "姜堰这里藏满田间美味！一年帮销超百万元",
+   "zh_sum": "",
+   "body": "晶莹饱满的姜堰大米鲜香入味的豆腐百叶红亮软糯的姜茅蜜薯……姜堰区供销优选超市内琳琅满目的本土特色农产品整齐陈列超市一头连着乡村田间地头一头直通市民餐桌既满足了群众...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnesc5883962.shtml"
+  },
+  {
+   "uid": "c7917bfd9c2c22b1",
+   "t": "12-26 06:13",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "新一代智能体架构实践：从模型到生态的完整技术解析 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "新一代智能体架构实践：从模型到生态的完整技术解析 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhcVNBSm82Rkh2ZlVZWkxIOU54emV1T3BSWUJtYnVCWHZUcUZwNVluNHJqQkJpRmxCaWtFcXdLbk16bi1HaFZQRm9CTVVUY2oyTzhZUGJiMEtmUk0?oc=5"
+  },
+  {
+   "uid": "12875a30fe9f07f1",
+   "t": "12-26 18:31",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "The Princeton Ph.D. Who Spent Two Years Searching for a Job ",
+   "zh_sum": "",
+   "body": "The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkR5c0hsN3VYakpzMFlXbHFTVEc4YUZhSmk5ZXVvTDgtbDB3SGFSVDBZS05XaTNnbGd0a283UktRRVhWOURFYXdpVzR3RTFCT09mdlFLQUdnYXJVX29UVllOQ0g4Zm5sSjAwUUR0alB6WGEwRmJBVkpjeWJRcmJiU1BpbXJPcUZ5dldfMVFheU11UTdseExHYi13cjFfOE1BVGxrY1pPUV9FLVZ4VklVd2ZJUDZ2eXQ0UXBNd2hKdUlDNXM?oc=5"
+  },
+  {
+   "uid": "fb63659f806d33b7",
+   "t": "12-26 18:32",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "固态电池独角兽北京卫蓝新能源科技股份有限公司宣布日前完成Pre-IPO轮融资，合计募集资金约20亿元。募集资金将重点用于",
+   "zh_sum": "",
+   "body": "固态电池独角兽北京卫蓝新能源科技股份有限公司宣布日前完成Pre-IPO轮融资，合计募集资金约20亿元。募集资金将重点用于技术研发、产线建设与业务拓展。",
+   "url": "https://wallstreetcn.com/livenews/3221224"
+  },
+  {
+   "uid": "0ccc9b9bb194531e",
+   "t": "12-25 22:06",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "NVDA Stock On Track To Hit Over 2-Month High – Analyst Calls",
+   "zh_sum": "",
+   "body": "NVDA Stock On Track To Hit Over 2-Month High – Analyst Calls $12.9B Hugging Face Deal ‘Strategically Valuable’ Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbjdJdjZFdUxBTkxsSERZWXF2MGdtb0Y2Q2lHQldKYzlTdDMyLWYwSUxIVEFJbEZEVGsyekJWTjI4RUtOZ1RzTjF6ZXBLM2lteWc3dzU1aUNUQ0pJQjQwZjRtQ3B1NGFWSkVaTE9xU01MdDd6MExGampIaTJkQzZEUHFZX3U0Y3BpZUVEOW5pa3pNSzdOQWg0cjVQSUgxZUlNNzZhSjBZVFo0SWFuUXlGcjhma2hBRkRFVk9jUlRLMlljVGMtODRDNk5iM2d2alVINTdXVC1RTDFLQQ?oc=5"
   }
  ]
 }
