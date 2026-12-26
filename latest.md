@@ -1,4 +1,4 @@
-# 资讯采集 12-27 01:55（当日累积 126 条 · 本轮新增 126 条）
+# 资讯采集 12-27 01:55（当日累积 127 条 · 本轮新增 127 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -8,6 +8,7 @@
 - [12-27 00:11][金十数据] 【加拿大央行行长麦克勒姆强调政策灵活性：必须随时准备行动】金十数据12月27日讯，加拿大央行行长麦克勒姆表示，在经济环境
 - [12-26 23:00][国内AI动态] 抵制Anthropic！多家中国公司出手 - 新浪财经
 - [12-26 22:47][国内AI动态] 密集发布10余款Flash大模型 国产AI今年艰难但现实的选择 - 驱动之家
+- [12-26 22:45][国内政策] 工信部:明年全力保持工业经济平稳增长 - TDM
 - [12-26 22:37][国内AI动态] 智能体”链接“生活”：如何真正理解人的需求︳民生经济年终观察·“上”链接 - 上观
 - [12-26 22:37][国内AI动态] 当甲骨文遇见人工智能，古老文字迎来数字化新解法 - 上观
 - [12-26 22:08][国内政策] 2026年武汉英才颁证仪式暨《大城·知音》人才专场演出举行 - 武汉市人民政府
@@ -91,6 +92,7 @@
 - [12-27 00:47][金十数据] 【航班追踪数据显示，多架美国空军加油机飞往佛罗里达州或准备转场】金十数据12月27日讯，公开航班追踪数据显示，12月25
 - [12-27 00:27][金十数据] 凯投宏观高级气候与大宗商品经济学家哈马德·侯赛因：从整体来看，强势美元以及美联储进一步收紧货币政策的预期仍在给黄金带来压
 - [12-27 00:07][金十数据] 【沙特称拦截胡塞武装导弹 碎片坠落致2死24伤】金十数据12月27日讯，沙特阿拉伯民防总局26日发表声明说，也门胡塞武装
+- [12-26 23:51][海外AI前沿] Anthropic Stock Faces Valuation Concerns as Investors Await 
 - [12-26 23:42][海外AI前沿] Anthropic’s Opus 5.6 Guardrails Face Scrutiny - remio
 - [12-26 23:40][路透] Two women killed in Riyadh by shrapnel from intercepted Hout
 - [12-26 23:31][WSJ（追踪）] Sarah Huckabee Sanders Says Tax Cuts, Not Populism, Are the 
@@ -100,7 +102,6 @@
 - [12-26 23:14][美国贸易政策] China pledges retaliatory measures if U.S. enacts chip expor
 - [12-26 23:06][美国贸易政策] Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warni
 - [12-26 23:04][美国贸易政策] European Union and the Netherlands push back on new US chip 
-- [12-26 23:04][海外AI前沿] AI can help manage your finances. Banks have concerns - WHEC
 - [12-26 23:00][WSJ（追踪）] Rich Retirees Are Flooding This Florida Town—and Pricing Out
 - [12-26 22:52][路透] Ethiopia calls Sudan border conflict alarming, denies suppor
 - [12-26 22:44][路透] Russia pounds Kyiv with missiles shortly after first Christm
