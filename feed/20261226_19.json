@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26 19:24",
+ "generated_at": "2026-12-26 19:26",
  "slot": "2026-12-26 19:00",
  "window_hours": 2.5,
- "count": 55,
+ "count": 59,
  "items": [
   {
    "uid": "231613a33f9c12bf",
@@ -663,6 +663,54 @@
    "zh_sum": "",
    "body": "Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaXBsVGdOc2lUU3dpdE5GV3lLdFZrQ3FNU2d2b2pzMkdHSWF4OW5vYzh3S1o1ODBEeWF0VzVwN2VMTGI3RjRNM0VDTmdIR0lrS01WY1U1LWxRM2FXRTFoNFY2Q2FRVFRoRmJ6MzRYTndCYmJocnBKdFR2akoxaVRkQ1NhM01STWtMVjR4djM3UkZOeDhmYVdsd1VR?oc=5"
+  },
+  {
+   "uid": "4aa0be986ea38043",
+   "t": "12-26 19:25",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 - 国家宗教事务局",
+   "zh_sum": "",
+   "body": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 国家宗教事务局",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeW45TmNmU0NwRmtIbDFkZlY2aUFNWWpxNVYtaWNZNkxWMkZEcGpRRndOR2gxaTBVVVU5Ukw3UUo2YVlJUkxUVjB6XzY0aUhEano0dVJLQkhmY3lNVDh2WjZMU09lZkNOZjRHTGZyOU5vR0Vja2V1SG9ra29KQ1VjNVhaay0tY0NnVUVaUkRR?oc=5"
+  },
+  {
+   "uid": "64652f6f2efad2fb",
+   "t": "12-26 19:11",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "孙喜民，已任济南市政府党组书记",
+   "zh_sum": "",
+   "body": "据济南日报消息，12月26日，济南市委理论学习中心组进行集体学习。市委书记刘强主持学习并讲话，市委副书记、市政府党组书记孙喜民，市委副书记杨峰和市委常委等参加...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfnkxz5781193.shtml"
+  },
+  {
+   "uid": "9d2713eec85edb2d",
+   "t": "12-26 19:24",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【日本多地大雪致大量航班取消和列车停运】金十数据12月26日讯，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气",
+   "zh_sum": "",
+   "body": "【日本多地大雪致大量航班取消和列车停运】金十数据12月26日讯，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。报道说，受降雪影响，截至当地时间26日15时，日本国内已有117个航班取消，部分高速路段封闭。",
+   "url": ""
+  },
+  {
+   "uid": "77e2f0597a3c8141",
+   "t": "12-26 09:04",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Overseas AI Regulation Watch: If an AI Causes an Accident, W",
+   "zh_sum": "",
+   "body": "Overseas AI Regulation Watch: If an AI Causes an Accident, Who Do You Notify and Who Stops It? Considering US Laws and Bills｜チームみらい【公式】 note",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CZ1ZXc0VZbzh1aHg0b1oweVFUZTVUWjBteTlMUTZiSWx6cFE1bTN6dlBlMGliUnBTenIwYlFxd1RYRGxGbmhRQXVCRjctdGpWZzNEcUozRVR2Q2hlS3E1bGhR?oc=5"
   }
  ]
 }
