@@ -1,12 +1,12 @@
 {
  "day": "2026-12-27",
- "generated_at": "2026-12-27 19:33",
+ "generated_at": "2026-12-27 19:36",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 772,
+ "count": 782,
  "by_zone": {
-  "domestic": 416,
-  "international": 356
+  "domestic": 424,
+  "international": 358
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -9273,6 +9273,126 @@
    "zh_sum": "",
    "body": "12月27日，商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问。",
    "url": "https://wallstreetcn.com/livenews/3221319"
+  },
+  {
+   "uid": "f28ce68ba3608ada",
+   "t": "12-27 19:33",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "医疗AI再添新合作 百洋携手华为云共建医疗垂直大模型 - 东方财富",
+   "zh_sum": "",
+   "body": "医疗AI再添新合作 百洋携手华为云共建医疗垂直大模型 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yNHhmQmx1cWFuVDJqRV9aTmM4MkFRNTA5bkhPbm5WQXh1RHVxeVBBSkpGc1ZtUmcxSU05OHN5UzVRdFY5NEFtZ2lMSkJXZk5iUm5ZWlRBb3VwTVR2SGFSdE9Gbw?oc=5"
+  },
+  {
+   "uid": "ff2a16667321e921",
+   "t": "12-27 18:58",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "广西召开人工智能赋能教师发展现场会全区教师人工智能素养全覆盖培训启动- 中国日报网 - China Daily",
+   "zh_sum": "",
+   "body": "广西召开人工智能赋能教师发展现场会全区教师人工智能素养全覆盖培训启动- 中国日报网 China Daily",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Dcmd0WXl2RUh5NGxBNjlFa05Bci1Nb1E3bXNXS18xd0tsYlhESnhscHBFVEJFZTNrSkQyQzZ0cEJtSXp3NHZvMElSdEVFbHRtZzIxcnNhUV90UFdMZTI1eUFZbWhmMGliVkp2MFNYQnBiVHlrS2dPaTV2VVc?oc=5"
+  },
+  {
+   "uid": "8ac9eaedef123e0f",
+   "t": "12-27 18:18",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "67所高校、2300余支队伍，北京市大学生“人工智能+”创新大赛举办 - 北京日报",
+   "zh_sum": "",
+   "body": "67所高校、2300余支队伍，北京市大学生“人工智能+”创新大赛举办 北京日报",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWt6S0Y0TXA1VWZGZ2JaZU1KSjYzemJ3RU41RVdQWjhwX05FN0d6bllWdV9oZVRCZU9WZ2xUYUFnSlo4cnZvVkUwZVo2SXRUNS1kT3AwdXhaYXVSRzhLYVpsQ2hEM0M2TG1uOXNtNU8xdl9TZTZjNWZ0cjZnUnZ3VnlUNmwydmJYWGdpSmxSbzRVdllOeFVNUXN4alA4TmxqM1BuUzZpSWtLN3dUbXc?oc=5"
+  },
+  {
+   "uid": "d80e300e68805691",
+   "t": "12-27 19:32",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "娃哈哈巢湖工厂关停 部分员工的补偿款已经到账",
+   "zh_sum": "",
+   "body": "转自：财联社【娃哈哈巢湖工厂关停 部分员工的补偿款已经到账】财联社12月27日电，娃哈哈巢湖工厂一位生产主管于12月26日向记者证实，该工厂已经在12月24日关停...",
+   "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5889635.shtml"
+  },
+  {
+   "uid": "0e6cec38017c8198",
+   "t": "12-27 19:22",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "资讯速递丨“职”通未来：本周招聘信息（第72期）",
+   "zh_sum": "",
+   "body": "▌来源：迎泽区公共就业服务中心校 对：董德洲责 编：李晓翠 王 乾 谢凌怡审 核：王 蕾",
+   "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqpwu5889819.shtml"
+  },
+  {
+   "uid": "91f7ea35ed7c9def",
+   "t": "12-27 19:06",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "新城冬日食单：四家馆子，一条“从饿到饱”的体感线",
+   "zh_sum": "",
+   "body": "到了冬天，饿得快。风一吹，胃里那点存货就空了。但吃也有吃的讲究：先垫一口不顶的，再上硬货扛饿，吃到半饱换桌菜缓一缓，最后拿一笼包子收口。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqpwu5888907.shtml"
+  },
+  {
+   "uid": "ecfc8a5f0e482139",
+   "t": "12-27 19:04",
+   "src": "辽沈晚报",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "辽宁升温开启，下周二多地最高气温将重返0℃！元旦前后却要大反转，沈阳将有中雪",
+   "zh_sum": "",
+   "body": "今早的辽宁还是嘎嘎冷好在从午后开始气温回升了今天午后有地方的最高气温来到了-5℃左右未来三天气温还会进一步回升全省大部分地区气温将回升4℃～8℃先是明天白天全省继续小...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqpwu5889508.shtml"
+  },
+  {
+   "uid": "c06c486ec5ae5dee",
+   "t": "12-27 19:03",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【听】12月27日鹤岗新闻联播",
+   "zh_sum": "",
+   "body": "（来源：鹤岗融媒） 1.温室藏暖意 南果落北疆 2.2026年度“黑龙江人才周”我市企事业单位校园引才活动笔试举行 3.宣讲润检心 聚力兴国企 4...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfqpwu5888748.shtml"
+  },
+  {
+   "uid": "49f2bbd28d9f3139",
+   "t": "12-27 17:42",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Israeli shelling damages water pumping station in southern S",
+   "zh_sum": "",
+   "body": "Israeli shelling damages water pumping station in southern Syria Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5"
+  },
+  {
+   "uid": "e4e884f87e6c71f7",
+   "t": "12-27 10:06",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁 - 东方财富",
+   "zh_sum": "",
+   "body": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wcno2YmVLTklMS3VZaFNNbGNoV0R3d0NrRktQcDNfN3RVRjV6V2dDMGZpMVZVZUl6QjB3WkgxSDY4V0ZrY2NkSFZrS1AxRkpWcGRwcmlHVzhHYjJVaUVLdw?oc=5"
   }
  ]
 }
