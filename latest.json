@@ -1,12 +1,12 @@
 {
  "day": "2026-12-27",
- "generated_at": "2026-12-27 22:28",
+ "generated_at": "2026-12-27 22:30",
  "cumulative": true,
  "window_hours": 4.0,
- "count": 922,
+ "count": 919,
  "by_zone": {
-  "domestic": 517,
-  "international": 405
+  "domestic": 512,
+  "international": 407
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -9671,18 +9671,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Jb3RXR3h5bEUybndnQWJ4azE4b2lzWDZsOVo5Ry1hY1pXUl9qcDFNSVRfcjhuZEszbEFhb0VmR2Y5Y1ZEbU95RW9rSEcyRVhKY3VGenV1M3pEU28tNGRPQ1FR?oc=5"
   },
   {
-   "uid": "dc3830de27f4eb99",
-   "t": "12-27 20:07",
-   "src": "国内政策",
-   "zone": "domestic",
-   "cat": "cn_dept",
-   "important": 0,
-   "zh_title": "【早报】深夜，热门中概股集体上涨；潘功胜与吴清举行会谈；央行今日开展2000亿元MLF操作 - 财联社",
-   "zh_sum": "",
-   "body": "【早报】深夜，热门中概股集体上涨；潘功胜与吴清举行会谈；央行今日开展2000亿元MLF操作 财联社",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DMy1ZeGtnTVhxeWZ0R2xUZXpkLUc4dy14aXY3cXhMSVdrcVVHRW1hdHFZdzBfd0tpa3Riejg2N0tsaDc1NV9qYw?oc=5"
-  },
-  {
    "uid": "0a92ac50aedc992d",
    "t": "12-27 20:07",
    "src": "国内AI动态",
@@ -9693,6 +9681,18 @@
    "zh_sum": "",
    "body": "2026金砖国家职业技能大赛——人工智能多模态与电子设计技术赛项举办 光明网",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaczd5OW95OE4yc1ZvQ3pjZEFBM3JLM2N4VkJ1dG5uY3ZSVWFUeUNYNFBpMkFlRFBrT29yTUdtT1ZqMXJZZmFtWGhfR2ZfVGc0c2VlSzBoQ1dFLUZBa0REaUptOVY?oc=5"
+  },
+  {
+   "uid": "792670fd19285984",
+   "t": "12-27 20:06",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "聚焦药械源头创新医疗垂直大模型创新平台北京启动_中新社_北京分社 - 北京新闻",
+   "zh_sum": "",
+   "body": "聚焦药械源头创新医疗垂直大模型创新平台北京启动_中新社_北京分社 北京新闻",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwMUJhTFJQLUZtT0xwamJnLVNQSUhqMkR0c2Z2Vjh5dVUtUTdvSXJRVGxqMnpRYk5CZXFRUUhaZGJ3eHllekVQLXpUMkVrSnc4eC1vSTdhaVFrbXFPV0RrVTBPSTkweUJm?oc=5"
   },
   {
    "uid": "a80f541917f24227",
@@ -10235,18 +10235,6 @@
    "url": "https://finance.eastmoney.com/news/11219,202612273965277528.html"
   },
   {
-   "uid": "a93a00e9780d8bdf",
-   "t": "12-27 21:31",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
-   "zh_sum": "",
-   "body": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
-   "url": "https://wallstreetcn.com/livenews/3221340"
-  },
-  {
    "uid": "a12a618298cd0ba1",
    "t": "12-27 21:28",
    "src": "时代周报",
@@ -10293,18 +10281,6 @@
    "zh_sum": "",
    "body": "12月27日晚8点，东方甄选直播间迎来了一场颇为特别的“酒局”。新东方创始人、东方甄选CEO俞敏洪与宝丰酒业董事长王若飞、泸州老窖副总经理张宿义、珍酒李渡董事长吴向东三位酒圈大佬罕见同框，就合作故事、直播溯源、技术创新与年轻化等话题进行交流，一直持续到晚上10点。直播中，吴向东透露这是他第一次见到俞敏洪，感叹对方“到处跑这么累，但精神状态非常好，还是很有活力”。",
    "url": "https://finance.eastmoney.com/news/11219,202612273965276530.html"
-  },
-  {
-   "uid": "c6ae5feebfadf5ea",
-   "t": "12-27 21:11",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "中信建投研报认为，算力网是当前“六张网”中景气最强的建设方向，市场定价正由政策与资本开支预期转向订单、盈利和现金流兑现。",
-   "zh_sum": "",
-   "body": "中信建投研报认为，算力网是当前“六张网”中景气最强的建设方向，市场定价正由政策与资本开支预期转向订单、盈利和现金流兑现。2026年以来，算力网景气度持续高于过去五年均值，5月以来连续位居“六张网”首位，后续仍需实际资本开支、设备交付和工程实施验证。建设提速后，资源接入能否转化为商业调用成为关键。目前约60%的智能算力纳入国家级监测，但商业化拐点仍需跨域付费订单、实际付费卡时和平台结算收入连续增长来确认。供需层面，高性能、低时延和软硬件适配良好的资源仍较紧缺，部分新增设施仍在爬坡。映射到产业链，设备端看交付与毛利率，工程端看利润与回款，运营端看付费利用率与现金流；长期资产则重点考察合同期限、收缴记录与现金流稳定性。",
-   "url": "https://wallstreetcn.com/livenews/3221339"
   },
   {
    "uid": "0bd8384e0587b1a2",
@@ -10415,18 +10391,6 @@
    "url": "https://wallstreetcn.com/livenews/3221335"
   },
   {
-   "uid": "495370c09a4e1013",
-   "t": "12-27 20:35",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "中信建投研报认为，当前市场“低位置、低量能、政策托底”，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件",
-   "zh_sum": "",
-   "body": "中信建投研报认为，当前市场“低位置、低量能、政策托底”，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件仍然清晰。当前市场轮动快、追高性价比低，行业配置宜采用“底仓+逢低+主题”的三层结构。整体上，用红利底仓降低组合波动，用消费和科技逢低增强收益，用跨年主题提供弹性。行业重点关注：银行、公用事业、交通运输、食品饮料、美容护理、国产算力、半导体设备材料，主题关注：稀土永磁、商业航天、脑机接口、具身智能、网络安全、量子密码等。",
-   "url": "https://wallstreetcn.com/livenews/3221334"
-  },
-  {
    "uid": "f5abb6a84398b8c5",
    "t": "12-27 14:07",
    "src": "国内AI动态",
@@ -10439,18 +10403,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odUp6Sldqc0YyWV9qemVjcFRsSmNkZzFsUFRUajMzQzhYdWctQVpUMUxVS0pQYkJJbXZ1cUNtb2VxQzMzeHZadzFjVTE1NmVyM3NFajBfS0xlclp5VDd0Uw?oc=5"
   },
   {
-   "uid": "a4012e783224b660",
-   "t": "12-27 20:22",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "地平线宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。根据相关认购协议，比亚迪拟以每股",
-   "zh_sum": "",
-   "body": "地平线宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。根据相关认购协议，比亚迪拟以每股3.439港元的价格认购地平线约1.134亿股B类普通股，认购金额约3.9亿港元。同时，地平线将向比亚迪发行约0.929亿份非上市认股权证，初始行使价为每股4.20港元，较本次股份认购价格溢价约22.1%。若认股权证悉数行使，潜在投资总金额将达到约7.8亿港元。此外，比亚迪就本次认购股份作出交割后一年内的禁售承诺。",
-   "url": "https://wallstreetcn.com/livenews/3221333"
-  },
-  {
    "uid": "9adcbd2e87e7843b",
    "t": "12-27 20:01",
    "src": "中国证券报",
@@ -10461,18 +10413,6 @@
    "zh_sum": "",
    "body": "新华财经北京12月27日电（记者连润、熊彦莎）瀚海多澜，蓄能远航。面对复杂多变的全球经贸环境，今年以来，中国外贸以韧性破局、以创新蓄能，依托完备产业链抢抓数智经济新机遇，提升“制造+服务”综合竞争力，持续扩大高水平自主开放，在承压中彰显发展定力，在转型中积蓄增长动能，交出高质量发展的新答卷。创新赋能：外贸结构向优前沿应用场景，是观察中国制造出海结构变化的鲜活窗口。",
    "url": "https://finance.eastmoney.com/news/11219,202612273965260458.html"
-  },
-  {
-   "uid": "ebfbea87e9ec04ad",
-   "t": "12-27 20:00",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
-   "zh_sum": "",
-   "body": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
-   "url": "https://wallstreetcn.com/livenews/3221332"
   },
   {
    "uid": "3c7dc3e5351a31ef",
@@ -10653,30 +10593,6 @@
    "zh_sum": "",
    "body": "China completes US trade probes as American farmers face uncertainty over 2027 exports AgroLatam",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHNzc004eDQycktMRGppdG0yZGJhMllXd3M1WUVIal9zSndoWEpSRXcxMUhwdG8yOU1QdXc4WFdMb18xOVA4V0dYQUFtdHFoX0VWLWNtdkZkNVBuazhGSzNaNlFRcEdEUV9LcmF2aFZtY3l5cW5aM2N4TmRoSHJVYllDNWdfbWNoMEFMN08tMFB2VE5MNExUM3lQbEdLZGxSSFRlZkE0M0Vhd1hVYkExd0RhTHhXaDJGcXdod3JfSQ?oc=5"
-  },
-  {
-   "uid": "8279fc77d95c7e37",
-   "t": "12-27 20:32",
-   "src": "WSJ（追踪）",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "12 Clint Eastwood Movies That Shaped America and His Icon St",
-   "zh_sum": "",
-   "body": "12 Clint Eastwood Movies That Shaped America and His Icon Status WSJ",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHRHo4N00wem1tYTExNHo0NXlpNF8wcTExQkZGN2NGNUZSc19DVVBaRVVaTUxyRUd6U2xjWVh6Wk5ldjFoQXNHS1NhX01TZmdGYjA1ekhxYjNKWDZ0VHR5d0tGWWtMcEdIRVZiSmR0WGN3QzBRMi1RMlpYR01uZw?oc=5"
-  },
-  {
-   "uid": "5488982357a3b745",
-   "t": "12-27 20:30",
-   "src": "路透",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Iraq appoints new navy and air defence commanders amid heigh",
-   "zh_sum": "",
-   "body": "Iraq appoints new navy and air defence commanders amid heightened security alert Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5"
   },
   {
    "uid": "d7167bf294e77c00",
@@ -10895,16 +10811,16 @@
    "url": ""
   },
   {
-   "uid": "0a26e0e3df094b35",
-   "t": "12-27 21:04",
-   "src": "金十数据",
+   "uid": "5488982357a3b745",
+   "t": "12-27 20:30",
+   "src": "路透",
    "zone": "international",
-   "cat": "industry",
+   "cat": "other",
    "important": 0,
-   "zh_title": "【以军证实空袭黎巴嫩贝卡地区真主党武器设施】金十数据12月27日讯，当地时间27日，以色列国防军发表声明说，以军当天在黎",
+   "zh_title": "Iraq appoints new navy and air defence commanders amid heigh",
    "zh_sum": "",
-   "body": "【以军证实空袭黎巴嫩贝卡地区真主党武器设施】金十数据12月27日讯，当地时间27日，以色列国防军发表声明说，以军当天在黎巴嫩贝卡地区实施两轮空袭，目标包括黎巴嫩真主党使用的一处原武器生产设施和一处武器储存设施。声明说，27日早些时候，以军在发现真主党人员活动后，空袭了一处曾用于生产导弹的军事设施。该设施此前曾多次遭以军空袭，此次行动旨在阻止真主党恢复武器生产能力。27日上午，以色列空军另行空袭了贝卡地区一处武器储存设施，以军指称设施内存放有一套处于待发状态的发射装置和大量武器。据黎巴嫩方面当天稍早时消息，以色列战机对黎巴嫩东部山区发动了一系列空袭。",
-   "url": ""
+   "body": "Iraq appoints new navy and air defence commanders amid heightened security alert Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5"
   },
   {
    "uid": "c7ed9c24ff153acf",
@@ -11027,6 +10943,30 @@
    "url": "https://finance.eastmoney.com/news/11231,202612273965277476.html"
   },
   {
+   "uid": "a93a00e9780d8bdf",
+   "t": "12-27 21:31",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
+   "zh_sum": "",
+   "body": "据猫眼专业版数据，电影《复仇者联盟5》上映12天，总票房突破10亿元。",
+   "url": "https://wallstreetcn.com/livenews/3221340"
+  },
+  {
+   "uid": "c6ae5feebfadf5ea",
+   "t": "12-27 21:11",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "中信建投研报认为，算力网是当前“六张网”中景气最强的建设方向，市场定价正由政策与资本开支预期转向订单、盈利和现金流兑现。",
+   "zh_sum": "",
+   "body": "中信建投研报认为，算力网是当前“六张网”中景气最强的建设方向，市场定价正由政策与资本开支预期转向订单、盈利和现金流兑现。2026年以来，算力网景气度持续高于过去五年均值，5月以来连续位居“六张网”首位，后续仍需实际资本开支、设备交付和工程实施验证。建设提速后，资源接入能否转化为商业调用成为关键。目前约60%的智能算力纳入国家级监测，但商业化拐点仍需跨域付费订单、实际付费卡时和平台结算收入连续增长来确认。供需层面，高性能、低时延和软硬件适配良好的资源仍较紧缺，部分新增设施仍在爬坡。映射到产业链，设备端看交付与毛利率，工程端看利润与回款，运营端看付费利用率与现金流；长期资产则重点考察合同期限、收缴记录与现金流稳定性。",
+   "url": "https://wallstreetcn.com/livenews/3221339"
+  },
+  {
    "uid": "6c7fc3084faa9b1c",
    "t": "12-27 21:05",
    "src": "华尔街见闻",
@@ -11039,16 +10979,28 @@
    "url": "https://wallstreetcn.com/livenews/3221337"
   },
   {
-   "uid": "93d8d30b7c3626dd",
-   "t": "12-27 09:45",
-   "src": "海外AI前沿",
+   "uid": "495370c09a4e1013",
+   "t": "12-27 20:35",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "中信建投研报认为，当前市场“低位置、低量能、政策托底”，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件",
+   "zh_sum": "",
+   "body": "中信建投研报认为，当前市场“低位置、低量能、政策托底”，估值与拥挤度改善，有望演绎低量筑底后的结构性修复，但外部约束条件仍然清晰。当前市场轮动快、追高性价比低，行业配置宜采用“底仓+逢低+主题”的三层结构。整体上，用红利底仓降低组合波动，用消费和科技逢低增强收益，用跨年主题提供弹性。行业重点关注：银行、公用事业、交通运输、食品饮料、美容护理、国产算力、半导体设备材料，主题关注：稀土永磁、商业航天、脑机接口、具身智能、网络安全、量子密码等。",
+   "url": "https://wallstreetcn.com/livenews/3221334"
+  },
+  {
+   "uid": "a4012e783224b660",
+   "t": "12-27 20:22",
+   "src": "华尔街见闻",
    "zone": "international",
    "cat": "other",
    "important": 0,
-   "zh_title": "U.S. bill would require identity checks to download certain ",
+   "zh_title": "地平线宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。根据相关认购协议，比亚迪拟以每股",
    "zh_sum": "",
-   "body": "U.S. bill would require identity checks to download certain AI models news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlpVSUl4dWxlME9FSXJ5SXBhanlSR0lrSFQxbzVFZGJta0pEdlBFWk5qZTV1OUZUVjNNTFhoUE9xWENkUWtTdnVHRXJuRmJlUTBrRmtMNWg2dW41Si14enYxQmJtcXBxWDBZdjhlRnVtdUlRMFNsaTFPZHBrYjNZOXJDa1VjYW5kalNzNkxyWGFfUjZ3ZVlxeEdqeHZiQQ?oc=5"
+   "body": "地平线宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。根据相关认购协议，比亚迪拟以每股3.439港元的价格认购地平线约1.134亿股B类普通股，认购金额约3.9亿港元。同时，地平线将向比亚迪发行约0.929亿份非上市认股权证，初始行使价为每股4.20港元，较本次股份认购价格溢价约22.1%。若认股权证悉数行使，潜在投资总金额将达到约7.8亿港元。此外，比亚迪就本次认购股份作出交割后一年内的禁售承诺。",
+   "url": "https://wallstreetcn.com/livenews/3221333"
   },
   {
    "uid": "3a31d0bdfebf7b17",
@@ -11073,6 +11025,18 @@
    "zh_sum": "",
    "body": "苏联作家高尔基曾说，“书籍是人类进步的阶梯”。而近日多家媒体爆料，书籍正在以“粉身碎骨”的方式，沦为AI模型进阶的养料。据报道，多家美国AI巨头通过大量购买实体书、拆脊扫描后销毁的方式，低成本获取AI模型训练语料。这种破坏性扫描已引发版权保护、文化传承等方面的巨大争议。",
    "url": "https://finance.eastmoney.com/news/11383,202612273965272658.html"
+  },
+  {
+   "uid": "ebfbea87e9ec04ad",
+   "t": "12-27 20:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+   "zh_sum": "",
+   "body": "江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+   "url": "https://wallstreetcn.com/livenews/3221332"
   }
  ]
 }
