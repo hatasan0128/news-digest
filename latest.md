@@ -1,4 +1,4 @@
-# 资讯采集 12-28 02:21（当日累积 170 条 · 本轮新增 3 条）
+# 资讯采集 12-28 02:48（当日累积 191 条 · 本轮新增 21 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -172,3 +172,24 @@
 - [12-28 00:32][AI 芯片股] Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks 
 - [12-28 00:18][AI 芯片股] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 202
 - [12-28 02:19][金十数据] 【黎军方否认遭以军袭击建筑内有军事设施】金十数据12月28日讯，当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩
+- [12-28 02:36][青海日报] 从田间到舞台： 花儿民歌的时代价值
+- [12-28 02:36][新浪财经] 北京城市轨道交通运营里程增至987公里
+- [12-28 02:21][上海证券报] 前11个月规模以上工业企业利润增长14.8% 电子行业利润保持高速增长
+- [12-28 02:21][上海证券报] 6.65背后的三重叙事——人民币逆风升值的2026
+- [12-28 02:21][上海证券报] 当资本愿意站到实验室门口——“十五五”券业新使命调研之渤海证券样本
+- [12-28 02:21][上海证券报] “慢”磨品质“快”谋局——南方路机方庆熙的实业辩证法
+- [12-28 02:20][上海证券报] 从工具到智能体 2026公募金融科技“进阶”
+- [12-28 02:20][上海证券报] 光大保德信基金姚石：左侧布局 看好人形机器人的加速验证期
+- [12-27 19:16][量子位] 给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！
+- [12-27 19:06][量子位] 谷歌70条AI使用技巧火了！有人靠一招年省2800元
+- [12-27 19:05][量子位] 中国药企正在探索的肾病方向，被Claude科研猜想曝光了
+- [12-27 18:55][量子位] 刚刚，AI解决马桶水溅屁股难题
+- [12-28 02:23][AI 芯片股] Where Will Micron Stock Be in 5 Years? - Yahoo Finance
+- [12-28 01:30][AI 芯片股] Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the
+- [12-28 00:59][WSJ（追踪）] Vance’s Vision of a Big-Tent GOP Collides With a Party at Wa
+- [12-28 00:33][AI 芯片股] Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Wi
+- [12-28 00:04][AI 芯片股] Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Tha
+- [12-28 02:25][金十数据] 美国总统特朗普：伊朗表示他们的核活动“比以前更强”。这到底是怎么回事？
+- [12-28 00:29][WSJ（追踪）] Opinion | The Marxist Approach to AI - WSJ
+- [12-28 02:35][The Decoder] Google Deepmind rolls out new safeguards to stop Gemini from
+- [12-27 13:06][海外AI前沿] Sinister and Boring - Savage Minds | Substack
