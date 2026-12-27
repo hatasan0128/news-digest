@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28 02:19",
+ "generated_at": "2026-12-28 02:21",
  "slot": "2026-12-28 02:00",
- "window_hours": 4.8,
- "count": 167,
+ "window_hours": 2.5,
+ "count": 170,
  "items": [
   {
    "uid": "5fb2caf2053a5779",
@@ -2007,6 +2007,42 @@
    "zh_sum": "",
    "body": "2026年收官在即，美股市场在年末走出一轮显著的冲高回落行情。行情承压的背后，是通胀黏性与美联储重启紧缩周期的现实制约。当地时间12月9日，美联储宣布加息25个基点。高利率重回视野叠加AI（人工智能）资本支出进入深水区，市场对2027年美股走势的分歧明显加大。",
    "url": "https://forex.eastmoney.com/news/11228,202612273965296376.html"
+  },
+  {
+   "uid": "37eaa09595f4a0c4",
+   "t": "12-28 00:32",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks ",
+   "zh_sum": "",
+   "body": "Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market Barron's",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXo3VkE3a2tPQ18yYWFVNnc2TnlleUNlOGVvZXNvUW9sVVFUeHBOWmRJb2Zwbkh2QXgwSGMzTDZUME9aRkFBWGFOc3NhQnR2Z3FHOVR5Uy1qc01xSkJ4VVIzLVBJV0l1MERYeWk1djBwWUlKSk9mc1N5TFBRbTRrUElMdUg3TC1kSmdZVWVDelJpQkRyXzJUZl91d1FIWXZzRmJqSVpJT3dhQ01GcExibWZPbXU?oc=5"
+  },
+  {
+   "uid": "ee124d4c4cf956cf",
+   "t": "12-28 00:18",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 202",
+   "zh_sum": "",
+   "body": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5"
+  },
+  {
+   "uid": "beb8559a1e42058b",
+   "t": "12-28 02:19",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【黎军方否认遭以军袭击建筑内有军事设施】金十数据12月28日讯，当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩",
+   "zh_sum": "",
+   "body": "【黎军方否认遭以军袭击建筑内有军事设施】金十数据12月28日讯，当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩巴勒贝克地区纳比希特镇的民宅发动空袭，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥了以方关于这些房屋内设有军事设施的说法，强调遭袭建筑均无任何军事用途。黎军方表示，此次空袭是以色列持续袭击黎巴嫩、侵犯黎国家主权的又一例证，公然违反有关停火安排及国际法。黎军方同时谴责以色列持续占领黎巴嫩部分领土，并屡次侵犯黎巴嫩陆地边界。",
+   "url": ""
   }
  ]
 }
