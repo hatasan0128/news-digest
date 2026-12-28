@@ -1,4 +1,4 @@
-# 资讯采集 12-29 01:41（当日累积 224 条 · 本轮新增 224 条）
+# 资讯采集 12-29 01:41（当日累积 235 条 · 本轮新增 235 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -33,7 +33,6 @@
 - [12-29 00:45][新华社] 美军参联会主席：美军战机仍在空中待命
 - [12-29 00:40][新浪财经] 叶圣陶：“我是编辑”
 - [12-29 00:40][新浪财经] 砀山县良梨镇：少年诵诗迎佳节 雅韵流芳满梨乡
-- [12-29 00:37][华尔街见闻] 明晟公司MSCI北欧国家指数涨0.6%，报412.67点，创最近至少一年来收盘新高。 在十个板块中，北欧医疗保健板块涨幅
 - [12-29 00:24][三湘都市报] 【开栏语】
 - [12-29 00:24][三湘都市报] 今年最后几天晴好，元旦将湿冷开场
 - [12-29 00:22][新浪财经] 一外卖平台站点2年发生18起事故致2人死亡，负责人被采取刑事强制措施
@@ -74,8 +73,8 @@
 - [12-28 22:54][财联社] AI芯片越做越大 台积电、三星争相“改圆为方”！谁将率先受益？
 - [12-28 22:52][证券时报网] 南京：要纵深推进经济转型攻坚突破，加快产业转型升级
 - [12-28 22:51][央视新闻] 古巴政治团体和民间组织呼吁民众抗议美国军事打击
-- [12-28 22:51][中国证券报·中证网] 市场监管总局：加快建设全方位、多层次、立体化市场监管体系
 - [12-28 22:51][观点网] 超十家芯片与元器件厂涨价函定元旦后 中芯产能利用率97.3%
+- [12-28 22:51][中国证券报·中证网] 市场监管总局：加快建设全方位、多层次、立体化市场监管体系
 - [12-28 22:47][政事儿] 特朗普：“可能还会对古巴进行更多”军事打击
 - [12-28 22:38][华尔街见闻] 纳斯达克100指数跌幅扩大至1%，标普跌0.5%。
 - [12-28 22:35][华尔街见闻] 半导体ETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股指数ETF、网络股指数ETF等也至多跌约1
@@ -108,6 +107,7 @@
 - [12-29 01:13][路透] Trump's Cuba strikes defy voters' midterm rebuke - Reuters
 - [12-29 01:13][CNBC] Trump says Cuba posed ‘direct threat to our homeland’ after 
 - [12-29 01:13][路透] What we know so far about US strikes on Cuba - Reuters
+- [12-29 01:11][路透] Slovak PM Fico meets Putin in Kremlin, calls for more ceasef
 - [12-29 01:10][Bloomberg] Hedge Funds Privately Meet Trump Officials While Betting on 
 - [12-29 01:01][路透] Wall St falls as China chip bill, Cuba strikes rattle market
 - [12-29 01:01][路透] Focus: Banks’ new No. 1 priority: Keeping hackers out, whate
@@ -119,6 +119,7 @@
 - [12-29 00:47][Bloomberg] Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliat
 - [12-29 00:42][WSJ（追踪）] Stocks Fall After U.S. Strike on Cuba - WSJ
 - [12-29 00:39][CNBC] We’re starting positions in what Jim Cramer calls two genera
+- [12-29 00:38][海外AI前沿] Indian AI startups tweaking global models could face fresh s
 - [12-29 00:23][路透] US urges its citizens in Cuba to shelter in place, remain ou
 - [12-29 00:22][路透] Finland says Putin acknowledged missile incursion, blamed te
 - [12-29 00:19][Bloomberg] US Takes Aim at Cuba With New Strikes on Havana
@@ -134,6 +135,8 @@
 - [12-28 23:56][美国贸易政策] Trump to Let Chip Export Control Bill Become Law Without Sig
 - [12-28 23:52][Bloomberg] Trump Calls Cuba Strike A Success, Warns Against Retaliation
 - [12-28 23:46][路透] UN chief Guterres condemns US strikes on Cuba, calls for de-
+- [12-28 23:42][海外AI前沿] Developers Fight Back as Anthropic Restricts AI Research - 조
+- [12-28 23:12][美联储追踪] Firm dollar and Fed rate hike bets pressure gold - Forex Fac
 - [12-28 23:07][美联储追踪] WTOP Explains: Fed rate hike will hit those with credit card
 - [12-28 23:03][AI 芯片股] Elon Musk is getting the Nvidia treatment that most companie
 - [12-28 23:01][美联储追踪] Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s n
@@ -148,6 +151,7 @@
 - [12-28 21:47][AI 芯片股] Broadcom Launches VMware HyperArmor for AI-Speed Defense - B
 - [12-28 21:43][AI 芯片股] Where Will Micron Stock Be in 2028? - The Motley Fool
 - [12-28 21:33][AI 芯片股] Micron Also Traded at 4 Times Forward Earnings in 2018, and 
+- [12-29 01:40][金十数据] 古巴总统：对古巴的政策不能由佛罗里达州的一小部分人来主导。
 - [12-29 01:40][金十数据] 古巴总统：美国政府企图消灭古巴，愿我们人民的未来不要是死亡。我将美国人民与美国政府区分开来。
 - [12-29 01:37][金十数据] 古巴总统：任何力量都无法阻挡捍卫古巴主权的决心，与一个攻击本国的国家保持外交关系是“不可容忍的”。
 - [12-29 01:36][金十数据] 美国参议院民主党领袖舒默要求立即向全体参议员通报古巴问题，并表示民主党将提交战争权力决议，迫使国务卿鲁比奥、国防部长赫格
@@ -158,14 +162,13 @@
 - [12-29 01:14][金十数据] 【美国延长古巴空域飞行禁令 多家航空公司调整航班】金十数据12月29日讯，当地时间28日，美国联邦航空管理局（FAA）将
 - [12-29 01:13][金十数据] 据俄罗斯国防部：过去一天内，俄防空系统在克拉斯诺达尔边疆区、克里米亚及黑海上空击落了29架乌克兰无人机。
 - [12-29 01:12][金十数据] 【美多名前官员认为古巴并非美国安全威胁】金十数据12月29日讯，在美国28日宣称古巴可能“直接威胁”美国并对古巴进行军事
-- [12-29 01:02][华尔街见闻] 国际铜夜盘收跌0.35%，沪铜收跌1.15%，沪铝收跌0.19%，沪锌收跌0.37%，沪铅收跌0.13%，沪镍收涨0.3
 - [12-29 01:01][金十数据] 伊朗外交部发言人巴加埃：记住美国对古巴的侵略及其对联合国宪章和国际法的践踏。也要记住，欧洲和国际机构的沉默、冷漠与政治算
 - [12-29 00:49][金十数据] 英国海事贸易组织：该船能够依靠自身动力继续航行。
 - [12-29 00:49][金十数据] 英国海事贸易组织：一名船员受伤。
-- [12-29 00:30][华尔街见闻] 欧洲STOXX 600指数收涨0.44%，报661.52点，早盘维持微幅上涨状态——持稳于659点附近，美股开盘后显著扩
 - [12-28 23:29][Bloomberg] Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Sa
 - [12-28 23:21][美国贸易政策] Chip stocks fall as Trump lets AI chip export limits on Chin
 - [12-28 23:21][WSJ（追踪）] Iran Rejects U.S. Move for Direct Negotiations Over War - WS
+- [12-28 23:19][美国贸易政策] Trump reverses course, refuses to sign AI chip export bill o
 - [12-28 23:15][Bloomberg] Viktor Shvets on Investing in a World at War
 - [12-28 23:13][美国贸易政策] Trump refuses to sign tougher AI export control bill — but w
 - [12-28 23:10][路透] US attack on Cuba divides Washington's allies - Reuters
@@ -176,6 +179,9 @@
 - [12-28 22:28][Bloomberg] Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Cur
 - [12-28 22:27][美国贸易政策] The Morning Risk Report: Congress Passes Chip Export Control
 - [12-28 21:47][路透] Russia denounces US strike on Cuba as 'act of unprovoked agg
+- [12-28 21:34][海外AI前沿] An OpenAI model took it upon itself to write poems and plan 
+- [12-28 19:00][海外AI前沿] Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Bi
+- [12-28 18:00][海外AI前沿] How AI Companies Shaped Cybersecurity in 2026 - Infosecurity
 - [12-29 01:39][华尔街见闻] 古巴总统：没有任何力量能够阻止古巴捍卫其主权。 与一个攻击自己国家的国家保持外交关系是“不可容忍的”。 美国政府想要消灭
 - [12-29 01:34][华尔街见闻] 美国参议院民主党领袖Schumer：要求立即向所有参议员通报古巴相关情况。 将勒令国务卿鲁比奥、国防部长赫格塞思等人公开
 - [12-29 01:27][华尔街见闻] 当地时间28日，以色列国防军将负责跨境作战的原纵深司令部改组为“机器人、自主与纵深”军种，简称“机器人”军种。这是继陆军
@@ -185,17 +191,20 @@
 - [12-29 01:11][新华社] 美多名前官员认为古巴并非美国安全威胁
 - [12-29 01:10][华尔街见闻] 周一（12月28日，小长假归来）欧市尾盘，德国10年期国债收益率跌0.7个基点，报3.255%，日内交投于3.284%-
 - [12-29 01:04][华尔街见闻] 伊朗外交部发言人巴加埃：铭记美国对古巴的侵略及其对《联合国宪章》和国际法的践踏。 同样要铭记欧洲和国际机构的沉默、冷漠和
+- [12-29 01:02][华尔街见闻] 国际铜夜盘收跌0.35%，沪铜收跌1.15%，沪铝收跌0.19%，沪锌收跌0.37%，沪铅收跌0.13%，沪镍收涨0.3
 - [12-29 00:56][华尔街见闻] 周一（12月28日）欧市尾盘，TTF基准荷兰天然气期货涨2.79%，报66.590欧元/兆瓦时，亚太尾盘出现一波V形走势
 - [12-29 00:50][央视新闻] 芬兰、俄罗斯总统通话 讨论导弹越境事件
 - [12-29 00:43][华尔街见闻] 投资者上周将资金涌入新兴市场股票基金，紧接着新一轮地缘政治和贸易紧张局势就动摇了这一资产类别。在截至12月24日的一周内
 - [12-29 00:41][财联社] 美国11月国际贸易逆差达1627亿美元
 - [12-29 00:39][华尔街见闻] 美国民主党参议员、国会参议院外交委员会候任主席库恩斯接受采访时称，美国国务卿鲁比奥于当天凌晨向他“发短信通报对古巴动武计
+- [12-29 00:37][华尔街见闻] 明晟公司MSCI北欧国家指数涨0.6%，报412.67点，创最近至少一年来收盘新高。 在十个板块中，北欧医疗保健板块涨幅
 - [12-29 00:35][华尔街见闻] NYMEX天然气期货跌15%，创2月份以来最大盘中跌幅，关于美国天气转暖的预期削弱消费者对取暖（用电）需求的预期。
-- [12-29 00:33][财联社] 美国财政部拍卖六个月期国债 得标利率4.510% 投标倍数3.02
 - [12-29 00:32][新华国际头条] 一文速览美古关系紧张加剧时间线
+- [12-29 00:32][华尔街见闻] 美国财政部拍卖六个月期国债，得标利率4.510%，投标倍数3.02。
 - [12-29 00:31][华尔街见闻] 美国财政部拍卖690亿美元两年期国债，得标利率4.864%（11月23日报4.7%），投标倍数2.47（前次为2.65）
 - [12-29 00:31][华尔街见闻] Fareye申请印度IPO，寻求发行至多4818万股股票。
 - [12-29 00:30][华尔街见闻] 德国DAX 30指数初步收涨0.60%，报26460.06点。 法国股指初步收涨0.18%，意大利股指初步收涨0.38%
+- [12-29 00:30][华尔街见闻] 欧洲STOXX 600指数收涨0.44%，报661.52点，早盘维持微幅上涨状态——持稳于659点附近，美股开盘后显著扩
 - [12-29 00:24][华尔街见闻] 由于美国国债拍卖结算与假日人员精简的组合限制了可用流动性，从而推高了一般抵押品回购协议的利率，这项与隔夜回购协议挂钩的关
 - [12-29 00:17][华尔街见闻] 在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌。 墨西哥比索兑美元贬值0.4%，暂
 - [12-29 00:16][华尔街见闻] 凯投宏观（Capital Economics）新兴市场首席经济学家William Jackson：无论采取何种形式，古巴
@@ -208,6 +217,8 @@
 - [12-28 23:23][华尔街见闻] 瓦楞原纸夜盘收跌2.63%，聚乙烯、聚丙烯、焦煤至少跌2.28%，焦炭跌1.78%，乙二醇、烧碱、豆一、苯乙烯、铁矿石至
 - [12-28 22:32][华尔街见闻] 美股盘初，英伟达跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeav
 - [12-28 21:48][黄金市场] 金价失守3600美元！美联储2027加息预期压顶，黄金避险光环为何失灵？_金市直播 - 黄金网
+- [12-28 14:52][海外AI前沿] Sinister and Boring: AI Firms and the Publicised Loss of Con
+- [12-28 13:07][海外AI前沿] OpenAI revenue growth slows, misses Q4 targets: FT - Crypto 
 - [12-28 08:00][海外AI前沿] AI Security 2026 Year in Review: 6 Events, 6 Fixes to Make -
 - [12-28 23:38][The Decoder] Anthropic faces criticism over hidden data collection in Cla
 - [12-28 23:33][每日经济新闻] 古巴外长宣布与美断交 否认开发攻击美武器
