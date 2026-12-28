@@ -1,4 +1,4 @@
-# 资讯采集 12-28 20:11（当日累积 812 条 · 本轮新增 199 条）
+# 资讯采集 12-28 20:18（当日累积 944 条 · 本轮新增 132 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -814,3 +814,135 @@
 - [12-28 15:09][央视新闻客户端] 特朗普称美军已对古巴发动精确打击
 - [12-28 11:10][华尔街见闻] 国家能源局发布数据，2026年11月，全国各电力交易机构完成交易电量6646亿千瓦时，同比增长21.2%。从交易范围看，
 - [12-28 10:59][华尔街见闻] 截至12月25日，卓创资讯监测12月全国瘦肉型生猪交易均价为9.80元/公斤，较11月均价下跌0.73元/公斤，环比跌幅
+- [12-28 19:57][国内政策] 关于对《美丽延庆建设2027年行动计划（征求意见稿）》公开征集意见的公告 - 北京市人民政府门户网站
+- [12-28 19:02][国内AI动态] AI智能体安全风险凸显 亚马逊健康助手被“套出”代码潜在漏洞 - 东方财富
+- [12-28 19:00][国内政策] 债市收盘| 央行关注非理性交易，受期货走强带动，10年国债收益率下行1BP - 东方财富
+- [12-28 18:33][国内AI动态] 辅导员班主任联谊会成功举办“AI赋能学生工作”研讨交流会 - 中国科大新闻网
+- [12-28 18:33][国内AI动态] 图书馆2026年“蜗壳AI+信息素养加油站”系列培训圆满收官 - 中国科大新闻网
+- [12-28 20:10][金十数据] 金十图示：2026年12月28日（周一）中国工商银行账户贵金属行情
+- [12-28 18:16][国内AI动态] 英伟达据悉正在对负责测试其人工智能芯片的一个核心部门进行组织架构调整 - 东方财富
+- [12-28 18:08][国内AI动态] 罗格开源国际税大模型发布，探索专业智能新范式 - 同花顺财经
+- [12-28 17:45][国内AI动态] 让AI“读懂”国风音乐！成都高新区AI大模型再添标杆 - 红星新闻
+- [12-28 17:36][国内AI动态] 中国信通院孟楠等：深入推进“人工智能+城市治理”行动 探索面向未来的智慧城市管理模式 - 智慧城市行业分析
+- [12-28 17:24][国内AI动态] 提供约1200个岗位 成都这场招聘会聚焦人工智能产业链 - 四川新闻
+- [12-28 17:00][国内AI动态] 第四届CSIAM人工智能方法与地球系统科学学术研讨会在我校举行 - 南京信息工程大学
+- [12-28 16:36][国内AI动态] 最新财新周刊｜为智能体腾出工位 - 财新
+- [12-28 16:33][国内AI动态] AI 彩云智能体打造 Token 工厂新模式 开辟算力出海新路径 - 通信世界网
+- [12-28 15:34][国内AI动态] 中国戏曲学院成立戏曲人工智能创新实验室 - 新京报
+- [12-28 15:18][国内AI动态] 江西人工智能计算中心、江西数字集团算力中心上线：赣鄱湖Token工厂和算小智智能体正式发布 - 智慧城市行业分析
+- [12-28 14:04][国内AI动态] 新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 - 新华网
+- [12-28 13:23][国内AI动态] 2026中关村人工智能OPC创业者大会在海淀成功举办 - 国际科技创新中心
+- [12-28 20:18][华尔街见闻] 同大股份公告，控股股东潍坊金控拟通过公开征集受让方方式协议转让其持有的公司14.38%股份（1276.66万股），同大集
+- [12-28 20:14][华尔街见闻] 全聚德：拟以集中竞价方式回购股份，资金总额不低于2200万元且不超过4200万元，价格不超过13.35元/股（含），用于
+- [12-28 20:14][华尔街见闻] 中材科技：全资子公司泰山玻璃纤维有限公司拟投资34.1亿元建设年产3000万米特种纤维布项目，利用年产2400万米超低损
+- [12-28 20:11][华尔街见闻] ST如意：市场关注的控股股东及实际控制人变更事宜的传闻，目前尚未形成实质性，存在较大不确定性，对公司短期经营业绩不具有影
+- [12-28 20:10][央视新闻] 国产运12E飞机实现南极首飞
+- [12-28 20:07][新浪财经] 关注 | 2026年度辽宁省“最美家庭”事迹展播（辽阳篇）
+- [12-28 20:07][新浪财经] 烟火起，大集开！宏伟区首届纤城大集 12 月 30 日 9:18 正式启幕 复刻老东北集市风貌，超多开业福利，好吃好玩等
+- [12-28 20:04][中国金融信息网] 北海市“解困保”构建“政策兜底+保险补充”保障体系
+- [12-28 20:03][扬眼] 2175㎡暖心港湾 海州首家新业态劳动者工会服务站启用
+- [12-28 20:01][新浪财经] 镇街动态丨振兴社区：以球会友迎元旦 邻里同乐暖人心
+- [12-28 20:01][新浪财经] 自贸港・白沙加速度丨 白沙：扩容学位供给 厚植育人根基
+- [12-28 20:00][工信部网站] 工信部发布《汽车行业“十五五”技术标准体系建设方案》
+- [12-28 20:00][新浪财经] 贵阳市人民政府关于2027年元旦节期间对部分空域实施临时管制的通告
+- [12-28 20:00][新浪财经] 今起，北京⇌上海，仅需4小时8分
+- [12-28 20:00][新浪财经] 《中华人民共和国进出口税则（2027）》发布
+- [12-28 20:00][新浪财经] 地摊经济在进化，城市怎么打好这张牌？
+- [12-28 19:56][新京报] 公交开进校园，北京工业大学8000名学生的通学路更短了
+- [12-28 19:53][新浪财经] 一图读懂 | 郴州市政协常委会工作报告
+- [12-28 19:51][济南日报] 你好，车间里的“新同事”｜一台机器人的见习日记
+- [12-28 11:47][国内AI动态] 全球AI大模型周调用量榜单出炉：TOP 5中国占四席！DeepSeek占调用量半壁江山，腾讯Hy4.1 flash冲进前
+- [12-28 11:45][国内AI动态] 全球AI创新治理｜兰德公司：人工智能分布式生态的治理挑战 - 复旦发展研究院
+- [12-28 11:30][国内AI动态] 保定校区举办“人工智能赋能工作效率提升”组织员专题培训 - 华北电力大学
+- [12-28 11:29][国内AI动态] 2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐城举办 - 中国科技网
+- [12-28 11:10][国内AI动态] 67所高校、2300余支队伍，北京市大学生“人工智能+”创新大赛举办 - 北京市人民政府门户网站
+- [12-28 10:57][国内AI动态] 72个项目斩获大奖！上地以赛事搭建人工智能创新生态赛场—— - 国际科技创新中心
+- [12-28 15:32][量子位] 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答
+- [12-28 15:02][量子位] openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本
+- [12-28 13:51][量子位] MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务
+- [12-28 11:59][量子位] 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案
+- [12-28 10:58][量子位] 20%任务吃掉80%Token预算！大模型算账指南来了
+- [12-28 08:37][量子位] OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求
+- [12-28 20:01][AI 芯片股] TSMC buys 1,574 acres in Texas as a federal tax credit deadl
+- [12-28 19:48][AI 芯片股] Singapore charges Megaspeed for alleged transfers of Nvidia 
+- [12-28 19:25][美联储追踪] Economists raise 2027 inflation, interest rate fears ahead o
+- [12-28 19:23][AI 芯片股] Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 
+- [12-28 19:07][AI 芯片股] L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastr
+- [12-28 19:01][AI 芯片股] Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks 
+- [12-28 19:00][美联储追踪] US Stocks Rode an Earnings Boom in 2026. What’s Next? - Morn
+- [12-28 18:56][AI 芯片股] Singapore prosecutors charge Megaspeed in case linked to Nvi
+- [12-28 18:23][美联储追踪] Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Sello
+- [12-28 20:13][美国贸易政策] Morning Call Sheet: Cuba strike, chip export controls and Fe
+- [12-28 20:00][Bloomberg] Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecu
+- [12-28 19:49][海外AI前沿] OpenAI’s IPO plans face fresh hurdles as revenue growth slow
+- [12-28 19:44][路透] US strikes Cuban military targets in long-threatened operati
+- [12-28 19:44][路透] Cuba's Diaz-Canel rejects US justification for strike, says 
+- [12-28 19:27][路透] Presidents of Finland, Ukraine discuss Russian cruise missil
+- [12-28 19:22][路透] Iran says no talks with US unless sanctions lifted, naval bl
+- [12-28 19:21][路透] Oil futures stabilise after spike from US strike on Cuba - R
+- [12-28 19:11][路透] Hasina says Bangladesh barred her entry as clashes kill seve
+- [12-28 19:11][美国贸易政策] What to know about how new US chip export curbs would impact
+- [12-28 19:06][路透] Landslide win in Serbia's presidential vote underlines stude
+- [12-28 19:01][WSJ（追踪）] Trump’s Military Attack on Cuba - WSJ
+- [12-28 19:00][WSJ（追踪）] Hotel Stocks Mostly Up After Cuba Strikes - WSJ
+- [12-28 19:00][海外AI前沿] Weekly Recap: NVIDIA Blackwell licenses barred for China and
+- [12-28 18:59][路透] US strikes on Cuba: What we know so far - Reuters
+- [12-28 18:56][路透] US stock futures fall as Cuba strikes, looming chip curbs sa
+- [12-28 18:46][海外AI前沿] OpenAI Misses Revenue Targets: What It Means for ChatGPT and
+- [12-28 18:42][路透] US court temporarily blocks border wall opposed by Native Am
+- [12-28 18:40][路透] South Africa condemns US military strikes against Cuba, fore
+- [12-28 18:30][WSJ（追踪）] These Chip Stocks Offer AI Rewards Without All the Risk - WS
+- [12-28 18:30][WSJ（追踪）] Americans Are Commuting Longer for Far-Flung Houses They Can
+- [12-28 18:29][路透] Global equity funds draw largest weekly inflow in five weeks
+- [12-28 18:25][路透] Cuban state media confirms US strikes on Havana port - Reute
+- [12-28 18:21][美国贸易政策] Chip stocks under pressure as Trump allows export control bi
+- [12-28 18:11][AI 芯片股] Singapore Charges Megaspeed in Nvidia Chip Diversion Case - 
+- [12-28 18:10][美联储追踪] Firm dollar, Fed rate hike bets keep gold under pressure - R
+- [12-28 18:07][美联储追踪] Goldman Sachs sees 2% US GDP growth in 2027, one more rate h
+- [12-28 18:01][AI 芯片股] How One Trader Tried to Ride Out the Nvidia Storm - The New 
+- [12-28 18:00][AI 芯片股] A Once-in-a-Decade Investment Opportunity: How a $10,000 Inv
+- [12-28 18:00][AI 芯片股] Nvidia reshuffles a key organization for testing its AI chip
+- [12-28 18:00][AI 芯片股] The Real Story Behind the Nvidia Chip Scandal - Washington M
+- [12-28 17:43][AI 芯片股] AMD vs. SK hynix: One Offers Explosive Growth Potential, the
+- [12-28 17:36][AI 芯片股] Own Nvidia? Watch Export Probes, Not The Chip Law - Trefis
+- [12-28 17:23][AI 芯片股] AMD vs. SK hynix: One Offers Explosive Growth Potential, the
+- [12-28 16:41][AI 芯片股] Broadcom Stock Is Headed for Another Winning Fourth Quarter.
+- [12-28 15:02][AI 芯片股] Singapore charges Megaspeed with illegally transferring Nvid
+- [12-28 14:31][AI 芯片股] Singapore charges Megaspeed over alleged illegal transfers o
+- [12-28 14:07][AI 芯片股] Singapore Charges Megaspeed Over Transfer of Servers With Nv
+- [12-28 14:00][AI 芯片股] Singapore charges Megaspeed in case linked to Nvidia AI chip
+- [12-28 13:59][AI 芯片股] Singapore lays criminal charges against Megaspeed for conspi
+- [12-28 12:26][AI 芯片股] Singapore formally charges Megaspeed with conspiring to ille
+- [12-28 20:16][金十数据] 墨西哥总统辛鲍姆：墨西哥将始终是对话的桥梁。
+- [12-28 20:16][金十数据] 洲际交易所：截至12月22日当周，布伦特原油投机性净多头头寸增加63,613手至164,170手。
+- [12-28 20:15][金十数据] 【中材科技：子公司拟34.1亿元投建年产3000万米特种纤维布项目】金十数据12月28日讯，中材科技公告，公司全资子公司
+- [12-28 20:15][金十数据] 墨西哥总统辛鲍姆：我们要求无条件尊重古巴的主权和领土完整，并停止任何威胁和平的行动。
+- [12-28 20:15][金十数据] 墨西哥总统辛鲍姆：墨西哥表示坚决反对美国军方对古巴的袭击。
+- [12-28 20:13][金十数据] 【 ST如意澄清：截至目前，如意科技破产事项尚未确定重整投资人】金十数据12月28日讯，ST如意公告，公司关注到网络平台
+- [12-28 20:12][金十数据] 根据最新经纪商挂单数据，国际现货黄金日内跌超1%，现价附近多空挂单集中；国际现货白银徘徊在日低附近，警惕下方空单集中区…
+- [12-28 19:58][黄金市场] 黄金周度展望：美联储加息预期助推年末抛售潮_金市直播 - 黄金网
+- [12-28 19:56][黄金市场] 黄力晨：实际利率上行预期继续压制黄金价格_名家点金 - 黄金网
+- [12-28 18:18][路透] EXCLUSIVE: Sheikh Hasina unlikely to attempt another return 
+- [12-28 18:17][路透] Slovak PM Fico, Putin discuss Ukraine and energy supplies at
+- [12-28 18:12][路透] One dead, four injured after apartment building collapses in
+- [12-28 18:10][路透] EXCLUSIVE: Chinese banks to raise cybersecurity spending in 
+- [12-28 18:08][路透] Cuban envoy to Spain condemns US strike, says Cuba will defe
+- [12-28 18:06][路透] Upbeat dollar drags rupee to one-month low, forward premiums
+- [12-28 18:00][海外AI前沿] AI dominates news headlines in 2026 - Washington Examiner
+- [12-28 17:56][路透] World reacts to US military strikes on Cuba announced by Tru
+- [12-28 17:51][路透] Kremlin calls US strike on Cuba an 'unprovoked act of aggres
+- [12-28 17:07][海外AI前沿] Will Nvidia (NVDA) Face Hurdles In Its $12.93 Billion AI Pla
+- [12-28 17:04][海外AI前沿] CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI La
+- [12-28 17:00][海外AI前沿] Loyal Puli 1.5 launches, Meta's 30B model in 6.9 GB with Ant
+- [12-28 17:00][海外AI前沿] US IPOs Raised A Record $230 Billion. Three Deals Made Up Ne
+- [12-28 16:35][海外AI前沿] OpenAI halts AI experiment after agents begin pursuing own g
+- [12-28 15:43][海外AI前沿] MiniCPM-o-5 on Hugging Face: Empty Repo, No Weights - OrcaRo
+- [12-28 14:21][海外AI前沿] OpenAI’s $1 Trillion IPO Faces Test as Slowing Revenue Force
+- [12-28 13:00][海外AI前沿] Former Facebook CTO Bret Taylor says Sheryl Sandberg's advic
+- [12-28 12:04][AI 芯片股] Singapore charges former Nvidia customer Megaspeed over $162
+- [12-28 11:37][AI 芯片股] Singapore becomes first country to charge Megaspeed in Nvidi
+- [12-28 20:15][华尔街见闻] 当地时间12月28日，航班追踪平台数据显示，由墨西哥viva aerobus航空公司执飞的，原定于28日清晨6时35分从
+- [12-28 20:12][华尔街见闻] 全国市场监管工作会议上介绍，市场监管总局2027年将一体推进法治、信用、智慧、穿透式、全链条全领域监管，加快建设全方位、
+- [12-28 20:09][深圳商报·读创] CES 2027前瞻①｜人形机器人开始干活，谁的生意来了？
+- [12-28 11:55][海外AI前沿] Tech Controversies Of 2026: From OpenAI's AI Agents To Galgo
+- [12-28 11:35][海外AI前沿] Hinton Warns AI May Face a "Chernobyl Moment" in 2027 as Glo
