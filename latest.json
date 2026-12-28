@@ -1,12 +1,12 @@
 {
  "day": "2026-12-28",
- "generated_at": "2026-12-28 10:37",
+ "generated_at": "2026-12-28 10:39",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 603,
+ "count": 613,
  "by_zone": {
-  "domestic": 322,
-  "international": 281
+  "domestic": 329,
+  "international": 284
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -7245,6 +7245,126 @@
    "zh_sum": "",
    "body": "Google DeepMind team leader quits, urges governments to slow AI NewsBreak: Local News & Alerts",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk5WYWVnQ3REdExGU3ZSQ2JycHBpLUlkcF9aekpUQlpnX2x6WEJyMmNrLThqeHpJOHhZajRMQ3g4Q2tLQnY1dlF4OFE4UzhhMTJjV3AwNHdLWkdMdW52NG0zaFh1SXN6aDVtZEZ1YU1iWHlnbWwzTnd4N2VEcWRKZ2tqMVhhX043YnVzYnFsZmY0QWI4M0Uzak11M2EzUTBuRTlMTmJHTkFMZEZFVWxqWUR2QVo5WTZLV1lJNW45OElTZw?oc=5"
+  },
+  {
+   "uid": "a744d3fa1e8c4300",
+   "t": "12-28 10:38",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "智能体时代的工业AI如何走向商业闭环？ - 36Kr",
+   "zh_sum": "",
+   "body": "智能体时代的工业AI如何走向商业闭环？ 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11cXVTWWJtZ3RsX05kUEdWOGx6OFJ0dWR3NThGM1JZWFFHbVlwcW9qY0E5U0RBWnB4U1BQTzRhSnNSSEhIaER5enRfVGIyRC1v?oc=5"
+  },
+  {
+   "uid": "65e5d0d50621c040",
+   "t": "12-28 10:37",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "弹性织物PCB、离子液体电镀铝、原位赋能固态电池……10个智能制造与新材料项目在交易中心集结 - 国际科技创新中心",
+   "zh_sum": "",
+   "body": "弹性织物PCB、离子液体电镀铝、原位赋能固态电池……10个智能制造与新材料项目在交易中心集结 国际科技创新中心",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEMngtQlhETTZhUENsNXdjQVVESHJ6R2d4WGEtTG1DSlhxclBzWk1hWDF5cXdINzFmcS1VbDZiU1I5Q245b24tYVJpRVdDQ0ZsNzc1ckk2T1dtTzdIeFFMaGs5N1VCMjZUMWJPR2szcWU?oc=5"
+  },
+  {
+   "uid": "fa2f3624ce3bf4e2",
+   "t": "12-28 10:39",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进】金十数据12月28日讯，2025年是“十四五”规划的收",
+   "zh_sum": "",
+   "body": "【2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进】金十数据12月28日讯，2025年是“十四五”规划的收官之年，长三角三省一市系统推进《长江三角洲区域一体化发展规划纲要》、《长三角一体化发展规划“十四五”实施方案》等部署落实落地，紧扣一体化和高质量两个关键词，在区域协调、创新协同、基础设施联通、生态环境共保联治、公共服务共享等领域协力合作，区域一体化发展取得实质性进展，在中国式现代化中发挥引领示范作用。测算结果显示，2025年长三角区域发展指数为138.2（以2015年为基期），比2024年提高3.2。“十四五”期间，总指数年均提高3.0，其中，创新共建和绿色共保分项指数提升较快，2025年分别为162.4和169.2，与2020年相比，年均分别提高5.7和5.9；示范引领、协调共进、开放共赢和民生共享分项指数稳步提高，分别为133.2、132.2、110.5和133.3，与2020年相比，年均分别提高2.2、2.9、1.3和2.2。",
+   "url": ""
+  },
+  {
+   "uid": "48c64b37d96e47bf",
+   "t": "12-28 10:34",
+   "src": "新华视点",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为",
+   "zh_sum": "",
+   "body": "新华社北京12月28日电（记者李延霞、张千千）金融法草案12月28日提请十四届全国人大常委会第二十六次会议三次审议，草案三审稿进一步规范金融产品营销行为...",
+   "url": "https://finance.sina.com.cn/china/gncj/2026-12-28/doc-inkfrzyp0263949.shtml"
+  },
+  {
+   "uid": "f4f5c2e21450d981",
+   "t": "12-28 10:33",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "产业和就业当算“一本账”",
+   "zh_sum": "",
+   "body": "（来源：中国台湾网）转自：中国台湾网 产业向哪里延伸，岗位供给就谋划在哪里；岗位需要什么本领，人才培养就教什么；人流动到哪里，权益保障就跟到哪里 重庆餐馆里...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzyi4663164.shtml"
+  },
+  {
+   "uid": "2ed908b2af27dc4a",
+   "t": "12-28 10:28",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "listed",
+   "important": 0,
+   "zh_title": "敏华控股回购93万股 总金额185万港元",
+   "zh_sum": "",
+   "body": "（来源：财菁在线）12月28日，敏华控股（01999）发布公告，2026年12月24日，公司回购股份93万股，回购金额为185万港元。根据回购授权的决议，公司可回购的股份总数为3...",
+   "url": "https://finance.sina.com.cn/china/2026-12-28/doc-inkfrzym5244857.shtml"
+  },
+  {
+   "uid": "3250c401884e937c",
+   "t": "12-28 10:24",
+   "src": "每日经济新闻",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "今日起，往来港澳人才签注政策实施范围扩大至全国，有效期最长5年",
+   "zh_sum": "",
+   "body": "今天，中华人民共和国出入境管理局发布《中华人民共和国出入境管理局关于全面实施往来港澳人才签注政策的公告》，决定自2026年12月28日起...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzyq6110904.shtml"
+  },
+  {
+   "uid": "a759f2ef90966b31",
+   "t": "12-28 10:38",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Trump calls Federal Reserve 'most dangerous enemy' of the U.",
+   "zh_sum": "",
+   "body": "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHMxUG4xTlNJeUNobG9rSm1qdW9oVWJVZ2F2aHhuekFhRWZreVpRMW1ZLTZXTUlCWFBqb0V6aFBqQlpCeVRJc2tueGQyWFkzaHJXMndkVUNLUG1Lazhwdm1WZ3ppRHRoeEdYd0diOUF1RXZEVC1hWUFJd1JMVVppbUlkLWdwU2dwdzhmX3lUczVBS3NLYUhEcGpCWng2dkVfWVdEUXRGclNxN2hyTGc?oc=5"
+  },
+  {
+   "uid": "dadee9a62cb75b2a",
+   "t": "12-28 10:39",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "【日本央行意见摘要：日元贬值加剧通胀担忧，支持继续加息】金十数据12月28日讯，日本央行周一公布的12月货币政策会议的摘",
+   "zh_sum": "",
+   "body": "【日本央行意见摘要：日元贬值加剧通胀担忧，支持继续加息】金十数据12月28日讯，日本央行周一公布的12月货币政策会议的摘要显示，多名政策委员会成员认为，日元疲软是推动物价上涨的风险因素，这也表明日元贬值是央行决定加息的原因之一。一名委员会成员表示：“近期日元贬值令人担忧，随着汇率对物价的影响不断增强，物价进一步超出预期水平的风险正在上升。”该成员补充称：“在本次货币政策会议上推迟上调政策利率，将带来相当大的风险。”意见摘要中，多名政策委员会成员提及汇率波动，表明日本央行对日元疲软可能加剧通胀的担忧正在升温。目前日元兑美元汇率徘徊在162附近，距离此前触发美日自1998年以来首次联合买入日元干预的水平已不远。",
+   "url": ""
+  },
+  {
+   "uid": "d5891d3998f766dc",
+   "t": "12-28 09:19",
+   "src": "黄金市场",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "นักวิเคราะห์: ตลาดหุ้นสหรัฐฯ ยังไม่มีความเสี่ยงฟองสบู่แตก แต",
+   "zh_sum": "",
+   "body": "นักวิเคราะห์: ตลาดหุ้นสหรัฐฯ ยังไม่มีความเสี่ยงฟองสบู่แตก แต่ต้องระวัง 2 กลุ่มอุตสาหกรรมนี้ Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1Q0eVg3Z0V2b3E1b3FQTVdOR1JMenB4MnRPOFZzWmE1QVVwLUZxYkFQSkpFMU9DNDVFOGpLSC0xQjhWeGtfWC1ZNzhvT21wM3lCZkUxX20wUmprYWZBMl9Wc1JRN28yQlNFaTlVUHJ4S0pCbFRWS2RDQlZ0S2l4LUJQYThvVGp3SFhoZFFqZHJyU3QtT0J0UllzU3Y1Y3lNdlFr?oc=5"
   }
  ]
 }
