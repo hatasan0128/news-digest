@@ -1,4 +1,4 @@
-# 资讯采集 12-30 00:55（当日累积 106 条 · 本轮新增 106 条）
+# 资讯采集 12-30 00:57（当日累积 111 条 · 本轮新增 5 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -108,3 +108,8 @@
 - [12-29 23:48][华尔街见闻] 莫德纳涨幅扩大至5%。
 - [12-29 23:45][TechCrunch] AI will get cheaper to use, and pricier to build, in 2027
 - [12-29 23:44][华尔街见闻] 美国联邦巡回上诉法院裁定，莫德纳（Moderna Inc.）在新冠疫情期间向美国政府出售的5亿剂疫苗受联邦法“政府承包商
+- [12-29 13:33][国内AI动态] 陈左宁：人工智能给网络空间安全带来整体性变革 - 中国教育和科研计算机网
+- [12-29 23:51][美国贸易政策] Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ
+- [12-30 00:55][金十数据] 俄罗斯驻联合国代表：我们呼吁立即停止对古巴的恐吓和挑衅，并将局势拉回政治和外交轨道，以防止事态进一步升级。我们坚持要求全
+- [12-29 22:36][海外AI前沿] Anthropic faces backlash over secret tracking tool for Claud
+- [12-29 22:33][美国贸易政策] Case-Shiller Moderates, and Notes on Export Controls Act - N
