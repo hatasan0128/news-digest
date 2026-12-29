@@ -3,10 +3,10 @@
  "generated_at": "2026-12-29 23:44",
  "cumulative": true,
  "window_hours": 3.2,
- "count": 1546,
+ "count": 1559,
  "by_zone": {
-  "domestic": 755,
-  "international": 791
+  "domestic": 766,
+  "international": 793
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -16355,6 +16355,42 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2diR1hzRVVmaWtQanJHWWFjVWwzcmJuVHhTSE81YkVhOExkV2c2QXVjQlIyYUF2TDR1LTl6R1R3RVlFclB0TERMeU9BX3FLV3Y5cGhPV0RueDN0aTNXRHdzeDVtVXBUVldMMDJMbDhTVlJoaXY0bXl2Mnl2ZU44THJCV0pLWGt1aUNETWp1SzJfcW0tNU1WekxnWmluX2hVUnpINFoyVQ?oc=5"
   },
   {
+   "uid": "ec9ba4cd64655818",
+   "t": "12-29 23:27",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "微软联合高校提出AI智能体自主组队框架 编程测试中模型调用成本降逾四成 - 东方财富",
+   "zh_sum": "",
+   "body": "微软联合高校提出AI智能体自主组队框架 编程测试中模型调用成本降逾四成 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54Sm1RNzFqLXN4M2JEOFVFYmtmSXZtUHZxaVZZX2stcUNGVGNwZzBSR3I3a1Z0UEVvVC1odE1VbFhlMEpvclFRWnlldkJsak5WOW5YWEhXMUZybExYaVlQcUk2QQ?oc=5"
+  },
+  {
+   "uid": "bfeb784613d39c39",
+   "t": "12-29 22:52",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "三大焦点，读懂当前人工智能发展形势 - huacheng.gz-cmc.com",
+   "zh_sum": "",
+   "body": "三大焦点，读懂当前人工智能发展形势 huacheng.gz-cmc.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX05BR3dmV0docHA0UnJjRE9xdGZzSF9BcDlYYnJpbm54T1ByUDNOLW5mOTl3ZUVWRVZ0emdINFNoUG16c3BsczJZS3JhbGY4bzN3RXYwX0xBY2NieEpqcDNTNnBHZldmeWcxcGp1SUZiaXlTRHJlOFZmRDRCVzFBSXh5Y3NrdjA1WkE?oc=5"
+  },
+  {
+   "uid": "d61662fa9aadddbc",
+   "t": "12-29 22:49",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "和AI协作 新就业形态劳动者在江苏宿迁转型 - 中国科技网",
+   "zh_sum": "",
+   "body": "和AI协作 新就业形态劳动者在江苏宿迁转型 中国科技网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RazQteFMzajRMbDJOSTdNSk1hb1FTSzEwNjgwOHcwLXRudzlSaGRnb2V5MldIdW15cHA3NVduS2x4eWR4SW9NZmhXQWR0ei11dlA5bUVwdTc4VTBHTmhFS25BOE9xZ2NjU0FmSkVUbnQ?oc=5"
+  },
+  {
    "uid": "cffe98c649954fde",
    "t": "12-29 22:35",
    "src": "国内政策",
@@ -16377,6 +16413,102 @@
    "zh_sum": "",
    "body": "李强会见缅甸总统敏昂莱 国家林业和草原局",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tal9OdUh4Zlc5SUhfZzZKSEJPMmZRZGhwOWQ2UmtKemZZTUFfVHBWV0ZnS3N0aEdjem5rMFJLUDBITmJ3dkFSX2U4b2ZlWTNSbmo2VFJuVzdFaFY2ckU4U080bDJPZjVtYmQ4?oc=5"
+  },
+  {
+   "uid": "9caa59b2190161eb",
+   "t": "12-29 22:34",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "美的集团：公司端到端智能体数量已达202个 - 东方财富",
+   "zh_sum": "",
+   "body": "美的集团：公司端到端智能体数量已达202个 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmdEhfUjUtWjdjd0owcVhvMVgtNGR0b0xrNkhNRTFnLTAwWmxrWWtieExkUW1oYXRWd0dQanFhZEQ4OTc3RnRCcElCZ2gtMDI0X0JoaU5vNDlWeVlKaVBCa1hWcGtvZw?oc=5"
+  },
+  {
+   "uid": "2800bdcf9387fc59",
+   "t": "12-29 22:11",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "目标8500亿元 上海“模塑申城”政策升级 - 中国科技网",
+   "zh_sum": "",
+   "body": "目标8500亿元 上海“模塑申城”政策升级 中国科技网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DcjB6TDBYZzhaUk5qNFdYRnV2aGgxNXJMUDR4a3BmZEo0MC1sY1FXVnQ5UDdwTXNwS2U3b25zclBtTUE2WmlkY21Jd1lvZHhOTUJNN1J5WlpHdFNJd25wUUY1b280ejlscVN5YjhuUUo?oc=5"
+  },
+  {
+   "uid": "c6d9d53adbfe716d",
+   "t": "12-29 21:43",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "为智能体编写“菜谱”，科学数据技能银行落户怀柔科学城 - 北京日报",
+   "zh_sum": "",
+   "body": "为智能体编写“菜谱”，科学数据技能银行落户怀柔科学城 北京日报",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtQby1kN2ZuTDJsaTJfVnY5OXB6MXdwQUNTeWJ2eU5JVjlEc0VHRUo1ajJtcVdjM2R5UWdTcmtZZ2lHUWRrdWU2QTJrb2RhNmhfa3NuQll3NDB4M1BUcDJYYk03LVNMZUNpMFBNc25SOVZmR2JEd0ttS0N5bGxBd1lBa1I3MFRlel9idWZkbU1sVFBJMElBM0llWWNIdU5iSEtVby1aYjNoeXFwU3c?oc=5"
+  },
+  {
+   "uid": "699e5e79a05fe209",
+   "t": "12-29 21:18",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "张汉晖大使在《消息报》发表署名文章《以中俄携手之力筑普惠智能未来》 - 中国驻俄罗斯大使馆",
+   "zh_sum": "",
+   "body": "张汉晖大使在《消息报》发表署名文章《以中俄携手之力筑普惠智能未来》 中国驻俄罗斯大使馆",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aMjhfX2w1VTVfZjB4ZW1qODZyRzVwRlFKdHJlUWd3bVBjNGtUUDZ2SnZOeTJ1NGpNczhGd2k3N1NoWGxfV213ZEdJZnN0YmIwUFZPd1RkbFJDRUVTcXNTQW91ekxOaFRmaHgyQXVGUVdIMkRs?oc=5"
+  },
+  {
+   "uid": "2f76244aebf1ffce",
+   "t": "12-29 19:16",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "刘捷在杭州调研时强调 加快推进人工智能创新发展 奋力营造最优开源开放生态 - 新蓝网",
+   "zh_sum": "",
+   "body": "刘捷在杭州调研时强调 加快推进人工智能创新发展 奋力营造最优开源开放生态 新蓝网",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByZ3FINkJCWFRuczl4UERZUm5zWFZtZmJlRUpYVmY2a2NKR19DRkJFeWxyaTQ2UExJQzZMcklQLUNpRVAtU2dHdXh5SzhFNUk?oc=5"
+  },
+  {
+   "uid": "ada4dd6233888975",
+   "t": "12-29 18:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "2026年终盘点：全球网络安全垂域大模型汇总 - 安全内参",
+   "zh_sum": "",
+   "body": "2026年终盘点：全球网络安全垂域大模型汇总 安全内参",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wZ0FXSnZfand1MTAzcnNteDRjWm80bVd1NlptWHRZMWppMDUteE5kYXNaS3VocFJkR2NsNm9tNXczM2xmSnVJVWtNWjV4dw?oc=5"
+  },
+  {
+   "uid": "c1d531c9ddf5f45e",
+   "t": "12-29 17:16",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "重庆人工智能学院首场新年晚会 探索“AI+人文”育人新路 - 重庆新闻",
+   "zh_sum": "",
+   "body": "重庆人工智能学院首场新年晚会 探索“AI+人文”育人新路 重庆新闻",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Yc3B6blBTbU5vMnpsTkVULThrTDluazR6RXhEZHNLMmd4R2FkN0xGY2FXZ29NSlJhSy1rVFpsQ2l0elBuVHFiQU1maF9Mb3BEMGtuVVdxUFJsMGxJNWJjTkRkNUd2RkFoZlo0?oc=5"
+  },
+  {
+   "uid": "548a3f52f0009ef7",
+   "t": "12-29 15:59",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "中国海洋大学在第二届全国人工智能应用创新大赛中获佳绩 - 中国海洋大学",
+   "zh_sum": "",
+   "body": "中国海洋大学在第二届全国人工智能应用创新大赛中获佳绩 中国海洋大学",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SY2JVSlJ5a3l4Z3phVGJ3MmhZRWlCajRJZHhRR2YyZnRXRHhIZXFndHVHUGZka0x6eWJ3N3AzUkpNWm9FT3d3V3IwTFcxeWJERHdHcmNoOXZXblZoUTlEQVFB?oc=5"
   },
   {
    "uid": "e93263fbc1b1b0c9",
@@ -16545,6 +16677,18 @@
    "zh_sum": "",
    "body": "红谷滩区算力券（词元券）方案已落地实施，首批服务商名单现已征集确定，算力券（词元券）从即日起正式发放。年度算力券（词元券）总额不超过600万元...",
    "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvnsy5527214.shtml"
+  },
+  {
+   "uid": "003364422c0df2bb",
+   "t": "12-29 23:17",
+   "src": "华西都市报",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "山城好物线上集结 “重庆特产”专区多渠道上线",
+   "zh_sum": "",
+   "body": "封面新闻见习记者 李茂佳 记者 罗惟巍12月29日，重庆市商务委员会举行“重庆特产”专区上线新闻通气会。封面新闻从会上获悉，重庆市商务委正在建设“重庆特产”专区矩阵...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvnsw9688461.shtml"
   },
   {
    "uid": "62c1152f08919f7a",
@@ -17025,18 +17169,6 @@
    "zh_sum": "",
    "body": "上证报中国证券网讯（记者汤立斌）12月29日，国务院国资委有关负责人就健全中央企业常态化稳市机制答记者问时表示，下一步，国务院国资委将股票回购注销作为市值管理的重要工具和长期性基础性投资者回报安排，在央企控股上市公司股价非理性下跌等情况下积极增持股票。同时，指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款，积极开展有关股票回购和增持。",
    "url": "https://forex.eastmoney.com/news/11215,202612293967199618.html"
-  },
-  {
-   "uid": "ae18680618b15a29",
-   "t": "12-29 22:41",
-   "src": "新浪财经",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "淮阴元旦假期天气预报来了→",
-   "zh_sum": "",
-   "body": "淮阴区气象局12月29日18时15分发布 重要天气报告 👇👇👇淮阴区气象局将密切监视天气变化，及时提供最新预报预警信息。",
-   "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvnta1149189.shtml"
   },
   {
    "uid": "19c82fe3bfd947c3",
@@ -17675,18 +17807,6 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/credit-traders-to-traverse-a-minefield-of-imperiled-debt-in-2027"
   },
   {
-   "uid": "ae83d9ef10cffef0",
-   "t": "12-29 21:44",
-   "src": "路透",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "Three Dutch banks limit service due to cybersecurity threats",
-   "zh_sum": "",
-   "body": "Three Dutch banks limit service due to cybersecurity threats Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5"
-  },
-  {
    "uid": "b013039004721d66",
    "t": "12-29 21:37",
    "src": "AI 芯片股",
@@ -17711,6 +17831,18 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmU2Vmp4TVNMYVBjTk9WWXpvSHE0SWJ0UHVKVFJPZUlhYklTY1Z4VE9GRUNfdF9HNjhSbXhVUGFYMUFkajJQSzVHQTFLZl9lZGJveVQxSmttYzlpejgyMkIxaHZkaWtHcHlEX1NpbXA2dXN0UVhiMWxxU3pUcTVjOVlqUjdjOFVrR2plRENB?oc=5"
   },
   {
+   "uid": "e087dbe3de971a44",
+   "t": "12-29 20:15",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Breakfast News: Nvidia’s Road Ahead - The Motley Fool",
+   "zh_sum": "",
+   "body": "Breakfast News: Nvidia’s Road Ahead The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aeGRhMGlZXzVuRVhGbE42bXM3dXpfMVZ5SmpSdFkxN0F0MWRoREtteHQwOUFaa3lOUHd6ZEl3eUtlVXE2WV9TazBORF8tNTJOdUlDdlEwN3FlWVFhQS02WTc5UWZpZlRzTWVHSHg4UWtfaU5ZRWFfVnZXcGs?oc=5"
+  },
+  {
    "uid": "5abc841384beee38",
    "t": "12-29 19:38",
    "src": "AI 芯片股",
@@ -17733,6 +17865,18 @@
    "zh_sum": "",
    "body": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnZQMTZRdWFaRU90T2lhSVFlSE4yN3c0R1d3VEJnR3l2LTNFblVYbUFwZ3gwakR6SUlDWlFmUlFaTDR1aGtaTUhSTUdXWTNiVHhGVU9HTFh5Y1ViTHU0MUE3V3dBal9rQTROc093cngzVElITHlKZnUzeHJLaFRYYTl5YW4zVm1MM1VkWFNhX1VFV2hNeUE?oc=5"
+  },
+  {
+   "uid": "9948848390aec714",
+   "t": "12-29 23:43",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "俄罗斯常驻联合国代表：古巴既未研发也未获取用于攻击美国的进攻性武器。",
+   "zh_sum": "",
+   "body": "俄罗斯常驻联合国代表：古巴既未研发也未获取用于攻击美国的进攻性武器。",
+   "url": ""
   },
   {
    "uid": "0bf1cbf78dd81323",
@@ -17915,18 +18059,6 @@
    "url": ""
   },
   {
-   "uid": "db36e220d139903a",
-   "t": "12-29 23:06",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "棉纱夜盘收涨1.21%，棉花、纯苯涨1.05%，苯乙烯、合成橡胶、豆二、20号胶、豆粕、PTA、PVC至少涨0.64%，",
-   "zh_sum": "",
-   "body": "棉纱夜盘收涨1.21%，棉花、纯苯涨1.05%，苯乙烯、合成橡胶、豆二、20号胶、豆粕、PTA、PVC至少涨0.64%，橡胶、白糖、低硫燃油、燃油至少涨0.3%，玉米淀粉、菜油、豆一、瓶片、玉米至多涨0.25%。 棕榈油、菜粕、对二甲苯、瓦楞原纸、粳米、焦炭夜盘至多收跌0.23%，纯碱、玻璃、热卷、烧碱、乙二醇、螺纹钢、沥青、纸浆至多跌0.62%，甲醇、铁矿石至多跌1.22%，聚丙烯、丙烯、聚乙烯至多跌1.63%，LPG跌2.83%。",
-   "url": "https://wallstreetcn.com/livenews/3222719"
-  },
-  {
    "uid": "01359e83736082d8",
    "t": "12-29 23:06",
    "src": "金十数据",
@@ -17975,30 +18107,6 @@
    "url": "https://xnews.jin10.com/details/238801"
   },
   {
-   "uid": "93ce17cca9f33bf5",
-   "t": "12-29 23:01",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "随着对国内糖料作物前景的担忧加剧，全球糖价下跌促使印度制糖商和精炼商日益转向进口。 印度国家合作糖厂联合会（Nation",
-   "zh_sum": "",
-   "body": "随着对国内糖料作物前景的担忧加剧，全球糖价下跌促使印度制糖商和精炼商日益转向进口。 印度国家合作糖厂联合会（National Cooperative Federation of Sugar Factories Ltd.）董事总经理Prakash Naiknavare表示，作为全球最大食糖消费国，其贸易商已在截至3月的免税配额下购买了70万-80万吨原糖。其中约40万吨已运抵印度。在政府本月早些时候将免税计划延长至7月以抑制本地糖价后，在10月至次年9月的2026-27榨季，进口量可能攀升至高达300万吨。根据印度粮食部的预测，这一数量将足以弥补与国内需求相比的缺口。（彭博）",
-   "url": "https://wallstreetcn.com/livenews/3222718"
-  },
-  {
-   "uid": "6eebb2ed84301ca2",
-   "t": "12-29 22:52",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "根据印度食品部周二发布的一份声明，印度将大宗食糖消费者的库存上限期限延长三个月，至三月底。 声明称，印度放宽了相关规定，",
-   "zh_sum": "",
-   "body": "根据印度食品部周二发布的一份声明，印度将大宗食糖消费者的库存上限期限延长三个月，至三月底。 声明称，印度放宽了相关规定，允许大宗消费者将进口糖的库存持有期限从目前的15天标准延长至30天。 目前，每月需要消耗超过10吨国产糖作为原材料的大宗消费者，其库存持有期限被允许不超过其15天的消耗量。",
-   "url": "https://wallstreetcn.com/livenews/3222711"
-  },
-  {
    "uid": "66486e4b81078628",
    "t": "12-29 22:12",
    "src": "华尔街见闻",
@@ -18009,6 +18117,18 @@
    "zh_sum": "",
    "body": "巴西农业部周二公布的数据显示，巴西关键产区中南部的食糖产量在12月上半月同比翻了一番多，但产量未能达到分析师的预测。 政府数据显示，该期间食糖产量同比增长104.1%，达到52.17万吨。 甘蔗压榨量增长63%，达到1120万吨。 包含玉米基生物燃料在内的乙醇总产量增长12.5%，达到8.936亿升。 标普全球能源旗下普氏能源资讯调查的分析师此前预测，甘蔗压榨量为1095万吨，食糖产量为54万吨，乙醇产量为9.37亿升。 巴西中南部是全球最大的甘蔗产区，目前其当前的压榨季正接近尾声。 普氏能源资讯指出，持续的降雨限制了收割和压榨作业。 洲际交易所（ICE）原糖期货大涨近3%。",
    "url": "https://wallstreetcn.com/livenews/3222693"
+  },
+  {
+   "uid": "ae83d9ef10cffef0",
+   "t": "12-29 21:44",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Three Dutch banks limit service due to cybersecurity threats",
+   "zh_sum": "",
+   "body": "Three Dutch banks limit service due to cybersecurity threats Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5"
   },
   {
    "uid": "986eca9dedf6adcd",
@@ -18263,6 +18383,30 @@
    "url": "https://wallstreetcn.com/livenews/3222720"
   },
   {
+   "uid": "db36e220d139903a",
+   "t": "12-29 23:06",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "棉纱夜盘收涨1.21%，棉花、纯苯涨1.05%，苯乙烯、合成橡胶、豆二、20号胶、豆粕、PTA、PVC至少涨0.64%，",
+   "zh_sum": "",
+   "body": "棉纱夜盘收涨1.21%，棉花、纯苯涨1.05%，苯乙烯、合成橡胶、豆二、20号胶、豆粕、PTA、PVC至少涨0.64%，橡胶、白糖、低硫燃油、燃油至少涨0.3%，玉米淀粉、菜油、豆一、瓶片、玉米至多涨0.25%。 棕榈油、菜粕、对二甲苯、瓦楞原纸、粳米、焦炭夜盘至多收跌0.23%，纯碱、玻璃、热卷、烧碱、乙二醇、螺纹钢、沥青、纸浆至多跌0.62%，甲醇、铁矿石至多跌1.22%，聚丙烯、丙烯、聚乙烯至多跌1.63%，LPG跌2.83%。",
+   "url": "https://wallstreetcn.com/livenews/3222719"
+  },
+  {
+   "uid": "93ce17cca9f33bf5",
+   "t": "12-29 23:01",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "随着对国内糖料作物前景的担忧加剧，全球糖价下跌促使印度制糖商和精炼商日益转向进口。 印度国家合作糖厂联合会（Nation",
+   "zh_sum": "",
+   "body": "随着对国内糖料作物前景的担忧加剧，全球糖价下跌促使印度制糖商和精炼商日益转向进口。 印度国家合作糖厂联合会（National Cooperative Federation of Sugar Factories Ltd.）董事总经理Prakash Naiknavare表示，作为全球最大食糖消费国，其贸易商已在截至3月的免税配额下购买了70万-80万吨原糖。其中约40万吨已运抵印度。在政府本月早些时候将免税计划延长至7月以抑制本地糖价后，在10月至次年9月的2026-27榨季，进口量可能攀升至高达300万吨。根据印度粮食部的预测，这一数量将足以弥补与国内需求相比的缺口。（彭博）",
+   "url": "https://wallstreetcn.com/livenews/3222718"
+  },
+  {
    "uid": "a11e1f9700fc1601",
    "t": "12-29 23:00",
    "src": "TechCrunch",
@@ -18333,6 +18477,18 @@
    "zh_sum": "",
    "body": "今天，我们正式推出 SeedWorld 世界模型。世界模型要模拟的，不只是一个世界的样貌，还有它运转的内在规律。这些规律受复杂的逻辑支配，传统的提示式世界模型难以精确呈现。",
    "url": "https://wallstreetcn.com/livenews/3222712"
+  },
+  {
+   "uid": "6eebb2ed84301ca2",
+   "t": "12-29 22:52",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "根据印度食品部周二发布的一份声明，印度将大宗食糖消费者的库存上限期限延长三个月，至三月底。 声明称，印度放宽了相关规定，",
+   "zh_sum": "",
+   "body": "根据印度食品部周二发布的一份声明，印度将大宗食糖消费者的库存上限期限延长三个月，至三月底。 声明称，印度放宽了相关规定，允许大宗消费者将进口糖的库存持有期限从目前的15天标准延长至30天。 目前，每月需要消耗超过10吨国产糖作为原材料的大宗消费者，其库存持有期限被允许不超过其15天的消耗量。",
+   "url": "https://wallstreetcn.com/livenews/3222711"
   },
   {
    "uid": "a6e7b6fbae484f0d",
