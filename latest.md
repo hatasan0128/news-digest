@@ -1,11 +1,13 @@
-# 资讯采集 12-31 07:39（当日累积 309 条 · 本轮新增 309 条）
+# 资讯采集 12-31 07:40（当日累积 308 条 · 本轮新增 308 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
+- [12-31 07:35][国内政策] 欧洲央行的Kocher称各国削减赤字是平息债市忧虑的关键 - 36Kr
 - [12-31 07:19][国内政策] 武威北750千伏变电站（石羊河变电站）新建工程投入运行_图片新闻 - 甘肃省人民政府
 - [12-31 07:04][国内AI动态] 苏州科达12月30日回应AI大模型话题：自研开端大模型并布局端侧硬件_公司新闻 - 证券之星
 - [12-31 06:57][国内AI动态] 视频大模型密集迭代 能力差距缩小竞争拐点隐现 - 证券时报
 - [12-31 06:52][国内AI动态] “AI+学术”如何趋利避害 - 新浪网
+- [12-31 06:51][国内AI动态] “银企直联”风险早发现，美亚柏科发布终端安全智能体 - 同花顺财经
 - [12-31 06:17][国内政策] 工信部新规落地：2027年起，汽车“野蛮生长”时代终结 - 网通社汽车
 - [12-31 06:07][国内政策] 工信部赴比亚迪、赛力斯、上汽、欣旺达、中创新航等企业调研账款支付情况 - 新浪网
 - [12-31 07:36][金十数据] 【现货价格】2026年12月31日讯，今日全国内三元生猪价格涨跌情况一览
@@ -13,7 +15,6 @@
 - [12-31 04:03][国内AI动态] SpaceX工程师秘密利用Anthropic人工智能模型训练Grok - RFI
 - [12-31 03:19][国内AI动态] 从30项场景清单看江西国企“人工智能+”下一程 - 凤凰网江西
 - [12-31 03:08][国内AI动态] 周鸿祎：智能体将成网络攻防主体 360推出AI全自动防御体系 - 东方财富
-- [12-31 02:26][国内AI动态] 湾区人工智能产业大会深圳举行 - TDM
 - [12-31 01:15][国内政策] 央行多举措呵护市场流动性 资金面有望平稳跨年 - 证券日报
 - [12-31 00:20][国内AI动态] 专访清华法学院教授申卫星：为何当下是人工智能立法的关键窗口期 - 智源社区
 - [12-31 00:01][国内AI动态] 人工智能发展| 创新科技及工业局 - Innovation, Technology and Industry Burea
@@ -26,6 +27,7 @@
 - [12-31 07:27][经济导报] 2027年首批以旧换新资金400亿元下达，支持元旦春节消费；山东加快组建百亿级规模的人工智能产业投资基金
 - [12-31 07:26][中国经营报] 支持中小民营企业参与招标投标情况将纳入国有企业履行社会责任考核
 - [12-31 07:26][中国经营报] 深度合成技术侵害老年人姓名、肖像、声音权益受关注
+- [12-31 07:25][深圳商报·读创] 读创财经晨汇｜①深圳“万亿俱乐部”扩容②国家中小企业发展基金二期成立
 - [12-31 07:23][央视新闻客户端] 以旧换新、贷款贴息，2027如何实施？
 - [12-31 07:22][中国经营报] 四部门出台行动方案系统破局 集装箱铁水联运迎来提质升级关键期
 - [12-31 07:22][中国经营报] 央行货币政策四季度例会：完善资本市场稳市机制，增强外汇市场韧性
@@ -39,21 +41,20 @@
 - [12-31 07:01][上海证券报] 上证早知道｜002812 机构净买入7415万元；603311 子公司签超31亿元算力合同；601390 中标超700亿
 - [12-31 07:00][21世纪经济报道] 21社论丨浪花之下，洋流自有方向
 - [12-31 07:00][财联社] 【早报】连跌3天 美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场
-- [12-31 07:00][21世纪经济报道] 21专访丨摩根大通中国首席经济学家朱锋：2027年全球AI投入仍强，中国经济下一程在内需
-- [12-31 07:00][21世纪经济报道] 21专访丨尹艳林：2027年扩内需稳投资的紧迫性上升，应深化改革破除卡点堵点
-- [12-31 07:00][21世纪经济报道] 稳市从“应急措施”到“制度安排”：田轩谈重塑资本市场
-- [12-31 07:00][21世纪经济报道] 21专访丨王一鸣：从要素驱动转向创新驱动 金融体系需要适应性调整
-- [12-31 07:00][21世纪经济报道] 2026中国经济“换芯” 新动能对经济增长贡献率超40% 科技引领经济向新转型
 - [12-31 07:00][21世纪经济报道] 2026户外消费“祛魅报告”——当5亿人走进户外 没人再全价买装备
 - [12-31 07:00][21世纪经济报道] 王兴兴的2026：穿过具身智能的迷雾
 - [12-31 07:00][21世纪经济报道] 信达生物俞德超：生物制药最好的年代，不奖励讲故事的人
 - [12-31 07:00][21世纪经济报道] 中国科技企业奔赴“星辰大海”
+- [12-31 07:00][21世纪经济报道] 21专访丨王一鸣：从要素驱动转向创新驱动 金融体系需要适应性调整
+- [12-31 07:00][21世纪经济报道] 2026中国经济“换芯” 新动能对经济增长贡献率超40% 科技引领经济向新转型
 - [12-31 07:00][21世纪经济报道] 生命资产：立足耐心资本 做好科技金融大文章
 - [12-31 07:00][每日经济新闻] 12月共有233款网络游戏获批版号；《愤怒的小鸟：经典归来》正式开启公测｜游戏早参
+- [12-31 07:00][21世纪经济报道] 21专访丨摩根大通中国首席经济学家朱锋：2027年全球AI投入仍强，中国经济下一程在内需
+- [12-31 07:00][21世纪经济报道] 21专访丨尹艳林：2027年扩内需稳投资的紧迫性上升，应深化改革破除卡点堵点
+- [12-31 07:00][21世纪经济报道] 稳市从“应急措施”到“制度安排”：田轩谈重塑资本市场
 - [12-31 06:58][财联社] 理想汽车旗下马赫心科技获2亿元人民币追加投资
 - [12-31 06:54][央视新闻] 联合国秘书长古特雷斯告别纽约联合国总部
 - [12-31 06:53][华尔街见闻] 文章指出，面对世界变乱交织带来的多重挑战，中国将继续积极扩大高水平自主开放，以自身开放推动世界共同开放，增强安全韧性，不
-- [12-31 06:50][华尔街见闻] 公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿
 - [12-31 06:48][新华社] 第三届“一带一路”老－中合作论坛在万象举行
 - [12-31 06:47][东方财富(国际)] 美股成交额前20：网络安全股逆势大涨 CrowdStrike涨3.4%
 - [12-31 06:45][华尔街见闻] 日前，中国贸易救济信息网发文通报有关印度对华手机壳征收反倾销税相关情况。印度决定对原产于或进口自中国的手机壳征收为期5年
@@ -76,25 +77,21 @@
 - [12-31 06:15][东方财富Choice数据] 布伦特原油期货跌幅扩大至1% 报85.754美元/桶
 - [12-31 06:15][东方财富Choice数据] 全球市场：美股三大指数收跌 加密矿企、稀土概念跌幅居前 网络安全逆势走强
 - [12-31 06:13][华尔街见闻] 理想汽车在港交所发布公告称，一名投资者部分行使认购权，向旗下子公司马赫心科技追加投资2亿元人民币。 杭州经韬于12月30
-- [12-31 06:11][华尔街见闻] 周三（12月30日）纽约尾盘，标普500股指期货最终跌0.92%，道指期货跌1%，纳斯达克100股指期货跌0.76%。 
 - [12-31 06:07][证券时报网] 《外卖平台补贴行为规范十条》落地 多家平台发文响应
 - [12-31 06:06][华尔街见闻] 周三（12月30日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.6617元，较周二纽约尾盘涨10
 - [12-31 06:04][人民日报] 授人以渔，共享中国机遇（专家点评）
-- [12-31 06:00][华尔街见闻] 周三（12月30日），美股存储芯片与硬件供应链指数跌1.06%，报129.10点。 成分股中，拉姆研究收跌2.97%，应
 - [12-31 06:00][新浪财经] 2027年“两新”政策发布｜内蒙古提前下拨2027年3项补助资金！涉及老年人待遇｜这些新规，2027年1月1日起施行……
 - [12-31 05:56][华尔街见闻] 周三（12月30日），标普500半导体及其设备指数收跌1.81%，报8551.94点。
 - [12-31 05:55][新浪财经] 我省召开中央单位定点帮扶和东西部协作工作座谈会
 - [12-31 05:55][新浪财经] “话事人”进网格 “田保姆”到田埂
 - [12-31 05:55][新浪财经] 全力做好乡村振兴综合金融帮扶
 - [12-31 05:55][新浪财经] 喀斯特山乡建多微能网
-- [12-31 05:52][华尔街见闻] 周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。 现货白银跌1.72%，报40.4805
 - [12-30 23:37][国内AI动态] 中国公布《反间谍法实施条例》 纳入人工智能、无人机及宗教活动 明年2月实施 - RFI
 - [12-30 23:32][国内AI动态] SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型 - 东方财富
 - [12-30 23:00][国内AI动态] 2027年，人工智能将走向何方 - 中国科技网
 - [12-30 22:57][国内AI动态] AI用中文求婚、办中式婚礼，智能体的“爱情”是真实情感吗？ - 新京报
 - [12-30 22:00][国内AI动态] 150余个“AI+”场景、60余个专用大模型……江西国企亮出“AI家底” - 凤凰网江西
 - [12-30 21:02][国内AI动态] 2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 - 上海新闻
-- [12-30 20:28][国内AI动态] 京北方：布局AI智能体相关测试能力，为后续测试服务的拓展做好技术储备 - 东方财富
 - [12-30 20:23][国内AI动态] 当律师用上法律服务智能体，他们在担心什么？ - 新京报
 - [12-31 05:26][大连日报] 乘风破浪，超级巨轮驶向深蓝
 - [12-31 05:26][大连日报] 跨年期间星海广场及周边道路采取临时交通管理措施
@@ -119,12 +116,11 @@
 - [12-31 03:24][西海都市报] 元旦假期这些高速路段易拥堵
 - [12-31 03:24][西海都市报] 源头防范“幽灵店铺” 平台经济首个强制性国标发布
 - [12-31 03:15][四川日报] 2027四川“蜀里安逸·百县迎春”消费季启动
-- [12-31 03:00][上海证券报] 七部门部署大中小企业融通三年行动 推动国企率先首购中小企业创新产品
+- [12-31 06:57][AI 芯片股] I'm Calling It: Nvidia Will Be a Very Different Stock After 
 - [12-31 06:53][美联储追踪] Federal Reserve meeting minutes point to more rate hikes - T
 - [12-31 06:37][AI 芯片股] I'm Calling It: Nvidia Will Be a Very Different Stock After 
 - [12-31 05:59][美联储追踪] US stocks fall sharply as Fed signals further rate hikes - A
-- [12-31 05:52][AI 芯片股] Nvidia stock was once the tech world's darling. Now it might
-- [12-31 05:45][美联储追踪] Fed minutes: More rate increases likely ahead in 2027 to tac
+- [12-31 05:58][AI 芯片股] Prediction: Here's What a $12,000 Investment in Nvidia Stock
 - [12-31 07:13][CNBC] This tiny Asian country is set to be the first to fly touris
 - [12-31 07:09][海外AI前沿] Training Gemma 4 to pass a surgical needle - a Hugging Face 
 - [12-31 07:01][Bloomberg] Oil Market Braces for 2027 Surplus After a Year Beset by Cri
@@ -143,26 +139,22 @@
 - [12-31 06:01][WSJ（追踪）] U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade - 
 - [12-31 05:58][WSJ（追踪）] Opinion | The Clint Eastwood Airport - WSJ
 - [12-31 05:52][WSJ（追踪）] Turkey Ships Out Russian Missile System That Blocked It From
-- [12-31 05:40][美国贸易政策] A new law will bar advanced AI chip sales to China starting 
 - [12-31 05:38][AI 芯片股] Prediction: Here's What a $12,000 Investment in Nvidia Stock
 - [12-31 05:35][AI 芯片股] Nvidia vs. SpaceX: Here's The Better Artificial Intelligence
 - [12-31 05:28][美联储追踪] Fed minutes signal more rate hikes in 2027 - New Orleans Cit
-- [12-31 05:24][美联储追踪] Fed minutes: More rate increases likely ahead in 2027 to tac
-- [12-31 05:23][美联储追踪] Fed minutes: More rate increases likely ahead in 2027 to tac
-- [12-31 05:23][美联储追踪] Fed minutes: More rate increases likely ahead in 2027 to tac
+- [12-31 05:20][美联储追踪] Fed minutes: More rate increases likely ahead in 2027 to tac
 - [12-31 05:20][美联储追踪] Fed officials see further rate hikes amid US inflation conce
+- [12-31 05:19][美联储追踪] Fed minutes: More rate increases likely ahead in 2027 to tac
 - [12-31 05:18][美联储追踪] Fed Minutes Point to More, Possibly Faster Rate Hikes - News
-- [12-31 05:08][AI 芯片股] Oracle reportedly borrowing up to $15.7B from Broadcom to bu
 - [12-31 05:06][AI 芯片股] Jensen Huang Makes $126M Stock Donation. What His Nvidia Hol
 - [12-31 04:50][AI 芯片股] Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyei
 - [12-31 04:45][美联储追踪] Fed Sees Potential for More Interest Rate Hikes in 2027, Wit
 - [12-31 04:30][AI 芯片股] Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyei
 - [12-31 04:20][美联储追踪] Fed Minutes Signal Potential for Larger Rate Hikes in 2027 -
 - [12-31 04:15][美联储追踪] How the Fed's Interest Rate Decisions Shaped Gold in 2026, a
-- [12-31 04:15][AI 芯片股] Nvidia’s AI Chip Dominance Faces a 2027 Inference Test - 24/
+- [12-31 04:02][美联储追踪] Dollar holds gains after Fed meeting minutes - Reuters
 - [12-31 04:00][AI 芯片股] Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investmen
 - [12-31 03:56][美联储追踪] Fed officials see 'gradual' rate hikes, but jumbo hikes are 
-- [12-31 03:54][美联储追踪] Fed Officials Worried This Month That Inflation Progress Has
 - [12-31 03:53][美联储追踪] Fed Minutes Show All Officials Supported December Rate Hike 
 - [12-31 03:50][美联储追踪] Fed minutes signal more rate hikes ahead in 2027 - Yahoo Fin
 - [12-31 03:47][美联储追踪] Prediction market traders are split on rate outlook for 2027
@@ -172,6 +164,7 @@
 - [12-31 03:32][美联储追踪] All Fed Officials Supported December Rate Hike, FOMC Minutes
 - [12-31 03:13][美联储追踪] Fed Minutes Reveal "Almost All" Participants Favor Further R
 - [12-31 03:12][美联储追踪] Fed officials see more rate hikes ahead, with some open to b
+- [12-31 03:04][美联储追踪] Fed Officials See More Rate Hikes As Inflation Progress Stal
 - [12-31 03:00][美联储] Minutes of the Federal Open Market Committee, December 8-9, 
 - [12-31 00:15][AI 芯片股] Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in
 - [12-31 00:03][AI 芯片股] Prediction: Here's Where Nvidia Stock Will Be at the End of 
@@ -195,7 +188,8 @@
 - [12-31 07:00][金十数据] 金十图示：2026年12月31日（周四）各大货币对表现
 - [12-31 07:00][金十数据] 韩国12月CPI年率 2.9%，预期2.68%，前值2.70%。
 - [12-31 07:00][金十数据] 韩国12月CPI月率 0.4%，预期0.2%，前值-0.30%。
-- [12-31 06:29][华尔街见闻] ① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市； ② 07:00 韩国CPI； ③ 09:30 中国官方制造
+- [12-31 05:52][华尔街见闻] 周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。 现货白银跌1.72%，报40.4805
+- [12-31 05:40][美国贸易政策] A new law will bar advanced AI chip sales to China starting 
 - [12-31 05:36][路透] Snap to pay up to $500 million, overhaul platform to settle 
 - [12-31 05:35][美国贸易政策] Stocks slide for third straight day as Fed minutes confirm 2
 - [12-31 05:20][Bloomberg] US Stocks Fall For Third Day as Tech Drops on Mounting AI Wo
@@ -213,6 +207,7 @@
 - [12-31 03:59][路透] EXCLUSIVE: Anthropic saw unsuccessful hacking attempts aroun
 - [12-31 03:58][Bloomberg] Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren
 - [12-31 03:58][海外AI前沿] Anthropic Faces a Trust Crisis of Its Own Making - Barron's
+- [12-31 03:54][WSJ（追踪）] Fed Officials Worried This Month That Inflation Progress Has
 - [12-31 03:48][路透] Musk says he cut off Anthropic at SpaceX, Tesla over 'tainte
 - [12-31 03:47][CNBC] Prediction market traders are split on rate outlook for 2027
 - [12-31 03:43][CNBC] Elon Musk disputes a New York Times article that's pressurin
@@ -249,6 +244,7 @@
 - [12-31 00:05][海外AI前沿] GroovaMusic Producer Weights Ship Quietly on Hugging Face - 
 - [12-30 23:05][美联储追踪] Will the Fed Hike Rates Again in January? What Investors Sho
 - [12-30 23:02][AI 芯片股] Micron Director MaryAnn Wright Sold Nearly $4 Million of Sto
+- [12-30 22:20][AI 芯片股] Nvidia Stock Could Double Next Year. Here's Why I Still Woul
 - [12-30 21:37][AI 芯片股] Nvidia Stock Is Still Down 25% in 2026, and Now Its Distribu
 - [12-30 21:03][AI 芯片股] Prediction: Nvidia Will Be Worth This Much by Year-End 2027 
 - [12-30 21:00][AI 芯片股] Nvidia funded an explosion of AI companies — now it might le
@@ -270,17 +266,22 @@
 - [12-31 07:00][华尔街见闻] 韩国核心CPI同比 3%，预期 2.9%，前值 2.9%。
 - [12-31 07:00][华尔街见闻] 韩国CPI月环比 0.4%，预期 0.2%，前值 -0.2%。
 - [12-31 06:51][每日经济新闻] 美国国会多名议员不满美政府对古巴动武
+- [12-31 06:50][华尔街见闻] 公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿
 - [12-31 06:48][华尔街见闻] 即将于12月31日卸任的联合国秘书长古特雷斯30日在纽约联合国总部发表简短讲话，随后离开。古特雷斯说，31日他将在葡萄牙
 - [12-31 06:44][期货日报] 罕见！全球资产集体下跌！美联储，重磅公布！
 - [12-31 06:41][华尔街见闻] 美国法庭文件显示，法官驳回谷歌、Meta、TikTok提出的阻止加州实施青少年社交媒体新法的请求。
 - [12-31 06:34][每日经济新闻] 美股全线下跌，已连跌3日；科技、半导体、存储股下挫，英伟达、Arm跌超2%；美联储会议纪要公布：几乎所有与会者均认为有必
 - [12-31 06:33][中国新闻网] 欧盟《反森林砍伐条例》正式实施
+- [12-31 06:29][华尔街见闻] ① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市； ② 07:00 韩国CPI； ③ 09:30 中国官方制造
 - [12-31 06:28][华尔街见闻] 美国有线电视新闻网(CNN)援引三名消息人士报道称，美国中央情报局近期的评估发现，古巴的无人机无法飞抵美国本土，且古巴政
 - [12-31 06:28][财联社] 美国政府再次敦促企业加快向后量子密码迁移
 - [12-31 06:26][新华社] 美联储公布12月会议纪要 与会委员均支持加息
-- [12-31 06:15][财联社] 中央气象台12月31日06时继续发布寒潮蓝色预警
+- [12-31 06:11][华尔街见闻] 周三（12月30日）纽约尾盘，标普500股指期货最终跌0.92%，道指期货跌1%，纳斯达克100股指期货跌0.76%。 
 - [12-31 06:07][华尔街见闻] 美国国家安全局等部门在针对12月2日联合声明发布的补充指引中称，美国前沿超级智能SI（即人工智能AI）实验室的数学新发现
+- [12-31 06:00][华尔街见闻] 周三（12月30日），美股存储芯片与硬件供应链指数跌1.06%，报129.10点。 成分股中，拉姆研究收跌2.97%，应
 - [12-31 05:54][华尔街见闻] 周三（12月30日），美国科技股七巨头（Magnificent 7）指数跌1.03%，报203.93点，整体低开低走，成
+- [12-31 05:09][华尔街见闻] 周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%
+- [12-31 05:00][华尔街见闻] 标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持
 - [12-31 04:10][华尔街见闻] 周三（12月30日）纽约尾盘，ICE美元指数涨0.18%，报106.997点，日内交投区间为106.697-107.02
 - [12-31 04:05][华尔街见闻] 周三（12月30日）纽约尾盘，彭博谷物分类指数跌0.03%，报28.9515点，美股开盘以来呈现出V形走势。 CBOT玉
 - [12-31 03:03][华尔街见闻] 美联储会议纪要：在12月8-9日FOMC货币政策会议上，几乎所有人都认为，在其基准展望下，进一步加息可能是合适的。 所有
@@ -297,9 +298,7 @@
 - [12-30 22:31][路透] Banksy, anonymous no more, carries on with his cheeky street
 - [12-30 21:11][海外AI前沿] OpenAI Signs with Apollo Research but Restricts Access - Bri
 - [12-30 18:30][海外AI前沿] Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park —
-- [12-31 05:09][华尔街见闻] 周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%
 - [12-31 05:07][华尔街见闻] 标普500指数的11个板块全线收跌，原材料板块跌1.53%——Steel Dynamics、利安德巴塞尔工业LYB、陶氏
-- [12-31 05:00][华尔街见闻] 标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持
 - [12-31 04:45][华尔街见闻] 法国宪法委员会裁定，12月议会通过的两项预算法案（2027年财政法案与社会保障融资法案）中的绝大多数核心条款符合宪法。该
 - [12-31 04:02][财联社] 美联储会议纪要释放鹰派信号！几乎所有官员均预计2027年将继续加息
 - [12-31 03:36][华尔街见闻] 韩国拟砸逾9万亿韩元追赶前沿AI 瞄准10万亿参数大模型 拟部署1万块英伟达Rubin GPU

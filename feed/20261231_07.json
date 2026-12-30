@@ -1,9 +1,21 @@
 {
- "generated_at": "2026-12-31 07:39",
+ "generated_at": "2026-12-31 07:40",
  "slot": "2026-12-31 07:00",
  "window_hours": 9.2,
- "count": 309,
+ "count": 308,
  "items": [
+  {
+   "uid": "ce4bb95dcd5ea22e",
+   "t": "12-31 07:35",
+   "src": "国内政策",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "欧洲央行的Kocher称各国削减赤字是平息债市忧虑的关键 - 36Kr",
+   "zh_sum": "",
+   "body": "欧洲央行的Kocher称各国削减赤字是平息债市忧虑的关键 36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00TVBCOFBGVU9JZFVkQVo2VzZzdE11dzVrTnpqaU03ZFRfUV9oSFlpUUQ3YVgyQ3Q3VU50b3RUZDQ5ZGFKT3BkRlBHRXJWcDNlNkJqRG1qVnUxbzZyWUE?oc=5"
+  },
   {
    "uid": "38c164e78f974835",
    "t": "12-31 07:19",
@@ -51,6 +63,18 @@
    "zh_sum": "",
    "body": "“AI+学术”如何趋利避害 新浪网",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84T0VvV3NFajdRUmpSZ2RwdUVhMm94NFNFanpIMlp3M3o0OXRCVlZkYU1tR2g2MHc1VkxVMlpZdzVYS3lReEFNRFpuUEpRejhXSmx4dVJtS3ZtRXdGWjA2b3BneVdhOV9VN1JIV05aLWhYTlUtNHctWXVnbzZuUQ?oc=5"
+  },
+  {
+   "uid": "50fac53067364a7c",
+   "t": "12-31 06:51",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "“银企直联”风险早发现，美亚柏科发布终端安全智能体 - 同花顺财经",
+   "zh_sum": "",
+   "body": "“银企直联”风险早发现，美亚柏科发布终端安全智能体 同花顺财经",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfVXFfUzF3WXpqeVRPTUZ2WDU5REpBZWx3LW5BOFhuMi1JTTRxY2Y3TlJIRkJsOVpFbW5uZXRkOWxyRzFLb0RVTTZUdktiV2FteTJsMFFOQVdfdlI1V0w4V2lR?oc=5"
   },
   {
    "uid": "56554de412eea4c9",
@@ -137,18 +161,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWW9PY3Rsdnl6OGRKTV9FQ1h1UW5PUmphX0Z6ZnV6eEhYczl2T1BVWUh4UHZtYVRYVzFWbURLNng5STlRNDVNZWNTU09sNlFhRDVpamxKR0xPT1NmZEZDSWFqbmpFUQ?oc=5"
   },
   {
-   "uid": "b4526085c71e1121",
-   "t": "12-31 02:26",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "湾区人工智能产业大会深圳举行 - TDM",
-   "zh_sum": "",
-   "body": "湾区人工智能产业大会深圳举行 TDM",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qVXcxMXhyeHZKRzhSNlZnWFhfZGFCRjlNdWZyQkR5cTRQY1JCeE9NZ093Yjc5X1Y0WEhjbFFfZE5ib1N5VXdhcC1WTDZ2NzEwd1JvZUpfemtLZkdsNXpn?oc=5"
-  },
-  {
    "uid": "1f53f1764f46319d",
    "t": "12-31 01:15",
    "src": "国内政策",
@@ -194,7 +206,7 @@
    "zh_title": "国务院同意广州南沙深化粤港澳全面合作发展规划 - TDM",
    "zh_sum": "",
    "body": "国务院同意广州南沙深化粤港澳全面合作发展规划 TDM",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3pXc2t0WXlYNlhRcE1IYTcwX0pYcko2V1J1bGhad2ZxVDVEZEozclkyX2U2d3dDd2pVWVZJaW02RFcyT282WlZ6RWw0bjZkNURzY3J5UkVnQkZxWWtuQ2hvVXhfV2ozSy1qVE1NaGhYOEVuQmdnX2N5d2pONzhQbXVjWQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2dMM2NidVpNdWdfRHpSWktveWZRTTcwRmM2MnBKdTRlWmtpYkZxaGs3eUpoQVNpY1VQN3BmUE43UjZPZVdMd1E3ZmxPemxlTHZSY3RMVU5XckdZeVZpLVhXOUZLMkMzbUd0VzBtb3ZXQXJKQUJZOTEtbXhjZ0NVRkpKQzlxMlBfWVY3aHZ5V0ptcmZC?oc=5"
   },
   {
    "uid": "a295fefe1863add7",
@@ -291,6 +303,18 @@
    "zh_sum": "",
    "body": "近日，民政部下属中国老龄协会公开征集涉老纠纷代表性案例。其中，“人工智能应用中的老年人人格权益保护”被列为民事重点主题，引发关注。随着深度合成、人工智能等新技术加速融入日常生活，老年群体正逐渐成为新型侵权的高风险人群。让技术服务于人据了解，本次案例征集内容涵盖多个方面。",
    "url": "https://finance.eastmoney.com/news/1348,202612313968542357.html"
+  },
+  {
+   "uid": "3f9b4b0ed6598d93",
+   "t": "12-31 07:25",
+   "src": "深圳商报·读创",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "读创财经晨汇｜①深圳“万亿俱乐部”扩容②国家中小企业发展基金二期成立",
+   "zh_sum": "",
+   "body": "【深圳经济新闻联播】深圳“万亿俱乐部”扩容华为、工业富联全年营收预计突破1万亿元12月30日，华为轮值董事长徐直军在2027年新年致辞中披露，华为2026年销售收入预计突破1万亿元；工业富联前三季度营收已达9414.14亿元，多家机构预测其全年营收有望达1.38万亿元至1.48万亿元。加上此前已入列的中国平安，深圳将拥有3家年营收超万亿元企业，成为除北京外万亿级企业最多的城市。",
+   "url": "https://forex.eastmoney.com/news/11215,202612313968580962.html"
   },
   {
    "uid": "a0b3e60eebf067e0",
@@ -449,66 +473,6 @@
    "url": "https://forex.eastmoney.com/news/11134,202612313968536988.html"
   },
   {
-   "uid": "e99957d516e79f94",
-   "t": "12-31 07:00",
-   "src": "21世纪经济报道",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "21专访丨摩根大通中国首席经济学家朱锋：2027年全球AI投入仍强，中国经济下一程在内需",
-   "zh_sum": "",
-   "body": "2026年，全球经济在增长动能分化、贸易格局调整、产业链重构等多重变量的交织下步入深度调整，面对挑战，中国经济在外部的不确定性中展现出强大的韧性与活力。",
-   "url": "https://finance.eastmoney.com/news/11383,202612313968534430.html"
-  },
-  {
-   "uid": "d55529b509112bcf",
-   "t": "12-31 07:00",
-   "src": "21世纪经济报道",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "21专访丨尹艳林：2027年扩内需稳投资的紧迫性上升，应深化改革破除卡点堵点",
-   "zh_sum": "",
-   "body": "2026年前三季度我国经济增长4.6%，中财办有关负责同志在解读中央经济工作会议精神时表示，综合现有数据和机构观点预计2026年经济增长4.6%左右，增速继续位居全球主要经济体前列。展望2027年，我国经济实现平稳增长有较好的基础，高技术制造业与人工智能产业链将延续快速成长态势，新动能对经济增长的贡献有望稳步提升。",
-   "url": "https://forex.eastmoney.com/news/11261,202612313968534317.html"
-  },
-  {
-   "uid": "a50cf6d03a6b95c5",
-   "t": "12-31 07:00",
-   "src": "21世纪经济报道",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "稳市从“应急措施”到“制度安排”：田轩谈重塑资本市场",
-   "zh_sum": "",
-   "body": "资本市场的稳市逻辑，正在从“应急措施”升级为“制度安排”。“完善资本市场稳市机制”首次写入中央经济工作会议部署，中央财办明确“关键时刻该出手时就出手”。这一部署将如何改变市场运行逻辑？21世纪经济报道记者专访了北京大学光华管理学院院长、北京大学博雅特聘教授田轩。",
-   "url": "https://finance.eastmoney.com/news/11215,202612313968532641.html"
-  },
-  {
-   "uid": "79d6d1d70fe9c4e7",
-   "t": "12-31 07:00",
-   "src": "21世纪经济报道",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "21专访丨王一鸣：从要素驱动转向创新驱动 金融体系需要适应性调整",
-   "zh_sum": "",
-   "body": "随着中国经济从要素驱动转向创新驱动，传统的以债务融资为主导的金融体系越来越不适应科技型企业的融资需求。科技型企业资金投入大、盈利周期长、不确定性高，而债务融资要求按期还本付息，期限相对固定，商业银行又偏重按抵押物确定信贷规模。",
-   "url": "https://bank.eastmoney.com/news/1174,202612313968532517.html"
-  },
-  {
-   "uid": "ade7b081080e4939",
-   "t": "12-31 07:00",
-   "src": "21世纪经济报道",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "2026中国经济“换芯” 新动能对经济增长贡献率超40% 科技引领经济向新转型",
-   "zh_sum": "",
-   "body": "科技是经济向“新”转型的关键变量。今年中央经济工作会议明确提出，要“主动适应引领新一轮科技革命和产业变革”；同时把“推动经济转型发展”列为需要把握的重大问题之一。从增长数据看，中国经济正在完成一次“换芯”：2026年前三季度，新动能对经济增长贡献率保持在40%以上，规模以上高技术制造业增加值增速连续12个月保持两位数增长。",
-   "url": "https://finance.eastmoney.com/news/1352,202612313968532429.html"
-  },
-  {
    "uid": "215131cfa826349e",
    "t": "12-31 07:00",
    "src": "21世纪经济报道",
@@ -557,6 +521,30 @@
    "url": "https://finance.eastmoney.com/news/11134,202612313968533246.html"
   },
   {
+   "uid": "79d6d1d70fe9c4e7",
+   "t": "12-31 07:00",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "21专访丨王一鸣：从要素驱动转向创新驱动 金融体系需要适应性调整",
+   "zh_sum": "",
+   "body": "随着中国经济从要素驱动转向创新驱动，传统的以债务融资为主导的金融体系越来越不适应科技型企业的融资需求。科技型企业资金投入大、盈利周期长、不确定性高，而债务融资要求按期还本付息，期限相对固定，商业银行又偏重按抵押物确定信贷规模。",
+   "url": "https://bank.eastmoney.com/news/1174,202612313968532517.html"
+  },
+  {
+   "uid": "ade7b081080e4939",
+   "t": "12-31 07:00",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "2026中国经济“换芯” 新动能对经济增长贡献率超40% 科技引领经济向新转型",
+   "zh_sum": "",
+   "body": "科技是经济向“新”转型的关键变量。今年中央经济工作会议明确提出，要“主动适应引领新一轮科技革命和产业变革”；同时把“推动经济转型发展”列为需要把握的重大问题之一。从增长数据看，中国经济正在完成一次“换芯”：2026年前三季度，新动能对经济增长贡献率保持在40%以上，规模以上高技术制造业增加值增速连续12个月保持两位数增长。",
+   "url": "https://finance.eastmoney.com/news/1352,202612313968532429.html"
+  },
+  {
    "uid": "e8f27656f1db4134",
    "t": "12-31 07:00",
    "src": "21世纪经济报道",
@@ -579,6 +567,42 @@
    "zh_sum": "",
    "body": "｜2026年12月31日星期四｜NO.112月共有233款网络游戏获批版号12月30日，国家新闻出版署发布2026年12月国产网络游戏审批信息，并同步更新进口网络游戏审批信息。本月共有233款网络游戏获得版号，其中国产226款、进口7款，另有11款游戏申请信息变更。",
    "url": "https://finance.eastmoney.com/news/11231,202612313968531641.html"
+  },
+  {
+   "uid": "e99957d516e79f94",
+   "t": "12-31 07:00",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "21专访丨摩根大通中国首席经济学家朱锋：2027年全球AI投入仍强，中国经济下一程在内需",
+   "zh_sum": "",
+   "body": "2026年，全球经济在增长动能分化、贸易格局调整、产业链重构等多重变量的交织下步入深度调整，面对挑战，中国经济在外部的不确定性中展现出强大的韧性与活力。",
+   "url": "https://finance.eastmoney.com/news/11383,202612313968534430.html"
+  },
+  {
+   "uid": "d55529b509112bcf",
+   "t": "12-31 07:00",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "21专访丨尹艳林：2027年扩内需稳投资的紧迫性上升，应深化改革破除卡点堵点",
+   "zh_sum": "",
+   "body": "2026年前三季度我国经济增长4.6%，中财办有关负责同志在解读中央经济工作会议精神时表示，综合现有数据和机构观点预计2026年经济增长4.6%左右，增速继续位居全球主要经济体前列。展望2027年，我国经济实现平稳增长有较好的基础，高技术制造业与人工智能产业链将延续快速成长态势，新动能对经济增长的贡献有望稳步提升。",
+   "url": "https://forex.eastmoney.com/news/11261,202612313968534317.html"
+  },
+  {
+   "uid": "a50cf6d03a6b95c5",
+   "t": "12-31 07:00",
+   "src": "21世纪经济报道",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "稳市从“应急措施”到“制度安排”：田轩谈重塑资本市场",
+   "zh_sum": "",
+   "body": "资本市场的稳市逻辑，正在从“应急措施”升级为“制度安排”。“完善资本市场稳市机制”首次写入中央经济工作会议部署，中央财办明确“关键时刻该出手时就出手”。这一部署将如何改变市场运行逻辑？21世纪经济报道记者专访了北京大学光华管理学院院长、北京大学博雅特聘教授田轩。",
+   "url": "https://finance.eastmoney.com/news/11215,202612313968532641.html"
   },
   {
    "uid": "c0865ae6dcfcac40",
@@ -615,18 +639,6 @@
    "zh_sum": "",
    "body": "文章指出，面对世界变乱交织带来的多重挑战，中国将继续积极扩大高水平自主开放，以自身开放推动世界共同开放，增强安全韧性，不断为世界经济增长和国际经贸合作注入稳定性和确定性。",
    "url": "https://wallstreetcn.com/livenews/3223824"
-  },
-  {
-   "uid": "d00cbbdabdc06096",
-   "t": "12-31 06:50",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿",
-   "zh_sum": "",
-   "body": "公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿元。",
-   "url": "https://wallstreetcn.com/livenews/3223822"
   },
   {
    "uid": "138e46d42059ff30",
@@ -893,18 +905,6 @@
    "url": "https://wallstreetcn.com/livenews/3223807"
   },
   {
-   "uid": "ae4d92076b20cf0a",
-   "t": "12-31 06:11",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "us_market",
-   "important": 0,
-   "zh_title": "周三（12月30日）纽约尾盘，标普500股指期货最终跌0.92%，道指期货跌1%，纳斯达克100股指期货跌0.76%。 ",
-   "zh_sum": "",
-   "body": "周三（12月30日）纽约尾盘，标普500股指期货最终跌0.92%，道指期货跌1%，纳斯达克100股指期货跌0.76%。 罗素2000股指期货跌1.56%。",
-   "url": "https://wallstreetcn.com/livenews/3223806"
-  },
-  {
    "uid": "ad56088d65fdf15d",
    "t": "12-31 06:07",
    "src": "证券时报网",
@@ -939,18 +939,6 @@
    "zh_sum": "",
    "body": "一台为埃及家庭量身定制的空调，是中国家电产业创新发展的一个缩影。从事家电行业几十年，我有幸见证了中国家电从引进技术到自主创新、从贴牌生产到全球创牌的发展历程。完善的产业链和强劲的创新能力是中国家电企业走向全球的优势之一，但更大的优势在于中国企业善于从千家万户的生活需求中寻找创新方向。",
    "url": "https://finance.eastmoney.com/news/1355,202612313968520646.html"
-  },
-  {
-   "uid": "c046e92a45dc70ca",
-   "t": "12-31 06:00",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "周三（12月30日），美股存储芯片与硬件供应链指数跌1.06%，报129.10点。 成分股中，拉姆研究收跌2.97%，应",
-   "zh_sum": "",
-   "body": "周三（12月30日），美股存储芯片与硬件供应链指数跌1.06%，报129.10点。 成分股中，拉姆研究收跌2.97%，应用材料跌2.32%，美光、泰瑞达、闪迪、SK海力士ADR至多跌1.98%，Rambus跌0.97%，西部数据、希捷科技至多涨0.63%。 此外，铠侠ADR涨4.65%。",
-   "url": "https://wallstreetcn.com/livenews/3223803"
   },
   {
    "uid": "8de0d1c01ab7b754",
@@ -1025,18 +1013,6 @@
    "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfyhpw1110275.shtml"
   },
   {
-   "uid": "c96613e377a43f92",
-   "t": "12-31 05:52",
-   "src": "华尔街见闻",
-   "zone": "domestic",
-   "cat": "gold",
-   "important": 0,
-   "zh_title": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。 现货白银跌1.72%，报40.4805",
-   "zh_sum": "",
-   "body": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。 现货白银跌1.72%，报40.4805美元/盎司。 COMEX铜期货涨1.02%，报5.4910美元/磅。 在美股时段交易的费城金银指数收跌1.83%，原材料指数收跌1.97%，金属与矿业指数收跌1.49%。 在全球市场全天交易的纽约证交所ARCA金矿开采商指数跌1.56%，报2162.05点。",
-   "url": "https://wallstreetcn.com/livenews/3223798"
-  },
-  {
    "uid": "31dcfe4faeda6d2a",
    "t": "12-30 23:37",
    "src": "国内AI动态",
@@ -1107,18 +1083,6 @@
    "zh_sum": "",
    "body": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立 上海新闻",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0teFJjZUVFYXJIeTREcFpMaUdBeXVraDNHbkh1Q0VCWWN4UmVIRktjdjVYWEZEd1hBLXpVaXNRYjlYd1RGVmhMck4yYmphWS1lRUJDN0k4dWtGQzRKakpsYXpiR01yT0wtN3c3Rg?oc=5"
-  },
-  {
-   "uid": "46935e806673bcb1",
-   "t": "12-30 20:28",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "京北方：布局AI智能体相关测试能力，为后续测试服务的拓展做好技术储备 - 东方财富",
-   "zh_sum": "",
-   "body": "京北方：布局AI智能体相关测试能力，为后续测试服务的拓展做好技术储备 东方财富",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KWTlGX2JyTWlLYlBNVUlJakRKWnVfbkkydG11SzNyN2dfckJFYnlWNTRNakZUeGdOWFFzYlJ1WGJPWk16VU45OHJUOWVZOFFubDZVYTh3SS1fVFJ2dXN2dA?oc=5"
   },
   {
    "uid": "397afdc22e6c8179",
@@ -1409,16 +1373,16 @@
    "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfyafy1182532.shtml"
   },
   {
-   "uid": "15230734210d26de",
-   "t": "12-31 03:00",
-   "src": "上海证券报",
-   "zone": "domestic",
-   "cat": "cn_policy",
+   "uid": "913558613cc90a73",
+   "t": "12-31 06:57",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
    "important": 0,
-   "zh_title": "七部门部署大中小企业融通三年行动 推动国企率先首购中小企业创新产品",
+   "zh_title": "I'm Calling It: Nvidia Will Be a Very Different Stock After ",
    "zh_sum": "",
-   "body": "【七部门部署大中小企业融通三年行动 推动国企率先首购中小企业创新产品】工业和信息化部等七部门12月30日对外发布《推动大中小企业协同融通发展三年行动计划（2027—2029年）》。这是“十五五”规划纲要明确“推动大中小企业协同融通发展”后，首份以协同融通为主题的专项行动计划。",
-   "url": "https://finance.eastmoney.com/news/1352,202612313968497898.html"
+   "body": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVFvYzh1OHdhMjA5OE5NSDd5emFFdE5jS0g2UzNxeTNkQk9aV0twZXlFWXE5Z1dKckpoa2VReDlXRVhIMzZGTkQ5UWpOVUZLNGJFWDZ4SU5wcTAzQ1YwNGhsS0psMFltT2NsQnZsaTM5aVZTdHFKYThQVzBxQUxZMk1vdmZKczVOSDZMWndld0VjaEh2LTZuYnBlLTBfdw?oc=5"
   },
   {
    "uid": "fe6eb7e61d115490",
@@ -1457,28 +1421,16 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUtSUUJ4eUdxcjJSelNTM1FRZmtSdklFT2VJRG4xenJCVkZidzJZNWx1OFB4QXE1S3otUXVidUJGNlZOUEYxbFFUaVBzOW1lcWJMN3JRU01UZEtBLTliZG1yazliWGxFcmJLQUtvdXJON01OY3BiS2lRRlptMG1nd0k3cFBWbUhOaWJ4SnpoMnM3SzMxUl9GdWlWREwxUQ?oc=5"
   },
   {
-   "uid": "2b5feb5aa7ee4e08",
-   "t": "12-31 05:52",
+   "uid": "1c6d7930375e170f",
+   "t": "12-31 05:58",
    "src": "AI 芯片股",
    "zone": "international",
    "cat": "ai_stock",
    "important": 0,
-   "zh_title": "Nvidia stock was once the tech world's darling. Now it might",
+   "zh_title": "Prediction: Here's What a $12,000 Investment in Nvidia Stock",
    "zh_sum": "",
-   "body": "Nvidia stock was once the tech world's darling. Now it might do something it has never done. Mashable",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YbXZBZ1k4SVZ1TGw5VzF1RW56djY3aWlyY3RiNGlSWHZkMno5OXU4N1I4RmJFRlY0c0xweTdQLUxYTThCSndGeDljejEzQ3oxUEpxd1pB?oc=5"
-  },
-  {
-   "uid": "790c9634290ab7e4",
-   "t": "12-31 05:45",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "Fed minutes: More rate increases likely ahead in 2027 to tac",
-   "zh_sum": "",
-   "body": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KOKI FOX 23",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGlkS1J6YWJjU2FNSFk3d2VOZnNMaGhTTkxMS0pUa1RBMGRiVHFCbDZnZkRKT2JtQU1HcTRaaXVVOXVwUUkxQk1OVzdkUXBnUmVwSWx4ZWo3YmRwdWdrVGIxNWRKUjQ5SDU1RGRQdVJRWVVpSXZGTGlrdGxSZDBKYjhTclNfMDh1Yjhqa01EakM1MTlqdjROUWJxLXBVYUd0QU0zY3pnaEZzcV85ZERqQjR0bUZCMUxX?oc=5"
+   "body": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVEZtQkJMSm5vbDVVLVdlZkw5MFg1UUFUOS1lS3g3RF83cERrQ3huSHp1SDR0V082N2FvTDlUZXZ4MXJKYUhidjBaQVFfdjFLbzRQc2RJZ0d6ZjBvWVotQjhabVJVQTJQaE5FQ0I3a0pkRFJxNWJWYUQ0dks4RHVldktvNUlxQVE2Z3VVYkc0c2RXYmRRZHd1LU0zU1ZZSFIwX2VVWUpWMU9NVDQ?oc=5"
   },
   {
    "uid": "35e08f6b28d9718f",
@@ -1697,18 +1649,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5"
   },
   {
-   "uid": "c92ddc2a6d80f9ca",
-   "t": "12-31 05:40",
-   "src": "美国贸易政策",
-   "zone": "international",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "A new law will bar advanced AI chip sales to China starting ",
-   "zh_sum": "",
-   "body": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know. CBS News",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5"
-  },
-  {
    "uid": "f969b6a3d521f97e",
    "t": "12-31 05:38",
    "src": "AI 芯片股",
@@ -1745,40 +1685,16 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkRkSFp4TkN2X0VoRzlfRXVGaERRampJdTlEWWFUWTlQYTN6eHVzbWRhOVplY2VCT2p3eFBWWUpZOUFxZElIUzZCS2V1b2I3V2NGVHZpSm1LLTZ5alljUTJaXzlOOHU3cUU0ODRaZmh6R25OcXlIdm1JTXdSUEpuc1JldXl2RDBSYUNMVk1tY1Iydw?oc=5"
   },
   {
-   "uid": "f136fc2349d0c962",
-   "t": "12-31 05:24",
+   "uid": "8fb0508373aade3f",
+   "t": "12-31 05:20",
    "src": "美联储追踪",
    "zone": "international",
    "cat": "us_rate",
    "important": 0,
    "zh_title": "Fed minutes: More rate increases likely ahead in 2027 to tac",
    "zh_sum": "",
-   "body": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation WCHS",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOWljVGx6WUY3ZHFPdzlqRVJEeTk0MXFUemxDWmdSRFNVTmhXajVwRlpDbzhlVjQ2Rm9FdkRlUUx4bW52dDdhS05ucUg0dHdUZ2JnV3g2NmlfWkdxVTRGNHo0ZDJFemQteXQtQkIydXk2Wi1sWDJqWW1vU2tYLXE4a05hYnJadmVwS2czWnJBZGx0RXQ2TkZ1c0NneVRKQjgwWFdia2I5Wlh6UEh4eUZrYWEweEpUUzZxVEE?oc=5"
-  },
-  {
-   "uid": "3c7d542b2c4457a6",
-   "t": "12-31 05:23",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "Fed minutes: More rate increases likely ahead in 2027 to tac",
-   "zh_sum": "",
-   "body": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KATV",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWpYYWduTFVIVndlYUhRb0RjWk9YYks2aXpkMmpJVnhTMldreURCcWVHcW9RdlFxcy1QZlE4SVNDYlFIZkJseGh1d1d2M1FMb0djMnRKNlRKY0ZRZEtMLTNyWWc5YzR5a2tocFNnRDc5bHRGNkdnZjN0RWY5TFpiZjNUT3NQZGljTFNsZWNYT05pOEx3bk9DVzY5V09KUjNxaGgzazV6RkxEN3NweVZpMTZRVjNXZ2M?oc=5"
-  },
-  {
-   "uid": "dbd8b9a724394222",
-   "t": "12-31 05:23",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "Fed minutes: More rate increases likely ahead in 2027 to tac",
-   "zh_sum": "",
-   "body": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KOMO",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2xCbzNHbk5NOE5tVENvZFlncHE5bmZ1WGhWWUdJSVhXOXpNNEtsc3QxajNSUV93dlZPZ2FCYVhNVF94NE1DYmloZTJXQmFfY3c0Q0ZNN1JkOWwxZTM2RnpiQ0xJWjlqZDRxNEhqZkY0WVpCSWQ1VHNUS3dJZ2NHUkJ3aUFhRE1zd2lMdjF4SUJUZEpEc19mN25nYWpFQklzeWozMVpOdVVwOWhoOWdWOHplNVYzTXFGT1FNMA?oc=5"
+   "body": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation WKEF",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFdJbDBSNDhMak9FZUstVlM1WGkwc3VpdldTZzZYb3NMOGRzRjdCR2ZqZ0Z2UzJEVFRJeHQ1dmdNR2dRWC01VkNPRm41M0xncl96NVhnazhqMWxkRmZOa3NfR0RnRzNRWmcwSmc5QWJyRDYwTVV0TW9fanF2MVZ3aE1LallSWC1iVkhMQVpXRmdleW5Ma0NhTHhXWHh1dXhad0k2SkkyNzVwb3NJNWRueDZIWTdfQ2JTSHRUeXdjT1dHQQ?oc=5"
   },
   {
    "uid": "2d76ae0071040d09",
@@ -1793,6 +1709,18 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5"
   },
   {
+   "uid": "76f32984813eafbc",
+   "t": "12-31 05:19",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Fed minutes: More rate increases likely ahead in 2027 to tac",
+   "zh_sum": "",
+   "body": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation WPDE",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzVOUUdCckJiVGZVYXMxUHgxUUM1NlQ5SWp1bGJSbWRPVjdHTDFweDduOEtfSExFOFFoX0hLV0Z1dUZNcU96RTlVLWNKXy1fczRscm92R0EtZlBzeWhya1hyUGlBbFdfTkZwd1FralhDeXczYU5GQjFFYmxDMXhoRGluSXo0VHQ3a0F1Wm4xdDJIX2VyMS1CQTk4a20tMkZJdmVOTUJfa1g0M2lRMXAxNFF3RzlCa28?oc=5"
+  },
+  {
    "uid": "f0b2a7a5ba6c2f42",
    "t": "12-31 05:18",
    "src": "美联储追踪",
@@ -1803,18 +1731,6 @@
    "zh_sum": "",
    "body": "Fed Minutes Point to More, Possibly Faster Rate Hikes Newser",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWFSMmFyS1Z1bU9VNFZYenFDX3B1TDBtRmdPeFJ3ekl0cGlXZ0haUHVUd05Kb1QtOGZWSWRNa1ZZamYxVXhhNDBvY1E5V2xDclBKZ09YQ3hLSVNYRTdWazFYTWxSb1V1dXRVTWFERzBIeTBsT3QzZndUa1BBS1UzTk0tcmVHMkV0QWIxc0s5a25UU2FvYVVLVA?oc=5"
-  },
-  {
-   "uid": "8237b474a73f118c",
-   "t": "12-31 05:08",
-   "src": "AI 芯片股",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to bu",
-   "zh_sum": "",
-   "body": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips SiliconANGLE",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5"
   },
   {
    "uid": "18e38abed04a372f",
@@ -1889,16 +1805,16 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5"
   },
   {
-   "uid": "c634da68739725e9",
-   "t": "12-31 04:15",
-   "src": "AI 芯片股",
+   "uid": "5bd7e83aef7357d2",
+   "t": "12-31 04:02",
+   "src": "美联储追踪",
    "zone": "international",
-   "cat": "ai_stock",
+   "cat": "us_rate",
    "important": 0,
-   "zh_title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test - 24/",
+   "zh_title": "Dollar holds gains after Fed meeting minutes - Reuters",
    "zh_sum": "",
-   "body": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmNjV1ZpNFd4QkJ1RklRRjQ3NDQ1Mnl4b2wwUTZWOXNoU0NyUDFnY1Fsc21iVmdUc3RRc3VTRWpHV3RWMURMd3Rfa1NfeU5FUnhDbWgybTVobzBIbTVyR1VVSl9CdUk3ZzM3VTdDRHJVMnFJclpDc1F1aEFlYU1Jb3o5SUdWUnJwcXgxQnlJS2kxYW1wcDBfYm9fRjJ6Zw?oc=5"
+   "body": "Dollar holds gains after Fed meeting minutes Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
   },
   {
    "uid": "ab8d3c5e3327eb77",
@@ -1923,18 +1839,6 @@
    "zh_sum": "",
    "body": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
-  },
-  {
-   "uid": "783f362c45327934",
-   "t": "12-31 03:54",
-   "src": "美联储追踪",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "Fed Officials Worried This Month That Inflation Progress Has",
-   "zh_sum": "",
-   "body": "Fed Officials Worried This Month That Inflation Progress Has Stalled WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5"
   },
   {
    "uid": "fbeaec399d933216",
@@ -2043,6 +1947,18 @@
    "zh_sum": "",
    "body": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show CNBC",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5"
+  },
+  {
+   "uid": "fb1a3e819742870a",
+   "t": "12-31 03:04",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Fed Officials See More Rate Hikes As Inflation Progress Stal",
+   "zh_sum": "",
+   "body": "Fed Officials See More Rate Hikes As Inflation Progress Stalls Forbes Middle East",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5"
   },
   {
    "uid": "47e817331405a89a",
@@ -2321,16 +2237,28 @@
    "url": ""
   },
   {
-   "uid": "b1debd5538ba4cc9",
-   "t": "12-31 06:29",
+   "uid": "c96613e377a43f92",
+   "t": "12-31 05:52",
    "src": "华尔街见闻",
    "zone": "international",
-   "cat": "us_rate",
+   "cat": "gold",
    "important": 0,
-   "zh_title": "① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市； ② 07:00 韩国CPI； ③ 09:30 中国官方制造",
+   "zh_title": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。 现货白银跌1.72%，报40.4805",
    "zh_sum": "",
-   "body": "① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市； ② 07:00 韩国CPI； ③ 09:30 中国官方制造业、非制造业、综合PMI； ④ 21:30 美国首次申请失业救济人数； 微信小程序搜索“见闻历”，了解更多。",
-   "url": "https://wallstreetcn.com/livenews/3223810"
+   "body": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。 现货白银跌1.72%，报40.4805美元/盎司。 COMEX铜期货涨1.02%，报5.4910美元/磅。 在美股时段交易的费城金银指数收跌1.83%，原材料指数收跌1.97%，金属与矿业指数收跌1.49%。 在全球市场全天交易的纽约证交所ARCA金矿开采商指数跌1.56%，报2162.05点。",
+   "url": "https://wallstreetcn.com/livenews/3223798"
+  },
+  {
+   "uid": "c92ddc2a6d80f9ca",
+   "t": "12-31 05:40",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "A new law will bar advanced AI chip sales to China starting ",
+   "zh_sum": "",
+   "body": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know. CBS News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5"
   },
   {
    "uid": "a1db244e0e1e7d23",
@@ -2535,6 +2463,18 @@
    "zh_sum": "",
    "body": "Anthropic Faces a Trust Crisis of Its Own Making Barron's",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYW5sT2NaQkM3T2N2TGVRVjRfT0RERFRKUG1sWWQ0SDdRYlNzZ3JzV2JlOFpJQkpiZnNwRjRiQ3lHdWdiOGFrRFpyR2d4WmNPV2ZyUkx0SFhObk5LRXpzTkhCUkpnZW9sX3JMWVUycGJRVUdrNXJuMlFxcjJUeTQ?oc=5"
+  },
+  {
+   "uid": "783f362c45327934",
+   "t": "12-31 03:54",
+   "src": "WSJ（追踪）",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Fed Officials Worried This Month That Inflation Progress Has",
+   "zh_sum": "",
+   "body": "Fed Officials Worried This Month That Inflation Progress Has Stalled WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5"
   },
   {
    "uid": "ed601a0918755526",
@@ -2969,6 +2909,18 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWVZUHJxRjh0OXdMZW5PeGE3czR4bGNfSzVqd2tBMHBVbFZXUG9RSHdiSzljOHB5QktBUlpQbDVteFl2RkZvMkVoaHBDQUE1b0h2X29iVlpObEdZcTVMVFQtQ3RCNUdvZ3d2a2ZLbmwyclVDTDltN2loLUJGV0RjcUhDR3J2ejRKZGI4WmRnQV91N2JRdGVNbjRkZ3VQYkRPTlE?oc=5"
   },
   {
+   "uid": "7d4c0ab4d3e01037",
+   "t": "12-30 22:20",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia Stock Could Double Next Year. Here's Why I Still Woul",
+   "zh_sum": "",
+   "body": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It. Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWFVZlQ5d2YxYWdVUF9zRVphVE9yWngxQU1IaE1UdTk4dXJ5ZndYS2VMREJTaXg2RFlwdFJaNkkxUnFPelhRdE1PVUdDMjBaUWdSVEticEdZOGc2OTRqaVRHYmZtcHVQMzVoVkNieWhRQ1d5XzRCSU9OY0VYeGV5UGdldnpIa3V4OWlRQVRtUTFHMHlldzJCbzV5SQ?oc=5"
+  },
+  {
    "uid": "ad8196fb02b7246e",
    "t": "12-30 21:37",
    "src": "AI 芯片股",
@@ -3221,6 +3173,18 @@
    "url": "https://finance.eastmoney.com/news/1959,202612313968530835.html"
   },
   {
+   "uid": "d00cbbdabdc06096",
+   "t": "12-31 06:50",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿",
+   "zh_sum": "",
+   "body": "公募排排网数据显示，截至12月29日，今年以来共有3186只基金实施分红，合计分红6818次，分红金额达1906.77亿元。",
+   "url": "https://wallstreetcn.com/livenews/3223822"
+  },
+  {
    "uid": "9e5fe8bb784d138a",
    "t": "12-31 06:48",
    "src": "华尔街见闻",
@@ -3281,6 +3245,18 @@
    "url": "https://finance.eastmoney.com/news/1355,202612313968528692.html"
   },
   {
+   "uid": "b1debd5538ba4cc9",
+   "t": "12-31 06:29",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市； ② 07:00 韩国CPI； ③ 09:30 中国官方制造",
+   "zh_sum": "",
+   "body": "① 全天 澳大利亚、日本、韩国、德国、法国、英国等多地休市； ② 07:00 韩国CPI； ③ 09:30 中国官方制造业、非制造业、综合PMI； ④ 21:30 美国首次申请失业救济人数； 微信小程序搜索“见闻历”，了解更多。",
+   "url": "https://wallstreetcn.com/livenews/3223810"
+  },
+  {
    "uid": "b56baa17026dec62",
    "t": "12-31 06:28",
    "src": "华尔街见闻",
@@ -3317,16 +3293,16 @@
    "url": "https://finance.eastmoney.com/news/1351,202612313968525858.html"
   },
   {
-   "uid": "6927a4224ed55fee",
-   "t": "12-31 06:15",
-   "src": "财联社",
+   "uid": "ae4d92076b20cf0a",
+   "t": "12-31 06:11",
+   "src": "华尔街见闻",
    "zone": "international",
-   "cat": "other",
+   "cat": "us_market",
    "important": 0,
-   "zh_title": "中央气象台12月31日06时继续发布寒潮蓝色预警",
+   "zh_title": "周三（12月30日）纽约尾盘，标普500股指期货最终跌0.92%，道指期货跌1%，纳斯达克100股指期货跌0.76%。 ",
    "zh_sum": "",
-   "body": "【中央气象台12月31日06时继续发布寒潮蓝色预警】中央气象台12月31日06时继续发布寒潮蓝色预警:受寒潮影响，预计，2026年12月31日08时至2027年1月3日08时，我国中东部大部气温普遍下降6~8°C，华北西部和北部、东北地区、黄淮中东部等地下降8~12°C，黑龙江中西部、吉林东部、辽宁东部等地部分地区下降12~14°C，局地降温18°C以上;江淮、江南中东部、西南地区东南部等地部分地区下降8~10°C，局地降温12°C以上。",
-   "url": "https://finance.eastmoney.com/news/1351,202612313968524587.html"
+   "body": "周三（12月30日）纽约尾盘，标普500股指期货最终跌0.92%，道指期货跌1%，纳斯达克100股指期货跌0.76%。 罗素2000股指期货跌1.56%。",
+   "url": "https://wallstreetcn.com/livenews/3223806"
   },
   {
    "uid": "f729ca7332bd4a5b",
@@ -3341,6 +3317,18 @@
    "url": "https://wallstreetcn.com/livenews/3223805"
   },
   {
+   "uid": "c046e92a45dc70ca",
+   "t": "12-31 06:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "周三（12月30日），美股存储芯片与硬件供应链指数跌1.06%，报129.10点。 成分股中，拉姆研究收跌2.97%，应",
+   "zh_sum": "",
+   "body": "周三（12月30日），美股存储芯片与硬件供应链指数跌1.06%，报129.10点。 成分股中，拉姆研究收跌2.97%，应用材料跌2.32%，美光、泰瑞达、闪迪、SK海力士ADR至多跌1.98%，Rambus跌0.97%，西部数据、希捷科技至多涨0.63%。 此外，铠侠ADR涨4.65%。",
+   "url": "https://wallstreetcn.com/livenews/3223803"
+  },
+  {
    "uid": "dcf718a63a0abada",
    "t": "12-31 05:54",
    "src": "华尔街见闻",
@@ -3351,6 +3339,30 @@
    "zh_sum": "",
    "body": "周三（12月30日），美国科技股七巨头（Magnificent 7）指数跌1.03%，报203.93点，整体低开低走，成分股英伟达收跌2.46%表现最差。 “超大”市值科技股指数跌0.93%，报422.51点。",
    "url": "https://wallstreetcn.com/livenews/3223799"
+  },
+  {
+   "uid": "4eb05bbfaa650f4a",
+   "t": "12-31 05:09",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%",
+   "zh_sum": "",
+   "body": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%，道指ETF跌0.99%，标普500 ETF跌0.89%，纳斯达克100 ETF跌0.75%，巴克莱美国可转债ETF、新兴市场ETF、黄金ETF至少跌0.62%，美国国债20+年ETF、欧元做多、大豆基金、农产品基金至多跌0.35%。 做多美元指数涨0.13%，日元做多涨0.27%，恐慌指数做多涨1.73%。",
+   "url": "https://wallstreetcn.com/livenews/3223784"
+  },
+  {
+   "uid": "3147b07585e9410b",
+   "t": "12-31 05:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持",
+   "zh_sum": "",
+   "body": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续下跌并刷新日低。 道琼斯工业平均指数收跌493.43点，跌幅0.98%，报49962.51点。 纳斯达克综合指数（纳指）收跌206.514点，跌幅0.83%，报24729.819点。 纳斯达克100指数收跌200.586点，跌幅0.72%，报27555.183点。",
+   "url": "https://wallstreetcn.com/livenews/3223777"
   },
   {
    "uid": "731a73fc32bfe116",
@@ -3545,18 +3557,6 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdXpuMy1YZ3UzR1ZnVW5BM05OUmJFY3NPRTBhNVlOQkRnb1JxeDVYTm40blFKUEtKYWlleVRmYmMtOHZMd1lPb0duRzhxOTVHb0JKYVpxSmtmLXlDR2o2S1FfdHd6eWFRVklIbWVXc1FBZnlTS0UxOXlzbDFEaVNyOGRsSVZoVnBMdHRLeUpGX0ZhdVJjZTZCUGZuaFoxSktOTDdHdDN1S29QS2tMZUZ4RTVWSWQtb3lpU0s4X2NMZkVZU0pLOUVHdzM4ekNrX0lhUmNXaFVndFpiZjVzY3ZGeF9qRUJ4ZFJmS3JYejlxWjE?oc=5"
   },
   {
-   "uid": "4eb05bbfaa650f4a",
-   "t": "12-31 05:09",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "gold",
-   "important": 0,
-   "zh_title": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%",
-   "zh_sum": "",
-   "body": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%，道指ETF跌0.99%，标普500 ETF跌0.89%，纳斯达克100 ETF跌0.75%，巴克莱美国可转债ETF、新兴市场ETF、黄金ETF至少跌0.62%，美国国债20+年ETF、欧元做多、大豆基金、农产品基金至多跌0.35%。 做多美元指数涨0.13%，日元做多涨0.27%，恐慌指数做多涨1.73%。",
-   "url": "https://wallstreetcn.com/livenews/3223784"
-  },
-  {
    "uid": "3be8daaa80cc6d6c",
    "t": "12-31 05:07",
    "src": "华尔街见闻",
@@ -3567,18 +3567,6 @@
    "zh_sum": "",
    "body": "标普500指数的11个板块全线收跌，原材料板块跌1.53%——Steel Dynamics、利安德巴塞尔工业LYB、陶氏、美国雅宝、美国包装公司、纽柯钢铁领跌，电信板块跌1.4%，金融板块跌0.88%，信息技术/科技板块跌0.76%，能源板块跌0.69%。",
    "url": "https://wallstreetcn.com/livenews/3223783"
-  },
-  {
-   "uid": "3147b07585e9410b",
-   "t": "12-31 05:00",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持",
-   "zh_sum": "",
-   "body": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续下跌并刷新日低。 道琼斯工业平均指数收跌493.43点，跌幅0.98%，报49962.51点。 纳斯达克综合指数（纳指）收跌206.514点，跌幅0.83%，报24729.819点。 纳斯达克100指数收跌200.586点，跌幅0.72%，报27555.183点。 纳斯达克科技市值加权指数收跌0.89%，报2626.7737点。 费城半导体指数收跌143.446点，跌幅1.49%，报9491.351点。 费城证交所KBW银行指数收跌1.25%，报152.82点。 道琼斯KBW地区银行指数收跌1.78%，报115.85点。 罗素2000指数收跌1.53%，报2645.175点。 纳斯达克生物科技指数收跌0.81%，报7428.97点。 标普中盘股400指数收跌0.99%，纳斯达克美国中等市值指数跌0.86%。 恐慌指数VIX收涨8.1%，报16.81，欧股开盘至北京时间23:22处于大致持稳状态，之后持续上扬。",
-   "url": "https://wallstreetcn.com/livenews/3223776"
   },
   {
    "uid": "2691e4e46d483f04",
