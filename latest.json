@@ -1,12 +1,12 @@
 {
  "day": "2026-12-30",
- "generated_at": "2026-12-30 20:30",
+ "generated_at": "2026-12-30 20:33",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 1086,
+ "count": 1097,
  "by_zone": {
-  "domestic": 569,
-  "international": 517
+  "domestic": 576,
+  "international": 521
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -13041,6 +13041,138 @@
    "zh_sum": "",
    "body": "欧洲央行管委Kocher：从长期来看，法国政府赤字需要削减。 没有理由考虑紧急措施，负债过多的欧元区国家政府需要“做好自己的功课”。",
    "url": "https://wallstreetcn.com/livenews/3223518"
+  },
+  {
+   "uid": "ced3cf18aaebf34b",
+   "t": "12-30 19:27",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "谷歌两款AI模型代码遭黑客窃取 专家忧技术外泄风险 - RFI",
+   "zh_sum": "",
+   "body": "谷歌两款AI模型代码遭黑客窃取 专家忧技术外泄风险 RFI",
+   "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQdDBDbmtFN25qMDZCSnlmaDAtVFR6VFA4ZzRRdDRTVUoteEROclFqSE5EOXpKc0xLbWd0UFVTX0ZwbVl3Vi1oU3kwNVRraWVPcjlmRTZPUl9VSzRCNXNlQjNZZmJMWld1TmlvcllDT2YwUkFIbDZEdVpBbzUwcGhKNkxEZks2SmhjdThNYjJSNThSNXI4bmlmQjVkOU9jWTFIZk5aQkdPV3VyTDVmWDcwZkdEbEJKQ3VpTnl3YlRqVXVENkVnM1RacE9VR1psdGRuLWhPUDhrdHdFS2NqQzBBRXFTUzl4UFozcXBmejlsSDlxaUZvU1pFNmtSemhvTUJzUGc1WjJEZGlhdXZKSkltQWEyRTVUbUVaR2xSc0ozcEUtSW5jYmhCWWtEV2xZVWpNRElSczNmTmRwT3B4V1dsMkthTklHWlN3X1JKbW9XWXlTTmRQb3o1M3E0Z0hqc2N0Q3poRmp0RlJlM2s?oc=5"
+  },
+  {
+   "uid": "a725cd1abdd01a3e",
+   "t": "12-30 20:27",
+   "src": "格隆汇",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "河南：积极拓展入境旅游 力争年度入境游客达到200万人次以上",
+   "zh_sum": "",
+   "body": "格隆汇12月30日｜河南省人民政府近日印发《河南省文化和旅游发展“十五五”规划》。其中提出，积极拓展入境旅游。依托河南商会、同乡会...",
+   "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfxmiy9324544.shtml"
+  },
+  {
+   "uid": "896ba884c5f96e54",
+   "t": "12-30 20:27",
+   "src": "中国青年报",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "“两新”解码｜手机、家电产品退出“国补”是适时政策调整",
+   "zh_sum": "",
+   "body": "中青报·中青网记者 贾骥业12月29日，国家发展改革委、财政部公布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（以下简称《通知》）...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmiy9323781.shtml"
+  },
+  {
+   "uid": "d7dc2920ae3e51b1",
+   "t": "12-30 20:24",
+   "src": "新京报",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "2027年“国补”400亿资金下达，厨卫、清洁机器人板块走强",
+   "zh_sum": "",
+   "body": "“国补三年，家里的电视、冰箱等大家电基本都更新了一遍。清洁电器让家务省时省力，确实不错。”12月30日，北京消费者林先生感受到以旧换新政策变化。就在当日，国家发展改革委宣布下达2027年第一批400亿元超长期特别国债资金，保障新政落地，抢抓元旦、春节消费窗口。",
+   "url": "https://finance.eastmoney.com/news/11134,202612303968234085.html"
+  },
+  {
+   "uid": "8aa9623fff375826",
+   "t": "12-30 20:24",
+   "src": "新京报",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "12月共233款游戏版号获批，腾讯、网易、米哈游等在列",
+   "zh_sum": "",
+   "body": "新京报贝壳财经讯（记者韦英姿）12月30日，据国家新闻出版署官网，今年12月，共226款国产游戏获得版号，包括腾讯《遗落灯塔》、网易《风华决战》、米哈游《雨之城》、莉莉丝《火线黎明》、朝夕光年《零境·入侵》、灵犀互娱《勇者叮叮叮》等。另据进口网络游戏审批信息，今年12月共7款进口游戏获得版号，包括《激战：大牌英雄》《三国战纪：归来》《异星探险家》等。",
+   "url": "https://finance.eastmoney.com/news/11231,202612303968233945.html"
+  },
+  {
+   "uid": "1a38312d92e26aa6",
+   "t": "12-30 20:12",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "国台办：广大台湾同胞要行动起来，反对和抵制民进党当局“去中国化”的倒行逆施",
+   "zh_sum": "",
+   "body": "【国台办：广大台湾同胞要行动起来，反对和抵制民进党当局“去中国化”的倒行逆施】 有记者提问，近日，台内部事务主管部门负责人刘世芳在高雄参加活动时...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxmiy9325473.shtml"
+  },
+  {
+   "uid": "2ff01edb8ebac388",
+   "t": "12-30 19:51",
+   "src": "量子位",
+   "zone": "domestic",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+   "zh_sum": "",
+   "body": "10余款新品齐发，开发者突破100万",
+   "url": "https://www.qbitai.com/2026/12/520127.html"
+  },
+  {
+   "uid": "6bf6a019b5bd4dd2",
+   "t": "12-30 20:07",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Jensen Huang makes a $126 million move with his Nvidia stock",
+   "zh_sum": "",
+   "body": "Jensen Huang makes a $126 million move with his Nvidia stock TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1JERF9hemdoekliN2xQOUEwdk5saFFEZV9tZ0pKWG1XUGVIejJGcE9fSnV2OHBybl9VZUhfR2JfUzJMNDlwR3JzNkg1SFJYak93bWFyZm5oR2h3WHpmczRxTElqZmZ3d0ZtTTNKcHFDaC1lNU8xN0JXMk4zMDZTdjZwODN1T0MwbG0zSmVabVJxWHRteC1WMHhxZjdxYUtfUWJwdA?oc=5"
+  },
+  {
+   "uid": "383d9abbfe2c1121",
+   "t": "12-30 20:30",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "据白俄罗斯媒体报道，在新古塔举行的三方会谈已经结束。",
+   "zh_sum": "",
+   "body": "据白俄罗斯媒体报道，在新古塔举行的三方会谈已经结束。",
+   "url": ""
+  },
+  {
+   "uid": "c2308974a024fd6d",
+   "t": "12-30 20:30",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "黄金下破3582，但空头趋势仍未开启？多头仍有反扑希望？金十研究员Steven正在直播，立即观看>>",
+   "zh_sum": "",
+   "body": "黄金下破3582，但空头趋势仍未开启？多头仍有反扑希望？金十研究员Steven正在直播，立即观看>>",
+   "url": ""
+  },
+  {
+   "uid": "4df99dc4523c56d1",
+   "t": "12-30 20:30",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "华尔街投行Rosenblatt将亚马逊、Xometry、Wayfair、爱彼迎列为2027年首选股。",
+   "zh_sum": "",
+   "body": "华尔街投行Rosenblatt将亚马逊、Xometry、Wayfair、爱彼迎列为2027年首选股。",
+   "url": "https://wallstreetcn.com/livenews/3223599"
   }
  ]
 }
