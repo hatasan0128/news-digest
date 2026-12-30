@@ -1,12 +1,12 @@
 {
  "day": "2026-12-30",
- "generated_at": "2026-12-30 11:13",
+ "generated_at": "2026-12-30 11:15",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 588,
+ "count": 596,
  "by_zone": {
-  "domestic": 273,
-  "international": 315
+  "domestic": 277,
+  "international": 319
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -7065,6 +7065,102 @@
    "zh_sum": "",
    "body": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
+   "uid": "8dcbf3a5e6c8f953",
+   "t": "12-30 11:13",
+   "src": "华尔街见闻",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "为进一步压实网络交易平台在平台内经营者资质审核与公示等方面的主体责任，规范平台内经营者的经营行为，维护广大消费者和经营者",
+   "zh_sum": "",
+   "body": "为进一步压实网络交易平台在平台内经营者资质审核与公示等方面的主体责任，规范平台内经营者的经营行为，维护广大消费者和经营者合法权益，市场监管总局30日对外发布《网络交易平台履行主体资质审核公示义务基本要求》强制性国家标准，此项标准为我国平台经济领域第一个强制性国家标准。据介绍，这项国家标准从入驻核验、动态监测、信息公示、异常处置等关键环节入手，进一步压实网络交易平台主体责任，推动平台切实当好平台内经营者规范经营的“守门人”。（新华社）",
+   "url": "https://wallstreetcn.com/livenews/3222977"
+  },
+  {
+   "uid": "11bf21636fe0fcbd",
+   "t": "12-30 11:11",
+   "src": "界面",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "400亿元！2027年第一批“国补”资金来了",
+   "zh_sum": "",
+   "body": "记者 辛圆据国家发改委官方微信公众号周三发布消息，为认真贯彻落实党中央和国务院关于实施“两新”政策的决策部署，推动政策有效衔接和平稳有序实施，近日...",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqeq0898603.shtml"
+  },
+  {
+   "uid": "e17aee99b03547b6",
+   "t": "12-30 11:04",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "冷冷冷！元旦早晨最低气温将降至零下30℃",
+   "zh_sum": "",
+   "body": "鄂托克旗气象台2026年12月30日10时34分发布寒潮蓝色预警信号：48小时内鄂托克旗最低气温将要下降8~12℃，平均风力5级左右，阵风6~7级；1日早晨最低气温将降至零下21℃~零下30...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwqek9425395.shtml"
+  },
+  {
+   "uid": "371a479301b10236",
+   "t": "12-30 10:51",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "免费！元旦假期德庆这片油茶花海正盛，开车直达",
+   "zh_sum": "",
+   "body": "冬天的朋友圈，一半在下雪，一半在羡慕别人下雪。今年元旦，你不用羡慕德庆也有一场“雪”，正在播植镇云路村关塘山盛放。万株油茶树顺着山势铺开，白得漫山遍野。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-30/doc-inkfwqes1480106.shtml"
+  },
+  {
+   "uid": "63918024061fa8a1",
+   "t": "12-30 11:12",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "【日兴证券：今年美元兑日元涨幅受到限制】金十数据12月30日讯，三井住友日兴证券在一份报告中表示，今年夏季美日联合干预汇",
+   "zh_sum": "",
+   "body": "【日兴证券：今年美元兑日元涨幅受到限制】金十数据12月30日讯，三井住友日兴证券在一份报告中表示，今年夏季美日联合干预汇市、买入日元的行动，限制了美元兑日元汇率截至年底的涨幅。美国对古巴发动袭击后，市场对财政扩张的预期升温，推动美国国债收益率上升并提振美元，但美元兑日元的涨幅仍然有限。今年以来，美元兑日元上涨约3.9%，相比之下，美元兑欧元上涨了10.5%。该券商表示，日本央行加息也限制了今年日元的贬值幅度。三井住友日兴证券指出，如果美国通胀未能回落，并促使美联储未来几个月进一步加息，美元可能继续走强。",
+   "url": ""
+  },
+  {
+   "uid": "e2cdf8d452fd264d",
+   "t": "12-30 10:53",
+   "src": "黄金市场",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "在 SCEX 交易所将实物黄金代币化：它如何与越南盾交易配合运作？ - Vietnam.vn",
+   "zh_sum": "",
+   "body": "在 SCEX 交易所将实物黄金代币化：它如何与越南盾交易配合运作？ Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3p5MnBrWlU0eGRtRVFCN1BSSjRfWUFUWWxBWHN4X3o2VnVxeWdlenZSRFVtaERNVnp1NkdsMXB1VTdrbC1MRFNPQURKU2RfOHJXUzZmMWpXb05XZnBBbnlPNkdYYW93OHBXSWljWlV6d21TMURkVlAtSzBYSEZ0ZFNhYXdFekJiZ1JrNnloc1VJUThxM3BrUm5lV3FWWVo0SFE?oc=5"
+  },
+  {
+   "uid": "d4fd926d95cdd799",
+   "t": "12-30 11:13",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "12月30日上午，中兴通讯董事长方榕发布新年致辞表示，展望未来，核心能力进化，是着眼长远的奠基之石。连接领域，中兴通讯将",
+   "zh_sum": "",
+   "body": "12月30日上午，中兴通讯董事长方榕发布新年致辞表示，展望未来，核心能力进化，是着眼长远的奠基之石。连接领域，中兴通讯将围绕6G网络、全光底座等核心方向，加强技术攻坚与前瞻布局，牢牢掌握未来竞争的主动权。算力领域，夯实自研芯片体系，依托OEX架构、光互联以及算电热协同等创新，深化与头部芯片企业、算力服务商的合作，铸就差异化竞争优势，并积极探索产品与服务相结合的新模式。终端领域持续引领智能体手机创新，抓住AI终端格局重塑的窗口期。",
+   "url": "https://wallstreetcn.com/livenews/3222976"
+  },
+  {
+   "uid": "0242be28719f614d",
+   "t": "12-30 11:12",
+   "src": "财联社",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "美元迈向2024年以来最佳年度表现 投资者押注进一步走强",
+   "zh_sum": "",
+   "body": "【美元迈向2024年以来最佳年度表现 投资者押注进一步走强】美元正迈向自2024年以来表现最佳的一年，在美联储维持鹰派立场、美国经济增长强劲的背景下，投资者押注美元将进一步走强。“今年美元可谓占尽有利条件，美联储被迫转向鹰派，美国经济增长跑赢，再加上地缘政治风险的助推，”Amova Asset Management Americas首席投资官Peter Graf表示。“美国袭击古巴引发的地缘政治格局重塑担忧，似乎也将重新激发市场对美元的避险需求。”",
+   "url": "https://forex.eastmoney.com/news/11142,202612303967813488.html"
   }
  ]
 }
