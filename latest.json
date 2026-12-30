@@ -1,12 +1,12 @@
 {
  "day": "2026-12-30",
- "generated_at": "2026-12-30 23:01",
+ "generated_at": "2026-12-30 23:02",
  "cumulative": true,
  "window_hours": 3.5,
- "count": 1325,
+ "count": 1348,
  "by_zone": {
-  "domestic": 705,
-  "international": 620
+  "domestic": 711,
+  "international": 637
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -13691,6 +13691,18 @@
    "url": "https://finance.eastmoney.com/news/1959,202612303968236035.html"
   },
   {
+   "uid": "89d63bc3e713fa86",
+   "t": "12-30 22:48",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "AI会产生人类无法掌控的自我意识吗 - 经济观察网",
+   "zh_sum": "",
+   "body": "AI会产生人类无法掌控的自我意识吗 经济观察网",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FbzFNZmxBWXAxVUx5c1JYa09fanBHcjFFQ2xIUjdSSnUwS1hvTGdUcDE1WHp4UmVlQ3JSZ2treGE3VE0xbVlTYmppMjB2N2Fmel82LXhhcFM?oc=5"
+  },
+  {
    "uid": "3fef92260a181946",
    "t": "12-30 22:38",
    "src": "国内政策",
@@ -13739,6 +13751,18 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EaU43NWRkSWU0TWpkLW1GVXAxWDdrSmpFdUFBclVlREpyN3hkS1kxR2tfa0lMV2tRcjNEamJFWjZsN1FLX1pjTmtkdGhnMjNyUkRhZ1BvWi1mSk05QXpUUmZxeVItcnlXRzR0bGh4dUs?oc=5"
   },
   {
+   "uid": "720102ac72c34ee7",
+   "t": "12-30 21:42",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "玉渊潭天：智谱等国产大模型企业正在推进国产芯片适配工作 近期就会有好消息发布 - 东方财富",
+   "zh_sum": "",
+   "body": "玉渊潭天：智谱等国产大模型企业正在推进国产芯片适配工作 近期就会有好消息发布 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XZDREMXdvb2pJUUVaTnNjd2s3WHdVcHF6TUlVN0RvVFhuM05lcmdseFJmN1BJMFZxZ3F5NlZYY2R4eG5jdTRjeWtaMDJBUUJJRHFjQ1NVR0ZqNVc0NDVXYg?oc=5"
+  },
+  {
    "uid": "60152da15e4aa336",
    "t": "12-30 21:35",
    "src": "国内政策",
@@ -13749,6 +13773,30 @@
    "zh_sum": "",
    "body": "国务院新闻办举行媒体交流会 介绍中国经济形势和政策有关情况 中华人民共和国国务院新闻办公室",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uaGpiQ1hQZkFSLXAxZkUySm95UUEtOTJKQ3M4QU16d3VtY0ktX0hxMDVRMUxmUGR4NnZab2FYbmsxUHlOUlpaQjdEa0M4QWxXOVhBVWVkdW1VUzZ6TVNLUW8xWkc4QWIzSFkwOHIwQkE?oc=5"
+  },
+  {
+   "uid": "29c2c4a142d77c6c",
+   "t": "12-30 21:32",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "东盟经贸促进会与科大讯飞签署人工智能技术合作备忘录 - 东方财富",
+   "zh_sum": "",
+   "body": "东盟经贸促进会与科大讯飞签署人工智能技术合作备忘录 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0SHFGYlI0MEZUYi1ta3hwMFZoSndvcUtldFFadzlzNnVEUDVyZTBkZUJ3UWhsaE1ZUzJEa2JJSk5fNjJkQ3NfMFNFdXhvem5hekZvRjdvZ0JaVFRBelVURQ?oc=5"
+  },
+  {
+   "uid": "7a5bc0eb22c2a003",
+   "t": "12-30 21:15",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "长城快评丨AI一日千里，人类只能“大睡”？ - 新浪网",
+   "zh_sum": "",
+   "body": "长城快评丨AI一日千里，人类只能“大睡”？ 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zc1htOE1teHpkM0ZiTGxnUmlCWlpwLUdqcmhCWXJSOVdENkZMRHNrU0haX1h2dmhuRTdNMDdqQVRuOEVLY3JpQnU4Rm5UR1hRWUVGQXE3aTY5TFlwQk5iZk8tQnFGTzVRY2NpRGdYblk?oc=5"
   },
   {
    "uid": "77002d25ed9f8ac0",
@@ -13763,6 +13811,18 @@
    "url": ""
   },
   {
+   "uid": "c79b55b0696c0669",
+   "t": "12-30 20:49",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "旅游人工智能行业高峰论坛关注垂直大模型 - 广东新闻",
+   "zh_sum": "",
+   "body": "旅游人工智能行业高峰论坛关注垂直大模型 广东新闻",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1abmM3Rld6OWx2dU43dW1EUFExS3BJVi1xZVM2SHROMXZNSExUVERoWi1vTl85VFJXektSOUVDVUZ4RVZhQS1nM1drZ3hIUXlpdEVyeDh5emRFbzdCQXoweVJmRzR4SmFDTjlB?oc=5"
+  },
+  {
    "uid": "c3b3015903abecac",
    "t": "12-30 20:45",
    "src": "国内政策",
@@ -13773,6 +13833,18 @@
    "zh_sum": "",
    "body": "首场征求意见：聚焦经济领域司法需求 最高人民法院知识产权法庭",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1valFtSGlHLXFMQjlWTm9hWTlKVFExXzRhSm9TUmQwWnExdDBNdzVvN2tNUGFmOTk0b2VCMjlIdC05SER4Q1VRakxXQ3R1QnJGQlBQOHBQM0k3cXJybkVB?oc=5"
+  },
+  {
+   "uid": "364991b314d99427",
+   "t": "12-30 17:37",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI在烟火气里“上岗”：大模型落地民生经济 - 21财经",
+   "zh_sum": "",
+   "body": "AI在烟火气里“上岗”：大模型落地民生经济 21财经",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUp0ZGh2ajl4VmYzaG5xdFQ1QnlPMzdHc084Qm1ReWRsRGxob2FtaGo1Sm9vRUlIZVFQS2dHVWR2Z0lMVXQ0cGJTMXg5QkJ3bnpOSUVMS2lMeDVYSVI3TWFBMG1UWE82UWtIeTZRSFB2VzZlUENVd21Vd3cwYWR1anp2U2xISkp2QWl4RQ?oc=5"
   },
   {
    "uid": "0a732fb8497e5491",
@@ -14111,18 +14183,6 @@
    "url": "https://finance.eastmoney.com/news/11219,202612303968374162.html"
   },
   {
-   "uid": "e33f15db6126de90",
-   "t": "12-30 22:13",
-   "src": "中国新闻网",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "山西力争2030年电力外送通道能力达4562万千瓦",
-   "zh_sum": "",
-   "body": "中新社太原12月30日电(记者范丽芳)记者30日从山西省人民政府新闻办公室举行的政策吹风会获悉，作为电力外送大省，山西将推动新的特高压通道投产，力争2030年外送通道能力达到4562万千瓦。",
-   "url": "https://finance.eastmoney.com/news/1355,202612303968374816.html"
-  },
-  {
    "uid": "62420ac62bebf4cd",
    "t": "12-30 22:13",
    "src": "中国新闻网",
@@ -14145,6 +14205,18 @@
    "zh_sum": "",
    "body": "中新网北京12月30日电市场监管总局30日发布外卖平台补贴行为规范十条的公告，以规范外卖平台补贴行为(指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为)，促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展。一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。",
    "url": "https://finance.eastmoney.com/news/1355,202612303968372741.html"
+  },
+  {
+   "uid": "57e84b9f62f5263c",
+   "t": "12-30 22:13",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "腾讯“小元”实测来了！能点外卖、订机票 还能代打电话",
+   "zh_sum": "",
+   "body": "《科创板日报》12月30日讯（记者李佳怡）腾讯又推出一款AI助手。近日，腾讯推出的个人AI助手“小元”开启小范围测试。12月25日，小元率先上架苹果AppStore，12月29日登陆多个安卓应用商店。不过，截至目前，小元仍未大范围放开，采用邀请码方式开放体验。",
+   "url": "https://stock.eastmoney.com/news/11231,202612303968374525.html"
   },
   {
    "uid": "9ff238401542b787",
@@ -14255,6 +14327,18 @@
    "url": "https://finance.sina.com.cn/wm/2026-12-30/doc-inkfxrrw9261393.shtml"
   },
   {
+   "uid": "e33f15db6126de90",
+   "t": "12-30 22:07",
+   "src": "中国新闻网",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "山西力争2030年电力外送通道能力达4562万千瓦",
+   "zh_sum": "",
+   "body": "中新社太原12月30日电 (记者 范丽芳)记者30日从山西省人民政府新闻办公室举行的政策吹风会获悉，作为电力外送大省，山西将推动新的特高压通道投产...",
+   "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxrsa0729105.shtml"
+  },
+  {
    "uid": "41fabddc30f1cfef",
    "t": "12-30 22:07",
    "src": "中国新闻网",
@@ -14301,6 +14385,18 @@
    "zh_sum": "",
    "body": "格隆汇12月30日｜据央视，近日，农业农村部、国家发展改革委、交通运输部、商务部等四部门联合部署元旦春节期间“菜篮子”产品稳产保供工作，要求各地坚持量质并重...",
    "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfxrry5102627.shtml"
+  },
+  {
+   "uid": "436d20c21547c982",
+   "t": "12-30 22:06",
+   "src": "国际金融报",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "套利时代落幕！助贷行业在严监管下重构",
+   "zh_sum": "",
+   "body": "展望2027年，行业方向已经清晰——助贷不会消失，消失的是信息差套利、灰色收费和造假包装；留下的将是持牌机构主导、科技平台赋能、数据与收费透明、贷后管理合规的新秩序。2026年末，河南新乡一份判决书落下。在银行楼宇同一楼层办公的贷款中介，以“包下款、低息、当天出额度”等说辞，一步步诱导客户缴纳征信包装费、风控保证金、渠道服务费，钱款收走之后，放款承诺却始终无法兑现。",
+   "url": "https://bank.eastmoney.com/news/11231,202612303968379356.html"
   },
   {
    "uid": "e29690dcf95a496d",
@@ -14529,30 +14625,6 @@
    "zh_sum": "",
    "body": "A股利好密集来袭！12月30日晚间，A股迎来多则利好消息：一是“国家队”中国诚通、中国国新发声，表示坚定看好中国资本市场发展前景，将用好用足股票回购增持再贷款政策，积极开展有关股票增持。二是京东方A、视涯科技、绿通科技等A股公司集体披露增持或回购计划，用真金白银的方式提振市场信心。",
    "url": "https://finance.eastmoney.com/news/11134,202612303968362242.html"
-  },
-  {
-   "uid": "0d4939f1fae99c65",
-   "t": "12-30 21:59",
-   "src": "中国经营报",
-   "zone": "domestic",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "“科技游”“工厂游”助力文旅行业增长",
-   "zh_sum": "",
-   "body": "中经记者黎竹李正豪成都报道2026年，“旅游强国建设”首次写入国家五年规划，顶层设计率先落子。《中华人民共和国国民经济和社会发展第十五个五年规划纲要》（以下简称“十五五规划”）提出“大力发展文化旅游业，以文化赋能经济社会发展”；《政府工作报告》进一步提出“高质量发展文化旅游业，丰富文旅体商融合业态”。从产业形态来看，2026年文旅行业真正的变化不是变得“更火”，而在于“换档”。",
-   "url": "https://finance.eastmoney.com/news/11231,202612303968355356.html"
-  },
-  {
-   "uid": "61594e1f91cbcfd5",
-   "t": "12-30 21:58",
-   "src": "上观新闻",
-   "zone": "domestic",
-   "cat": "other",
-   "important": 0,
-   "zh_title": "338个小城外卖服务已全覆盖！浙大课题组：就业新选择可兼顾生计与照顾家人",
-   "zh_sum": "",
-   "body": "数字化商业基础设施的发展，正在通过降低交易成本、拓展市场边界，重新塑造小城的商业潜力。浙江大学民营经济研究中心袁哲课题组今天发布《即时零售如何改变中国小城——基于338个小城的即时服务研究报告》，报告援引淘宝闪购数据显示，外卖服务已100%覆盖调研的338个小城。三年间，这些小城的外卖订单量达到三年前同期的3.1倍，活跃下单用户增长149%，人均下单量增加24%。",
-   "url": "https://finance.eastmoney.com/news/11231,202612303968362627.html"
   },
   {
    "uid": "e058752d490fa8b8",
@@ -14903,7 +14975,7 @@
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUTV0b3NSNUJYdUNQZjRGaDNMMWtaYU5ESlhWaENmSUh2bnV6MFV0ZFlmaXM0czlhUTh2QjBMd0pEMWR5VzhRX0tIcWdLWmJWYkNyaTBhbFpvSXV3Rjc5VnhCemF5dnRfTGYxc0gxeXFpaG9qS2gwQkx1MDNvZTRTSDh5bFNmVWdMRlRFVVJoQlJZajdmRTl3VkdtSDVoRmQ2YXhfLUo0TXh0RnJVTVAxbFRIMU9hUHVienhubjFJMVVydzBSQmxzQkUteVBNaF9yb244UHhFVzlPRERnOVl6a21NVjZVMkg3YVBVdjV6R2hLLTRFV2pJMERHZGtENTFlT2pybXN1QzhLbkp6bFlkRnZB0gGXAkFVX3lxTE53SGhCdE1XeFJUZktTWFp1NWMxWER0VnJrZEtYRkoyTnZvVnhXenFTTkx5QWRKenVwSWV2WXNydXpfQlB2QWdvb3VMMGJFazM4bV9LdktfR1hsZmdac0FMbWxKUkZwNlA0NV9YYm9ZbFJoR1ZWT1FWaW00TGtNczlpamtPMGJLR01ZdTRkVS03bGkyQURZVVo5am1fQ3Y5bTBTR1d6eVRrYzZVZng4OERYZEZoU29EUW15bVIyWHJKMWZheUFiUTZWTjFyUWVsVHpMNHI3aWhMUzQ4dTFpaFF1eGtZRHJqTFE5RGR0MGk5amlSdzI3WVlsNDVFOFFKemx2N2JzYjRpWGxkYnpOQ1prMF9jQkhSSQ?oc=5"
   },
   {
-   "uid": "ad8196fb02b7246e",
+   "uid": "5c7dc9a9946bb82b",
    "t": "12-30 21:37",
    "src": "AI 芯片股",
    "zone": "international",
@@ -14911,8 +14983,8 @@
    "important": 0,
    "zh_title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distribu",
    "zh_sum": "",
-   "body": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVdlQWpRdHFsNlBYYVd1RXZQOENVWUxsVVB0YkJ1bC1FSVZTYWlYY0luT2VEUDRwaWxrNDhhb2otSjRCTXB5aWZxNWRIX0VERF9fbS1tTnIySzBQZWVYY3NETjdhWmJGWktOZXJNR1BrQWRXVUVVNVo4emxUU2ZaQktmSUFTbTFIUGJxOWJzeTlycXFZM0E?oc=5"
+   "body": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcTJXWVkzdHhOSTZNV1NjeFVPa3JBcnZqU21FaHNDSWlmUjNBT294aURPQXRxZnV2WXprUGl1a0JOSDRtbXdPZmx6N2RSc0JMN2IweDluX1pDVFRDVHBiMnJrdnAtcWkyMkJFM1pQRTVOUW5SaXdZN1VYb1hfMnVwX1ZJVXYzcGM4eWpuWjgwaExtd2w5X1luTnEwYkdnNUlDSHJhSmREQVZ5LVlDQll3Um5sMkEtRkhXMi1LMTdFTDVhbkp4aEN2Z1NESQ?oc=5"
   },
   {
    "uid": "b51065856b18de56",
@@ -14925,6 +14997,18 @@
    "zh_sum": "",
    "body": "Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu The Economic Times",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQlRmSFdhbE83cmlqLVdzMm5XSHE0cFhQemJmNHI5VWR1d292UjZwdGswZ1ByeFlhemNwODJQMWl3d0ljSXlhN0RUQlU3WGNUR3Roc0RUU3pYSUZjOEQ0bkI3RS16X1owZVNUektKdzVJUVNfLVNuVzdZaUNjTGV0SENlUmx4UmZUZExPemZtM1NjQS0zRDltTmhPQVZBcERkSnRKNTRFUFdWZ0VLVkFxQWtZYlloREt1b3UxTU1pNnY2dTIwTl9TT21BaWxvcGRoZTI4NTA3RExSVzVGSXhUY1F0cXBJRFdCNHdyUkhoYlNFTGZyRmhSTWNRVjZZMjDSAYQCQVVfeXFMTjFoc2p6NF9HY0RIUEMzVTduaHlfX2RzbHdEOFJmTURkOW1yV0VqaUwxTjdBdmlVY2ZvX05GRkJrRXdXSE9ZZ2NIZWp0QkJjaUgyN2p0SHZ5dlNuRlRCdkRnbmRKNjJrZUtnWmhlMFlMUjR4dHNGMWM5bno1ZVhtODk5ZkVkNTE4cjZ2ems2MGIxTmZzMlhINFViUHdVUjNIWnZQem9ablJTaWNwOHYxQzVNV2xMVm9sMTFmV1ozcjNNS083Tlk1TVJvY2dUQk5uQnR0eUxHcG4ydVFOT3BubHQ0MV90RU00RV9KZnM0aUI0TlpBenFCS0doS1NlWjIyQXZLSmM?oc=5"
+  },
+  {
+   "uid": "22485dfd4084e75d",
+   "t": "12-30 21:32",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Opinion | On the bright side, maybe 2027 won’t be as insulti",
+   "zh_sum": "",
+   "body": "Opinion | On the bright side, maybe 2027 won’t be as insulting as 2026 The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZEtDRGd5Yk9IeUhwbUxqRUFaZHRTN0FqS3hNbWNlZWV4REVrOENwY0pBbG1PeXQ0S2tfRDczZ3IwYURoTFpNLXBEdkJnVVZXODU5Ml91eVFwS0Mzb0xFT3A5TzhuN0o2Zk9zeDRCT2NoMlI2cXlkUDdQdng1UXpGNWJYRjNiWHpNVlUwTUdmZHdaUE92MWZhQ3gwQ0d2X3BlRHg0RWo4bmlZX2M?oc=5"
   },
   {
    "uid": "80e8d0323f4be46e",
@@ -15035,6 +15119,18 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks"
   },
   {
+   "uid": "ee67edd28dc382a4",
+   "t": "12-30 21:57",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Reckitt to pay up to $425 million to settle over 15,000 US b",
+   "zh_sum": "",
+   "body": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWpBMHBEN2tkZlVuSk9DUTk5WGpzRWlfbm9ZUnpPQzRCNUp2MEtmSzJveFVsOVV3c0p0YnRza1Z1SjZjcF85Q21CUklrZVVDZkJEVmpDMUwtTE9tYUN0NkZkanV4QUJDSF9DVkFCMzM3d19Nb2pTZXZoSGdhQ3JkQS1zTXpXdHBRUUx3TFo2a1V5bFlqR1B4d3g2X2JwZVhUNm1ZMHpnZWhoeHZDcHktMGV1X2lpZw?oc=5"
+  },
+  {
    "uid": "9cee3c6b0a98567d",
    "t": "12-30 21:56",
    "src": "Bloomberg",
@@ -15059,6 +15155,30 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRF9aR1MzT3ZSM1VFZ1gwOXdyX2w4M0FJOENUQ19tNzFHVmxwMi1rUml4dzBRRG5vQUVUX2lxeXoyYXZ5Nm93M09JeTFoZ0p0cVZsS3Y4YjVWUHZ5NTZlQjZ4Sk1NSE9xS0Vjem5wd3pxdHVIQmFXODlnTVozTmlMYUpjQ0phU1JCQmpyTDJFd0lMQ3c?oc=5"
   },
   {
+   "uid": "b6ec2fa6567c42d2",
+   "t": "12-30 21:50",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "How Julien Chaumond went from an Infosys internship in Benga",
+   "zh_sum": "",
+   "body": "How Julien Chaumond went from an Infosys internship in Bengaluru to co-founding Hugging Face, the AI platform Nvidia plans to acquire for Rs 1.21 lakh crore Education Times",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZ1E5UG1VX09Hd2x5SG5CQnZqZGU1WWlzaXpUbFhySzVWUFgwVTdqd29nY3pEZ1ZPM3huSXBmUDBsMTBaTUpGdXJFR2Z2Q1NCeXViMDJ3Y0ViZHI2ZVppaFFKblJXX29xSnd6Y3lXNlJ6Sko4cm9US181UWJ2eTh6dGJVOXpKcXFPRlFLMHBISzE4cHRfbnJfbVFDbGdiWTRRUlo2VExKbFVpZ3d3UEVweWpRM3FJVndRZlpsYk5lM2Y5QVZrUDJpWnB0QTdRbHhsZUEwVnZaejJmUi1pQnQ0U1c4OXktanp4ODdycFRLQTJOU0toeUhid0JVZWxxYmR5YkxXNTRpcjlCUVJsWnhfT3g4WGtUQWRtdDIzdy1PZzBxcGxqdW51THVGYkMwSzhSOGo0Tk1iWm1lT2ZmOWZ2akRCNNIByAJBVV95cUxNeDlWR2dpbXcwQUtZcWRnOHhsNFFWc3phYjdKUW1xZWY0QTdHenk3MU4zT29SeVA0ZmVwdEQtd0U3RUh5b1B5SWJHdFM5ejBqTURYVklXeUNGMjQwSWk2RmE4TW8zR21LOTNoNmdJb3d3aVJTaXBZc1JOMDRldGFOeXVhODhxdDJiUW10ZUg2ei1INFB2Y05ONFoyV3VxbExLdTVwVmtybG1Ram00dHNXODF1WXVheURwbF9hQW43bGFzWW95SEZmRG1KTFlFLVY1bVN1ZUNxT2dvZUdWdFZ5cERIYkFwM29URlhvVVp6SVUtZlZTQ28yaWZzQ0gwSkZvdW5Xd0ZURzlIYUZBZ2VPdERqMEJWRFBsX2ZvYWpKRWQ4MmpQd3VzX1pLQmVJcXRRZUsxZEt4aENtc1RyUE9wMU9VVzdJenVE?oc=5"
+  },
+  {
+   "uid": "1a9fd6c6b7bd5de9",
+   "t": "12-30 21:42",
+   "src": "路透",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "Wall St set for higher open as AI sector recovers ahead of F",
+   "zh_sum": "",
+   "body": "Wall St set for higher open as AI sector recovers ahead of Fed minutes Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5"
+  },
+  {
    "uid": "7e5178a7cac98ea3",
    "t": "12-30 21:25",
    "src": "CNBC",
@@ -15069,6 +15189,18 @@
    "zh_sum": "",
    "body": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
    "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+  },
+  {
+   "uid": "1b0069e934255afe",
+   "t": "12-30 21:23",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Kering shares hit after Gucci owner's CEO calls clients 'cra",
+   "zh_sum": "",
+   "body": "Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows' Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5"
   },
   {
    "uid": "84bc5c5d9afbf03a",
@@ -15105,6 +15237,18 @@
    "zh_sum": "",
    "body": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5"
+  },
+  {
+   "uid": "3b6262c1886383dd",
+   "t": "12-30 20:48",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Micron falls 4.5% as memory and storage stocks decline - Ope",
+   "zh_sum": "",
+   "body": "Micron falls 4.5% as memory and storage stocks decline Opening Bell Daily",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5"
   },
   {
    "uid": "a5e7788b71e00320",
@@ -15167,16 +15311,28 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2RMZXpDRW1wRm5JU1NCa2VXd0pvZzNHTnpUZV9zbk1uXy14enU4aXdnTkowQ28tZU0zbG9ud2E2TG12ekdtTkxUeU1ZblV6cHRBejROeGRyT296d3ZzbzlmaGw5OTlEcUxGTW9BNXVPTmRWWm1qQ0RSU21FMUhYTXB5aVg0MjlpS3hFRm5sUmpTUzhDcHlLRVRkRQ?oc=5"
   },
   {
-   "uid": "d64a1b98b9ca799e",
-   "t": "12-30 23:01",
-   "src": "华尔街见闻",
+   "uid": "266a08af11931102",
+   "t": "12-30 23:02",
+   "src": "金十数据",
    "zone": "international",
    "cat": "other",
    "important": 0,
-   "zh_title": "乌克兰农业部长Taras Vysotskyi：预计今年粮食收成将达到6200万-6400万吨。 预计小麦产量2600万吨",
+   "zh_title": "【中金公司：对美尚生态的债务，东兴证券承担对应1369.72万元的连带责任】金十数据12月30日讯，中金公司公告，202",
    "zh_sum": "",
-   "body": "乌克兰农业部长Taras Vysotskyi：预计今年粮食收成将达到6200万-6400万吨。 预计小麦产量2600万吨，玉米3000万吨。",
-   "url": "https://wallstreetcn.com/livenews/3223687"
+   "body": "【中金公司：对美尚生态的债务，东兴证券承担对应1369.72万元的连带责任】金十数据12月30日讯，中金公司公告，2026年12月30日，东兴证券收到广东省深圳市中级人民法院出具的《民事判决书》。东兴证券对被告美尚生态的债务在1,369,722,102.33元范围内承担1%的连带责任（对应金额13,697,221.02元）；本案被告（含东兴证券）共同向原告代表人中证中小投资者服务中心有限责任公司支付律师费250,000元；东兴证券按照责任比例在68,904.11元范围内连带负担本案案件受理费。本次判决为一审判决，原被告可在法定期限内提起上诉，本诉讼案件最终判决结果仍具有不确定性。",
+   "url": ""
+  },
+  {
+   "uid": "7f768fc9786a2462",
+   "t": "12-30 23:01",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "金十图示：2026年12月30日（周三）全球股市指数-美洲市场（盘初）",
+   "zh_sum": "",
+   "body": "金十图示：2026年12月30日（周三）全球股市指数-美洲市场（盘初）",
+   "url": ""
   },
   {
    "uid": "82775fc024b27b4c",
@@ -15347,42 +15503,6 @@
    "url": ""
   },
   {
-   "uid": "2971e6798a6c1831",
-   "t": "12-30 22:41",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "据上交所官网，苏州智程半导体科技股份有限公司科创板IPO审核状态变更为已受理。",
-   "zh_sum": "",
-   "body": "据上交所官网，苏州智程半导体科技股份有限公司科创板IPO审核状态变更为已受理。",
-   "url": ""
-  },
-  {
-   "uid": "3547973d3b6fc7f3",
-   "t": "12-30 22:39",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "industry",
-   "important": 0,
-   "zh_title": "【永泰能源：与公投集团签署合作协议，在矿山智能机器人研发等方面展开合作】金十数据12月30日讯，永泰能源公告，公司与晋中",
-   "zh_sum": "",
-   "body": "【永泰能源：与公投集团签署合作协议，在矿山智能机器人研发等方面展开合作】金十数据12月30日讯，永泰能源公告，公司与晋中市最大的国有独资资本运营公司晋中市公用基础设施投资控股（集团）有限公司签署相关合作协议，依托地方政府和国资优势在金融支持、煤和铝等矿产资源综合开发、长时储能产业落地及矿山智能机器人研发等方面展开合作。本协议不构成关联交易，亦不构成《上市公司重大资产重组管理办法》规定的重大资产重组，无需提交公司董事会和股东会审议。公司将根据后续合作进展情况，协商签署具体协议，并将按照《上海证券交易所股票上市规则》《公司章程》等规定，履行相应审议程序及信息披露义务。",
-   "url": ""
-  },
-  {
-   "uid": "0d2d8de58151c282",
-   "t": "12-30 22:00",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_rate",
-   "important": 0,
-   "zh_title": "1、美联储官员们对政策利率路径的讨论情况。 2、美联储官员们对美国经济形势（通胀+就业）的看法。 3、美联储官员们对金融",
-   "zh_sum": "",
-   "body": "1、美联储官员们对政策利率路径的讨论情况。 2、美联储官员们对美国经济形势（通胀+就业）的看法。 3、美联储官员们对金融条件的看法。",
-   "url": "https://wallstreetcn.com/livenews/3223661"
-  },
-  {
    "uid": "39140cdcf1c56b95",
    "t": "12-30 21:40",
    "src": "华尔街见闻",
@@ -15407,6 +15527,30 @@
    "url": "https://wallstreetcn.com/livenews/3223626"
   },
   {
+   "uid": "313f189980a5ad2c",
+   "t": "12-30 20:59",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Santos goalkeeper Diogenes found dead after speedboat accide",
+   "zh_sum": "",
+   "body": "Santos goalkeeper Diogenes found dead after speedboat accident Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGhnUHRKOVg5d1VhOWtnbkFkY2IzWGczR1BSaE5zNzlYdWZydXpJd3l0OE1ncWpEbmFHcnltb0lFZ09yaExEMmRBTUw5TGY1T2JsemhwWGI0dEJlcUhJUFJleWhGVXhVX1VGVFczcWR3elg1ajBCNVdvdnZ4RVBObGVHU19HMVlXVWNOTXVlUFg5d1h6aDlzRlV6QlhQQlN3NnVVLXBXLXhGTjE4WHZOWHJ3?oc=5"
+  },
+  {
+   "uid": "7f511136fa8a0370",
+   "t": "12-30 20:56",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Proposed US bill would require ID checks to download open-we",
+   "zh_sum": "",
+   "body": "Proposed US bill would require ID checks to download open-weight AI models on Hugging Face and GitHub TechSpot",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONVZCRWZiUjVsTUFEZExYeXdxOGlxYVhsWFZITE1kR2J4MFBGVVRBZ0hRZWZKajJMdkRMLWt2MmtPRUpBenJTRzFFNnozZnlUYlZITGowZFlvbXo5Q2w4M1gyRGpSLXZwSUFiLV85bm5DTEtjbzdoZVZ3X1d3Wnd5VDAyd2V6dkVoUGJ4b0VzVWlwVkhNN0trSQ?oc=5"
+  },
+  {
    "uid": "b82c6a8c6c375f10",
    "t": "12-30 20:48",
    "src": "Bloomberg",
@@ -15419,6 +15563,18 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross"
   },
   {
+   "uid": "f66c1c2ffaa96b33",
+   "t": "12-30 20:44",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks ",
+   "zh_sum": "",
+   "body": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5"
+  },
+  {
    "uid": "9f962601e750430f",
    "t": "12-30 20:38",
    "src": "WSJ（追踪）",
@@ -15429,6 +15585,114 @@
    "zh_sum": "",
    "body": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices WSJ",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk5XRUlzYmZhSWwtNGlCOGY3NGNaaldiNXFxOEhLR0VFb0EydHdiRGxyWGVlSXJYNW11aXVUNzdycjlsNEtVLUE0LXpiMmV2RWFnUXNOdElmaUdyVW8wUVZWb2J1Q0RkbGx6XzVtbjVFUGhhS2tSbjI4S3V0bkFuOFZkSENnR2dENnJ0VDFNdFFkQ1dJVmNWd1ZiOGprRHk2MmFFaWlsamVvdw?oc=5"
+  },
+  {
+   "uid": "5cbd59837bacac96",
+   "t": "12-30 20:37",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Pope accepts resignation of Spanish cardinal accused of sexu",
+   "zh_sum": "",
+   "body": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE?oc=5"
+  },
+  {
+   "uid": "d652857c696b78a8",
+   "t": "12-30 20:13",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says ",
+   "zh_sum": "",
+   "body": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw?oc=5"
+  },
+  {
+   "uid": "b6bbc5a04ce21492",
+   "t": "12-30 20:03",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Investors eye space as extension of AI infrastructure bets​ ",
+   "zh_sum": "",
+   "body": "Investors eye space as extension of AI infrastructure bets​ Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5"
+  },
+  {
+   "uid": "4b83ae9f17b515cf",
+   "t": "12-30 20:03",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "UN experts condemn US military strikes on Cuba - Reuters",
+   "zh_sum": "",
+   "body": "UN experts condemn US military strikes on Cuba Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5"
+  },
+  {
+   "uid": "f34bd63a7b67b736",
+   "t": "12-30 19:51",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Iranian scientist was assassinated by Israel, Tasnim news ag",
+   "zh_sum": "",
+   "body": "Iranian scientist was assassinated by Israel, Tasnim news agency reports Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5"
+  },
+  {
+   "uid": "46372b30db7de058",
+   "t": "12-30 18:22",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Ex-OpenAI, Anthropic staff detail safety concerns in court -",
+   "zh_sum": "",
+   "body": "Ex-OpenAI, Anthropic staff detail safety concerns in court www.irishsun.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ21Fd053b3o4QVZyMmVkSHJTaUpMZHZqT05FcEtjcEVoRlotVkFSeDQzcHFPT09tNHNIaXVIcWJTSHdfQjNoUURxUzBvakREemhwdk5rU1ZJazA5Wk9IcGp0MjhYVFVCbmJYMGJoc0M2c3E4TXBFV2ZVTjZmOF8zMEljTkg3M3ZIczJqYTFySmhmYlltOXVQc09oeG1SQQ?oc=5"
+  },
+  {
+   "uid": "d96edfbf7912fa5f",
+   "t": "12-30 16:39",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "‘We thought about shipping spyware’: OpenAI engineer’s joke ",
+   "zh_sum": "",
+   "body": "‘We thought about shipping spyware’: OpenAI engineer’s joke seen as dig at Anthropic The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNHp0clhHRXpqSzh2ZXByT2VIT2hfcm1pLXlDR19zbGR1T051d2F0ZWc2UEdNZXpBTk5WTG8wZGhDZWduMjl0NGJIRF9nWW1UUjV0RV9rV0Y0Ql9BWFZ4YVF2NUFVdEhFeS04bkg5VTFOUWpoc21TQUlFa0JRQzNsbjV5aXpzTUFKVFd3ZndxOF9XNXJtTlU1aUdIZWRVR1RpV21LY19SQWZ2VFVXY2ROMzFRbDRUTmh5OTJkSDBjMFFNWjA0eXJnbUZJMTVEMlFlMTZRV0gyT1FnRW9vTHcwN0lSZHE3Vi1YM3FXZEpKZVBIYjRNYmc?oc=5"
+  },
+  {
+   "uid": "3a0273a95b228f2f",
+   "t": "12-30 16:01",
+   "src": "国内AI动态",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "美国战争部广泛使用生成式人工智能，实际成效仍待评估 - 安全内参",
+   "zh_sum": "",
+   "body": "美国战争部广泛使用生成式人工智能，实际成效仍待评估 安全内参",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nLTNObWh5d1NueU1SS2MyNUZPdUxGYTFfUmNnVDVSWFR4YkxDa1VWOFY0OEdkeUpfRjBhcVR0WnplWmU4WU1EV3lKZDRjQQ?oc=5"
+  },
+  {
+   "uid": "d64a1b98b9ca799e",
+   "t": "12-30 23:01",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "乌克兰农业部长Taras Vysotskyi：预计今年粮食收成将达到6200万-6400万吨。 预计小麦产量2600万吨",
+   "zh_sum": "",
+   "body": "乌克兰农业部长Taras Vysotskyi：预计今年粮食收成将达到6200万-6400万吨。 预计小麦产量2600万吨，玉米3000万吨。",
+   "url": "https://wallstreetcn.com/livenews/3223687"
   },
   {
    "uid": "6904cc0d72838a1b",
@@ -15801,6 +16065,18 @@
    "zh_sum": "",
    "body": "记者当地时间12月30日获悉，乌克兰警方称，基辅一办公楼内发生爆炸。 据悉，爆炸发生时，当地没有发布空袭警报。 目前警方、救援人员和医务人员已赶赴现场，执法人员正在调查爆炸发生的具体情况，并核实是否有人员受伤。（央视）",
    "url": "https://wallstreetcn.com/livenews/3223659"
+  },
+  {
+   "uid": "0d2d8de58151c282",
+   "t": "12-30 22:00",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "1、美联储官员们对政策利率路径的讨论情况。 2、美联储官员们对美国经济形势（通胀+就业）的看法。 3、美联储官员们对金融",
+   "zh_sum": "",
+   "body": "1、美联储官员们对政策利率路径的讨论情况。 2、美联储官员们对美国经济形势（通胀+就业）的看法。 3、美联储官员们对金融条件的看法。",
+   "url": "https://wallstreetcn.com/livenews/3223661"
   },
   {
    "uid": "cbc0bd50d138f897",
