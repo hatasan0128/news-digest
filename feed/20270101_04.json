@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01 04:22",
+ "generated_at": "2027-01-01 04:24",
  "slot": "2027-01-01 04:00",
- "window_hours": 5.9,
- "count": 232,
+ "window_hours": 2.5,
+ "count": 237,
  "items": [
   {
    "uid": "39f2d56ea3b58882",
@@ -2787,6 +2787,66 @@
    "zh_sum": "",
    "body": "12月31日，2026年最后一个交易日，美股开盘后集体下跌。板块方面，矿业股成为当天市场焦点。美国总统特朗普宣布对精炼铜进口征收15%关税后，拥有铜产量业务的矿业公司股价大涨。新关税将于2027年1月1日生效，并自2028年1月1日起提高至30%。周四早盘，伦敦金属交易所三个月期铜一度飙升约9%，随后涨幅收窄，截至发稿，上涨约2.6%。在美国，铜期货最新上涨约11%。",
    "url": "https://forex.eastmoney.com/news/11228,202612313969566792.html"
+  },
+  {
+   "uid": "d4de0e4f248bd1a0",
+   "t": "12-31 20:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "百望股份发布财税大模型TaxMind，2027年将迎“小模型元年”？ - 东方财富",
+   "zh_sum": "",
+   "body": "百望股份发布财税大模型TaxMind，2027年将迎“小模型元年”？ 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ONFFKY2tBNGo3bDhzdFFhN3JraExPSG1TY3AxaUFmNjVjSFVOMGZKSjlNaS1sLWhXbThYWlptU2ZheHVBMXQ0NC03d1BpRzZvbkF6bkdPbDNOLVotcTV3X1JNNzZCdw?oc=5"
+  },
+  {
+   "uid": "51ccb8a8408970c0",
+   "t": "01-01 03:51",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates - Trefis",
+   "zh_sum": "",
+   "body": "Own Nvidia? Its Recovery Waits On Trust, Not Rates Trefis",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdnNzQyUnVPT0NfSS1CQnRVbzRuZ1VJZkNqUklVcHRyUDVkYUZfbUNWQlpKMDFKX2FXMk5BU3pNejNBRVo3ekhPQm80Z2l4Vk5QS1JMYVNCc3FIeHBYMk1LakkxMzRUV2VYYmRtRDF3ZExHVEh1QlBhd0Yyd3RiQUZuSFNEMlEtVHhDLUk3RlVUazFqYThWTXR1N2w5Tkt0endQaVVrZEpJOG1LbFE?oc=5"
+  },
+  {
+   "uid": "08045de1a84778dc",
+   "t": "01-01 02:55",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Is Nvidia Still the Best AI Stock to Own? - Nasdaq",
+   "zh_sum": "",
+   "body": "Is Nvidia Still the Best AI Stock to Own? Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DNlNFNXhfdG13Y0lNWGtFVVlEczRIenJrZ3ZFZzhyWGp3OUJ2RHNYaHFaNXZXVDJ3dmFtV1M4TENfY3ktMnd1WW93QXlCSlItRWVPS2Y1allfT1AzeDg4UUhsNEp3Nnl5V0VJcTVEaw?oc=5"
+  },
+  {
+   "uid": "4662c2b05dc190bc",
+   "t": "01-01 04:24",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "伊朗外交部发言人巴加埃：对部分邻国站在其对立面感到遗憾，但如果邻国领土被用作攻击伊朗的平台，伊朗依据国际法有权进行自卫，",
+   "zh_sum": "",
+   "body": "伊朗外交部发言人巴加埃：对部分邻国站在其对立面感到遗憾，但如果邻国领土被用作攻击伊朗的平台，伊朗依据国际法有权进行自卫，并打击袭击的源头。",
+   "url": ""
+  },
+  {
+   "uid": "f148aba40040d339",
+   "t": "01-01 04:21",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "【伊朗外交部：伊朗从不回避外交，但也绝不会乞求谈判】金十数据1月1日讯，据伊朗媒体Fars News报道，伊朗外交部发言",
+   "zh_sum": "",
+   "body": "【伊朗外交部：伊朗从不回避外交，但也绝不会乞求谈判】金十数据1月1日讯，据伊朗媒体Fars News报道，伊朗外交部发言人巴加埃表示，伊朗始终愿意通过外交途径解决问题，但不会乞求谈判，也不会接受被迫放弃自身诉求或单方面让步。他强调，伊朗军队在自卫行动中表现坚定，外交人员同样立场强硬，即使外交未能取得成果，伊朗也从未表示要放弃外交。巴加埃还批评部分国家在冲突中采取偏袒立场，尤其指责德国支持美国和以色列，并称这种态度助长了国际法遭到破坏，最终也将损害这些国家自身利益。他同时批评欧洲对国际局势的处理方式，称美国目前对欧洲持有轻蔑态度。",
+   "url": ""
   }
  ]
 }
