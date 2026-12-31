@@ -1,12 +1,12 @@
 {
  "day": "2026-12-31",
- "generated_at": "2026-12-31 20:51",
+ "generated_at": "2026-12-31 20:52",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 1140,
+ "count": 1150,
  "by_zone": {
-  "domestic": 605,
-  "international": 535
+  "domestic": 614,
+  "international": 536
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -13689,6 +13689,126 @@
    "zh_sum": "",
    "body": "SpaceX Faces Controversy Over Alleged Unauthorized Use of Anthropic's Claude; Musk Says the Issue Is 'Resolved' 파이낸셜뉴스",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Xc3cxeEF3QWtJSGhpMmQ2YjNINVBYdFg3WTN3OWhoSzlVOHEweHBXX2dubVF4N3lBalBocHgxY3A1ZjgybHZVc2h3Y01FWVpCNV9wTnRJWHQ?oc=5"
+  },
+  {
+   "uid": "da79e74657e39b67",
+   "t": "12-31 20:36",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "阿里巴巴入选证券之星2026年度“未来力量”人工智能科技榜_公司新闻 - 证券之星",
+   "zh_sum": "",
+   "body": "阿里巴巴入选证券之星2026年度“未来力量”人工智能科技榜_公司新闻 证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wZzQwNFpUS1RwZWthc3FYbTV3SHJjbnUyMWEtSTlsRERUcnpSUjhMMUxqbkNkMDZJcWdUNzFGQk1SZFNlMWNGRHN5OHZVMlVITWNnWWdMczU0T2VuYUpPbl9R?oc=5"
+  },
+  {
+   "uid": "d26c613f455f71a2",
+   "t": "12-31 19:45",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "2026年终盘点｜智能体发展转向进阶模式 工具应用正走向价值运营 - 新浪网",
+   "zh_sum": "",
+   "body": "2026年终盘点｜智能体发展转向进阶模式 工具应用正走向价值运营 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHFFaGo0TzkxQVVERXFBRUhIMkwxWkRnSUtlTHRrMGt2OFAxUm5sY2pZYkFzVk1QWG0xSi1uOTFsOFZ4TWRMb040UUhvUTB5NkdDZkFsVFQ0QW01VTNsd0F2X0t5MVMyTTctTW9Qa0k2cnVIMEZiZUg0UkYxaGthelhKdHdjRExRYzdweGJn?oc=5"
+  },
+  {
+   "uid": "7923968718bd443c",
+   "t": "12-31 19:33",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "医学影像长程智能体测试基准发布 讯飞医疗参与制定行业标准 - 东方财富",
+   "zh_sum": "",
+   "body": "医学影像长程智能体测试基准发布 讯飞医疗参与制定行业标准 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrRnB4dlU3ZHFzVlhwbXVmNHNHX21HbU1NRXl0emtybzNQRmV5VDh6UWowMmxiYzlTaGdvTDQtRGtxZ0g1LU9ZaEQtektpQXR3MDhQTmtfZG1XenZFcTNSNFU5cw?oc=5"
+  },
+  {
+   "uid": "f143df4dbca3b741",
+   "t": "12-31 19:18",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "万家灯火背后，有一座“智能体工厂” - China Daily",
+   "zh_sum": "",
+   "body": "万家灯火背后，有一座“智能体工厂” China Daily",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93V0pXWUxvWjRuY1ZxbHpNVTlfX3BDOFVYdE8wZkU1N0Nfb1ZXaG1tY2pNaUlxcFhDb3VjcllJdWlkcHBRNHNtd1VVREI5c1o1Yk9PR0p3VmxocFVFX0NwRG9lcTZrdFV5M3NKd05fZXhINGNheUNEeEE1bk8?oc=5"
+  },
+  {
+   "uid": "762a8d4fd2de6d8c",
+   "t": "12-31 18:33",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "字节跳动入选证券之星2026年度“未来力量”人工智能科技榜_公司新闻 - 证券之星",
+   "zh_sum": "",
+   "body": "字节跳动入选证券之星2026年度“未来力量”人工智能科技榜_公司新闻 证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QZWM2OW9DOHpFdFVkVnlWWFZKWWRHdGd6dlp1YzVDYWZGU2JFVDZkY2tXdl9oTDdCVDlESnBOSnBadnEyQ0JNWTIzaWJacHpIUkZ1Y3g0NDNMVWRxS05GWnhB?oc=5"
+  },
+  {
+   "uid": "f288d0f6cf5d6697",
+   "t": "12-31 17:21",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "industry",
+   "important": 0,
+   "zh_title": "印尼人工智能发展：数据中心以外的商机| 香港贸易发展局经贸研究 - HKTDC Research",
+   "zh_sum": "",
+   "body": "印尼人工智能发展：数据中心以外的商机| 香港贸易发展局经贸研究 HKTDC Research",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nRVY2Vi1fV2tVWUFXTUpnSWs1LWRUU3ZWX0NuNjlvREZMV2E5Q3BYOUMyQldRNDAxQjJaVWhMM2Fqbk5uVUYtMXNQY0c5TTdUZVNveHNqZ0pxX2Zaa0lvYkJB?oc=5"
+  },
+  {
+   "uid": "f8807e686c153142",
+   "t": "12-31 20:43",
+   "src": "扬眼",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "斩谣周报|2027年是“无春年”不宜婚嫁？下载养老APP可领取高额养老金？不实！",
+   "zh_sum": "",
+   "body": "",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzure0887992.shtml"
+  },
+  {
+   "uid": "968cd0d9697e3a09",
+   "t": "12-31 20:37",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "强作风树新风·盘山振兴我先行 | 县水利局：做实移民惠民成果 加快新项目谋划设计",
+   "zh_sum": "",
+   "body": "（来源：印象盘山）2026年，县水利局扎实推进水库移民扶持工程建设。目前，第一批移民项目多点推进，大部分工程已完工投用。与此同时，第二批移民项目前期设计同步启动...",
+   "url": "https://finance.sina.com.cn/wm/2026-12-31/doc-inkfzura0307400.shtml"
+  },
+  {
+   "uid": "d249f37befbc5095",
+   "t": "12-31 20:36",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "商务部今年最后一场发布会只回答了一个问题 答案就藏在你的快递包裹里",
+   "zh_sum": "",
+   "body": "（来源：直新闻）【商务部今年最后一场发布会只回答了一个问题 答案就藏在你的快递包裹里】商务部2026年最后一场新闻发布会上，唯一的提问聚焦“电商+产业带”。",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzura0307075.shtml"
+  },
+  {
+   "uid": "e259d5c2af842232",
+   "t": "12-31 20:47",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case ",
+   "zh_sum": "",
+   "body": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlF6cjY0R01QVmZ4OFNYSHF6bk10T2VIcDBIdThFem04VnlGLUVsR0xuNDVicHExX0E0Q1pFTkY4UjFxeTVaZ0VaXy13dXJzLUFpeVJ1T2J1SWFEVDlwdnZlUkV4Q3gtYmNyanNuMW9WZldObHVKaDNPRkdkWGxCSWNRTXJwUXdZVnhTREhsemstRlZMQVM4WnFjcEdyYk9W?oc=5"
   }
  ]
 }
