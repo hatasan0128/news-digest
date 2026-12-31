@@ -3,9 +3,9 @@
  "generated_at": "2026-12-31 23:14",
  "cumulative": true,
  "window_hours": 3.7,
- "count": 1367,
+ "count": 1366,
  "by_zone": {
-  "domestic": 724,
+  "domestic": 723,
   "international": 643
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
@@ -14303,18 +14303,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZU0xWnZ1VEtmYlVyTG84dUhzT1NVOFRlQml3dWRRNHR4T2lyYkR1bWxTWmZOVENhNjQxM19wM3VfeDB1aGFFQnhPd1F2MXdxaWFHZTBIV0dReDVadHNPaA?oc=5"
   },
   {
-   "uid": "5d71b0ffc14dec78",
-   "t": "12-31 18:25",
-   "src": "国内AI动态",
-   "zone": "domestic",
-   "cat": "ai_leader",
-   "important": 0,
-   "zh_title": "国内视频大模型密集迭代头部模型能力差距正显著缩小|可灵|PixVerse|榜单|剧作家|导演_手机新浪网 - 新浪财经",
-   "zh_sum": "",
-   "body": "国内视频大模型密集迭代头部模型能力差距正显著缩小|可灵|PixVerse|榜单|剧作家|导演_手机新浪网 新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1k0NDVzQlUxT25YbFlpZlEzTUQzNkRtUEtwR3dzQ1V1bEpIVVlSWldQb3hTdlJiSkdqeF94cTktdVJaNjV3WkFYY1Q0Y053YTJlN1p0MnYtZGpvcExJdG1QR0RKZWJqSkpQelNiLTNOay10V19UTi10Um1lQV9zR0tPZw?oc=5"
-  },
-  {
    "uid": "f0a64eb4a6c292a5",
    "t": "12-31 23:06",
    "src": "新浪财经",
@@ -15539,6 +15527,18 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOblRVWGMtZ3d5NEE0bTJWVko5bU90blJLWFhVUHJ0WHlJLVJXZ213VHBXZ3lkRzk2a18yeWp0TXEyNWZneTA2eFc5VmU5aW80OGhZQ3RWT3JLZXhDMjJ5LTRrZGp3NjhWR3ltVXZkQ2dmWk1zSWJMNlFaekxrVEZoM2Vwbw?oc=5"
   },
   {
+   "uid": "0a5f295fef438540",
+   "t": "12-31 23:13",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "美国白宫国家经济委员会主任哈塞特：（谈网络安全）我们正尽可能密切地关注事态。我们建议转向后量子加密技术。",
+   "zh_sum": "",
+   "body": "美国白宫国家经济委员会主任哈塞特：（谈网络安全）我们正尽可能密切地关注事态。我们建议转向后量子加密技术。",
+   "url": ""
+  },
+  {
    "uid": "edf017f3126ff895",
    "t": "12-31 23:10",
    "src": "金十数据",
@@ -15609,42 +15609,6 @@
    "zh_sum": "",
    "body": "布伦特原油站上90美元/桶，日内涨5.30%。WTI原油日内大涨4美元，现报81.43美元/桶，涨幅5.17%。",
    "url": ""
-  },
-  {
-   "uid": "2d266383491f7d50",
-   "t": "12-31 23:05",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "杰富瑞（Jefferies）分析师Christopher LaFemina：虽然理论上美国更高的铜价应该会刺激对美国铜矿",
-   "zh_sum": "",
-   "body": "杰富瑞（Jefferies）分析师Christopher LaFemina：虽然理论上美国更高的铜价应该会刺激对美国铜矿开采/冶炼/精炼的投资，但这类项目的投产周期需要数年，而且由于存在关税被逆转的风险，行业可能会在投资上犹豫不决。 在供应趋紧的市场支撑金属价格的背景下，自由港麦克莫兰、力拓（Rio Tinto）、哈德湾矿业、艾芬豪电气、法拉第铜业和特雷科尔金属将是铜关税的最大受益者。",
-   "url": "https://wallstreetcn.com/livenews/3224437"
-  },
-  {
-   "uid": "17dcfbe47ce448ec",
-   "t": "12-31 23:05",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "Evercore ISI分析师Sarah Bianchi点评特朗普铜关税：鉴于我们此前已经看到市场为预期中的关税进行了大",
-   "zh_sum": "",
-   "body": "Evercore ISI分析师Sarah Bianchi点评特朗普铜关税：鉴于我们此前已经看到市场为预期中的关税进行了大量囤货，因此政府在关税生效前给出如此短暂的通知期也就不足为奇了。 美国最初暂缓征收关税，是为了观察国内精炼产能是否能够替代进口。 尽管几乎没有证据表明这种国内产能有所改善，但政府仍在推进这一措施。",
-   "url": "https://wallstreetcn.com/livenews/3224436"
-  },
-  {
-   "uid": "c5d6281ad90f12da",
-   "t": "12-31 23:04",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "gold",
-   "important": 0,
-   "zh_title": "彭博行业研究分析师Grant Sporre：由于美国精炼产能无法迅速扩张，该措施可能会重新打开COMEX与LME之间的套",
-   "zh_sum": "",
-   "body": "彭博行业研究分析师Grant Sporre：由于美国精炼产能无法迅速扩张，该措施可能会重新打开COMEX与LME之间的套利空间，提升已经运抵美国的阴极铜的价值，并将更多铜从欧洲和亚洲吸引过来，从而推高实物溢价和LME近月合约价差。",
-   "url": "https://wallstreetcn.com/livenews/3224435"
   },
   {
    "uid": "cd0e9615a5a2ad4c",
@@ -15753,54 +15717,6 @@
    "zh_sum": "",
    "body": "印度将原棉关税豁免延长至6月底。",
    "url": ""
-  },
-  {
-   "uid": "49cf2e594c894c54",
-   "t": "12-31 22:48",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "us_foreign",
-   "important": 0,
-   "zh_title": "印度将原棉进口关税豁免延长至6月底。",
-   "zh_sum": "",
-   "body": "印度将原棉进口关税豁免延长至6月底。",
-   "url": "https://wallstreetcn.com/livenews/3224425"
-  },
-  {
-   "uid": "6365717a3ec65b3e",
-   "t": "12-31 22:47",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "智利外交部周四发表声明称，智利正评估美国自1月1日起对进口精炼铜征收15%关税的潜在影响。智利政府将通过双边渠道向美方表",
-   "zh_sum": "",
-   "body": "智利外交部周四发表声明称，智利正评估美国自1月1日起对进口精炼铜征收15%关税的潜在影响。智利政府将通过双边渠道向美方表达关切，以维护本国出口商的利益，争取在美国市场维持具有竞争力的准入条件。智利是全球最大的铜生产国，也是美国的主要铜供应国之一。美国则是智利的重要出口市场。 智利外交部表示，美方此举并非专门针对智利，也与智利国内政策决定无关。智利认为，加征关税不利于国际贸易发展，进一步加强贸易限制可能扰乱贸易流动、阻碍价值链整合，并影响各国间的经济合作。",
-   "url": "https://wallstreetcn.com/livenews/3224424"
-  },
-  {
-   "uid": "24023ffbbda15951",
-   "t": "12-31 22:47",
-   "src": "金十数据",
-   "zone": "international",
-   "cat": "cn_policy",
-   "important": 0,
-   "zh_title": "【美国将对进口精炼铜征收15%关税，智利拟通过双边渠道向美方表达关切】金十数据12月31日讯，智利外交部周四发表声明称，",
-   "zh_sum": "",
-   "body": "【美国将对进口精炼铜征收15%关税，智利拟通过双边渠道向美方表达关切】金十数据12月31日讯，智利外交部周四发表声明称，智利正评估美国自1月1日起对进口精炼铜征收15%关税的潜在影响。智利政府将通过双边渠道向美方表达关切，以维护本国出口商的利益，争取在美国市场维持具有竞争力的准入条件。智利是全球最大的铜生产国，也是美国的主要铜供应国之一。美国则是智利的重要出口市场。智利外交部表示，美方此举并非专门针对智利，也与智利国内政策决定无关。智利认为，加征关税不利于国际贸易发展，进一步加强贸易限制可能扰乱贸易流动、阻碍价值链整合，并影响各国间的经济合作。",
-   "url": ""
-  },
-  {
-   "uid": "802638ed4886bc5c",
-   "t": "12-31 22:31",
-   "src": "华尔街见闻",
-   "zone": "international",
-   "cat": "ai_stock",
-   "important": 0,
-   "zh_title": "美股盘初，铜矿概念股自由港涨12.8%，Hudbay Minerals、南方铜业公司至多涨10.5%，美国铜指数基金涨1",
-   "zh_sum": "",
-   "body": "美股盘初，铜矿概念股自由港涨12.8%，Hudbay Minerals、南方铜业公司至多涨10.5%，美国铜指数基金涨10%、铜矿ETF涨8.1%。 费城半导体指数跌超0.3%，闪迪、英伟达、Nebius集团、Lumentum、CoreWeave、Cerebras系统、美光科技至多跌2.2%。 纳斯达克金龙中国指数盘初涨0.72%，中概股金山云涨6.5%，B站、网易、理想、阿里巴巴至多涨4.1%。",
-   "url": "https://wallstreetcn.com/livenews/3224418"
   },
   {
    "uid": "f39cec253a4ac131",
@@ -16043,6 +15959,42 @@
    "url": "https://wallstreetcn.com/livenews/3224438"
   },
   {
+   "uid": "2d266383491f7d50",
+   "t": "12-31 23:05",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "杰富瑞（Jefferies）分析师Christopher LaFemina：虽然理论上美国更高的铜价应该会刺激对美国铜矿",
+   "zh_sum": "",
+   "body": "杰富瑞（Jefferies）分析师Christopher LaFemina：虽然理论上美国更高的铜价应该会刺激对美国铜矿开采/冶炼/精炼的投资，但这类项目的投产周期需要数年，而且由于存在关税被逆转的风险，行业可能会在投资上犹豫不决。 在供应趋紧的市场支撑金属价格的背景下，自由港麦克莫兰、力拓（Rio Tinto）、哈德湾矿业、艾芬豪电气、法拉第铜业和特雷科尔金属将是铜关税的最大受益者。",
+   "url": "https://wallstreetcn.com/livenews/3224437"
+  },
+  {
+   "uid": "17dcfbe47ce448ec",
+   "t": "12-31 23:05",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "Evercore ISI分析师Sarah Bianchi点评特朗普铜关税：鉴于我们此前已经看到市场为预期中的关税进行了大",
+   "zh_sum": "",
+   "body": "Evercore ISI分析师Sarah Bianchi点评特朗普铜关税：鉴于我们此前已经看到市场为预期中的关税进行了大量囤货，因此政府在关税生效前给出如此短暂的通知期也就不足为奇了。 美国最初暂缓征收关税，是为了观察国内精炼产能是否能够替代进口。 尽管几乎没有证据表明这种国内产能有所改善，但政府仍在推进这一措施。",
+   "url": "https://wallstreetcn.com/livenews/3224436"
+  },
+  {
+   "uid": "c5d6281ad90f12da",
+   "t": "12-31 23:04",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "gold",
+   "important": 0,
+   "zh_title": "彭博行业研究分析师Grant Sporre：由于美国精炼产能无法迅速扩张，该措施可能会重新打开COMEX与LME之间的套",
+   "zh_sum": "",
+   "body": "彭博行业研究分析师Grant Sporre：由于美国精炼产能无法迅速扩张，该措施可能会重新打开COMEX与LME之间的套利空间，提升已经运抵美国的阴极铜的价值，并将更多铜从欧洲和亚洲吸引过来，从而推高实物溢价和LME近月合约价差。",
+   "url": "https://wallstreetcn.com/livenews/3224435"
+  },
+  {
    "uid": "2c5c4a458f15139f",
    "t": "12-31 23:03",
    "src": "华尔街见闻",
@@ -16175,6 +16127,30 @@
    "url": "https://finance.eastmoney.com/news/1355,202612313969550145.html"
   },
   {
+   "uid": "49cf2e594c894c54",
+   "t": "12-31 22:48",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "印度将原棉进口关税豁免延长至6月底。",
+   "zh_sum": "",
+   "body": "印度将原棉进口关税豁免延长至6月底。",
+   "url": "https://wallstreetcn.com/livenews/3224425"
+  },
+  {
+   "uid": "6365717a3ec65b3e",
+   "t": "12-31 22:47",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "智利外交部周四发表声明称，智利正评估美国自1月1日起对进口精炼铜征收15%关税的潜在影响。智利政府将通过双边渠道向美方表",
+   "zh_sum": "",
+   "body": "智利外交部周四发表声明称，智利正评估美国自1月1日起对进口精炼铜征收15%关税的潜在影响。智利政府将通过双边渠道向美方表达关切，以维护本国出口商的利益，争取在美国市场维持具有竞争力的准入条件。智利是全球最大的铜生产国，也是美国的主要铜供应国之一。美国则是智利的重要出口市场。 智利外交部表示，美方此举并非专门针对智利，也与智利国内政策决定无关。智利认为，加征关税不利于国际贸易发展，进一步加强贸易限制可能扰乱贸易流动、阻碍价值链整合，并影响各国间的经济合作。",
+   "url": "https://wallstreetcn.com/livenews/3224424"
+  },
+  {
    "uid": "f5cd8670dcf8b453",
    "t": "12-31 22:43",
    "src": "界面新闻",
@@ -16245,6 +16221,18 @@
    "zh_sum": "",
    "body": "【美国10年期国债收益率升至5.175%】12月31日消息，美国10年期国债收益率升至5.175%，为10月14日以来最高水平。",
    "url": "https://bond.eastmoney.com/news/1326,202612313969533146.html"
+  },
+  {
+   "uid": "802638ed4886bc5c",
+   "t": "12-31 22:31",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "美股盘初，铜矿概念股自由港涨12.8%，Hudbay Minerals、南方铜业公司至多涨10.5%，美国铜指数基金涨1",
+   "zh_sum": "",
+   "body": "美股盘初，铜矿概念股自由港涨12.8%，Hudbay Minerals、南方铜业公司至多涨10.5%，美国铜指数基金涨10%、铜矿ETF涨8.1%。 费城半导体指数跌超0.3%，闪迪、英伟达、Nebius集团、Lumentum、CoreWeave、Cerebras系统、美光科技至多跌2.2%。 纳斯达克金龙中国指数盘初涨0.72%，中概股金山云涨6.5%，B站、网易、理想、阿里巴巴至多涨4.1%。",
+   "url": "https://wallstreetcn.com/livenews/3224418"
   },
   {
    "uid": "fa282a76ca3d8507",
