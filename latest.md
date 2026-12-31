@@ -1,4 +1,4 @@
-# 资讯采集 01-01 04:24（当日累积 237 条 · 本轮新增 5 条）
+# 资讯采集 01-01 04:52（当日累积 265 条 · 本轮新增 28 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -239,3 +239,31 @@
 - [01-01 02:55][AI 芯片股] Is Nvidia Still the Best AI Stock to Own? - Nasdaq
 - [01-01 04:24][金十数据] 伊朗外交部发言人巴加埃：对部分邻国站在其对立面感到遗憾，但如果邻国领土被用作攻击伊朗的平台，伊朗依据国际法有权进行自卫，
 - [01-01 04:21][金十数据] 【伊朗外交部：伊朗从不回避外交，但也绝不会乞求谈判】金十数据1月1日讯，据伊朗媒体Fars News报道，伊朗外交部发言
+- [01-01 04:43][财联社] 中国地震台网自动测定：01月01日04时37分在四川甘孜州康定市附近发生4.0级左右地震
+- [01-01 04:37][新浪财经] 江苏省省管领导干部任职前公示
+- [01-01 04:37][新浪财经] 十三城，满眼“新”景象
+- [01-01 04:34][财联社] 涉及Datadog合作伙伴网络的部分账户受到影响
+- [01-01 04:31][央视新闻] 阿巴斯承诺巴勒斯坦2027年举行总统和立法委员会选举
+- [01-01 04:31][上观新闻] 今日数据精选：国补退出，多款手机主动降价；儿童手表强制性国家标准发布
+- [01-01 04:28][华尔街见闻] 周四（12月31日）纽约尾盘，ICE美元指数涨0.44%，报107.468点，逼近2025年2月28日顶部107.661
+- [01-01 04:35][AI 芯片股] Nvidia’s stock is having its worst year since 2022 — why ana
+- [01-01 04:24][AI 芯片股] AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 - The 
+- [01-01 03:39][AI 芯片股] Micron stock on track for first 9-day losing streak since 20
+- [01-01 03:02][AI 芯片股] AI’s big year brought major advances, new security fears and
+- [01-01 02:55][美联储追踪] Fed officials signal support for future interest rate hikes 
+- [01-01 04:43][Bloomberg] 'Concerned' Over Trump's Pressure on AI Trade, says Gary Gen
+- [01-01 04:19][WSJ（追踪）] U.S. 10-Year Treasury Yield Ends Year Above 5% - WSJ
+- [01-01 03:55][WSJ（追踪）] Underrated and Overlooked: 10 Hidden-Gem Movies of 2026 - WS
+- [01-01 03:52][路透] Dollar posts best year in a decade - Reuters
+- [01-01 03:26][海外AI前沿] OpenAI's GPT-Ada leads RoboColiseum II at 58.4 as benchmark 
+- [01-01 03:24][路透] Some loyal Gucci customers shun brand as company stands by C
+- [01-01 03:17][路透] From solar power to alleged spying: Trump strikes threaten C
+- [01-01 02:23][美联储追踪] Traders expect three Fed rate hikes by June as inflation ris
+- [01-01 01:25][AI 芯片股] Nvidia may never be the same. Seven forces are threatening i
+- [01-01 04:48][金十数据] 微软(MSFT.O)CEO纳德拉：我们的重点是确保在迈向27年的过程中，持续为防御者提供模型和模型系统，让他们在成本效益
+- [01-01 04:47][金十数据] 微软(MSFT.O)CEO纳德拉：MAI Cyber 2 Flash现在已在MDASH中上线。
+- [01-01 04:43][金十数据] 【沙特联军：数小时内拦截胡塞武装多轮导弹及无人机袭击】金十数据1月1日讯，沙特联军表示，过去数小时内，其防空系统在利雅得
+- [01-01 04:42][华尔街见闻] 周四（12月31日）纽约尾盘，欧元兑美元跌0.55%，报1.0540，继续逼近2025年3月4日盘中最低位1.0471，
+- [01-01 04:41][金十数据] 以色列前总理内塔尼亚胡：几个月来，我一直对特朗普总统说，必须对伊朗实施毁灭性打击，为推翻其政权铺平道路。只要这个政权存在
+- [01-01 04:24][金十数据] 卡塔尔埃米尔与特朗普通电话，商讨旨在缓和局势、防止地区冲突扩大的外交努力。
+- [12-31 23:49][海外AI前沿] SpaceX Faces Questions Over $120.5 Billion Anthropic Deal - 
