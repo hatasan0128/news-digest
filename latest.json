@@ -1,12 +1,12 @@
 {
  "day": "2026-12-31",
- "generated_at": "2026-12-31 19:26",
+ "generated_at": "2026-12-31 19:29",
  "cumulative": true,
- "window_hours": 8.9,
- "count": 973,
+ "window_hours": 2.5,
+ "count": 978,
  "by_zone": {
-  "domestic": 504,
-  "international": 469
+  "domestic": 506,
+  "international": 472
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -11685,6 +11685,66 @@
    "zh_sum": "",
    "body": "【欧盟首例：希腊明日起全面禁止15岁以下儿童使用社交媒体】美联社发布博文，报道称希腊将于当地时间明日（2027 年 1 月 1 日）起禁止 15 岁以下儿童使用社交媒体，成为欧盟首个实施全国性儿童社交媒体禁令的国家。",
    "url": "https://finance.eastmoney.com/news/1351,202612313969109630.html"
+  },
+  {
+   "uid": "8174d7295f40223d",
+   "t": "12-31 19:26",
+   "src": "金十数据",
+   "zone": "domestic",
+   "cat": "cn_dept",
+   "important": 0,
+   "zh_title": "【中华人民共和国主席令（第九十四号）】金十数据12月31日讯，《全国人民代表大会常务委员会关于修改〈中华人民共和国中国人",
+   "zh_sum": "",
+   "body": "【中华人民共和国主席令（第九十四号）】金十数据12月31日讯，《全国人民代表大会常务委员会关于修改〈中华人民共和国中国人民银行法〉的决定》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。",
+   "url": ""
+  },
+  {
+   "uid": "b8081c33462a5ac8",
+   "t": "12-31 11:03",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "人工智能+交通运输：从计划调度到全域协同的技术路径与参考架构- 华为 - Huawei",
+   "zh_sum": "",
+   "body": "人工智能+交通运输：从计划调度到全域协同的技术路径与参考架构- 华为 Huawei",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXRvQUU5LWdlaWpxZDc2OGNDTkNsQ3VIdFQwdnR6dFBqRGRuSjlxa0VkYVhNbXFCMkNtdG5qenFrU1pHakVFeFJUdlYyWkx3clZlMjFLVWwteERCNW1nTVVhbC1rVkcydGtENFE3SW9NRjRTNFctS2MzWm9ReU9XWi04bHFfSEw1SUFTTjIyckxqc2JiS3NLQXhRMGpMb0FxOTBaYlc5UE45eHhDRnFtSUxn?oc=5"
+  },
+  {
+   "uid": "2cfc6ecd3e8a01a9",
+   "t": "12-31 11:31",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Micron Stock And Other AI Chip Names Outside China Investors",
+   "zh_sum": "",
+   "body": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUxEeDhCUU5qVmNuY0puTDRNUk9oNlZ3Z3U0STA0UDV6bDVzUmZmdm5MZkxjbWkxMnFVdG5JejNzTGNpUE94WVdyeVVGTUN5LTM1ZHdMWEx5R2JFQUdkcTY1d1NGQl9HREFnc2xWZnFCanNOWFkzaGczanJnX2pISUpxbFotUFo3OHBrUXVjVjgxdXVT?oc=5"
+  },
+  {
+   "uid": "6d3067bf1b3e8859",
+   "t": "12-31 19:27",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "印度气象局：预计1月份印度大部分地区最低气温将高于正常水平。",
+   "zh_sum": "",
+   "body": "印度气象局：预计1月份印度大部分地区最低气温将高于正常水平。",
+   "url": ""
+  },
+  {
+   "uid": "fb9434b84f5ff5e4",
+   "t": "12-31 19:28",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_market",
+   "important": 0,
+   "zh_title": "Moderna股价今年迄今已飙升约780%，有望创下自2018年上市以来的最佳年度涨幅。这一涨幅甚至超过了2020年疫情",
+   "zh_sum": "",
+   "body": "Moderna股价今年迄今已飙升约780%，有望创下自2018年上市以来的最佳年度涨幅。这一涨幅甚至超过了2020年疫情期间创下的434%的历史性涨幅，彻底终结了连续四年的跌势。Moderna有望在2026年跻身标普500指数表现最佳的个股之列，这家生物技术先驱企业的市值将突破1,050亿美元。",
+   "url": "https://wallstreetcn.com/livenews/3224329"
   }
  ]
 }
