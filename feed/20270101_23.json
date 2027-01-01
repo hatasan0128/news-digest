@@ -1,8 +1,8 @@
 {
  "generated_at": "2027-01-01 23:46",
  "slot": "2027-01-01 23:00",
- "window_hours": 3.3,
- "count": 104,
+ "window_hours": 2.5,
+ "count": 114,
  "items": [
   {
    "uid": "2ab4b135d7fedced",
@@ -1251,6 +1251,126 @@
    "zh_sum": "",
    "body": "【美国称扣押数亿美元“关联伊朗”的加密货币资产】美军中央司令部2026年12月31日通报，美方过去2个月内查获一批关联伊朗中央银行的加密货币资产，价值1.25亿美元。加上2026年10月通报的一批，美国政府过去一年扣押的“关联伊朗”加密货币资产累计达4.75亿美元。",
    "url": "https://finance.eastmoney.com/news/1351,202701013969885324.html"
+  },
+  {
+   "uid": "c35b8dc8cf89aaee",
+   "t": "01-01 23:17",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点 - RFI",
+   "zh_sum": "",
+   "body": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点 RFI",
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPYnVzaEhzdGRPSjYydDlyS0JRUldrYTZFR1lERl9ETGVyd1pLY0JTR0xJYkNsb3B2X0pIbnlFcE1jZTNRcFRjR0VPMkhQWlpTcWtCZFJaOEtLU2h1NnFTZ3I2NFhyZGNpaGtybVlvYlFOemNyQjYtQldnZnRMbTQ4eEtORDAyd2dRaUNaWlhNc21XRmJtWHExT0p3MXc0T2pRLWgtVUtmaGhMT3ZrMF9yWUg3UG9IeUczVjNrMFl0RkoxM0FTVjhjaXFwTFZabl9GVVgwdlYybnJrMmIzUWtBLXNWTlhESzZkQmlpVmg1a1hwdlJlUjdOd3FFSDVVU1Q0a1dvUkdsWks0eDVxdlFSR19kU3BHV0tOdk9xSWNKcTdzekI4c2NYcDFZYnVjQ3UzeGNDNEY5TldZZnY0N1ZUTlJzRG5xbTNBNlNoOHYzTUFJenpLV0ZNZ3UyZ2RXeGlVNXc?oc=5"
+  },
+  {
+   "uid": "28f312fc24fa224f",
+   "t": "01-01 21:51",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "这一年，中国经济向新而行 - 新浪网",
+   "zh_sum": "",
+   "body": "这一年，中国经济向新而行 新浪网",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHMnFqc0R0Mko2QnFnLTlCSWUxMVc5VGcyRGM1dmdkWVZsa2dNUFZpM2o5dl9ONWxUNU5QVkU0N3dsRHRvbC1DbmZOYW5kTVBTTlJpWVlBak1Cdkx0WV9udG44elJYd2JZQW9DVlVpS3d1T2lva3RrV1hkUnUwUQ?oc=5"
+  },
+  {
+   "uid": "e49f29c5a81b4005",
+   "t": "01-01 21:31",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【人工智能学院】走进制造一线 读懂大国工程 - 武汉科技大学",
+   "zh_sum": "",
+   "body": "【人工智能学院】走进制造一线 读懂大国工程 武汉科技大学",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YeklRRlo5a2tMVUJWU3A2UjFJeGZvZmRlNTBuRGloNC1mZWVSaTRqbFJHLTdKVmJuem9VNW9HN3AyRTNRUGdOd1BVSWVxMXFqalRNWVJ1cVA?oc=5"
+  },
+  {
+   "uid": "3bfe5d9580f564ea",
+   "t": "01-01 17:13",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "超10万平方米 深圳为AI创业再拓新空间 - http://www.jingjiribao.cn/",
+   "zh_sum": "",
+   "body": "超10万平方米 深圳为AI创业再拓新空间 http://www.jingjiribao.cn/",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Xdmo4bUtEd2xaZGV2blJHN1d1MnJSZ0RlX0FRWUk1d3U0SEVFbmNoVUJleVFaaHVZS21IbHdHOFpSVktLRXRReVQweF9HbGN6OU11amUwR3JFNjlZTEkwZF9EUQ?oc=5"
+  },
+  {
+   "uid": "e9469e6544d41a94",
+   "t": "01-01 15:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "“人工智能可以写给你已知，却不能赋予你勇敢”，华东师大发布新年形象片 - ThePaper.cn",
+   "zh_sum": "",
+   "body": "“人工智能可以写给你已知，却不能赋予你勇敢”，华东师大发布新年形象片 ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZUmlDMm8tRjBCMTFiTm94UGtwOFhkd2R3SnFNSkJnaFRYTFFiTzgyRFFEZE1Rb2JsVXZHb3lnbXJjRW5fbjRteHBfVVJKOUI1RDM0RlV6ZW9VYW9YUWFRNw?oc=5"
+  },
+  {
+   "uid": "361b0af50064b41c",
+   "t": "01-01 23:38",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
+   "zh_sum": "",
+   "body": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmJPQXhQUFM4S3A2ckdVYk16Y3pEclpjLW9CTnJ5MjdtY1R4Tms5NmY3TTJwa0Y3SmRTeGZMOXFpV0dYM2ltNXJXUWhBeHNyZlp2Y2tGU2xJNElvZ1RzVjRNODNyLXB6cHVsaHZWZnd1X0RIVlB3YzNJVUV0N1BxQlNjcDFuUWI1aEozM1VYa29RcFplenpwNllxdktMWVVCVkE?oc=5"
+  },
+  {
+   "uid": "e75f750c707dc61f",
+   "t": "01-01 23:15",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "us_rate",
+   "important": 0,
+   "zh_title": "If the Fed Hikes Again in January, Here's What History Says ",
+   "zh_sum": "",
+   "body": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRzZ4TEktTHgxUEV4c2lzaldRSnJWN21zd1ZKdVR4bklJdGtYQWZuNTF4SmhRcVlZcGJVR3pFWEdzdjZJcV9MdC10eHB3Y2FncXhISmZoZW93X2lISzU5SmZyaXNvZ1VFVk1TWWM2YURqdW10S3dkSHBaSC1uWVNJR0xiZHhlMk1qelhyY1dYcFdzVmpFa1dSdElVYmlNTUJkN0swYzF2WjNsUjcyS3BZaTdMMTBTVnJQUS1qQVhfanRpNXJKcFN4Mk5qWQ?oc=5"
+  },
+  {
+   "uid": "483135bd469d2af0",
+   "t": "01-01 22:09",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Lebanon says 24 security personnel were wounded in New Year'",
+   "zh_sum": "",
+   "body": "Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5"
+  },
+  {
+   "uid": "3d67a7ef89f74857",
+   "t": "01-01 21:36",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2026 was eventful year for Federal Reserve; 2027 could be mu",
+   "zh_sum": "",
+   "body": "2026 was eventful year for Federal Reserve; 2027 could be much of the same Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5"
+  },
+  {
+   "uid": "3c62d02ba164fc84",
+   "t": "01-01 21:38",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Israeli strikes kill at least 18 in Gaza, highest daily toll",
+   "zh_sum": "",
+   "body": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5"
   }
  ]
 }
