@@ -1,12 +1,12 @@
 {
  "day": "2027-01-01",
- "generated_at": "2027-01-01 11:29",
+ "generated_at": "2027-01-01 11:31",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 585,
+ "count": 588,
  "by_zone": {
-  "domestic": 248,
-  "international": 337
+  "domestic": 249,
+  "international": 339
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -7029,6 +7029,42 @@
    "zh_sum": "",
    "body": "全球最大的黄金ETF SPDR Gold Trust持仓较前日增加0.00吨_股市直击 证券之星",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9idTVhbUtDLTJtMDVwX3FmM1A3LW5LZjNjZmhJSUYyNjZCLWhDTm8tZWp4cFZLSlZMdDQzdUhXSGxNT1NOZjZNYkVLUmZXazEzaXZrRm9QUEJ2MThKdkpkX1NR?oc=5"
+  },
+  {
+   "uid": "533536c48bedee77",
+   "t": "01-01 11:10",
+   "src": "人民网",
+   "zone": "domestic",
+   "cat": "cn_policy",
+   "important": 0,
+   "zh_title": "企业家看2026中国经济⑦ 以科技之质，创生活之美",
+   "zh_sum": "",
+   "body": "今年的中央经济工作会议提出，我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。作为民营企业经营者，我在工作实践中深切感受到，中国经济的韧性与活力来自我国超大规模的市场潜力、完整的产业体系和雄厚的人才资源，这也激励着民营企业不断创新提质，以实际行动推动高质量发展行稳致远。美妆产业一头连着科技创新和先进制造，另一头连着人们对美好生活的期待。",
+   "url": "https://finance.eastmoney.com/news/11219,202701013969824625.html"
+  },
+  {
+   "uid": "a6e28ae375173e60",
+   "t": "01-01 09:05",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "South Korea exports post best year in more than half a centu",
+   "zh_sum": "",
+   "body": "South Korea exports post best year in more than half a century on AI boom Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5"
+  },
+  {
+   "uid": "7f8c754ea6cc9d30",
+   "t": "01-01 09:58",
+   "src": "中新经纬",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI、Anthropic等头部科技公司引入独立机构监管AI",
+   "zh_sum": "",
+   "body": "中新经纬1月1日电据科技媒体Semafor报道，美国国家情报总监杰伊克莱顿(JayClayton)于周四透露，OpenAI、Anthropic、Meta等主要大型科技公司已聘请独立机构，对其AI安全进行监督。此举是这些公司今年早些时候与白宫签署的一项非约束性协议的一部分。",
+   "url": "https://finance.eastmoney.com/news/1416,202701013969824865.html"
   }
  ]
 }
