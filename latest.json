@@ -1,12 +1,12 @@
 {
  "day": "2027-01-01",
- "generated_at": "2027-01-01 19:41",
+ "generated_at": "2027-01-01 19:44",
  "cumulative": true,
- "window_hours": 9.2,
- "count": 820,
+ "window_hours": 2.5,
+ "count": 826,
  "by_zone": {
-  "domestic": 368,
-  "international": 452
+  "domestic": 372,
+  "international": 454
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -9849,6 +9849,78 @@
    "zh_sum": "",
    "body": "问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联汽车安全法案》，请问中方对此有何评论？ 答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案我们坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益。中方将适时公布反制措施。",
    "url": "https://wallstreetcn.com/livenews/3224588"
+  },
+  {
+   "uid": "c7edeff54f8da749",
+   "t": "01-01 12:12",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "大模型自己写代码，零示教教会宇树G1开冰箱 - 机器人大讲堂",
+   "zh_sum": "",
+   "body": "大模型自己写代码，零示教教会宇树G1开冰箱 机器人大讲堂",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52Y2pjcnMxQ1phV3I0THFkaW13WFJCLXJQbndRcmZvSVZjTWp0Z2RxeXNzRWltc19GeDBjN292NzJNcGM3bWlPcWlZOXlKS1JTNXZlcF9YMGs?oc=5"
+  },
+  {
+   "uid": "c3d31791d509886d",
+   "t": "01-01 19:26",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "吐鲁番市最新人事任免",
+   "zh_sum": "",
+   "body": "吐鲁番市人民代表大会常务委员会任免名单（2026年12月30日吐鲁番市第二届人民代表大会常务委员会第三十九次会议通过）（一）任命宋良旺同志为吐鲁番市第二届人民代表大会常...",
+   "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcxqe0317698.shtml"
+  },
+  {
+   "uid": "761625231c1c176d",
+   "t": "01-01 19:25",
+   "src": "顺德发布",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "新年第一声钟响！顺德岭南年味拉满🥳",
+   "zh_sum": "",
+   "body": "1月1日上午“鸣钟启岁·羊帆起航”2027大良第五届跨年畅享季新年鸣钟活动在大良钟楼举行作为“潮起德胜·young启新章”大良第五届跨年畅享季的重点活动之一...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcxpz9737522.shtml"
+  },
+  {
+   "uid": "d69c02c94b7494da",
+   "t": "01-01 19:23",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【我们的节日】敬业街道新铁社区 | 开展“邻里同乐迎新年 凝心聚力筑新铁” 新年联欢会活动",
+   "zh_sum": "",
+   "body": "（来源：古塔发布）为丰富辖区居民精神文化生活，拉近邻里距离，营造文明和谐、温暖喜庆的社区氛围。敬业街道新铁社区举办“邻里同乐迎新年，凝心聚力筑新铁”迎新年联欢会...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcxpz9738162.shtml"
+  },
+  {
+   "uid": "271ca5ad7f41aae6",
+   "t": "01-01 19:34",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI Experimental Model Returns After an Employee Switched",
+   "zh_sum": "",
+   "body": "OpenAI Experimental Model Returns After an Employee Switched Off Its Monitoring due to “AI Wedding” Technology Org",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmVpRkN1QWtrbjMzZFhqdGNNanU0cnMyM3gxelF2SlN2ZFNrVzl0M1BKVXFTOW5LMmppMDdydkVZUjhEUC1zYldmMXRvWGRjX2FfMDVUVTFGMXVpaGFoLWl4bmhhTEZPZGJQOUhDZ3JwbkxyMTNMdlN3eW5UWlI1WEtDYTZiUVNRaEVJdkNZUmM2ZUFRc28wS01EdnhCYXpyMjZUWFBkaTl4Q0g5WW1FVmZOTFg?oc=5"
+  },
+  {
+   "uid": "e9ad3109b116ac5c",
+   "t": "01-01 15:50",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 - F",
+   "zh_sum": "",
+   "body": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 Focus Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1udWFBaVJFeVFHNkg1ekQ0c2g2RXdxNTFtQWJ3ZjdfcGpjMjVBYXBrSTUwdWxsTDJFYkU4ZHpub0hONHVSTjZXcnFYZHhlbjM4UVZ5bzNZQQ?oc=5"
   }
  ]
 }
