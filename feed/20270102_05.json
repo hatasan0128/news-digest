@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02 05:15",
+ "generated_at": "2027-01-02 05:33",
  "slot": "2027-01-02 05:00",
- "window_hours": 6.8,
- "count": 137,
+ "window_hours": 2.5,
+ "count": 147,
  "items": [
   {
    "uid": "54ed0f18a9e26ded",
@@ -1647,6 +1647,126 @@
    "zh_sum": "",
    "body": "财联社1月2日讯人工智能(AI)正在成为网络安全领域的一把“双刃剑”。随着黑客利用AI工具提高攻击效率，美国多个州的政府系统接连遭到网络攻击，失业救济、社会福利及公共服务平台受到波及。当地时间周四，美国弗吉尼亚州州长阿比盖尔·斯潘伯格宣布进入紧急状态，并动员州国民警卫队协助应对网络安全威胁。",
    "url": "https://finance.eastmoney.com/news/1354,202701023969901193.html"
+  },
+  {
+   "uid": "4ea143e6150edd6c",
+   "t": "01-02 05:27",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "数智领航：南航AI应用场景与实践- 华为 - Huawei",
+   "zh_sum": "",
+   "body": "数智领航：南航AI应用场景与实践- 华为 Huawei",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNanFYUWNUYkdxdEVNSXRaLXhiM19mOWdkc3Q0S1doc05NMWJjZ3QtZF9zUi1DaTRjTGFnZlNCWjdVb091NW1fUVpyOHZkTzRtamxmMm0yNVN1ZUd4aTJEc3pIaktYak1YR1R5MmREVzc2YUxId2l4d2I3b19GZ2dVcVdIcDdlbURnOWZGQzhQdENXSTA?oc=5"
+  },
+  {
+   "uid": "07a164d180d56287",
+   "t": "01-02 05:26",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "全要素调度智能体加速推动青岛港从自动化向智能化跃迁- 华为 - Huawei",
+   "zh_sum": "",
+   "body": "全要素调度智能体加速推动青岛港从自动化向智能化跃迁- 华为 Huawei",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmhHVGtrcW5sWnpiOFRmQmZZdmc2VzJiNzZoZ3VmUUxPWU5rcjVJRl9FSDE4QkRWVGFNTWUwYklvWmFQbU9jaDFMQ1JUNW1XdnlYNjFlYXhyNnZZWmFWN2RhVWFraXpxMzYzM0VIZHVLRnZVUEJRNkJNSlJfZmo5OW9JV1pTSUZFOFB5OVBjM0FsM3c5REEzMVZkYWx3QQ?oc=5"
+  },
+  {
+   "uid": "5c714c3724f70aa8",
+   "t": "01-02 05:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "轨道交通“乐高范式”：让智能体像积木一样规模化生长- 华为 - Huawei",
+   "zh_sum": "",
+   "body": "轨道交通“乐高范式”：让智能体像积木一样规模化生长- 华为 Huawei",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXM5Y2NyQTUyS1pyajZpbGVQanFlZEpSQXFPcW14OU5oV2lKV2RSRlExSjg0SWFkbGJ2a19VOTRrS3dyMmVtSlc3YW1sTjlKcFNoZ0dja1Y1RUpiWEpsUmR0ZU5VdmpXWHNWcDlBbWdfWHFuRFNvbndtWUU3MHBNRFB4cE5JQm4tVERpdzExbw?oc=5"
+  },
+  {
+   "uid": "57b9f8a4aebc0294",
+   "t": "01-02 05:25",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "云南交投“绿美通道· 交通大模型”探索与实践- 华为 - Huawei",
+   "zh_sum": "",
+   "body": "云南交投“绿美通道· 交通大模型”探索与实践- 华为 Huawei",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYW5WMjd6RlgydmQzeUdPNE9UYzhOREpWRnVaeFFXdG5Ic0JYS0RybEUwUXlVOUJxQ3FoSHFuc2tTSHZzSERtUkR0TUozSzE2OWJGdzhpVmI2M1ExcmdNcWJlVl91cUdfeFl3RGxnZ05mTThFODlBWlFpbi1mT2dEXzdHdGdCVzdnTW1ESTUzZDlyTjJjRE03TUFQZ2Q?oc=5"
+  },
+  {
+   "uid": "fe7f735acb514592",
+   "t": "01-02 05:22",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "“军人家属证”1日起正式启用",
+   "zh_sum": "",
+   "body": "（来源：新华日报） 新华社北京1月1日电 为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，确保军人家属身份验证简便、快捷、高效，退役军人事务部...",
+   "url": "https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkheutq3846561.shtml"
+  },
+  {
+   "uid": "c6c6699bf6950d49",
+   "t": "01-02 05:23",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "【英国首相召开未公开会议 讨论伊朗安全局势】金十数据1月2日讯，据外媒报道，英国首相伯纳姆周五临时召集高级部长及政府官员",
+   "zh_sum": "",
+   "body": "【英国首相召开未公开会议 讨论伊朗安全局势】金十数据1月2日讯，据外媒报道，英国首相伯纳姆周五临时召集高级部长及政府官员开会，讨论伊朗安全局势。消息人士称，此次会议未由唐宁街公开宣布，英国政府发言人也拒绝评论安全事务。消息人士强调，此次会议并不意味着美国即将恢复对伊朗的军事打击，但反映出英国政府对中东可能再度爆发军事冲突的担忧正在上升。",
+   "url": ""
+  },
+  {
+   "uid": "b160cdfbba6cc429",
+   "t": "01-02 05:15",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "据天空新闻：叙利亚南部德拉省努瓦市附近传出爆炸声。",
+   "zh_sum": "",
+   "body": "据天空新闻：叙利亚南部德拉省努瓦市附近传出爆炸声。",
+   "url": ""
+  },
+  {
+   "uid": "8237c3bff87a4a05",
+   "t": "01-01 19:36",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "3 charged with allegedly diverting Nvidia chips to China for",
+   "zh_sum": "",
+   "body": "3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5"
+  },
+  {
+   "uid": "6f957e840cac36c8",
+   "t": "01-02 05:08",
+   "src": "The Verge",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Plaud says a hacker may have accessed your private recording",
+   "zh_sum": "",
+   "body": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+  },
+  {
+   "uid": "0be9110a93b52f9a",
+   "t": "01-01 21:00",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "Meta (NASDAQ: META), OpenAI face New York AI reporting rules",
+   "zh_sum": "",
+   "body": "Meta (NASDAQ: META), OpenAI face New York AI reporting rules Rich Picks Daily",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmpuS1Z0YU5UbVR1emlCRy1NOU5PNFFOeVBrYlE5dVQ1d0o3d1d4ekpSZG4yalg4bDlhenVXSW9UTTU1dkVrUDFSLUJrWWM4TGhIM1NVcFd3YzFsZkpyZ1pSTGxvVnJhbWIxdTJkaDNYN2dMa2dFeGhRaGZTT1ZCYzVneWI5dw?oc=5"
   }
  ]
 }

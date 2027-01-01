@@ -1,4 +1,4 @@
-# 资讯采集 01-02 05:15（当日累积 137 条 · 本轮新增 137 条）
+# 资讯采集 01-02 05:33（当日累积 147 条 · 本轮新增 10 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -139,3 +139,13 @@
 - [01-02 01:00][TechCrunch] SPACs are back, and robot makers are lining up to use them
 - [01-02 00:56][The Verge] Anthropic says it ‘unintentionally’ sent chat and location d
 - [01-02 00:32][财联社] AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态
+- [01-02 05:27][国内AI动态] 数智领航：南航AI应用场景与实践- 华为 - Huawei
+- [01-02 05:26][国内AI动态] 全要素调度智能体加速推动青岛港从自动化向智能化跃迁- 华为 - Huawei
+- [01-02 05:25][国内AI动态] 轨道交通“乐高范式”：让智能体像积木一样规模化生长- 华为 - Huawei
+- [01-02 05:25][国内AI动态] 云南交投“绿美通道· 交通大模型”探索与实践- 华为 - Huawei
+- [01-02 05:22][新浪财经] “军人家属证”1日起正式启用
+- [01-02 05:23][金十数据] 【英国首相召开未公开会议 讨论伊朗安全局势】金十数据1月2日讯，据外媒报道，英国首相伯纳姆周五临时召集高级部长及政府官员
+- [01-02 05:15][金十数据] 据天空新闻：叙利亚南部德拉省努瓦市附近传出爆炸声。
+- [01-01 19:36][AI 芯片股] 3 charged with allegedly diverting Nvidia chips to China for
+- [01-02 05:08][The Verge] Plaud says a hacker may have accessed your private recording
+- [01-01 21:00][海外AI前沿] Meta (NASDAQ: META), OpenAI face New York AI reporting rules
