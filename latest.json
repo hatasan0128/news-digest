@@ -1,12 +1,12 @@
 {
  "day": "2027-01-01",
- "generated_at": "2027-01-01 21:25",
+ "generated_at": "2027-01-01 21:30",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 925,
+ "count": 937,
  "by_zone": {
-  "domestic": 425,
-  "international": 500
+  "domestic": 435,
+  "international": 502
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -11109,6 +11109,150 @@
    "zh_sum": "",
    "body": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada The Manila Times",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdTZVV2g2SVAtTzNqWkR2bmR1Tk9kXzBTZHM2V1JveFE2RmVTMVIwYXRKWVU3UW9MVW9xandPekwyeW5kbF9McTkxYXNCakRsa2RBWHlPY0REZFRSQ0tzRlNqZGlVRl9ELWhFU3B4TnVUc0xvUlVpS01rVDJnMHQxVHk5VkZoYUY1SDgybTI5cjItQjdHbXBPZWdtQ3YxNy1qXzNtZkEtQ1lVSS1ReTRYdXI1TEN3SjBOamlEei16aWFaWTBnRG1QTV93V0tUSlhWVGU3UNIB2gFBVV95cUxQSmplbGpKZ3BwYi1veHBHV0JlVkJFemRGTTRlMi15dllDRFlxTHhELVB2N0Z0bUZfYXFzTmRTaUpGTGJVUWlYSmhiUGN6NE5nNnRSRHBsdDZEUkhybm0tQ1ItMTFvNlhKRU5DLUotX2NCY2FFcXVrNVlJR2FBVTJmZnotcW54SjNOQmJRMlRDTVYtSzVoSkk2b0VxSUhsUml0ZEJ2SHJqQU9CVERZS0F3TVQ2djd3dzJtVUlRYVAtMk80S2Y3bGsyN2JGY2RicHBNeVgwVFV3U09Ydw?oc=5"
+  },
+  {
+   "uid": "76828d430964ed9e",
+   "t": "01-01 21:21",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "不到1MB 开发者把AI大模型塞进计算器：断网也能写代码 - 驱动之家",
+   "zh_sum": "",
+   "body": "不到1MB 开发者把AI大模型塞进计算器：断网也能写代码 驱动之家",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aRk93UzJVMXBIM085N0YtNndENDNEckpwZ0oyRkhwb3BpVVUxODdFdVhaQm5UbnE3ZVFBTl9RaEU2b2w5OFdRLVQzU3lUUjVJTUVRMmpUVW0?oc=5"
+  },
+  {
+   "uid": "989af3d84a1756c6",
+   "t": "01-01 16:17",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "新一代AI开源模型发布：参数规模与场景落地双突破 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "新一代AI开源模型发布：参数规模与场景落地双突破 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWdUJLQTZucEhzMS1XTDZLRUZmQTU5Sm1rUzBwMnd5b25LRzQxR2NLUUtPX0hmcEZVZnROQ05YaWJLV1I2RDRSUTdmcDdVRzd6RUxmXzRSMkdCQ3M?oc=5"
+  },
+  {
+   "uid": "c2efca9ce1eb1f33",
+   "t": "01-01 21:22",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "京津冀首列全景观光旅游列车首开古北口线路，元旦假期串联长城冬韵",
+   "zh_sum": "",
+   "body": "（来源：上观新闻）解放日报·上观新闻记者从中国铁路北京局集团有限公司获悉，今天上午，京津冀首列全景观光旅游列车“星光·燕赵号”首次开往长城脚下的古北口站。",
+   "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhecvx9655517.shtml"
+  },
+  {
+   "uid": "1f36e15a20fb0c0e",
+   "t": "01-01 21:12",
+   "src": "上观新闻",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "上海机场三大生产运输指标再创历史新高",
+   "zh_sum": "",
+   "body": "2026年12月31日23时59分，随着MU6478航班降落浦东机场，上海机场圆满完成2026年运输保障任务。统计数据显示，2026年上海机场全年进出港航班量达到85万架次，同比增长1.6%；旅客吞吐量超过1.39亿人次，同比增长3.2%；货邮吞吐量突破510万吨，同比增长13%，三大生产运输指标再创历史新高。",
+   "url": "https://finance.eastmoney.com/news/11219,202701013969884641.html"
+  },
+  {
+   "uid": "b5c799c6d5a374e0",
+   "t": "01-01 21:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "1月起，惠州机场部分航线加密！",
+   "zh_sum": "",
+   "body": "此外，1月5日0时起，国内航线燃油费下调800公里（含）以下航线每航段50元800公里以上航线每航段90元说明：以下仅为当前发布消息的后续如有更多加密航线/新增航线消息小编也...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecwc5292291.shtml"
+  },
+  {
+   "uid": "fe8a36d53cceb789",
+   "t": "01-01 21:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "丹霞街道：多彩活动庆元旦 邻里同心迎新年",
+   "zh_sum": "",
+   "body": "（来源：仁化发布）新年伊始，万象更新。近日，丹霞街道统筹辖区内各个村（社区），依托各类新时代文明实践阵地积极开展文艺汇演、广场舞展演、邻里同心、非遗体验...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecwc5291606.shtml"
+  },
+  {
+   "uid": "f693825829436e8b",
+   "t": "01-01 21:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "石塘镇开展第四次全国农业普查正式登记业务培训班",
+   "zh_sum": "",
+   "body": "（来源：仁化发布）为扎实有序推进第四次全国农业普查入户正式登记工作，夯实普查数据质量根基，近日，石塘镇联合县统计局组织开展第四次全国农业普查正式登记业务专题培训...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecvx9655898.shtml"
+  },
+  {
+   "uid": "50a33b80b458d5d9",
+   "t": "01-01 21:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "赣粤文化走亲 黄坑村晚点亮跨年夜",
+   "zh_sum": "",
+   "body": "（来源：仁化发布）2026年12月31日晚，仁化县黄坑镇南庄竹林健身公园灯火璀璨。“‘百千万’绘新景 ‘聚合力’兴黄坑”2027年“庆元旦·迎新年”村晚文艺汇演热闹上演...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecwa0236563.shtml"
+  },
+  {
+   "uid": "1921c283501ba451",
+   "t": "01-01 21:00",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "大桥镇多彩元旦活动轮番上演",
+   "zh_sum": "",
+   "body": "（来源：仁化发布）为营造喜庆祥和的节日氛围，丰富群众精神文化生活，近日，大桥镇依托新时代文明实践阵地，组织开展系列元旦主题活动，少年儿童、师生欢聚一堂...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecvx9655841.shtml"
+  },
+  {
+   "uid": "c1d701c3b3ad6006",
+   "t": "01-01 20:39",
+   "src": "中国证券报·中证金牛座",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2026年新能源车企品牌交付盘点",
+   "zh_sum": "",
+   "body": "2027年1月1日，多家车企陆续公布2026年全年交付数据。中国证券报·中证金牛座记者梳理多家新能源品牌的交付数据发现，零跑汽车以100.33万辆的全年交付量位居第一，成为国内首家全年交付量突破百万辆的造车新势力。长安启源50.98万辆位居第二，鸿蒙智行47.68万辆位居第三。从年度目标完成情况来看，极氪以127.3%的完成率位居第一，提前两个月完成全年目标。",
+   "url": "https://finance.eastmoney.com/news/11219,202701013969884459.html"
+  },
+  {
+   "uid": "f4883abbf8d5c319",
+   "t": "01-01 19:56",
+   "src": "美国贸易政策",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Anti-Money Laundering and Trade Sanctions Rules for Financia",
+   "zh_sum": "",
+   "body": "Anti-Money Laundering and Trade Sanctions Rules for Financial Institutions Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYXRBNkR6dElXXzhyVkFGNTEtamhxS0UyZ1JVYllUNjNnUVpUdHVrbWNDZU1TNjB1MmNVVF9UbEtmUmZDU1hJZEh5V3ZwSk83V1B1ZUVzdEczMEN4NldpM3piOTRWY3RRRUxJc2pjaHJaMUhuSEJpS1JOblJfaUc3U0ZkazdKX1pKZVBrdENPSVBPX25wWFZXc1h1UFdlWGJMUFlVNlFBVW5INnNjejNCbThZa01rb1djazc2V2Y1MTdaWG9HY3JZdjk4UW8tTTJuRVFHVnV3?oc=5"
+  },
+  {
+   "uid": "597027f6c6142be3",
+   "t": "01-01 21:24",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "伊朗最高领袖穆杰塔巴·哈梅内伊：我由衷希望，在真主的恩典、祈祷与庇佑下，能够为伊朗人民创造更多、更好的条件，使他们获得真",
+   "zh_sum": "",
+   "body": "伊朗最高领袖穆杰塔巴·哈梅内伊：我由衷希望，在真主的恩典、祈祷与庇佑下，能够为伊朗人民创造更多、更好的条件，使他们获得真主降下的恩泽与福佑。因为在当今时代，伊朗人民已被视为正义与公理的旗帜引领者。",
+   "url": ""
   }
  ]
 }
