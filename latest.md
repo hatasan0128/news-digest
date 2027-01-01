@@ -1,4 +1,4 @@
-# 资讯采集 01-01 21:22（当日累积 920 条 · 本轮新增 94 条）
+# 资讯采集 01-01 21:25（当日累积 925 条 · 本轮新增 5 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -922,3 +922,8 @@
 - [01-01 19:49][券商中国] 突然，上调26%！今日生效！美伊局势，大消息传来
 - [01-01 19:49][券商中国] 两名民主党人被曝将宣布竞选美国总统
 - [01-01 04:54][海外AI前沿] Guest Essay: Newton students need permission to use AI. AI a
+- [01-01 18:33][国内AI动态] AI编程智能体技术解析：意图理解驱动的开发范式革新 - Baidu AI Cloud
+- [01-01 21:07][南京日报] 2027年第一天，微信新功能来了！网友点赞：我要秀家乡话
+- [01-01 21:00][AI 芯片股] Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - 
+- [01-01 21:23][The Decoder] SpaceXSI launches Grok 5 in beta narrowing the gap with Open
+- [01-01 02:17][海外AI前沿] RoboColiseum II Featured in OpenAI's Robotics Evaluation of 

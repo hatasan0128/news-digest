@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01 21:22",
+ "generated_at": "2027-01-01 21:25",
  "slot": "2027-01-01 21:00",
- "window_hours": 2.9,
- "count": 94,
+ "window_hours": 2.5,
+ "count": 99,
  "items": [
   {
    "uid": "7585ffb5104edbab",
@@ -1131,6 +1131,66 @@
    "zh_sum": "",
    "body": "Guest Essay: Newton students need permission to use AI. AI agents should need it, too The Newton Beacon",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFdKZXdWRU5EOTJmdlFjRHAtOUpYYnFVM0ZjNjZ6VE8wa2JtV1lMbzA3b3JxV0JKOTRmOG9DVVpjNGRuOXNmQWRZaHFhdWloS3UtZXZhbG5YelR5VE84al9DeHNCWmhBSzhzb0w4ZU96WlFubng4NF9WVHl6bE5CclBKMDhhR1NrWHBkb2Fycm9ZcVVFSDZrRXliUlFuRXM2cW5yWDlMYUVFbDlRaGxMY2930gGyAUFVX3lxTE00V0pld1ZFTkQ5MmZ2UWNEcC05SlhicVUzRmM2NnpUTzBrYm1XWUxvMDdvcnFXQko5NGY4b0NVWmM0ZG45c2ZBZFlocWF1aWhLdS1ldmFsblh6VHlUTzhqX0N4c0JaaEFLOHNvTDhlT3paUW5ueDg0X1ZUeXpsTkJyUEowOGFHU2tYcGRvYXJyb1lxVUVINmtFeWJSUW5FczZxbnJYOUxhRUVsOVFobExjb3c?oc=5"
+  },
+  {
+   "uid": "added6736e78bce8",
+   "t": "01-01 18:33",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "AI编程智能体技术解析：意图理解驱动的开发范式革新 - Baidu AI Cloud",
+   "zh_sum": "",
+   "body": "AI编程智能体技术解析：意图理解驱动的开发范式革新 Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHRWQwNWFCck9MSzZJclZPZ2Nvam9XSlRBTnlCNzUxRXhVZlBUWmg3b3B3d19JdWhsNGdvenlDeDhST3FtNlREZjFVRFZ1b3JaamJGWHROLXN6YWM?oc=5"
+  },
+  {
+   "uid": "e389aee1212ac870",
+   "t": "01-01 21:07",
+   "src": "南京日报",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "2027年第一天，微信新功能来了！网友点赞：我要秀家乡话",
+   "zh_sum": "",
+   "body": "2027年第一天，微信带来新功能。1月1日凌晨，微信官方公众号“微信派”发文宣布，微信公众号评论区可以发语音了。“微信派”还在评论区置顶了一条时长21秒的语音留言...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhecvx9654777.shtml"
+  },
+  {
+   "uid": "daf3264d029233df",
+   "t": "01-01 21:00",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - ",
+   "zh_sum": "",
+   "body": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5"
+  },
+  {
+   "uid": "da8af07447c6abc7",
+   "t": "01-01 21:23",
+   "src": "The Decoder",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "SpaceXSI launches Grok 5 in beta narrowing the gap with Open",
+   "zh_sum": "",
+   "body": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder.",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+  },
+  {
+   "uid": "f82c215768bbbc1b",
+   "t": "01-01 02:17",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of ",
+   "zh_sum": "",
+   "body": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdTZVV2g2SVAtTzNqWkR2bmR1Tk9kXzBTZHM2V1JveFE2RmVTMVIwYXRKWVU3UW9MVW9xandPekwyeW5kbF9McTkxYXNCakRsa2RBWHlPY0REZFRSQ0tzRlNqZGlVRl9ELWhFU3B4TnVUc0xvUlVpS01rVDJnMHQxVHk5VkZoYUY1SDgybTI5cjItQjdHbXBPZWdtQ3YxNy1qXzNtZkEtQ1lVSS1ReTRYdXI1TEN3SjBOamlEei16aWFaWTBnRG1QTV93V0tUSlhWVGU3UNIB2gFBVV95cUxQSmplbGpKZ3BwYi1veHBHV0JlVkJFemRGTTRlMi15dllDRFlxTHhELVB2N0Z0bUZfYXFzTmRTaUpGTGJVUWlYSmhiUGN6NE5nNnRSRHBsdDZEUkhybm0tQ1ItMTFvNlhKRU5DLUotX2NCY2FFcXVrNVlJR2FBVTJmZnotcW54SjNOQmJRMlRDTVYtSzVoSkk2b0VxSUhsUml0ZEJ2SHJqQU9CVERZS0F3TVQ2djd3dzJtVUlRYVAtMk80S2Y3bGsyN2JGY2RicHBNeVgwVFV3U09Ydw?oc=5"
   }
  ]
 }
