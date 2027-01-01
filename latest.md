@@ -1,4 +1,4 @@
-# 资讯采集 01-02 05:33（当日累积 147 条 · 本轮新增 10 条）
+# 资讯采集 01-02 05:34（当日累积 148 条 · 本轮新增 1 条）
 
 *只含抓取（译稿由云电脑生成）；未整合，整合由云电脑任务完成。*
 
@@ -149,3 +149,4 @@
 - [01-01 19:36][AI 芯片股] 3 charged with allegedly diverting Nvidia chips to China for
 - [01-02 05:08][The Verge] Plaud says a hacker may have accessed your private recording
 - [01-01 21:00][海外AI前沿] Meta (NASDAQ: META), OpenAI face New York AI reporting rules
+- [01-01 21:29][海外AI前沿] NVDA Stock On Track To Hit Over 2-Month High – Analyst Calls

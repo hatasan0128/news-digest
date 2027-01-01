@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02 05:33",
+ "generated_at": "2027-01-02 05:34",
  "slot": "2027-01-02 05:00",
  "window_hours": 2.5,
- "count": 147,
+ "count": 148,
  "items": [
   {
    "uid": "54ed0f18a9e26ded",
@@ -1767,6 +1767,18 @@
    "zh_sum": "",
    "body": "Meta (NASDAQ: META), OpenAI face New York AI reporting rules Rich Picks Daily",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmpuS1Z0YU5UbVR1emlCRy1NOU5PNFFOeVBrYlE5dVQ1d0o3d1d4ekpSZG4yalg4bDlhenVXSW9UTTU1dkVrUDFSLUJrWWM4TGhIM1NVcFd3YzFsZkpyZ1pSTGxvVnJhbWIxdTJkaDNYN2dMa2dFeGhRaGZTT1ZCYzVneWI5dw?oc=5"
+  },
+  {
+   "uid": "0ccc9b9bb194531e",
+   "t": "01-01 21:29",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "NVDA Stock On Track To Hit Over 2-Month High – Analyst Calls",
+   "zh_sum": "",
+   "body": "NVDA Stock On Track To Hit Over 2-Month High – Analyst Calls $12.9B Hugging Face Deal ‘Strategically Valuable’ Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbjdJdjZFdUxBTkxsSERZWXF2MGdtb0Y2Q2lHQldKYzlTdDMyLWYwSUxIVEFJbEZEVGsyekJWTjI4RUtOZ1RzTjF6ZXBLM2lteWc3dzU1aUNUQ0pJQjQwZjRtQ3B1NGFWSkVaTE9xU01MdDd6MExGampIaTJkQzZEUHFZX3U0Y3BpZUVEOW5pa3pNSzdOQWg0cjVQSUgxZUlNNzZhSjBZVFo0SWFuUXlGcjhma2hBRkRFVk9jUlRLMlljVGMtODRDNk5iM2d2alVINTdXVC1RTDFLQQ?oc=5"
   }
  ]
 }
