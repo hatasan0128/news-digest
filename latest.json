@@ -1,12 +1,12 @@
 {
  "day": "2027-01-02",
- "generated_at": "2027-01-02 22:24",
+ "generated_at": "2027-01-02 22:25",
  "cumulative": true,
- "window_hours": 2.9,
- "count": 926,
+ "window_hours": 2.5,
+ "count": 934,
  "by_zone": {
-  "domestic": 361,
-  "international": 565
+  "domestic": 364,
+  "international": 570
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -11121,6 +11121,102 @@
    "zh_sum": "",
    "body": "每年年初，美联储负责制定货币政策的联邦公开市场委员会（FOMC）都会迎来新一轮投票成员调整。FOMC共有12名投票成员，包括美联储理事会7名成员、纽约联储主席，以及从其余11家地区联储主席中轮流产生的4名票委。地区联储主席的轮值投票权为一年，每年年初进行轮换。",
    "url": "https://forex.eastmoney.com/news/11722,202701023969999310.html"
+  },
+  {
+   "uid": "4d5e5c033e9a936e",
+   "t": "01-02 22:18",
+   "src": "财联社",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "宿迁的千亿AI账本：企业如何变产业，产业如何变就业？",
+   "zh_sum": "",
+   "body": "《科创板日报》1月2日讯（记者田野黄心怡）2026年年末，京东建设全球最大物理世界运营中心阶段性成果发布会举行。当天，京东智能体、机器人、无人机、无人车四个全球运控中心同步启用，与已在宿迁运行的全球客服中心、全球培训中心连成一体。至此，六个中心全部落在宿迁，共同构成京东面向物理世界的全球运营服务体系。",
+   "url": "https://finance.eastmoney.com/news/11231,202701023970011969.html"
+  },
+  {
+   "uid": "64604d13f5b54353",
+   "t": "01-02 22:18",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "1月1日，全社会跨区域人员流动量20508.3万人次",
+   "zh_sum": "",
+   "body": "（来源：千龙网）2027年1月1日（元旦假期第1日，下同），全社会跨区域人员流动量20508.3万人次，环比增长1.7%，比2026年同期下降1.2%（以下同比均为与2026年同期比较）。",
+   "url": "https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhhpaz4566418.shtml"
+  },
+  {
+   "uid": "1d4894dde4da8552",
+   "t": "01-02 22:15",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "《包头新闻》2027.01.02",
+   "zh_sum": "",
+   "body": "《包头新闻》1月2日看点1陈之常调研检查节日期间城市安全运行和服务保障工作2 为热线立法 给“接诉即办”定标尺3 包头市第二十九届新年音乐会举行4 节日我在岗｜守万家团圆 ...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-02/doc-inkhhpcc0413782.shtml"
+  },
+  {
+   "uid": "a07cc84c2c6cef54",
+   "t": "01-02 22:01",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tec",
+   "zh_sum": "",
+   "body": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRUw3dGtzUDhPeks5eHhBTkFfTk5JUVVOVkR6eXVmeUMyaHlfNjZRX3lSVlF2cjZfX0l2Q1owYkxFSUpOVXg0bmtoWmIyVWVvRXlmQk02RnNZMVpQVURFMEk1aV9uNUg1UUZkRWF2eW05QThUdFdoNGZaVFNDVmNtVWxwb2ktY2s?oc=5"
+  },
+  {
+   "uid": "ee757f77491e20da",
+   "t": "01-02 20:57",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Clément Delangue - Forbes",
+   "zh_sum": "",
+   "body": "Clément Delangue Forbes",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bGw4emxNUGV0R2MteUQ2R0VkaE5sdHpWVnAwNmNUWmpQZ1YzVk85Z2l2eklvR2RzRDJzbnlKTG1BRXFwYjJ6cTMweDBZcEtlUGxsQWtxWUlzc1Ix?oc=5"
+  },
+  {
+   "uid": "69257ea2b79ace59",
+   "t": "01-02 22:25",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "美国总统特朗普：伊朗对邻国的攻击不可接受。",
+   "zh_sum": "",
+   "body": "美国总统特朗普：伊朗对邻国的攻击不可接受。",
+   "url": ""
+  },
+  {
+   "uid": "1d47c2197db59332",
+   "t": "01-02 22:25",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_president",
+   "important": 0,
+   "zh_title": "美国总统特朗普：47年来，美国一直是伊朗的“头号目标”。",
+   "zh_sum": "",
+   "body": "美国总统特朗普：47年来，美国一直是伊朗的“头号目标”。",
+   "url": ""
+  },
+  {
+   "uid": "be4c4c1dcbac24e9",
+   "t": "01-02 14:31",
+   "src": "海外AI前沿",
+   "zone": "international",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "OpenAI, Google, Meta among firms facing New York's 72-hour A",
+   "zh_sum": "",
+   "body": "OpenAI, Google, Meta among firms facing New York's 72-hour AI safety reporting rule Storyboard18",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2JmS1E5RGowQ0pFSURuWWpJMlE2b1k4alpMbFcxSWpJYm13N2FXblNzN210S3dvMUR6NlJ3ZHdKc2NhWXEwZThYU0pNVzhPd3loT3U5WEhwNGtNUGpWWUxmNXlacVpvTWRtM0ljVjhaaU8wbkhWa19DS3Q5QjRheWJTUTFIT1JWV1dWUVlmbV9wN1NTclZScDJNT3NJczFwV2xzQmxKZFA5dE9YVTRkb1lTSEZ5VzZ4MVhUWW1kVEpFdVZ1NmRv0gHMAUFVX3lxTE0xVGR0SU1xbHdwczlka3htLWdXbmU2eTNOclprdkcybHppT2VtVmZrV3RCeDZzXzlnUjNOTkNMVlY0M2hqRGN4QUswR3RLbUZHcXBVYkdqeG96dkpKWTBNU1dwZU9aLWlHRFVGTTFKUFBxQjRwY1QwTXBSZkxSVTgxSUFIcGc1Y1Vjb2EybVRmNHdIVXpQNTdOeXNQa0Ftb251dHkwX3JKTDk1S1hyQVppMjFEZl9qRUYyQ0FCMm4zUlZsS3dGMDAzSHA2Tg?oc=5"
   }
  ]
 }
