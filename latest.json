@@ -1,12 +1,12 @@
 {
  "day": "2027-01-03",
- "generated_at": "2027-01-03 02:49",
+ "generated_at": "2027-01-03 02:51",
  "cumulative": true,
- "window_hours": 5.3,
- "count": 170,
+ "window_hours": 2.5,
+ "count": 173,
  "by_zone": {
-  "domestic": 43,
-  "international": 127
+  "domestic": 44,
+  "international": 129
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -2049,6 +2049,42 @@
    "zh_sum": "",
    "body": "Donald Trump let a new US law restricting China's access to advanced AI chip technology take effect without signing or vetoing it. Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate, and Trump worries the restrictions could put Taiwan at risk of attack. The article New US limits on China's access to advanced AI chip technology take effect appeared first on The Decoder.",
    "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/"
+  },
+  {
+   "uid": "d2909c49b840ce9d",
+   "t": "01-03 01:05",
+   "src": "国内AI动态",
+   "zone": "domestic",
+   "cat": "ai_leader",
+   "important": 0,
+   "zh_title": "九大国产大模型客户端实测：从豆包到DeepSeek，谁更好用？ - CSDN",
+   "zh_sum": "",
+   "body": "九大国产大模型客户端实测：从豆包到DeepSeek，谁更好用？ CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00OWZ0Q3ZiTURVdFFESEdhZXFrYmpoZGJXRW91a0RoWVNRTjJlOHkxajBmRktxcWtKdWFOdVFVd0hHTWYtbUQxR0ViVVI4RVlSd3BwV3phd2ZPYzZuMks0?oc=5"
+  },
+  {
+   "uid": "5dddff1d7a398c65",
+   "t": "01-03 00:58",
+   "src": "路透",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Lebanese officials say country should avoid new war, in mess",
+   "zh_sum": "",
+   "body": "Lebanese officials say country should avoid new war, in message meant for Hezbollah Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObDR5RXNYUFltaEYzcW1pSkp3cVExcWlTeVk5YjBKRXNTRDRiNGdaS2k4RnFfclRGd01hVERmREFvVmc1ZVE0dG1wR3B2YUEyNmp2bTZsYXJYOFVpV0dnM3Y5UnRBMDIxaWZzdXhoOEV4cUVINlNCSWhSYjVCRXNOakZlWGV0OWQycXRFdW5YZk1HQ3dsOF81MGhaWUFPanRKUXA1U1ltQnVsWlZMSGxSXzJfWjdQUlpxZDJnNzFHVXlhQUZJM3QzaQ?oc=5"
+  },
+  {
+   "uid": "63e33b1d5e4c7703",
+   "t": "01-03 02:49",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "以色列总理埃森科特：我非常希望看到伊朗出现新政权。",
+   "zh_sum": "",
+   "body": "以色列总理埃森科特：我非常希望看到伊朗出现新政权。",
+   "url": ""
   }
  ]
 }
