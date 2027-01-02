@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02 11:03",
+ "generated_at": "2027-01-02 11:04",
  "slot": "2027-01-02 11:00",
  "window_hours": 2.5,
- "count": 55,
+ "count": 62,
  "items": [
   {
    "uid": "fdd2a2ef4503d9a9",
@@ -663,6 +663,90 @@
    "zh_sum": "",
    "body": "【美媒称以色列正在评估伊朗最高领袖是否在袭击死亡】美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。",
    "url": "https://finance.eastmoney.com/news/1351,202701023969942447.html"
+  },
+  {
+   "uid": "48ec33b7a28b050d",
+   "t": "01-02 10:50",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "滑雪＋采摘，这个假期感受冬日闲趣🤩",
+   "zh_sum": "",
+   "body": "雪道上的速度与尖叫大棚里的绿意与清甜这个假期来临河👆👆👆赴一场冰雪的激情也拾一篮田园的温情多蓝湖滑雪场｜雪道已开，就等你来❄️分级雪道全面开放缓坡陡道各得其乐☃️不会...",
+   "url": "https://finance.sina.com.cn/wm/2027-01-02/doc-inkhfmrr0725836.shtml"
+  },
+  {
+   "uid": "cc4022e048358e33",
+   "t": "01-02 10:46",
+   "src": "三河发布",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "[朝闻天下]北京地铁22号线联通京冀 河北三河沿线产业加速布局",
+   "zh_sum": "",
+   "body": "2026年12月26日，北京地铁22号线开通试运营。这条地铁线为河北三河与北京之间新增了一条快速通勤通道，让两地往来更加便捷，三河市也迎来了区域发展的新机遇。",
+   "url": "https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhfmrr0725389.shtml"
+  },
+  {
+   "uid": "ac04a913d50f73b5",
+   "t": "01-02 10:40",
+   "src": "潍坊发布",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "讲好潍坊故事 让世界听到更好潍坊声音",
+   "zh_sum": "",
+   "body": "转自：潍坊发布海媒账号持续发力潍坊声音传遍世界这个冬天来潍坊遇见冬日里的小动物潍坊花灯企业订单旺潍河冬田生机旺让世界品尝潍坊幸福味道潍坊奇遇记丨一龙一象 跨越千...",
+   "url": "https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhfmri9243168.shtml"
+  },
+  {
+   "uid": "8c51d87b7563d85b",
+   "t": "01-02 10:32",
+   "src": "新浪财经",
+   "zone": "domestic",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "泰安元旦假日旅游市场有序运行 首日接待游客14.83万人次",
+   "zh_sum": "",
+   "body": "（来源：泰安日报）时序流转，岁华新至。2027年元旦假日第一天，1月1日0时至1月1日14时，全市纳入统计的A级旅游景区、新业态旅游景区、乡村旅游区点...",
+   "url": "https://finance.sina.com.cn/roll/2027-01-02/doc-inkhfmri9243089.shtml"
+  },
+  {
+   "uid": "204d62b243d69a1d",
+   "t": "01-02 11:00",
+   "src": "AI 芯片股",
+   "zone": "international",
+   "cat": "ai_stock",
+   "important": 0,
+   "zh_title": "Nvidia Is Down 28% for 2026. Here's What History Says About ",
+   "zh_sum": "",
+   "body": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy) The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2RtbEVPLXV0VnRRbVdoVXZ6T0JTTGxLVTNKQW5hMlRNQ0tXVHZmUDdrV0F5cDB1ZVdzZk5tYngydVFwTllUUmZ6eXBHN1JXYnBPX0FlMGNJRVpUbEttMlRVb19NZ1dvTDlYR1BCWDZBYWNMa1dmLUF5S3hXNTBOSm81TGx5X1VTanlWT0h1M3FKdjFIRk03Zl9RRWJQWHRXUDAyQVFlaFk1NEVUMk9kekdEcTB2V3VtcVJQUkVPM1BscUtO?oc=5"
+  },
+  {
+   "uid": "4cb5c8eb5c17b026",
+   "t": "01-02 11:02",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "伊朗驻阿塞拜疆大使馆：伊朗的回应将让侵略者追悔莫及。",
+   "zh_sum": "",
+   "body": "伊朗驻阿塞拜疆大使馆：伊朗的回应将让侵略者追悔莫及。",
+   "url": ""
+  },
+  {
+   "uid": "828fd3c9b651dbb9",
+   "t": "01-02 11:03",
+   "src": "新华社",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
+   "zh_sum": "",
+   "body": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，但尚无法确认。",
+   "url": "https://finance.eastmoney.com/news/1351,202701023969949275.html"
   }
  ]
 }
