@@ -1,12 +1,12 @@
 {
  "day": "2027-01-02",
- "generated_at": "2027-01-02 19:55",
+ "generated_at": "2027-01-02 19:57",
  "cumulative": true,
  "window_hours": 2.5,
- "count": 750,
+ "count": 756,
  "by_zone": {
   "domestic": 304,
-  "international": 446
+  "international": 452
  },
  "note": "当日累积（CST 00:00 起）。只含抓取结果（译稿由云电脑生成，缺译稿时看 body 原文），未做跨源整合；去重与整合由 WorkBuddy 云电脑完成。",
  "items": [
@@ -9009,6 +9009,78 @@
    "zh_sum": "",
    "body": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first Fortune",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn?oc=5"
+  },
+  {
+   "uid": "47209333494500de",
+   "t": "01-02 17:42",
+   "src": "美联储追踪",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "Federal Reserve raises interest rates for the 1st time since",
+   "zh_sum": "",
+   "body": "Federal Reserve raises interest rates for the 1st time since 2023 ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5"
+  },
+  {
+   "uid": "fd039060e06c5672",
+   "t": "01-02 19:56",
+   "src": "金十数据",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "俄罗斯外交部称，美国和以色列蓄意打击伊朗核能基础设施，这些打击“尤其危险”。",
+   "zh_sum": "",
+   "body": "俄罗斯外交部称，美国和以色列蓄意打击伊朗核能基础设施，这些打击“尤其危险”。",
+   "url": ""
+  },
+  {
+   "uid": "49986f599546bf11",
+   "t": "01-02 19:56",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "us_foreign",
+   "important": 0,
+   "zh_title": "卡塔尔外交部：卡塔尔首相兼外交大臣与沙特外交大臣通电话，讨论推动地区局势降温的努力。",
+   "zh_sum": "",
+   "body": "卡塔尔外交部：卡塔尔首相兼外交大臣与沙特外交大臣通电话，讨论推动地区局势降温的努力。",
+   "url": "https://wallstreetcn.com/livenews/3224916"
+  },
+  {
+   "uid": "f81dd9f8e67948b0",
+   "t": "01-02 19:56",
+   "src": "CCTV国际时讯",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "伊朗将就石油设施遭袭进行反击",
+   "zh_sum": "",
+   "body": "【伊朗将就石油设施遭袭进行反击】伊朗伊斯兰革命卫队表示，“美国已开启针对炼油和石化基础设施发动袭击的先例，伊朗反击行动即将到来。”",
+   "url": "https://finance.eastmoney.com/news/1351,202701023969995448.html"
+  },
+  {
+   "uid": "c1c331aa18dadc8e",
+   "t": "01-02 19:55",
+   "src": "央视新闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "伊称美以袭击造成4名伊朗革命卫队成员死亡",
+   "zh_sum": "",
+   "body": "【伊称美以袭击造成4名伊朗革命卫队成员死亡】据伊朗方面2日消息，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡。",
+   "url": "https://finance.eastmoney.com/news/1351,202701023969995398.html"
+  },
+  {
+   "uid": "8c3967c69ab721b7",
+   "t": "01-02 19:53",
+   "src": "华尔街见闻",
+   "zone": "international",
+   "cat": "other",
+   "important": 0,
+   "zh_title": "伊朗伊斯兰革命卫队表示，“美国已开启针对炼油和石化基础设施发动袭击的先例，伊朗反击行动即将到来。” （CCTV国际时讯）",
+   "zh_sum": "",
+   "body": "伊朗伊斯兰革命卫队表示，“美国已开启针对炼油和石化基础设施发动袭击的先例，伊朗反击行动即将到来。” （CCTV国际时讯）",
+   "url": "https://wallstreetcn.com/livenews/3224915"
   }
  ]
 }
